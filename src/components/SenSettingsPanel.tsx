@@ -4,6 +4,7 @@ import { useSenSupport } from '../context/SenSupportContext'
 import { useEffect, useRef, type ReactNode } from 'react'
 import { useSen, type FontSizeLevel } from '../context/SenContext'
 import { t, type MessageKey } from '../i18n'
+import { ResetDeviceProgress } from './ResetDeviceProgress'
 import { contentJson } from '../i18n/content'
 import { primeSpeechEngine, stopGestureAutoRead } from '../lib/gestureAutoRead'
 import { nextContainedScrollTop, wheelDeltaPixels, wheelHitsPanel } from '../lib/panelWheel'
@@ -122,9 +123,14 @@ export function SenSettingsPanel({ onClose }: { onClose: () => void }) {
 
   useEffect(() => {
     ref.current?.focus()
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return
+      if (document.querySelector('[data-testid="ach-reset-dialog"]')) return
+      onClose()
+    }
     const onDown = (e: MouseEvent) => {
       const el = e.target as HTMLElement
+      if (el.closest('[data-testid="ach-reset-dialog"]')) return
       if (ref.current && !ref.current.contains(el) && !el.closest('[data-sen-trigger]')) onClose()
     }
     window.addEventListener('keydown', onKey)
@@ -403,6 +409,7 @@ export function SenSettingsPanel({ onClose }: { onClose: () => void }) {
       </div>
 
       <p className="mt-3 text-[11px] text-teal-800/70">{t('sen.savedNote')}</p>
+      <ResetDeviceProgress />
     </div>
   )
 }

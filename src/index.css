@@ -651,12 +651,19 @@ html[data-sen-font='xl'] .quest-band-label {
   transform-box: fill-box;
   transform-origin: center;
 }
-/* The phone tab bar stays on screen. An opaque bar clips the map instead of letting it show through. */
+/* The phone tab bar stays on screen. An opaque bar clips the map instead of letting it show through.
+   Extra end padding and scroll margin keep the last node and its label above that bar. */
 @media (max-width: 767px) {
   #root:has([data-quest-map]) nav.map-one-chrome {
     background-color: #fff9e9;
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
+  }
+  #root:has([data-quest-map]) [data-quest-bottom-clearance] {
+    padding-bottom: calc(11rem + env(safe-area-inset-bottom, 0px));
+  }
+  #root:has([data-quest-map]) [data-quest-node] {
+    scroll-margin-bottom: calc(6.5rem + env(safe-area-inset-bottom, 0px));
   }
 }
 

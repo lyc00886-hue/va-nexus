@@ -30,7 +30,13 @@ import {
   type QuestNodeProgress,
 } from '../../lib/questPathLayout'
 import { CommitmentFooter } from '../CommitmentBadges'
-import { HomeworkMapEntry } from '../HomeworkStudent'
+import {
+  HomeworkMapBody,
+  HomeworkMapInvite,
+  HomeworkMapInviteButton,
+  HomeworkMapProvider,
+  HomeworkMapSticky,
+} from '../HomeworkStudent'
 import { InspectMapEntry } from '../InspectMapEntry'
 import { BiSpan } from './BilingualText'
 import { F4SlidesEntry } from './F4SlidesEntry'
@@ -106,7 +112,8 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
   const openLesson = openYear?.nodes.find((node) => node.id === lessonId) ?? null
   const spacing = questPathSpacing(pathWidth, bilingual)
   const stageWidth = Math.max(360, pathWidth)
-  const layout = questPathLayout(yearUnits.length, spacing.gap, spacing.bottom, stageWidth)
+  const phoneTail = pathWidth < 768 ? 96 : 0
+  const layout = questPathLayout(yearUnits.length, spacing.gap, spacing.bottom + phoneTail, stageWidth)
   const labelSpan = questLabelSpan(layout.width)
   const currentIndex = questCurrentIndex(0, yearUnits.length)
   const bands = Array.from({ length: yearUnits.length }, (_, index) => {
@@ -155,6 +162,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
 
   return (
     <>
+    <HomeworkMapProvider>
     <section
       data-quest-map
       data-quest-form={form}
@@ -165,6 +173,8 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         data-quest-sticky="controls"
         className="quest-map-sticky -mx-3 shrink-0 rounded-t-[1.55rem] border-b border-[#d7efe9] bg-[#FFF9E9] px-3 pt-2.5 pb-3 sm:-mx-4 sm:px-4"
       >
+        <HomeworkMapSticky />
+        <HomeworkMapInviteButton />
         <MapVersionToggle mapOne bar />
         <div className="mt-2 flex flex-wrap items-end justify-between gap-2">
           <QuestSectionSwitch form={form} onChoose={chooseForm} />
@@ -172,7 +182,9 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         </div>
       </div>
       <div data-quest-under className="quest-map-under">
-        <div className="pb-32">
+        <div data-quest-bottom-clearance className="pb-32">
+        <HomeworkMapBody />
+        <HomeworkMapInvite />
         {form === 's4' && !openYear ? (
           <div className="mt-3">
             <F4SlidesEntry />
@@ -240,12 +252,12 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         )}
         <div data-quest-follow className="mt-4 space-y-3">
           <InspectMapEntry grade={form === 's5' ? 'f5' : form === 's6' ? 'f6' : 'f4'} />
-          <HomeworkMapEntry />
         </div>
         <CommitmentFooter dataLine={t(isSupabaseConfigured ? 'app.footer.live' : 'app.footer.mock')} />
         </div>
       </div>
     </section>
+    </HomeworkMapProvider>
     {typeof document === 'undefined'
       ? null
       : createPortal(

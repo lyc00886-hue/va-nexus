@@ -1,4 +1,4 @@
-import { useRef, useState, type FormEvent } from 'react'
+import { createContext, useCallback, useContext, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { getLocale, HTML_LANG, t, useT, type MessageKey } from '../i18n'
 import {
   DEMO_ASSIGN_ID,
@@ -12,6 +12,7 @@ import {
 import { learningWorksheetAssignment, withLearningWorksheet } from '../game/learningWorksheet'
 import { LearningWorksheetFile } from './game/LearningWorksheetFile'
 import { joinRealClassroom, submitJoinedHomework, useJoinedClassroom, type InviteRoom } from '../lib/classInvite'
+import { BiKey } from './game/BilingualText'
 import {
   F5_INSTRUCTIONS_DOWNLOAD_NAME,
   homeworkInstructionsHtml,
@@ -91,6 +92,102 @@ function ClassInviteJoin() {
   )
 }
 
+type HomeworkMapOpen = {
+  joined: InviteRoom | null
+  shown: boolean
+  toggle: () => void
+  inviteOpen: boolean
+  toggleInvite: () => void
+}
+
+const HomeworkMapOpenContext = createContext<HomeworkMapOpen | null>(null)
+
+function useHomeworkMapOpen(): HomeworkMapOpen {
+  const value = useContext(HomeworkMapOpenContext)
+  if (!value) throw new Error('Homework map entry is outside its provider')
+  return value
+}
+
+/** Shares the homework open state between the sticky title and the list above the path. */
+export function HomeworkMapProvider({ children }: { children: ReactNode }) {
+  const joined = useJoinedClassroom()
+  const [open, setOpen] = useState(false)
+  const [inviteOpen, setInviteOpen] = useState(false)
+  const toggle = useCallback(() => setOpen((value) => !value), [])
+  const toggleInvite = useCallback(() => setInviteOpen((value) => !value), [])
+  const shown = open || joined != null
+  const value = useMemo(
+    () => ({ joined, shown, toggle, inviteOpen, toggleInvite }),
+    [joined, shown, toggle, inviteOpen, toggleInvite],
+  )
+  return <HomeworkMapOpenContext.Provider value={value}>{children}</HomeworkMapOpenContext.Provider>
+}
+
+const HOMEWORK_OPEN_BUTTON =
+  'inline-flex min-h-9 items-center rounded-full border border-[#0D9488] bg-white px-3 py-1 text-sm font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]'
+
+/** Sticky classroom entry on the official map. The list itself renders above the path. */
+export function HomeworkMapSticky() {
+  const { shown, toggle } = useHomeworkMapOpen()
+  return (
+    <div data-testid="hw-map-entry" data-hw-place="top" data-soft-motion="off" className="mb-2">
+      <button
+        type="button"
+        data-testid="hw-student-open"
+        aria-expanded={shown}
+        onClick={toggle}
+        className="block min-h-9 w-full rounded-xl px-0.5 py-1 text-left text-base font-bold text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+      >
+        <BiKey name="hw.student.title" />
+      </button>
+    </div>
+  )
+}
+
+/** Invite stays in the sticky controls until the student joins, so it is not buried under the path. */
+export function HomeworkMapInviteButton() {
+  const { joined, inviteOpen, toggleInvite } = useHomeworkMapOpen()
+  if (joined) return null
+  return (
+    <button
+      type="button"
+      data-testid="class-map-invite-open"
+      aria-expanded={inviteOpen}
+      onClick={toggleInvite}
+      className="mb-2 inline-flex min-h-9 items-center rounded-full border border-[#0D9488] bg-white px-3 py-1 text-sm font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+    >
+      <BiKey name="class.student.inviteTitle" />
+    </button>
+  )
+}
+
+/** Homework list above the map path, so it is not stuck under the nodes. */
+export function HomeworkMapBody() {
+  const { t } = useT()
+  const { shown } = useHomeworkMapOpen()
+  if (!shown) return null
+  return (
+    <div data-testid="hw-map-body" data-hw-place="above-path" data-soft-motion="off" className="mt-3 space-y-3">
+      <p className="text-sm leading-relaxed text-slate-600">{t('hw.student.mapEntry')}</p>
+      <HomeworkStudent />
+    </div>
+  )
+}
+
+/**
+ * Invite stays findable before a student joins, and off the map home after they join.
+ * It is not rendered under the path with the homework entry.
+ */
+export function HomeworkMapInvite() {
+  const { joined, inviteOpen } = useHomeworkMapOpen()
+  if (joined || !inviteOpen) return null
+  return (
+    <div data-testid="class-map-invite" data-hw-place="above-path" data-soft-motion="off" className="mt-3">
+      <ClassInviteJoin />
+    </div>
+  )
+}
+
 /** Learning-map entry. The bottom bar does not gain a tab. */
 export function HomeworkMapEntry() {
   const { t } = useT()
@@ -105,7 +202,7 @@ export function HomeworkMapEntry() {
         data-testid="hw-student-open"
         aria-expanded={shown}
         onClick={() => setOpen((value) => !value)}
-        className="inline-flex min-h-9 items-center rounded-full border border-[#0D9488] bg-white px-3 py-1 text-sm font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+        className={HOMEWORK_OPEN_BUTTON}
       >
         {t('hw.student.title')}
       </button>
