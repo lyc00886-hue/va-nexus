@@ -237,16 +237,16 @@ export function LearningMap() {
   const mediaForGrade = grade === 'f5' || grade === 'f6' ? [] : media
 
   return (
-    <div className="space-y-5">
+    <div data-map-scope="classic" data-classic-bottom-clearance className="min-w-0 space-y-6">
       {easy.preview ? <EasyReadBar /> : null}
-      <div className="space-y-4 rounded-[2rem] bg-[#FFF9E9] p-4 sm:p-5">
+      <div className="space-y-5 rounded-[2rem] bg-[#FFF9E9] p-4 sm:p-5">
         <MapVersionToggle mapOne={false} />
         <ClassicGrades grade={grade} onGrade={chooseGrade} />
         <InspectMapEntry grade={grade === 'f5' || grade === 'f6' ? grade : 'f4'} />
         <HomeworkMapEntry />
       </div>
 
-      <div className="inline-flex max-w-full flex-wrap rounded-full bg-slate-100 p-1 ring-1 ring-slate-200" role="tablist" aria-label={t('map.track.aria')} data-classic-domains>
+      <div className="flex max-w-full flex-wrap gap-1.5" role="tablist" aria-label={t('map.track.aria')} data-classic-domains>
         <TrackTab active={domain === 'history'} onClick={() => chooseTrack('history')}>
           {t('map.track.history')}
         </TrackTab>
@@ -325,8 +325,8 @@ function TrackTab({ active, onClick, children }: { active: boolean; onClick: () 
       onClick={onClick}
       className={
         active
-          ? 'rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-blue-700 shadow'
-          : 'rounded-full px-4 py-1.5 text-sm font-medium text-slate-600 hover:bg-slate-200'
+          ? 'min-h-9 rounded-full border border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm font-semibold text-[#FFF9E9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]'
+          : 'min-h-9 rounded-full border border-[#0D9488] bg-white px-3 py-1 text-sm font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]'
       }
     >
       {children}
@@ -365,7 +365,7 @@ function HistoryTrack({
   bannerFor?: (unit: Unit) => ReactNode
 } & PathControls) {
   return (
-    <div data-map-chrome="path" className="space-y-5 rounded-[2rem] bg-[#FFF9E9] p-4 sm:p-6">
+    <div data-map-chrome="path" className="min-w-0 space-y-6 rounded-[2rem] bg-[#FFF9E9] p-4 sm:p-6">
       {current && (
         <ContinueButton lesson={current} mastery={masteryOf(current.id)} onContinue={() => onReveal(current)} />
       )}
@@ -397,7 +397,7 @@ function MediaPicker({ units, onOpen }: { units: MediaUnit[]; onOpen: (id: strin
         <img src="/o2-otter.png" alt="" width={64} height={64} className="h-14 w-14 shrink-0 object-contain" decoding="async" />
         <p className="min-w-0 flex-1 text-sm leading-relaxed text-slate-600">{t('map.media.legend')}</p>
       </div>
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid min-w-0 gap-4 sm:grid-cols-2">
         {units.map((unit) => {
           const showNote = !unit.pending && unit.paper2Note.length > 0
           return (
@@ -411,7 +411,7 @@ function MediaPicker({ units, onOpen }: { units: MediaUnit[]; onOpen: (id: strin
                   ? t('map.media.pendingAria', { title: unit.title })
                   : t('map.media.cardAria', { title: unit.title, status: t('map.media.open') })
               }
-              className={`flex flex-col rounded-3xl border p-5 text-left shadow-sm disabled:cursor-not-allowed ${
+              className={`flex w-full min-w-0 flex-col rounded-3xl border p-4 text-left shadow-sm disabled:cursor-not-allowed sm:p-5 ${
                 unit.pending
                   ? 'border-dashed border-slate-300 bg-slate-50 text-slate-500'
                   : unit.paper2Applicable
@@ -477,7 +477,7 @@ function MediaDetail({
   const unlocked = (id: string) => isSequentialUnlocked(ids, id, completed)
   const current = unit.nodes.find((node) => unlocked(node.id) && !completed(node.id))
   return (
-    <div data-map-chrome="path" className="space-y-5 rounded-[2rem] bg-[#FFF9E9] p-4 sm:p-6">
+    <div data-map-chrome="path" className="min-w-0 space-y-6 rounded-[2rem] bg-[#FFF9E9] p-4 sm:p-6">
       <button
         type="button"
         onClick={onBack}

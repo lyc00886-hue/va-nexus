@@ -113,7 +113,7 @@ export function MapPath({
               <h3 className="text-lg font-bold text-slate-900">{unit.title}</h3>
             </div>
             {bannerFor ? <div className="mx-auto mt-3 max-w-md">{bannerFor(unit)}</div> : null}
-            <ol aria-label={t('map.path.aria')} className="mx-auto mt-4 max-w-sm">
+            <ol aria-label={t('map.path.aria')} className="mx-auto mt-5 w-full min-w-0 max-w-sm">
               {nodes.map((node, index) => {
                 const indexOnPath = pathIndex.get(node.id) ?? index
                 const unlocked = isUnlocked(node.id)
@@ -153,7 +153,7 @@ export function MapPath({
                             ? t('map.nodeAriaCredit', { title: node.title, status, credit: artistNote })
                             : t('map.nodeAria', { title: node.title, status })
                         }
-                        className={`mx-auto flex w-full max-w-[16rem] flex-col items-center rounded-3xl px-2 py-1 text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0D9488] ${unlocked ? '' : 'cursor-not-allowed'}`}
+                        className={`mx-auto flex w-full min-w-0 max-w-[16rem] flex-col items-center gap-2 rounded-3xl border-2 border-[#0D9488]/35 bg-white px-3 py-3 text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0D9488] ${unlocked ? '' : 'cursor-not-allowed'}`}
                       >
                         {isCurrent ? (
                           <span className="mx-auto mb-1 block min-h-[5.5rem] w-36">
@@ -166,7 +166,7 @@ export function MapPath({
                           <StatusFace state={state} />
                         )}
                         <span
-                          className={`mt-2 block text-sm font-bold leading-snug ${unlocked ? 'text-slate-900' : 'text-slate-400'}`}
+                          className={`block w-full min-w-0 max-w-full text-sm font-bold leading-snug ${unlocked ? 'text-slate-900' : 'text-slate-400'}`}
                         >
                           {node.title}
                         </span>
@@ -213,7 +213,7 @@ function PathBend({ side }: { side: 'left' | 'right' }) {
       ? 'M40 2 C40 16 70 14 70 28 C70 42 40 40 40 54'
       : 'M40 2 C40 16 10 14 10 28 C10 42 40 40 40 54'
   return (
-    <svg viewBox="0 0 80 56" className="mx-auto h-12 w-24 text-[#8ecfc9]" aria-hidden>
+    <svg viewBox="0 0 80 56" className="mx-auto my-1 h-12 w-24 text-[#8ecfc9]" aria-hidden>
       <path d={d} fill="none" stroke="currentColor" strokeWidth="7" strokeLinecap="round" />
     </svg>
   )

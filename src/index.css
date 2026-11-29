@@ -667,6 +667,17 @@ html[data-sen-font='xl'] .quest-band-label {
   }
 }
 
+/* Classic classroom map. The phone tab bar stays up. Extra end space keeps the last card above that bar. */
+@media (max-width: 767px) {
+  [data-classic-bottom-clearance] {
+    padding-bottom: calc(3rem + env(safe-area-inset-bottom, 0px));
+  }
+  [data-map-scope='classic'] [data-f4-year-list],
+  [data-map-scope='classic'] [data-map-chrome='path'] {
+    scroll-margin-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 /* A short phone still shows the reading card and browser chrome. The logo row
    would push the path below the card, so that row leaves the flow only then. */
 @media (max-width: 767px) and (max-height: 760px) {
