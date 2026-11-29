@@ -1341,5 +1341,7 @@
   "report.staff.homeworkValue": "走进社区观察课业：已交",
   "lesson.slides.label": "课堂投影片",
   "lesson.slides.open": "打开投影片",
-  "lesson.slides.hint": "用这份投影片，等你更容易明白课题。"
+  "lesson.slides.hint": "用这份投影片，等你更容易明白课题。",
+  "reward.star": "你拿到一颗星",
+  "reward.star.sub": "目标完成"
 }

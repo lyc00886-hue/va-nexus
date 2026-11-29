@@ -1,0 +1,146 @@
+import { GOAL_STAR_CTA, GOAL_STAR_SUB, GOAL_STAR_TITLE } from '../../lib/goalReward'
+import type { QuestCopy } from '../../lib/mapQuest'
+import { t, useT } from '../../i18n'
+import { BiKey, BiSpan } from './BilingualText'
+
+/** One filled star. Static, so it stays visible when motion is off. */
+function OneStar() {
+  return (
+    <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden className="mx-auto h-9 w-9">
+      <path
+        fill="#0D9488"
+        d="M12 2.4 14.7 8.8 21.6 9.5 16.5 14.2 17.9 21 12 17.6 6.1 21 7.5 14.2 2.4 9.5 9.3 8.8 Z"
+      />
+    </svg>
+  )
+}
+
+/** Small closed chest. Cream and teal only. No motion. */
+function ChestMark() {
+  return (
+    <svg width="44" height="36" viewBox="0 0 44 36" aria-hidden className="mx-auto h-9 w-11">
+      <path d="M8 14h28v2H8z" fill="#0D9488" />
+      <rect x="6" y="15" width="32" height="16" rx="3" fill="#0D9488" />
+      <path d="M8 15V11a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v4" fill="#FFF9E9" stroke="#0D9488" strokeWidth="2" />
+      <rect x="19" y="20" width="6" height="5" rx="1" fill="#FFF9E9" />
+    </svg>
+  )
+}
+
+function ChestLines({ name, status }: { name: QuestCopy; status: QuestCopy }) {
+  const { locale, bilingual, zhSide } = useT()
+  const side = bilingual ? zhSide : locale === 'en' ? 'en' : locale
+  return (
+    <>
+      <span className="block text-slate-900">
+        <BiSpan text={name[side]} alt={name.en} />
+      </span>
+      <span className="mt-0.5 block font-semibold text-[#0D9488]">
+        <BiSpan text={status[side]} alt={status.en} />
+      </span>
+    </>
+  )
+}
+
+/**
+ * Mild completion star. Shown only after a goal has already passed.
+ * The button reuses the existing continue line.
+ */
+export function GoalStar({ onContinue }: { onContinue: () => void }) {
+  return (
+    <section
+      data-testid="reward-star"
+      data-reward-motion="off"
+      role="status"
+      className="rounded-3xl border-2 border-[#0D9488] bg-white px-5 py-8 text-center"
+    >
+      <OneStar />
+      <h3 className="mt-3 text-xl font-bold text-slate-900">
+        <BiKey name={GOAL_STAR_TITLE} />
+      </h3>
+      <p className="mt-1 text-base font-bold text-[#0D9488]">
+        <BiKey name={GOAL_STAR_SUB} />
+      </p>
+      <button
+        type="button"
+        data-testid="reward-star-cta"
+        onClick={onContinue}
+        className="mt-5 inline-flex min-h-11 items-center justify-center rounded-full bg-[#0D9488] px-6 text-base font-bold text-white hover:bg-[#0f766e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+      >
+        <BiKey name={GOAL_STAR_CTA} />
+      </button>
+    </section>
+  )
+}
+
+/** Chest marker on the path. The status line is the existing ready copy. */
+export function PathChestMarker({
+  ready,
+  name,
+  status,
+}: {
+  ready: boolean
+  name: QuestCopy
+  status: QuestCopy
+}) {
+  return (
+    <div data-testid="path-chest" data-path-chest={ready ? 'ready' : 'locked'} data-reward-motion="off" className="flex flex-col items-center">
+      <ChestMark />
+      <span className="mt-1 block w-full rounded-xl bg-white/95 px-2 py-1 text-center text-xs font-bold leading-snug shadow-sm ring-1 ring-[#d7efe9]">
+        <ChestLines name={name} status={status} />
+      </span>
+    </div>
+  )
+}
+
+/**
+ * Mild chest celebrate. Open and Later reuse the existing chest lines.
+ * Later dismisses it. There is no countdown.
+ */
+export function PathChestCelebrate({
+  opened,
+  onOpen,
+  onSkip,
+}: {
+  opened: boolean
+  onOpen: () => void
+  onSkip: () => void
+}) {
+  return (
+    <section
+      data-testid="path-chest-celebrate"
+      data-path-chest={opened ? 'open' : 'offer'}
+      data-reward-motion="off"
+      aria-label={t('mascot.chest')}
+      className="mx-auto mt-4 w-full max-w-md rounded-3xl border-2 border-[#0D9488] bg-white px-5 py-8 text-center"
+    >
+      <ChestMark />
+      <h3 className="mt-3 text-xl font-bold text-slate-900">
+        <BiKey name="mascot.chest" />
+      </h3>
+      <p className="mt-1 text-base font-bold text-[#0D9488]">
+        <BiKey name="mascot.chest.reward" />
+      </p>
+      {opened ? null : (
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
+          <button
+            type="button"
+            data-testid="path-chest-open"
+            onClick={onOpen}
+            className="inline-flex min-h-11 items-center justify-center rounded-full bg-[#0D9488] px-5 text-base font-bold text-white hover:bg-[#0f766e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+          >
+            <BiKey name="mascot.chest.cta" />
+          </button>
+          <button
+            type="button"
+            data-testid="path-chest-skip"
+            onClick={onSkip}
+            className="inline-flex min-h-11 items-center justify-center rounded-full border-2 border-[#0D9488] bg-white px-5 text-base font-bold text-[#0D9488] hover:bg-[#FFF9E9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+          >
+            <BiKey name="mascot.chest.skip" />
+          </button>
+        </div>
+      )}
+    </section>
+  )
+}
