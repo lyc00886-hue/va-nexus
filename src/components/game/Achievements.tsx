@@ -9,7 +9,7 @@ import { ActivityLog } from './ActivityLog'
 const MILD_BADGES = ['first-lesson', 'unit-done', 'xp-500', 'explorer', 'dualread', 'sba-starter'] as const
 
 export function Achievements() {
-  const { state, level, resetGame, progressPct } = useGame()
+  const { state, level, progressPct } = useGame()
   const catalog = getBadges()
   const BADGES = MILD_BADGES.map((id) => catalog.find((badge) => badge.id === id)).filter((badge) => badge != null)
   const LEVELS = getLevels()
@@ -106,15 +106,6 @@ export function Achievements() {
           </ul>
           <h3 className="mt-5 font-bold text-slate-900">{t('ach.gameSettings')}</h3>
           <p className="mt-3 text-xs text-slate-500">{t('ach.syncNote')}</p>
-          <button
-            type="button"
-            onClick={() => {
-              if (confirm(t('ach.resetConfirm'))) resetGame()
-            }}
-            className="mt-2 text-xs font-semibold text-rose-600 hover:underline"
-          >
-            {t('ach.reset')}
-          </button>
         </section>
       </div>
     </div>
