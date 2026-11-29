@@ -1,5 +1,5 @@
 import { Accessibility } from 'lucide-react'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useEasyRead } from '../context/EasyReadContext'
 import { useSen } from '../context/SenContext'
 import { LOCALE_NAME, LOCALE_SHORT, LOCALES, useT, type LangMode } from '../i18n'
@@ -177,8 +177,8 @@ function usePlatformHeaderCollapsed(panelOpen: boolean) {
 
 function QuestSettingsDrawer({ onClose }: { onClose: () => void }) {
   const { locale } = useT()
-  const { update } = useSen()
-  const [calm, setCalm] = useQuestCalm()
+  const { settings, update } = useSen()
+  const [, setCalm] = useQuestCalm()
   const chrome = QUEST_CHROME[locale]
   return (
     <div className="absolute inset-x-3 top-full z-50 mt-2 sm:inset-x-auto sm:right-3 sm:w-80" role="presentation">
@@ -213,13 +213,13 @@ function QuestSettingsDrawer({ onClose }: { onClose: () => void }) {
           <div className="rounded-2xl bg-[#FFF9E9] px-3 py-2">
             <p className="text-sm font-bold text-slate-900">{chrome.access}</p>
             <label className="mt-1 flex items-center justify-between gap-3 text-sm text-slate-700">
-              <span>{calm ? chrome.calmOn : chrome.calmOff}</span>
+              <span>{settings.reduceMotion ? chrome.calmOn : chrome.calmOff}</span>
               <input
                 type="checkbox"
                 role="switch"
                 data-quest-calm-switch
-                checked={calm}
-                aria-checked={calm}
+                checked={settings.reduceMotion}
+                aria-checked={settings.reduceMotion}
                 onChange={(event) => {
                   const next = event.target.checked
                   setCalm(next)
@@ -242,7 +242,12 @@ function QuestSettingsDrawer({ onClose }: { onClose: () => void }) {
 }
 
 export function Header() {
-  const { mode } = useSen()
+  const { mode, settings } = useSen()
+  const [calm, setCalm] = useQuestCalm()
+  useLayoutEffect(() => {
+    if (calm === settings.reduceMotion) return
+    setCalm(settings.reduceMotion)
+  }, [calm, settings.reduceMotion, setCalm])
   const { t } = useT()
   const mapOne = useMapOneShell()
   const [open, setOpen] = useState(false)

@@ -3,7 +3,7 @@ import { useGame } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
 import { t, useT, type MessageKey } from '../../i18n'
 import { QUEST_CHROME, questMotionPlay, type QuestFormId } from '../../lib/mapQuest'
-import { usePrefersReducedMotion, useQuestCalm, useQuestMotion } from '../../lib/useQuestForm'
+import { usePrefersReducedMotion, useQuestMotion } from '../../lib/useQuestForm'
 
 const OTTER = '/content/learning-map-illustrations/moods/motion-v2/otter-map-idle.png'
 
@@ -74,7 +74,7 @@ export function QuestMotionButton() {
 export function QuestStats() {
   const { locale } = useT()
   const { streak, state } = useGame()
-  const [calm] = useQuestCalm()
+  const { settings } = useSen()
   const chrome = QUEST_CHROME[locale]
   return (
     <div className="flex flex-wrap items-center gap-1.5" data-quest-stats>
@@ -95,7 +95,7 @@ export function QuestStats() {
       >
         —
       </span>
-      {calm ? (
+      {settings.reduceMotion ? (
         <span
           data-quest-calm="on"
           className="inline-flex min-h-9 items-center rounded-full bg-white px-2.5 text-xs font-semibold text-[#0D9488] ring-1 ring-[#0D9488]"

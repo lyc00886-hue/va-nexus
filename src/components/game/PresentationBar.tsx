@@ -2,7 +2,9 @@ import { t, useT } from '../../i18n'
 import type { PresentationMode } from '../../lib/lessonPresentation'
 import { ReadAloudButton } from './ReadAloudButton'
 
-const PILL = 'inline-flex items-center rounded-full border border-[#0D9488] px-3 py-1.5 text-base font-semibold'
+const PILL = 'inline-flex items-center rounded-full border-[3px] border-[#0D9488] px-3 py-1.5 text-base font-semibold'
+const PILL_ON = 'bg-[#0D9488] text-white'
+const PILL_OFF = 'bg-[#E8DCBE] text-[#1E2933]'
 
 /** 閱讀設定 on the lesson card: standard or easier-reading, with 朗讀 kept beside them. */
 export function PresentationBar({
@@ -29,7 +31,7 @@ export function PresentationBar({
           type="button"
           aria-pressed={mode === 'standard'}
           onClick={() => onMode('standard')}
-          className={`${PILL} ${mode === 'standard' ? 'bg-[#0D9488] text-white' : 'bg-white text-[#0D9488]'}`}
+          className={`${PILL} ${mode === 'standard' ? PILL_ON : PILL_OFF}`}
         >
           {t('present.standard')}
         </button>
@@ -37,7 +39,7 @@ export function PresentationBar({
           type="button"
           aria-pressed={mode === 'easy'}
           onClick={() => onMode('easy')}
-          className={`${PILL} ${mode === 'easy' ? 'bg-[#0D9488] text-white' : 'bg-white text-[#0D9488]'}`}
+          className={`${PILL} ${mode === 'easy' ? PILL_ON : PILL_OFF}`}
         >
           {t('present.easy')}
         </button>
@@ -46,7 +48,7 @@ export function PresentationBar({
           type="button"
           aria-pressed={bilingual}
           onClick={() => setLangMode(bilingual ? locale : 'bilingual')}
-          className={`${PILL} ${bilingual ? 'bg-[#0D9488] text-white' : 'bg-white text-[#0D9488]'}`}
+          className={`${PILL} ${bilingual ? PILL_ON : PILL_OFF}`}
         >
           {t('lang.mode.bilingual')}
         </button>
