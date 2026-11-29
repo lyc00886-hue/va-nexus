@@ -1,6 +1,6 @@
-import { useLayoutEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { Check } from 'lucide-react'
+import { Check, ChevronDown, ChevronUp } from 'lucide-react'
 import { useSen } from '../../context/SenContext'
 import { isCommunityCaseLesson } from '../../game/communityCases'
 import { getF4Units } from '../../game/f4Demo'
@@ -14,6 +14,11 @@ import { openingCardSpeech, speechSeparator } from '../../lib/lessonStepReading'
 import { loadPresentation, useTeacherPresentation } from '../../lib/lessonPresentation'
 import { speakDuringGesture } from '../../lib/useSpeech'
 import { QUEST_CHROME, questXpMoves, type QuestFormId } from '../../lib/mapQuest'
+import {
+  QUEST_CHROME_FOLD_MQ,
+  questChromeStartsFolded,
+  stepQuestChromeFold,
+} from '../../lib/questChromeFold'
 import { isSupabaseConfigured } from '../../lib/supabase'
 import { useQuestForm, useQuestMotionPlay } from '../../lib/useQuestForm'
 import { QuestMotionButton, QuestSectionSwitch } from './MapQuestChrome'
@@ -38,7 +43,7 @@ import {
   HomeworkMapSticky,
 } from '../HomeworkStudent'
 import { InspectMapEntry } from '../InspectMapEntry'
-import { BiSpan } from './BilingualText'
+import { BiKey, BiSpan } from './BilingualText'
 import { F4SlidesEntry } from './F4SlidesEntry'
 import { LessonPlayer } from './LessonPlayer'
 import { OfficialUnitHeader } from './OfficialFormat'
@@ -77,11 +82,91 @@ function usePlatformHeaderOffset() {
   }, [])
 }
 
+/**
+ * Phone and iPad fold the pinned card on scroll-down.
+ * Opening it again waits out the height change, then a further downward scroll.
+ * Desktop keeps the card open.
+ */
+function useQuestChromeFold() {
+  const [foldable, setFoldable] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia(QUEST_CHROME_FOLD_MQ).matches,
+  )
+  const [folded, setFolded] = useState(false)
+  const foldedRef = useRef(false)
+  const openedAtRef = useRef(-1)
+  const settleUntilRef = useRef(0)
+  const lastYRef = useRef(0)
+
+  useLayoutEffect(() => {
+    const mq = window.matchMedia(QUEST_CHROME_FOLD_MQ)
+    const apply = () => {
+      setFoldable(mq.matches)
+      if (!mq.matches && foldedRef.current) {
+        foldedRef.current = false
+        openedAtRef.current = -1
+        settleUntilRef.current = 0
+        setFolded(false)
+      }
+    }
+    apply()
+    mq.addEventListener('change', apply)
+    return () => mq.removeEventListener('change', apply)
+  }, [])
+
+  useEffect(() => {
+    if (!foldable) return
+    lastYRef.current = window.scrollY
+    if (questChromeStartsFolded(window.scrollY, true) && openedAtRef.current < 0) {
+      foldedRef.current = true
+      setFolded(true)
+    }
+    const onScroll = () => {
+      const y = window.scrollY
+      const next = stepQuestChromeFold({
+        scrollY: y,
+        delta: y - lastYRef.current,
+        folded: foldedRef.current,
+        foldable: true,
+        openedAt: openedAtRef.current,
+        now: performance.now(),
+        settleUntil: settleUntilRef.current,
+      })
+      lastYRef.current = y
+      if (next.folded === foldedRef.current) return
+      foldedRef.current = next.folded
+      if (next.folded) openedAtRef.current = -1
+      setFolded(next.folded)
+    }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [foldable])
+
+  const expand = useCallback(() => {
+    openedAtRef.current = Number.POSITIVE_INFINITY
+    settleUntilRef.current = performance.now() + 400
+    foldedRef.current = false
+    setFolded(false)
+    requestAnimationFrame(() => {
+      openedAtRef.current = Math.max(0, window.scrollY)
+    })
+  }, [])
+
+  const collapse = useCallback(() => {
+    openedAtRef.current = -1
+    settleUntilRef.current = 0
+    foldedRef.current = true
+    setFolded(true)
+  }, [])
+
+  return { folded: foldable && folded, foldable, expand, collapse }
+}
+
 export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Unit[]; media?: Unit[] }) {
   const { locale, t, bilingual, zhSide } = useT()
   const { settings } = useSen()
   const teacherPresentation = useTeacherPresentation()
   usePlatformHeaderOffset()
+  const { folded, foldable, expand, collapse } = useQuestChromeFold()
   const pathRef = useRef<HTMLDivElement>(null)
   const [pathWidth, setPathWidth] = useState(360)
   const [form, choose] = useQuestForm()
@@ -171,15 +256,54 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
     >
       <div
         data-quest-sticky="controls"
-        className="quest-map-sticky -mx-3 shrink-0 rounded-t-[1.55rem] border-b border-[#d7efe9] bg-[#FFF9E9] px-3 pt-2.5 pb-3 sm:-mx-4 sm:px-4"
+        data-quest-chrome={folded ? 'folded' : 'open'}
+        data-soft-motion="off"
+        className={`quest-map-sticky -mx-3 shrink-0 rounded-t-[1.55rem] border-b border-[#d7efe9] bg-[#FFF9E9] px-3 sm:-mx-4 sm:px-4 ${
+          folded ? 'py-1.5' : 'pt-2.5 pb-3'
+        }`}
       >
-        <HomeworkMapSticky />
-        <HomeworkMapInviteButton />
-        <MapVersionToggle mapOne bar />
-        <div className="mt-2 flex flex-wrap items-end justify-between gap-2">
-          <QuestSectionSwitch form={form} onChoose={chooseForm} />
-          <QuestMotionButton />
-        </div>
+        {folded ? (
+          <button
+            type="button"
+            data-quest-chrome-toggle="expand"
+            aria-expanded={false}
+            onClick={expand}
+            className="flex min-h-11 w-full items-center justify-between gap-3 rounded-xl py-1 text-left text-base font-bold text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+          >
+            <span className="min-w-0 flex-1">
+              <BiKey name="hw.student.title" />
+            </span>
+            <ChevronDown className="h-5 w-5 shrink-0 text-[#0D9488]" aria-hidden />
+          </button>
+        ) : (
+          <>
+            {foldable ? (
+              <div className="flex items-start gap-1">
+                <div className="min-w-0 flex-1">
+                  <HomeworkMapSticky />
+                </div>
+                <button
+                  type="button"
+                  data-quest-chrome-toggle="collapse"
+                  aria-expanded={true}
+                  onClick={collapse}
+                  className="mt-0.5 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+                >
+                  <span className="sr-only">{t('hw.student.title')}</span>
+                  <ChevronUp className="h-5 w-5" aria-hidden />
+                </button>
+              </div>
+            ) : (
+              <HomeworkMapSticky />
+            )}
+            <HomeworkMapInviteButton />
+            <MapVersionToggle mapOne bar />
+            <div className="mt-2 flex flex-wrap items-end justify-between gap-2">
+              <QuestSectionSwitch form={form} onChoose={chooseForm} />
+              <QuestMotionButton />
+            </div>
+          </>
+        )}
       </div>
       <div data-quest-under className="quest-map-under">
         <div data-quest-bottom-clearance className="pb-32">
