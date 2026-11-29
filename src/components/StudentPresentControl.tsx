@@ -9,7 +9,9 @@ import {
 } from '../lib/lessonPresentation'
 
 const MODE_BUTTON =
-  'whitespace-nowrap rounded-full border border-[#0D9488] px-4 py-2 text-sm font-semibold'
+  'whitespace-nowrap rounded-full border-[3px] border-[#0D9488] px-4 py-2 text-sm font-semibold'
+const MODE_ON = 'bg-[#0D9488] text-white'
+const MODE_OFF = 'bg-[#E8DCBE] text-[#1E2933]'
 
 /**
  * Per-student standard or easy-read control inside the existing class roster.
@@ -68,7 +70,7 @@ export function StudentPresentControl({
                 data-testid={`class-present-standard-${studentId}`}
                 aria-pressed={current === 'standard'}
                 onClick={() => choose('standard')}
-                className={`${MODE_BUTTON} ${current === 'standard' ? 'bg-[#0D9488] text-white' : 'bg-white text-[#0D9488]'}`}
+                className={`${MODE_BUTTON} ${current === 'standard' ? MODE_ON : MODE_OFF}`}
               >
                 {t('present.standard')}
               </button>
@@ -77,7 +79,7 @@ export function StudentPresentControl({
                 data-testid={`class-present-easy-${studentId}`}
                 aria-pressed={current === 'easy'}
                 onClick={() => choose('easy')}
-                className={`${MODE_BUTTON} ${current === 'easy' ? 'bg-[#0D9488] text-white' : 'bg-white text-[#0D9488]'}`}
+                className={`${MODE_BUTTON} ${current === 'easy' ? MODE_ON : MODE_OFF}`}
               >
                 {t('present.easy')}
               </button>

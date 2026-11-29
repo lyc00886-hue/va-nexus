@@ -8,6 +8,7 @@ import { ResetDeviceProgress } from './ResetDeviceProgress'
 import { contentJson } from '../i18n/content'
 import { primeSpeechEngine, stopGestureAutoRead } from '../lib/gestureAutoRead'
 import { nextContainedScrollTop, wheelDeltaPixels, wheelHitsPanel } from '../lib/panelWheel'
+import { useQuestCalm } from '../lib/useQuestForm'
 import { FOCUS_MINUTE_CHOICES, READING_TINT_HEX, type FocusMinutes, type ReadingTint } from '../lib/readingSettings'
 import type { SenMode } from '../types'
 
@@ -117,6 +118,7 @@ function Toggle({
 
 export function SenSettingsPanel({ onClose }: { onClose: () => void }) {
   const { settings, update, reset, setMode, mode, applyMany } = useSen()
+  const [, setCalm] = useQuestCalm()
   const { openCheckIn } = useSenSupport()
   const easyCopy = contentJson<EasyReadStudentCopy>('easy-read-mode')
   const ref = useRef<HTMLDivElement>(null)
@@ -345,7 +347,10 @@ export function SenSettingsPanel({ onClose }: { onClose: () => void }) {
           label={t('support.reduceMotion')}
           desc={t('sen.toggle.motion.desc')}
           checked={settings.reduceMotion}
-          onChange={(v) => update('reduceMotion', v)}
+          onChange={(v) => {
+            setCalm(v)
+            update('reduceMotion', v)
+          }}
           flag="reduce-motion"
         />
         <Toggle

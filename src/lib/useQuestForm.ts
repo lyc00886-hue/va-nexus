@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { useSen } from '../context/SenContext'
 import {
   QUEST_CALM_EVENT,
@@ -62,7 +62,7 @@ export function useQuestCalm(): [boolean, (next: boolean) => void] {
     return () => window.removeEventListener(QUEST_CALM_EVENT, sync)
   }, [])
 
-  function choose(next: boolean) {
+  const choose = useCallback((next: boolean) => {
     try {
       localStorage.setItem(QUEST_CALM_KEY, next ? '1' : '0')
     } catch {
@@ -70,7 +70,7 @@ export function useQuestCalm(): [boolean, (next: boolean) => void] {
     }
     setCalm(next)
     window.dispatchEvent(new Event(QUEST_CALM_EVENT))
-  }
+  }, [])
 
   return [calm, choose]
 }
