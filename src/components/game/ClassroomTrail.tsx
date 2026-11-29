@@ -3,7 +3,10 @@ import type { Lesson } from '../../game/types'
 import { BiSpan } from './BilingualText'
 import { QuestionTypeChips } from './QuestionTypeChips'
 
-/** Full-width unit row. The cover is the image button; the official title stays inside the frame. */
+const UNIT_FRAME =
+  'flex w-full min-w-0 items-center gap-3 rounded-3xl border-2 border-[#0D9488] p-3 text-left sm:gap-4 sm:p-4'
+
+/** Full-width unit row. The cover stays in the frame; the official title stays inside it. */
 export function UnitImageCard({
   selected,
   cover,
@@ -11,19 +14,11 @@ export function UnitImageCard({
   ...rest
 }: { selected: boolean; cover?: string; title: string } & ButtonHTMLAttributes<HTMLButtonElement>) {
   return (
-    <button
-      type="button"
-      {...rest}
-      className={
-        selected
-          ? 'flex w-full min-w-0 items-center gap-3 rounded-3xl border-2 border-[#0D9488] bg-[#E7F6F3] px-3 py-2.5 text-left'
-          : 'flex w-full min-w-0 items-center gap-3 rounded-3xl border-2 border-[#0D9488] bg-white px-3 py-2.5 text-left'
-      }
-    >
-      <span className="h-12 w-12 shrink-0 overflow-hidden rounded-xl border border-[#0D9488]/40 bg-[#FFF9E9]">
+    <button type="button" {...rest} className={selected ? `${UNIT_FRAME} bg-[#E7F6F3]` : `${UNIT_FRAME} bg-white`}>
+      <span className="h-16 w-16 shrink-0 overflow-hidden rounded-2xl border border-[#0D9488]/40 bg-[#FFF9E9] sm:h-20 sm:w-20">
         {cover ? <img src={cover} alt="" className="h-full w-full object-cover" /> : null}
       </span>
-      <span className="quest-label min-w-0 flex-1 text-sm font-bold leading-snug text-slate-900">
+      <span className="quest-label min-w-0 flex-1 rounded-2xl border border-[#0D9488]/25 bg-[#FFF9E9] px-3 py-2.5 text-sm font-bold leading-snug text-slate-900">
         <BiSpan text={title} keepWords />
       </span>
     </button>
@@ -42,7 +37,7 @@ export function LessonTrail({
 }) {
   const focus = focusId && lessons.some((lesson) => lesson.id === focusId) ? focusId : lessons[0]?.id
   return (
-    <div data-classroom-lessons className="space-y-2">
+    <div data-classroom-lessons className="space-y-3">
       {lessons.map((lesson) => {
         const active = lesson.id === focus
         return (
@@ -54,8 +49,8 @@ export function LessonTrail({
             onClick={() => onOpen(lesson.id)}
             className={
               active
-                ? 'block w-full min-w-0 rounded-2xl bg-[#E7F6F3] px-3 py-3 text-left'
-                : 'block w-full min-w-0 rounded-2xl border border-[#d7efe9] bg-[#FFF9E9] px-3 py-3 text-left'
+                ? 'block w-full min-w-0 rounded-3xl border-2 border-[#0D9488] bg-[#E7F6F3] px-4 py-3 text-left'
+                : 'block w-full min-w-0 rounded-3xl border-2 border-[#0D9488]/35 bg-white px-4 py-3 text-left'
             }
           >
             <span className="quest-label block min-w-0 text-sm font-bold text-slate-900">

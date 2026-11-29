@@ -25,14 +25,19 @@ export function F4YearList({
   const lesson = open?.nodes.find((node) => node.id === lessonId) ?? null
 
   return (
-    <div data-f4-year-list data-year-grade={gradeKey} className="space-y-3 rounded-[1.75rem] border-2 border-[#0D9488] bg-white p-3 sm:p-4">
+    <div
+      data-f4-year-list
+      data-classic-cards
+      data-year-grade={gradeKey}
+      className="space-y-4 rounded-3xl border-2 border-[#0D9488] bg-[#FFF9E9] p-3 sm:p-5"
+    >
       {subtitleKey ? (
         <p data-year-subtitle className="px-1 text-sm leading-relaxed text-[#0F766E]">
           {t(subtitleKey)}
         </p>
       ) : null}
       {gradeKey === 'map.grade.f4' ? <F4SlidesEntry /> : null}
-      <ol data-classroom-units className="space-y-2">
+      <ol data-classroom-units className="space-y-3">
         {units.map((unit) => {
           const selected = unit.id === open?.id
           return (
