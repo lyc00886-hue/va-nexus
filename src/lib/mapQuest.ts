@@ -517,3 +517,14 @@ export function questMotionPlay(input: {
 export function questNode(id: string): QuestNode | undefined {
   return questNodes().find((item) => item.id === id)
 }
+
+/** Existing chest name and the existing ready line. Not new labels. */
+export function pathChestCopy(): { name: QuestCopy; status: QuestCopy } {
+  const node = questNodes().find((item) => item.chest)
+  const status: QuestCopy = {
+    'zh-Hant': QUEST_CHROME['zh-Hant'].chestReady,
+    'zh-Hans': QUEST_CHROME['zh-Hans'].chestReady,
+    en: QUEST_CHROME.en.chestReady,
+  }
+  return { name: node?.name ?? status, status }
+}

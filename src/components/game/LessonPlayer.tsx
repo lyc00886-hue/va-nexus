@@ -39,6 +39,8 @@ import {
   type LessonFoldId,
   type LessonFoldOpen,
 } from '../../lib/learningMapSections'
+import { GoalStar } from './GoalReward'
+import { showGoalStar } from '../../lib/goalReward'
 import { LessonCompleteFrame } from './SoftMotion'
 import type {
   DualReadQuestion,
@@ -151,6 +153,7 @@ export function LessonPlayer({
   presentation = 'flow',
   folds,
   onSetFold,
+  goalStar = false,
 }: {
   lesson: Lesson
   kind: 'lesson' | 'quest'
@@ -159,6 +162,8 @@ export function LessonPlayer({
   after?: ReactNode
   /** Overrides the result exit label. Default stays “Back to the research lab” / map. */
   exitLabel?: string
+  /** Map path only. One completion star after a passed goal. */
+  goalStar?: boolean
   /** Learning-map lessons and quests share one card-at-a-time shell. */
   presentation?: 'flow' | 'folds'
   folds?: LessonFoldOpen
@@ -439,6 +444,7 @@ export function LessonPlayer({
         playSoft={playSoft}
         otterOn={otterOn}
         chestKey={chestKey}
+        goalStar={goalStar}
         onExit={onExit}
         onRestart={restart}
         exitLabel={exitLabel}
@@ -448,8 +454,8 @@ export function LessonPlayer({
 
   if (phase === 'result') {
     return (
-      <div className="w-full max-w-none wrap-anywhere space-y-3">
-        <div className="mx-auto w-full max-w-none wrap-anywhere space-y-4 md:max-w-2xl">
+      <div className={goalStar ? 'fixed inset-0 z-50 overflow-y-auto bg-[#FFF9E9] p-3 sm:p-6' : 'w-full max-w-none wrap-anywhere space-y-3'}>
+        <div className={`mx-auto w-full wrap-anywhere space-y-4 ${goalStar ? 'max-w-md' : 'max-w-none md:max-w-2xl'}`}>
           {(lesson.id === 'F4-U3-L3' || lesson.id === 'F4-U3-L4') ? (
             <div hidden>
               <F4ThematicResearch
@@ -966,6 +972,7 @@ function ResultStage({
   playSoft,
   otterOn,
   chestKey,
+  goalStar,
   onExit,
   onRestart,
   exitLabel,
@@ -978,6 +985,7 @@ function ResultStage({
   playSoft: boolean
   otterOn: boolean
   chestKey: string | null
+  goalStar: boolean
   onExit: () => void
   onRestart: () => void
   exitLabel?: string
@@ -987,6 +995,7 @@ function ResultStage({
   const celebrate = kind === 'lesson' && outcome.passed
   return (
     <div className="space-y-4">
+      {goalStar && showGoalStar(outcome.passed) ? <GoalStar onContinue={onExit} /> : null}
       <div className="rounded-3xl border border-teal-100 bg-[#FFF9E9] px-5 py-8 text-center">
         {celebrate ? (
           <LessonCompleteFrame play={playSoft} />

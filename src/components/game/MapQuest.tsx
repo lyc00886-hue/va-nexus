@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { Check, ChevronDown, ChevronUp } from 'lucide-react'
+import { useGame } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
+import { OTTER_CHEST_XP } from '../../game/otterMascot'
 import { isCommunityCaseLesson } from '../../game/communityCases'
 import { getF4Units } from '../../game/f4Demo'
 import { getF5Units } from '../../game/f5Demo'
@@ -13,7 +15,8 @@ import { beginGestureAutoRead, stopGestureAutoRead } from '../../lib/gestureAuto
 import { openingCardSpeech, speechSeparator } from '../../lib/lessonStepReading'
 import { loadPresentation, useTeacherPresentation } from '../../lib/lessonPresentation'
 import { speakDuringGesture } from '../../lib/useSpeech'
-import { QUEST_CHROME, questXpMoves, type QuestFormId } from '../../lib/mapQuest'
+import { midPathChestAfter, midPathChestPoint, pathChestAwardKey, unitGoalsDone } from '../../lib/goalReward'
+import { pathChestCopy, QUEST_CHROME, questXpMoves, type QuestFormId } from '../../lib/mapQuest'
 import {
   QUEST_CHROME_FOLD_MQ,
   questChromeStartsFolded,
@@ -47,6 +50,7 @@ import { BiKey, BiSpan } from './BilingualText'
 import { F4SlidesEntry } from './F4SlidesEntry'
 import { LessonPlayer } from './LessonPlayer'
 import { OfficialUnitHeader } from './OfficialFormat'
+import { PathChestCelebrate, PathChestMarker } from './GoalReward'
 import { QuestPathArt } from './QuestPathArt'
 import { QuestTraining } from './QuestTraining'
 
@@ -163,6 +167,7 @@ function useQuestChromeFold() {
 
 export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Unit[]; media?: Unit[] }) {
   const { locale, t, bilingual, zhSide } = useT()
+  const { state, awardOnce } = useGame()
   const { settings } = useSen()
   const teacherPresentation = useTeacherPresentation()
   usePlatformHeaderOffset()
@@ -173,6 +178,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
   const motion = useQuestMotionPlay()
   const [openUnitId, setOpenUnitId] = useState<string | null>(null)
   const [lessonId, setLessonId] = useState<string | null>(null)
+  const [chestPhase, setChestPhase] = useState<'offer' | 'open' | 'skip'>('offer')
   useLayoutEffect(() => {
     const el = pathRef.current
     if (!el) return
@@ -190,6 +196,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
     setSeenForm(form)
     setOpenUnitId(null)
     setLessonId(null)
+    setChestPhase('offer')
   }
   const chrome = QUEST_CHROME[locale]
   const yearUnits = form === 's5' ? getF5Units() : form === 's6' ? getF6Units() : getF4Units()
@@ -201,6 +208,18 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
   const layout = questPathLayout(yearUnits.length, spacing.gap, spacing.bottom + phoneTail, stageWidth)
   const labelSpan = questLabelSpan(layout.width)
   const currentIndex = questCurrentIndex(0, yearUnits.length)
+  const chestAfter = midPathChestAfter(yearUnits.length)
+  const chestAnchor = chestAfter == null ? null : (yearUnits[chestAfter] ?? null)
+  const chestReady =
+    chestAnchor != null &&
+    unitGoalsDone(
+      chestAnchor.nodes.map((node) => node.id),
+      (id) => Boolean(state.nodes[id]?.completed),
+    )
+  const chestFace = pathChestCopy()
+  const chestFrom = chestAfter == null ? undefined : layout.points[chestAfter]
+  const chestTo = chestAfter == null ? undefined : layout.points[chestAfter + 1]
+  const chestPoint = chestFrom && chestTo ? midPathChestPoint(chestFrom, chestTo) : null
   const bands = Array.from({ length: yearUnits.length }, (_, index) => {
     const id = questBand(index)
     return { id, label: t(BAND_LABEL[id]) }
@@ -328,6 +347,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
             onLesson={openQuestLesson}
           />
         ) : (
+          <>
           <div
             ref={pathRef}
             data-quest-path="illustrated"
@@ -371,8 +391,45 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
                   </li>
                 )
               })}
+              {chestPoint ? (
+                <li
+                  data-path-chest-at={chestAfter ?? undefined}
+                  className="pointer-events-none absolute text-center"
+                  style={{
+                    left: `${(chestPoint.x / layout.width) * 100}%`,
+                    top: `${(chestPoint.y / layout.height) * 100}%`,
+                    width: '7.5rem',
+                    transform: 'translate(-50%, -45%)',
+                  }}
+                >
+                  <PathChestMarker ready={chestReady} name={chestFace.name} status={chestFace.status} />
+                </li>
+              ) : null}
             </ol>
+            {chestReady && chestPhase !== 'skip' && chestPoint ? (
+              <div
+                className="absolute z-20 px-2"
+                style={{
+                  left: '50%',
+                  top: `${(chestPoint.y / layout.height) * 100}%`,
+                  width: 'min(100% - 1rem, 28rem)',
+                  transform: 'translate(-50%, 4.5rem)',
+                }}
+              >
+                <PathChestCelebrate
+                  opened={chestPhase === 'open'}
+                  onOpen={() => {
+                    if (chestAnchor) {
+                      awardOnce(pathChestAwardKey(chestAnchor.id), OTTER_CHEST_XP, t('mascot.chest.reward'), 'lesson')
+                    }
+                    setChestPhase('open')
+                  }}
+                  onSkip={() => setChestPhase('skip')}
+                />
+              </div>
+            ) : null}
           </div>
+        </>
         )}
         <div data-quest-follow className="mt-4 space-y-3">
           <InspectMapEntry grade={form === 's5' ? 'f5' : form === 's6' ? 'f6' : 'f4'} />
@@ -387,7 +444,13 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
       : createPortal(
           <div data-quest-lesson-host>
             {openLesson ? (
-              <LessonPlayer lesson={openLesson} kind="lesson" exitLabel={chrome.back} onExit={() => setLessonId(null)} />
+              <LessonPlayer
+                lesson={openLesson}
+                kind="lesson"
+                goalStar
+                exitLabel={chrome.back}
+                onExit={() => setLessonId(null)}
+              />
             ) : null}
           </div>,
           document.body,
