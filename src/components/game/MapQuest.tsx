@@ -87,8 +87,9 @@ function usePlatformHeaderOffset() {
 }
 
 /**
- * Phone and iPad fold the pinned card on scroll-down.
- * Opening it again waits out the height change, then a further downward scroll.
+ * Phone and iPad fold the pinned homework card on scroll-down.
+ * The year picker stays outside that card, so it remains usable while the card is folded.
+ * Opening the card again waits out the height change, then a further downward scroll.
  * Desktop keeps the card open.
  */
 function useQuestChromeFold() {
@@ -278,22 +279,27 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         data-quest-chrome={folded ? 'folded' : 'open'}
         data-soft-motion="off"
         className={`quest-map-sticky -mx-3 shrink-0 rounded-t-[1.55rem] border-b border-[#d7efe9] bg-[#FFF9E9] px-3 sm:-mx-4 sm:px-4 ${
-          folded ? 'py-1.5' : 'pt-2.5 pb-3'
+          folded ? 'pt-1.5 pb-3' : 'pt-2.5 pb-3'
         }`}
       >
         {folded ? (
-          <button
-            type="button"
-            data-quest-chrome-toggle="expand"
-            aria-expanded={false}
-            onClick={expand}
-            className="flex min-h-11 w-full items-center justify-between gap-3 rounded-xl py-1 text-left text-base font-bold text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
-          >
-            <span className="min-w-0 flex-1">
-              <BiKey name="hw.student.title" />
-            </span>
-            <ChevronDown className="h-5 w-5 shrink-0 text-[#0D9488]" aria-hidden />
-          </button>
+          <>
+            <button
+              type="button"
+              data-quest-chrome-toggle="expand"
+              aria-expanded={false}
+              onClick={expand}
+              className="flex min-h-11 w-full items-center justify-between gap-3 rounded-xl py-1 text-left text-base font-bold text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+            >
+              <span className="min-w-0 flex-1">
+                <BiKey name="hw.student.title" />
+              </span>
+              <ChevronDown className="h-5 w-5 shrink-0 text-[#0D9488]" aria-hidden />
+            </button>
+            <div className="mt-2">
+              <QuestSectionSwitch form={form} onChoose={chooseForm} />
+            </div>
+          </>
         ) : (
           <>
             {foldable ? (
