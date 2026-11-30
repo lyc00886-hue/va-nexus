@@ -604,7 +604,9 @@ html[data-soft-screen='focus'] main [data-ai-screen] {
 /* The quest page scrolls with the document. A 100svh shell with overflow hidden
    left the path behind the phone browser toolbar: dragging the reading card,
    the grades, or the motion switch could not move anything.
-   The controls plate stays pinned. The path paints only beneath that plate. */
+   Desktop keeps the controls plate pinned. On a phone or iPad the plate can leave
+   after the card folds, without a motion transition. The path paints beneath it
+   while the plate is shown. */
 #root:has([data-quest-map]) main {
   padding-top: 0;
   padding-bottom: 0;
@@ -621,6 +623,12 @@ html[data-soft-screen='focus'] main [data-ai-screen] {
   background-color: #ffffff;
   /* Cover the hairline under the pinned controls. The year plate and the homework card carry their own cream. */
   box-shadow: 0 0.4rem 0 #ffffff;
+}
+/* Tuck the year picker and the folded homework bar together. No transition: the plate just leaves. */
+.quest-map-sticky[data-quest-plate='away'] {
+  transform: translateY(-100%);
+  visibility: hidden;
+  pointer-events: none;
 }
 .quest-map-under {
   position: relative;
