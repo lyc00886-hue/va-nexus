@@ -19,8 +19,11 @@ import { midPathChestAfter, midPathChestPoint, pathChestAwardKey, unitGoalsDone 
 import { pathChestCopy, QUEST_CHROME, questXpMoves, type QuestFormId } from '../../lib/mapQuest'
 import {
   QUEST_CHROME_FOLD_MQ,
+  questChromeRailsOff,
+  questChromeStartsAway,
   questChromeStartsFolded,
   stepQuestChromeFold,
+  stepQuestChromePlate,
 } from '../../lib/questChromeFold'
 import { isSupabaseConfigured } from '../../lib/supabase'
 import { useQuestForm, useQuestMotionPlay } from '../../lib/useQuestForm'
@@ -86,19 +89,39 @@ function usePlatformHeaderOffset() {
   }, [])
 }
 
+function readQuestChromeFold() {
+  if (typeof window === 'undefined') {
+    return { foldable: false, folded: false, away: false, railsOff: false }
+  }
+  const nextFoldable = window.matchMedia(QUEST_CHROME_FOLD_MQ).matches
+  const y = window.scrollY
+  return {
+    foldable: nextFoldable,
+    folded: questChromeStartsFolded(y, nextFoldable),
+    away: questChromeStartsAway(y, nextFoldable),
+    railsOff: questChromeRailsOff(y, nextFoldable),
+  }
+}
+
 /**
  * Phone and iPad fold the pinned homework card on scroll-down.
  * The year picker is its own control above that card, so it stays out of the homework block
- * and is read before the homework title. It remains usable while the card is folded.
+ * and is read before the homework title. It remains usable while the folded bar is still shown.
+ * Further downward travel tucks the year picker and that bar away together.
+ * A short scroll up brings both back. The parent rails leave once the card has folded.
  * Opening the card again waits out the height change, then a further downward scroll.
- * Desktop keeps the card open.
+ * Desktop keeps the card open and keeps the rails.
  */
 function useQuestChromeFold() {
-  const [foldable, setFoldable] = useState(
-    () => typeof window !== 'undefined' && window.matchMedia(QUEST_CHROME_FOLD_MQ).matches,
-  )
-  const [folded, setFolded] = useState(false)
-  const foldedRef = useRef(false)
+  const [start] = useState(readQuestChromeFold)
+  const [foldable, setFoldable] = useState(start.foldable)
+  const [folded, setFolded] = useState(start.folded)
+  const [away, setAway] = useState(start.away)
+  const [railsOff, setRailsOff] = useState(start.railsOff)
+  const foldedRef = useRef(start.folded)
+  const awayRef = useRef(start.away)
+  const accRef = useRef(0)
+  const railsRef = useRef(start.railsOff)
   const openedAtRef = useRef(-1)
   const settleUntilRef = useRef(0)
   const lastYRef = useRef(0)
@@ -106,15 +129,31 @@ function useQuestChromeFold() {
   useLayoutEffect(() => {
     const mq = window.matchMedia(QUEST_CHROME_FOLD_MQ)
     const apply = () => {
-      setFoldable(mq.matches)
-      if (!mq.matches && foldedRef.current) {
+      const nextFoldable = mq.matches
+      setFoldable(nextFoldable)
+      if (!nextFoldable) {
         foldedRef.current = false
+        awayRef.current = false
+        accRef.current = 0
+        railsRef.current = false
         openedAtRef.current = -1
         settleUntilRef.current = 0
         setFolded(false)
+        setAway(false)
+        setRailsOff(false)
+        return
       }
+      const y = window.scrollY
+      const nextFolded = openedAtRef.current < 0 && questChromeStartsFolded(y, true)
+      const nextAway = openedAtRef.current < 0 && questChromeStartsAway(y, true)
+      const nextRails = questChromeRailsOff(y, true)
+      foldedRef.current = nextFolded
+      awayRef.current = nextAway
+      railsRef.current = nextRails
+      setFolded(nextFolded)
+      setAway(nextAway)
+      setRailsOff(nextRails)
     }
-    apply()
     mq.addEventListener('change', apply)
     return () => mq.removeEventListener('change', apply)
   }, [])
@@ -122,26 +161,45 @@ function useQuestChromeFold() {
   useEffect(() => {
     if (!foldable) return
     lastYRef.current = window.scrollY
-    if (questChromeStartsFolded(window.scrollY, true) && openedAtRef.current < 0) {
-      foldedRef.current = true
-      setFolded(true)
-    }
     const onScroll = () => {
       const y = window.scrollY
-      const next = stepQuestChromeFold({
+      const delta = y - lastYRef.current
+      const now = performance.now()
+      const foldedNext = stepQuestChromeFold({
         scrollY: y,
-        delta: y - lastYRef.current,
+        delta,
         folded: foldedRef.current,
         foldable: true,
         openedAt: openedAtRef.current,
-        now: performance.now(),
+        now,
+        settleUntil: settleUntilRef.current,
+      })
+      const plateNext = stepQuestChromePlate({
+        scrollY: y,
+        delta,
+        folded: foldedNext.folded,
+        foldable: true,
+        away: awayRef.current,
+        acc: accRef.current,
+        now,
         settleUntil: settleUntilRef.current,
       })
       lastYRef.current = y
-      if (next.folded === foldedRef.current) return
-      foldedRef.current = next.folded
-      if (next.folded) openedAtRef.current = -1
-      setFolded(next.folded)
+      if (foldedNext.folded !== foldedRef.current) {
+        foldedRef.current = foldedNext.folded
+        if (foldedNext.folded) openedAtRef.current = -1
+        setFolded(foldedNext.folded)
+      }
+      accRef.current = plateNext.acc
+      if (plateNext.away !== awayRef.current) {
+        awayRef.current = plateNext.away
+        setAway(plateNext.away)
+      }
+      const railsNext = questChromeRailsOff(y, true)
+      if (railsNext !== railsRef.current) {
+        railsRef.current = railsNext
+        setRailsOff(railsNext)
+      }
     }
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
@@ -151,7 +209,10 @@ function useQuestChromeFold() {
     openedAtRef.current = Number.POSITIVE_INFINITY
     settleUntilRef.current = performance.now() + 400
     foldedRef.current = false
+    awayRef.current = false
+    accRef.current = 0
     setFolded(false)
+    setAway(false)
     requestAnimationFrame(() => {
       openedAtRef.current = Math.max(0, window.scrollY)
     })
@@ -161,10 +222,20 @@ function useQuestChromeFold() {
     openedAtRef.current = -1
     settleUntilRef.current = 0
     foldedRef.current = true
+    awayRef.current = false
+    accRef.current = 0
     setFolded(true)
+    setAway(false)
   }, [])
 
-  return { folded: foldable && folded, foldable, expand, collapse }
+  return {
+    folded: foldable && folded,
+    away: foldable && away,
+    railsOff: foldable && railsOff,
+    foldable,
+    expand,
+    collapse,
+  }
 }
 
 export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Unit[]; media?: Unit[] }) {
@@ -173,7 +244,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
   const { settings } = useSen()
   const teacherPresentation = useTeacherPresentation()
   usePlatformHeaderOffset()
-  const { folded, foldable, expand, collapse } = useQuestChromeFold()
+  const { folded, away, railsOff, foldable, expand, collapse } = useQuestChromeFold()
   const pathRef = useRef<HTMLDivElement>(null)
   const [pathWidth, setPathWidth] = useState(360)
   const [form, choose] = useQuestForm()
@@ -273,11 +344,17 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
       data-quest-map
       data-quest-form={form}
       data-quest-motion={motion ? 'on' : 'off'}
-      className="relative rounded-[1.75rem] border-2 border-[#0D9488] bg-white px-3 sm:px-4"
+      data-quest-rails={railsOff ? 'off' : 'on'}
+      className={`relative border-2 bg-white px-3 sm:px-4 ${
+        railsOff ? 'rounded-none border-transparent' : 'rounded-[1.75rem] border-[#0D9488]'
+      }`}
     >
       <div
         data-quest-sticky="controls"
+        data-quest-plate={away ? 'away' : 'shown'}
         data-soft-motion="off"
+        inert={away || undefined}
+        aria-hidden={away || undefined}
         className="quest-map-sticky -mx-3 flex shrink-0 flex-col gap-2 px-3 pt-2.5 pb-2 sm:-mx-4 sm:px-4"
       >
         <div data-quest-grade-plate className="rounded-2xl border-2 border-[#0D9488] bg-[#FFF9E9] px-3 py-2.5">
