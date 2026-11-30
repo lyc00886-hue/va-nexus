@@ -2,7 +2,7 @@
  * Map-home sticky card.
  * On a phone or iPad, scrolling down folds the pinned homework card
  * and leaves a thin control that can open it again.
- * The year picker stays outside that card.
+ * The year picker is a separate control above that card.
  * A desktop fine pointer keeps the card open.
  */
 

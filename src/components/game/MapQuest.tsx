@@ -88,7 +88,8 @@ function usePlatformHeaderOffset() {
 
 /**
  * Phone and iPad fold the pinned homework card on scroll-down.
- * The year picker stays outside that card, so it remains usable while the card is folded.
+ * The year picker is its own control above that card, so it stays out of the homework block
+ * and is read before the homework title. It remains usable while the card is folded.
  * Opening the card again waits out the height change, then a further downward scroll.
  * Desktop keeps the card open.
  */
@@ -276,14 +277,19 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
     >
       <div
         data-quest-sticky="controls"
-        data-quest-chrome={folded ? 'folded' : 'open'}
         data-soft-motion="off"
-        className={`quest-map-sticky -mx-3 shrink-0 rounded-t-[1.55rem] border-b border-[#d7efe9] bg-[#FFF9E9] px-3 sm:-mx-4 sm:px-4 ${
-          folded ? 'pt-1.5 pb-3' : 'pt-2.5 pb-3'
-        }`}
+        className="quest-map-sticky -mx-3 flex shrink-0 flex-col gap-2 px-3 pt-2.5 pb-2 sm:-mx-4 sm:px-4"
       >
-        {folded ? (
-          <>
+        <div data-quest-grade-plate className="rounded-2xl border-2 border-[#0D9488] bg-[#FFF9E9] px-3 py-2.5">
+          <QuestSectionSwitch form={form} onChoose={chooseForm} />
+        </div>
+        <div
+          data-quest-chrome={folded ? 'folded' : 'open'}
+          className={`rounded-2xl border-2 border-[#0D9488] bg-[#FFF9E9] px-3 ${
+            folded ? 'py-1.5' : 'pt-2.5 pb-3'
+          }`}
+        >
+          {folded ? (
             <button
               type="button"
               data-quest-chrome-toggle="expand"
@@ -296,39 +302,35 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
               </span>
               <ChevronDown className="h-5 w-5 shrink-0 text-[#0D9488]" aria-hidden />
             </button>
-            <div className="mt-2">
-              <QuestSectionSwitch form={form} onChoose={chooseForm} />
-            </div>
-          </>
-        ) : (
-          <>
-            {foldable ? (
-              <div className="flex items-start gap-1">
-                <div className="min-w-0 flex-1">
-                  <HomeworkMapSticky />
+          ) : (
+            <>
+              {foldable ? (
+                <div className="flex items-start gap-1">
+                  <div className="min-w-0 flex-1">
+                    <HomeworkMapSticky />
+                  </div>
+                  <button
+                    type="button"
+                    data-quest-chrome-toggle="collapse"
+                    aria-expanded={true}
+                    onClick={collapse}
+                    className="mt-0.5 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+                  >
+                    <span className="sr-only">{t('hw.student.title')}</span>
+                    <ChevronUp className="h-5 w-5" aria-hidden />
+                  </button>
                 </div>
-                <button
-                  type="button"
-                  data-quest-chrome-toggle="collapse"
-                  aria-expanded={true}
-                  onClick={collapse}
-                  className="mt-0.5 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
-                >
-                  <span className="sr-only">{t('hw.student.title')}</span>
-                  <ChevronUp className="h-5 w-5" aria-hidden />
-                </button>
+              ) : (
+                <HomeworkMapSticky />
+              )}
+              <HomeworkMapInviteButton />
+              <MapVersionToggle mapOne bar />
+              <div className="mt-2 flex flex-wrap justify-end">
+                <QuestMotionButton />
               </div>
-            ) : (
-              <HomeworkMapSticky />
-            )}
-            <HomeworkMapInviteButton />
-            <MapVersionToggle mapOne bar />
-            <div className="mt-2 flex flex-wrap items-end justify-between gap-2">
-              <QuestSectionSwitch form={form} onChoose={chooseForm} />
-              <QuestMotionButton />
-            </div>
-          </>
-        )}
+            </>
+          )}
+        </div>
       </div>
       <div data-quest-under className="quest-map-under">
         <div data-quest-bottom-clearance className="pb-32">
