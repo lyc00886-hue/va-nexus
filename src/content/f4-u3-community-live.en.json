@@ -1,0 +1,381 @@
+{
+  "lessons": [
+    {
+      "id": "F4-U3-L3",
+      "title": "November: community — research",
+      "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U3-L3.png",
+      "coverCredit": "Original · VA-Nexus",
+      "subtitle": "In class, learn how to go into the community, with past cases for reference. You do not need to go out and run a project.",
+      "cards": [
+        {
+          "title": "Themes in community",
+          "body": "A community theme comes from real life — people, places, habits and objects. Start in the classroom, the canteen, the school gate, the way to school, or a memory, and choose one community observation to look at.",
+          "image": "/content/learning-map-illustrations/met-open/437310.jpg",
+          "imageTitle": "The Boulevard Montmartre on a Winter Morning",
+          "imageArtist": "Camille Pissarro",
+          "imageYear": "1897",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "title": "Ask before you shoot",
+          "body": "Use sketches and notes to look at a community observation: a corner of the classroom, a canteen seat, the school gate, the way to school, or a memory. Ask permission before photographing people, and respect privacy.",
+          "image": "/content/learning-map-illustrations/met-open/10450.jpg",
+          "imageTitle": "Fly Market",
+          "imageArtist": "William P. Chappel",
+          "imageYear": "1870s",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access",
+          "imageIntro": "The picture shows a city market and people on a bridge. When you observe a community, ask first before photographing people."
+        },
+        {
+          "title": "Short interviews",
+          "body": "A short classroom interview can ask a classmate which thing in the classroom, the canteen, the school gate, or the way to school they usually do not notice. Keep the questions short, leave pauses, and note the key sentences."
+        },
+        {
+          "title": "Take one observation",
+          "body": "Take one observation from the classroom, the canteen, the school gate, the way to school, or a memory: something you had not noticed before that relates to the community. Write clearly what you see, and why it relates to the place and the people."
+        },
+        {
+          "title": "Classroom practice",
+          "body": "This lesson is for going into the community in class. The visual diary continues each week. Practice starts from a community observation, for appreciation. The class does not use a real exam paper."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "Before photographing people you should:",
+          "options": [
+            "Never ask",
+            "Ask / respect privacy",
+            "Hide the camera",
+            "Only photograph children"
+          ],
+          "answer": "Ask / respect privacy",
+          "explain": "Respect and safety come first.",
+          "image": "/content/learning-map-illustrations/met-open/333987.jpg",
+          "imageTitle": "The Photographer Sescau (Le Photographe Sescau)",
+          "imageArtist": "Henri de Toulouse-Lautrec",
+          "imageYear": "1894",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access",
+          "imageIntro": "The poster shows a photographer taking a picture of an adult at close range. Use it to remember: in community research, ask first before photographing people, and respect privacy."
+        },
+        {
+          "type": "mcq",
+          "question": "After interviews, use the notes to:",
+          "options": [
+            "Post everything online",
+            "Select useful stories for your theme",
+            "Skip recording",
+            "Copy news headlines"
+          ],
+          "answer": "Select useful stories for your theme",
+          "explain": "Filter what serves the theme.",
+          "image": "/content/learning-map-illustrations/met-open/10460.jpg",
+          "imageTitle": "Tea Party",
+          "imageArtist": "William P. Chappel",
+          "imageYear": "1870s",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access",
+          "imageIntro": "People gather outside houses to talk and visit. After an interview, keep the stories that help your theme; do not publish everything."
+        },
+        {
+          "type": "fill",
+          "question": "Visual research often starts with＿＿, sketches and notes.",
+          "options": [],
+          "answer": "observation",
+          "explain": "Observe first.",
+          "wordBank": [
+            "observation",
+            "exam mark",
+            "password",
+            "shopping"
+          ],
+          "image": "/content/learning-map-illustrations/met-open/11618.jpg",
+          "imageTitle": "Artist Sketching at Stony Brook, New York (from McGuire Scrapbook)",
+          "imageArtist": "William Sidney Mount",
+          "imageYear": "1840",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access",
+          "imageIntro": "A person sketches a place from observation. Visual research often uses looking, sketching, and notes."
+        },
+        {
+          "type": "match",
+          "question": "Match community-research moves",
+          "options": [
+            "Looking",
+            "Interview",
+            "Write an observation"
+          ],
+          "answer": {
+            "Looking": "Use classroom materials to note people, places, habits, objects",
+            "Interview": "Short questions, ask first, keep only useful lines",
+            "Write an observation": "A community detail you had not noticed"
+          },
+          "explain": "All three are classroom research for a theme.",
+          "image": "/content/learning-map-illustrations/met-open/48893.jpg",
+          "imageTitle": "Woman Walking in the Snow",
+          "imageArtist": "Utagawa Hiroshige",
+          "imageYear": "1840s–early 1850s",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "order",
+          "question": "Order one classroom study: sort materials you already have → ask before you record a person → hold a short interview → write one observation.",
+          "options": [
+            "Sort materials you already have",
+            "Ask before you record a person",
+            "Hold a short interview",
+            "Write one observation"
+          ],
+          "explain": "Sort materials you already have → ask before you record a person → hold a short interview → write one observation",
+          "image": "/content/learning-map-illustrations/met-open/813060.jpg",
+          "imageTitle": "A View of the Nieuwe Korenbeurs on the Damrak, Amsterdam, the Tower of the Oude Kerk Beyond",
+          "imageArtist": "Hermanus Petrus Schouten",
+          "imageYear": "ca. 1770",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "dualRead",
+          "question": "Compare works: both sides relate to the community. One line each — which visual elements or organisational principles do you see? How does the work relate to place and people?",
+          "options": [
+            "Left image",
+            "Right image"
+          ],
+          "plate": {
+            "image": "/content/learning-map-illustrations/f4-pd/met-435839-canaletto-piazza-san-marco.jpg",
+            "title": "Piazza San Marco",
+            "artist": "Canaletto (Giovanni Antonio Canal)",
+            "year": "late 1720s",
+            "source": "Metropolitan Museum of Art, New York, NY",
+            "intro": "The piazza is organised by the paved floor and the arcades on both sides, with the basilica and campanile closing the far end. Tiny figures walk or gather across the open square. The painting presents a Venetian public place as a space of everyday meeting and passage."
+          },
+          "right": {
+            "image": "/content/learning-map-illustrations/f4-pd/met-37093-hiroshige-fireworks-ryogoku.jpg",
+            "title": "Fireworks at Ryōgoku Bridge, from the series One Hundred Famous Views of Edo",
+            "artist": "Utagawa Hiroshige",
+            "year": "1858",
+            "source": "Metropolitan Museum of Art, New York, NY",
+            "intro": "The upper half is night sky, with fireworks and smoke opening out; the lower half is the river, boats, and lights along both banks. Many small spectators gather on the bridge and in the boats. The print presents Ryōgoku Bridge in Edo as a public place where people watch a summer night display together."
+          },
+          "explain": "Practice structure · not a real paper"
+        },
+        {
+          "type": "short",
+          "question": "Write one observation. Prompt: first write what you saw in the classroom materials, then how it relates to the community.",
+          "options": [],
+          "explain": "Practice structure · not a real paper",
+          "image": "/content/learning-map-illustrations/met-open/36005.jpg",
+          "imageTitle": "Mountain Market, Clearing Mist",
+          "imageArtist": "Xia Gui",
+          "imageYear": "early 13th century",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        }
+      ],
+      "artistIds": []
+    },
+    {
+      "id": "F4-U3-L4",
+      "title": "November: community — develop and make",
+      "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U3-L4.png",
+      "coverCredit": "Original · VA-Nexus",
+      "subtitle": "In class, look at past cases, then use a classroom exercise to turn that recognition into making. You do not need to go out and run a project.",
+      "cards": [
+        {
+          "title": "Research into making",
+          "body": "Use a material trial to turn an observation into a visual arts making task — paper, a pen, clay, or other classroom materials. Write down which materials and skills you use.",
+          "image": "/content/learning-map-illustrations/met-open/44601.jpg",
+          "imageTitle": "The Cassia Grove Studio",
+          "imageArtist": "Wen Zhengming",
+          "imageYear": "ca. 1532",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "title": "Research workbook",
+          "body": "Write development into the research workbook: word and image sketches, material trials, and why you changed course.",
+          "image": "/content/learning-map-illustrations/met-open/437755.jpg",
+          "imageTitle": "In the Studio",
+          "imageArtist": "Alfred Stevens",
+          "imageYear": "1888",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "title": "Learn methods, don’t copy",
+          "body": "When using an artist’s approach: learn the method, don’t copy their images; use legal or self-made references only.",
+          "image": "/content/learning-map-illustrations/met-open/41484.jpg",
+          "imageTitle": "Lofty Scholar among Streams and Mountains, in the manner of Juran",
+          "imageArtist": "Wang Jian",
+          "imageYear": "late 17th century",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "title": "Say it in three lines",
+          "body": "Use three sentences for how you tried materials: the theme, how you made it, and what you want the audience to feel. Check the short criteria, then self-assess or ask a classmate to write one sentence."
+        },
+        {
+          "title": "Classroom practice",
+          "body": "This lesson practises ways to develop and make in class, with a material trial and a three-sentence talk. The class does not claim an official public-exam result."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "Writing development in the research workbook helps to:",
+          "options": [
+            "Submit a blank book",
+            "Show how ideas evolved",
+            "Hide the process",
+            "Only show a final photo"
+          ],
+          "answer": "Show how ideas evolved",
+          "explain": "School-based assessment research workbooks need development written down.",
+          "image": "/content/learning-map-illustrations/met-open/11141.jpg",
+          "imageTitle": "The Studio",
+          "imageArtist": "Winslow Homer",
+          "imageYear": "1867",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "mcq",
+          "question": "Safer use of an artist’s style is to:",
+          "options": [
+            "Download their work as yours",
+            "Learn the method and remake with your subject",
+            "Paste without credit",
+            "Rename the file"
+          ],
+          "answer": "Learn the method and remake with your subject",
+          "explain": "Method yes; their image no.",
+          "image": "/content/learning-map-illustrations/met-open/51482.jpg",
+          "imageTitle": "Immortals' Studio by Stream and Bamboo",
+          "imageArtist": "Unidentified artist",
+          "imageYear": "18th century or later",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "mcq",
+          "question": "A three-line artist talk should cover:",
+          "options": [
+            "Only marks",
+            "Theme, method, viewer feeling",
+            "Only weather",
+            "Only price"
+          ],
+          "answer": "Theme, method, viewer feeling",
+          "explain": "Clear intent for the viewer.",
+          "image": "/content/learning-map-illustrations/met-open/853798.jpg",
+          "imageTitle": "The Studio of Prolonged Soughing",
+          "imageArtist": "You Yin",
+          "imageYear": "dated 1851",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "fill",
+          "question": "A development record should record the ＿＿ for each change.",
+          "options": [],
+          "answer": "reason",
+          "wordBank": [
+            "reason",
+            "weather",
+            "seat",
+            "advert"
+          ],
+          "explain": "The workbook should show why you changed something.",
+          "image": "/content/learning-map-illustrations/met-open/10453.jpg",
+          "imageTitle": "House Raising",
+          "imageArtist": "William P. Chappel",
+          "imageYear": "1870s",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access",
+          "imageIntro": "Neighbours raise a house frame together, a process of making in a community. When you develop visual arts making, write down the reason for each change in the research workbook."
+        },
+        {
+          "type": "match",
+          "question": "Match making records",
+          "options": [
+            "Sketch",
+            "Material test",
+            "Three lines"
+          ],
+          "answer": {
+            "Sketch": "Show how an idea changed",
+            "Material test": "Compare which medium is clearer",
+            "Three lines": "Theme, method, and what you want a viewer to feel"
+          },
+          "explain": "Writing development in the research workbook makes the assignment visible as visual arts making.",
+          "image": "/content/learning-map-illustrations/met-open/49549.jpg",
+          "imageTitle": "Anchorage on a rainy night",
+          "imageArtist": "Shen Zhou",
+          "imageYear": "dated 1477",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "order",
+          "question": "Order research into a work: choose one idea → try one medium → record why you changed it → say the work in three lines.",
+          "options": [
+            "Choose one idea",
+            "Try one medium",
+            "Record why you changed it",
+            "Say the work in three lines"
+          ],
+          "explain": "Choose one idea → try one medium → record why you changed it → say the work in three lines",
+          "image": "/content/learning-map-illustrations/met-open/40053.jpg",
+          "imageTitle": "Xiantang Estuary",
+          "imageArtist": "Xia Gui",
+          "imageYear": "ca. 1200",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "dualRead",
+          "question": "Compare works: both sides relate to the community. One line each — which visual elements or organisational principles do you see? What does the work bring out?",
+          "options": [
+            "Left image",
+            "Right image"
+          ],
+          "plate": {
+            "image": "/content/learning-map-illustrations/f4-pd/met-436095-daumier-third-class-carriage.jpg",
+            "title": "The Third-Class Carriage",
+            "artist": "Honoré Daumier",
+            "year": "1864",
+            "source": "Metropolitan Museum of Art, New York, NY",
+            "intro": "In the carriage, three travellers sit close in the foreground; their bodies and a basket fill much of the picture, with more figures behind. Light enters from a window at the left, and the poses stay quiet. The painting presents a third-class public train compartment as a situation where ordinary people travel together."
+          },
+          "right": {
+            "image": "/content/learning-map-illustrations/f4-pd/met-435702-bonheur-horse-fair.jpg",
+            "title": "The Horse Fair",
+            "artist": "Rosa Bonheur",
+            "year": "1852–55",
+            "source": "Metropolitan Museum of Art, New York, NY",
+            "intro": "The large canvas spreads a controlled yet running herd of horses from left to right, with riders and handlers woven into a diagonal movement. Dust on the ground and a line of trees at the back mark an outdoor site. The painting presents a Paris horse market as a public place of sale, strength, and skill."
+          },
+          "explain": "Practice structure · not a real paper"
+        },
+        {
+          "type": "short",
+          "question": "Say one classroom work in three lines. Hint: theme, method, and what you want a viewer to feel.",
+          "options": [],
+          "explain": "Practice structure · not a real paper",
+          "image": "/content/learning-map-illustrations/met-open/53223.jpg",
+          "imageTitle": "Mountain Landscape",
+          "imageArtist": "Tenshō Shūbun",
+          "imageYear": "early–mid-15th century",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        }
+      ],
+      "artistIds": []
+    }
+  ]
+}

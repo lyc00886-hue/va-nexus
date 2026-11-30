@@ -1,111 +1,117 @@
 {
+  "draftKind": "corrected-in-map-lessons-cards-and-quizzes",
+  "status": "content-draft-only-s3-not-issued",
+  "liveBaseSha": "6ec340464971c06e2beca6b472aa18bec3e7ea67",
+  "locale": "en",
+  "note": "s3 typography-clean copy of the F4 stub. Student-facing licence claims and empty slots from s2 are kept. F4-U2 remains in the source free-licence folder and is PAUSED / not for production. Homemade VA-Nexus covers stay empty. No Soft GO, typography PASS, branch, PR, or deploy.",
   "units": [
     {
       "id": "F4-U1-ORIENT",
       "title": "Form 4 VA Intro: Course and SBA Portfolio",
-      "intro": "This unit introduces Form 4 visual arts. You will meet the two learning strands (appreciation and making), the values and attitudes the course cares about, and the basic SBA portfolio structure (research workbook + artwork / critical studies). Lessons do not use real public exam papers or high-score student exemplars.",
-      "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U1-ORIENT.png",
-      "coverCredit": "Original · VA-Nexus",
+      "intro": "This unit introduces Secondary 4 Visual Arts. You will meet three learning areas: visual arts knowledge, visual arts appreciation, and visual arts making. You will also meet the values and attitudes the course cares about, and the basic structure of the SBA portfolio (research workbook + works / appreciation). Lessons will not use real exam papers or high-score student samples.",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F4-U1-L1",
-          "title": "Two Strands: Appreciation and Making",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U1-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "title": "Three learning areas: knowledge, appreciation, making",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
-            "Form 4 Visual Arts follows the official curriculum with two main strands: visual arts appreciation and visual arts making.",
-            "Appreciation: learn to look at artworks, understand signs and styles, and the historical, social and cultural contexts of art.",
-            "Making: learn to use materials and techniques to express ideas, turning experience and feeling into visual form.",
-            "Throughout both strands, build an open and respectful attitude toward different cultures and viewpoints.",
-            "Write the two strands side by side: on the left, the form and situation you see; on the right, a material and a step you will try. This card explains the method in words."
+            "Secondary 4 Visual Arts follows the official curriculum's three learning areas: visual arts knowledge, visual arts appreciation, and visual arts making. Appreciation and making both use visual arts knowledge.",
+            "Appreciation: learn to look at works, and respond with overall impression, formal description, formal analysis, interpretation of meaning, and value judgement. These five activities are related and may be used flexibly.",
+            "Making: learn to use materials and skills to express ideas, turning experience, feeling, and thought into visual form. You may use modes of expression such as representation, expression of emotion, and expression.",
+            "Along the way, practise an open attitude and respect for different cultures and viewpoints. Visual arts knowledge — for example visual elements and organising principles — is used in both appreciation and making.",
+            "You can write the three areas side by side: on the left, the form and context you see; on the right, the materials and steps you want to try. This card explains the method in words."
           ],
           "quiz": [
             {
               "type": "mcq",
-              "question": "What are the two main learning strands in the VA curriculum?",
+              "question": "Which group names the three learning areas in the Visual Arts curriculum?",
               "options": [
-                "PE and Music",
-                "Appreciation and making",
-                "Dictation and accounting",
-                "Coding only"
+                "Physical education and music",
+                "Visual arts knowledge, visual arts appreciation, and visual arts making",
+                "You must finish appreciation before you may start making",
+                "Only the two public-exam papers"
               ],
-              "answer": "Appreciation and making",
-              "explain": "The curriculum emphasises visual arts appreciation and visual arts making."
+              "answer": "Visual arts knowledge, visual arts appreciation, and visual arts making",
+              "explain": "The three learning areas are visual arts knowledge, visual arts appreciation, and visual arts making. Appreciation and making both use knowledge."
             },
             {
               "type": "fill",
-              "question": "Appreciation often includes describe, analyse, interpret and ____ artworks.",
+              "question": "Appreciation writing follows the Education Bureau’s appreciation activities. The step that only records what is seen, without explaining meaning, is called＿＿.",
               "options": [],
-              "answer": "judge",
-              "explain": "A common four steps are describe, analyse, interpret and judge.",
+              "answer": "description of appearances",
+              "explain": "Description of appearances records only visible things, without explaining meaning. The appreciation activities do not use any other appreciation-framework name.",
               "wordBank": [
-                "delete",
-                "judge",
-                "copy",
-                "hide"
+                "description of appearances",
+                "interpretation of meaning",
+                "value judgement",
+                "giving a mark"
               ]
             },
             {
               "type": "mcq",
-              "question": "What does the making strand emphasise?",
+              "question": "How should the two learning strands be understood?",
               "options": [
-                "Only copying textbook pictures",
-                "Using media and skills to express your own ideas",
-                "Only memorising artists' birthdays",
-                "Never reflecting on your work"
+                "You must finish appreciation before you are allowed to start making",
+                "The two strands run together; in the same stretch of learning you can both look and try",
+                "Making alone is enough; appreciation can be ignored",
+                "Appreciation alone is enough; making waits until the public exam"
               ],
-              "answer": "Using media and skills to express your own ideas",
-              "explain": "Making turns ideas and experience into visual form while building skill."
+              "answer": "The two strands run together; in the same stretch of learning you can both look and try",
+              "explain": "The two strands run together. You do not have to finish one before starting the other."
             },
             {
               "type": "match",
-              "question": "Match each focus",
+              "question": "Match each learning strand with what you do",
               "options": [
                 "Appreciation",
                 "Making",
-                "Values"
+                "School practice"
               ],
               "answer": {
-                "Appreciation": "Analyse meaning and context",
-                "Making": "Realise intention with materials",
-                "Values": "Respect different cultural views"
+                "Appreciation": "Use the appreciation activities in the guide to write what you see and your judgement",
+                "Making": "Observe, try materials, develop a theme, and make work",
+                "School practice": "Do not claim official assessment or public-exam results"
               },
-              "explain": "All three work together in VA learning."
+              "explain": "The appreciation activities are: overall impression, description of appearances, formal analysis, interpretation of meaning, and value judgement."
             },
             {
               "type": "order",
-              "question": "Put the four appreciation steps in order.",
+              "question": "Put today's classroom practice steps in order. This is one classroom plan, not a single required official order.",
               "options": [
-                "Describe",
-                "Analyse",
-                "Interpret",
-                "Judge"
+                "Choose a classroom object or your own sketch",
+                "Look closely",
+                "Write down what you can see",
+                "Then write a feeling or judgement, with a reason",
+                "Put it into your visual diary or research workbook"
               ],
-              "explain": "Describe → Analyse → Interpret → Judge"
+              "explain": "This sequence is one way to practise. The guide's appreciation activities are related and may be used flexibly. There is no single required official order."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: left leans “describe what you see”, right leans “making experiment”. One line each.",
+              "question": "On the left, write appreciation: what you see (use a classroom object or your own sketch). On the right, write making: what you will try. One sentence each.",
               "options": [
                 "I see…",
                 "I want to try…"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · not a real exam paper. If no verified image is available, do not search for a masterpiece image and treat it as one.",
               "structure": "practice"
             },
             {
               "type": "short",
-              "question": "In two sentences, say how you practise appreciation and making together. Hint: sentence one is what you notice; sentence two is one making action you will try.",
+              "question": "Use two text boxes, one sentence each: “Which strand I used in this lesson.” One sentence on appreciation, one on making. If you used voice input, listen back and choose or edit before it counts as submitted.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference. You do not need to compare marks with others."
             }
           ]
         },
         {
           "id": "F4-U1-L2",
           "title": "SBA Portfolio: Research Workbook and Artwork/Critical Studies",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U1-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "School-based Assessment (SBA) usually means one portfolio: a research workbook plus artwork/critical studies.",
             "Artwork/critical studies: about four pieces under one theme; some may be written critical studies (follow school and official guidance).",
@@ -116,90 +122,92 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "An SBA portfolio usually includes which two parts?",
+              "question": "What are the two parts of an SBA portfolio?",
               "options": [
-                "Only a final exam paper",
-                "Research workbook and artwork/critical studies",
-                "Only a dictation book",
-                "PE fitness logs"
+                "Real exam scripts and a booklet of high-score exemplars",
+                "A research workbook, and four pieces (artworks / critical studies)",
+                "Only four finished works, with no research workbook",
+                "Only school admin forms and a deadline sheet"
               ],
-              "answer": "Research workbook and artwork/critical studies",
-              "explain": "Official SBA centres on the research workbook plus artwork/critical studies."
+              "answer": "A research workbook, and four pieces (artworks / critical studies)",
+              "explain": "A portfolio has two parts: the research workbook, and four pieces (artworks / critical studies)."
             },
             {
               "type": "fill",
-              "question": "The research workbook develops a theme that the student ____.",
+              "question": "Of the four pieces, at least one must be an＿＿.",
               "options": [],
-              "answer": "chooses",
-              "explain": "The theme is self-selected and developed over time.",
+              "answer": "artwork",
+              "explain": "The four pieces may be artworks or critical studies, but at least one must be an artwork.",
               "wordBank": [
-                "chooses",
-                "randomises",
-                "outsources",
-                "bans"
+                "artwork",
+                "high-score exemplar",
+                "real exam paper",
+                "admin form"
               ]
             },
             {
               "type": "mcq",
-              "question": "Which item should not appear in the lesson demonstration?",
+              "question": "What is the most suitable way to name each piece in the portfolio?",
               "options": [
-                "Steps for theme exploration",
-                "Full real public exam papers",
-                "Tips for media experiments",
-                "Self-review prompt questions"
+                "Use “portfolio piece 1” through “portfolio piece 4”",
+                "Use “high-score work 1” through “high-score work 4”",
+                "Use “real paper 1” through “real paper 4”",
+                "Use a temporary nickname of your own, with no need to be consistent"
               ],
-              "answer": "Full real public exam papers",
-              "explain": "The lesson demonstration does not reproduce real public exam papers or high-score student exemplars."
+              "answer": "Use “portfolio piece 1” through “portfolio piece 4”",
+              "explain": "Please use names such as “portfolio piece 1”."
             },
             {
               "type": "match",
-              "question": "Match portfolio parts to roles",
+              "question": "Match three of the six steps with what you do",
               "options": [
-                "Research workbook",
-                "Artwork/critical studies"
+                "theme exploration",
+                "reference research",
+                "media trials"
               ],
               "answer": {
-                "Research workbook": "Theme development, research, experiments, reflection",
-                "Artwork/critical studies": "Visual works or critical writing under the theme"
+                "theme exploration": "Choose a theme and plan the four pieces",
+                "reference research": "Find sources, learn methods, and write the citation",
+                "media trials": "Try materials and record what works and what fails"
               },
-              "explain": "The two parts work together to show process and outcomes."
+              "explain": "The six locked step names are: theme exploration, reference research, sketch development, media trials, making the work, and reflection and evaluation."
             },
             {
               "type": "order",
-              "question": "In SBA lab, order the portfolio start steps: choose a topic → open a research workbook → gather materials → organise artwork／critical pages.",
+              "question": "Put the portfolio starting steps in order.",
               "options": [
-                "Choose a topic",
-                "Open a research workbook",
-                "Gather materials",
-                "Organise artwork／critical pages"
+                "Write my theme in one sentence",
+                "Plan the types of the four pieces",
+                "Confirm that at least one is an artwork",
+                "Mark which of the six steps I am on now"
               ],
-              "explain": "Choose a topic → Open a research workbook → Gather materials → Organise artwork／critical pages"
+              "explain": "Write one theme sentence → plan the four types → confirm at least one artwork → mark your place in the six steps"
             },
             {
               "type": "dualRead",
-              "question": "Compare works: left = workbook page, right = artwork photo. One line each on process vs decision.",
+              "question": "On the left, write “my theme in one sentence” (or “no theme yet”). On the right, write “which of the six steps I am on now”.",
               "options": [
-                "Workbook process",
-                "Artwork decision"
+                "my theme in one sentence",
+                "which of the six steps I am on now"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · not a real exam paper. Reflection is only for school practice and a school reference.",
               "structure": "practice"
             },
             {
               "type": "short",
-              "question": "Use one theme sentence plus two pieces of evidence to show how the workbook serves your artwork or critical study. Hint: the theme says what you are exploring; the evidence can be a draft and one material test.",
+              "question": "In the research workbook, write: one theme sentence (or “no theme yet”); the provisional types of the four pieces; and which of the six steps you are on now.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference. It does not claim official assessment or public-exam results. The class will not use real exam papers or high-score exemplars."
             }
           ]
         },
         {
           "id": "F4-U1-L3",
-          "title": "Art dictionary: keywords and appreciation writing",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U1-L3.png",
-          "coverCredit": "Original · VA-Nexus",
+          "title": "Appreciation word notes: terms and writing",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
-            "An art dictionary is a sorting tool. For each keyword write a definition, one example you can see, and how you would use the word in appreciation writing.",
+            "An appreciation word notes is a sorting tool. For each keyword write a definition, one example you can see, and how you would use the word in appreciation writing.",
             "Appreciation writing can start from a keyword. Describe the form first, then use the keyword to explain how you understand the work.",
             "One keyword can have two examples. Compare which example makes the meaning clearer, and say why.",
             "This lesson practises structure only. Use a keyword card you write. Do not use a real paper or a high-score exemplar."
@@ -207,78 +215,79 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "What should one dictionary card include at minimum?",
+              "question": "If the class does not yet have a verified artwork image, how should you practise the five appreciation steps?",
               "options": [
-                "Only an artist’s birthday",
-                "A definition, one visible example, and how you will use the word",
-                "A full real paper",
-                "A picture that is not actually there"
+                "Search online for a masterpiece image and paste it as if it were verified",
+                "Use one visible classroom object, or one of your own sketches, and name the practice object clearly",
+                "Replace looking with a high-scoring student exemplar",
+                "Skip the appreciation activities until a public-exam paper is available"
               ],
-              "answer": "A definition, one visible example, and how you will use the word",
-              "explain": "A keyword should return to a sentence you can write."
+              "answer": "Use one visible classroom object, or one of your own sketches, and name the practice object clearly",
+              "explain": "Classroom objects and sketches are not treated as masterpieces in an art-appreciation comparison."
             },
             {
               "type": "fill",
-              "question": "Appreciation writing can describe form first, then explain meaning with a ＿＿.",
+              "question": "Among the appreciation activities, the one that only records what is seen, without explaining meaning, is called＿＿.",
               "options": [],
-              "answer": "keyword",
+              "answer": "description of appearances",
+              "explain": "Description of appearances records only what is seen, without explaining meaning. Value judgement uses class criteria; do not give a mark.",
               "wordBank": [
-                "keyword",
-                "seat",
-                "advert",
-                "code"
-              ],
-              "explain": "The keyword helps you say what you see."
+                "description of appearances",
+                "interpretation of meaning",
+                "giving a mark",
+                "Only memorise years and skip everything else"
+              ]
             },
             {
               "type": "match",
-              "question": "Match the dictionary fields",
+              "question": "Match three of the five appreciation steps",
               "options": [
-                "Definition",
-                "Example",
-                "Use"
+                "overall impression",
+                "description of appearances",
+                "formal analysis"
               ],
               "answer": {
-                "Definition": "What the word means",
-                "Example": "One place you see it in a work",
-                "Use": "How you will write it into a critique"
+                "overall impression": "At first glance, what atmosphere does it give you",
+                "description of appearances": "Record only visible things, without explaining meaning",
+                "formal analysis": "How composition, line, shape, colour, space and materials are organised"
               },
-              "explain": "The three fields make a usable card."
+              "explain": "Complete the appreciation activities before moving fully into interpretation of meaning and value judgement."
             },
             {
               "type": "order",
-              "question": "Order one keyword card: choose the word → write a definition → find one example → write one critique sentence.",
+              "question": "Put today's classroom practice steps in order. This is one classroom plan, not a single required official order.",
               "options": [
-                "Choose the word",
-                "Write a definition",
-                "Find one example",
-                "Write one critique sentence"
+                "Choose a classroom object or your own sketch",
+                "Look closely",
+                "Write down what you can see",
+                "Then write a feeling or judgement, with a reason",
+                "Put it into your visual diary or research workbook"
               ],
-              "explain": "Choose the word → write a definition → find one example → write one critique sentence"
+              "explain": "This sequence is one way to practise. The guide's appreciation activities are related and may be used flexibly. There is no single required official order."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: keyword and definition on the left, the form you see on the right. One line each — what the word means, and which evidence you see.",
+              "question": "On the left, write one keyword you chose and your own explanation. On the right, write a form you see in the classroom object or your own sketch. One sentence each.",
               "options": [
-                "Keyword",
-                "Form"
+                "keyword",
+                "form"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · not a real exam paper. Do not copy someone else’s “high-score” sentences.",
               "structure": "practice"
             },
             {
               "type": "short",
-              "question": "Write a mini word card. Hint: the keyword, one definition, and one example you can see.",
+              "question": "Name the practice object, then write one sentence for each of the appreciation activities. The object may be a classroom object, your own sketch, or the full title of a work the teacher has already provided and verified.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference. If it is not verified, do not search for an image yourself."
             }
           ]
         },
         {
           "id": "F4-U1-L4",
-          "title": "Art timeline: art movements and ways of presentation",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U1-L4.png",
-          "coverCredit": "Original · VA-Nexus",
+          "title": "Art timeline: movements and modes of expression",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "An art timeline puts movements in an order you can compare. For each movement note the period, one formal feature, and one way it is presented.",
             "A way of presentation might be a wall painting, a sculpture, a design drawing, a page, or a projection. The point is how the form meets a viewer.",
@@ -288,63 +297,63 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "What belongs in one useful timeline cell?",
+              "question": "What is this lesson’s “art timeline” mainly meant to help you do?",
               "options": [
-                "Only a year",
-                "A period, one formal feature, and one way of presentation",
-                "Only a score",
-                "Only a colour name"
+                "Memorise every art-history period and famous name from the start",
+                "Turn the year into a calligraphy course",
+                "Use a short timeline to help you choose methods and think about ways of presenting",
+                "Hand in masterpiece pictures in place of your own three panels"
               ],
-              "answer": "A period, one formal feature, and one way of presentation",
-              "explain": "A movement stays tied to form you can see."
+              "answer": "Use a short timeline to help you choose methods and think about ways of presenting",
+              "explain": "This lesson is only an introduction. Art movements and ways of presenting help you choose methods; you are not asked to memorise art history from the start."
             },
             {
               "type": "fill",
-              "question": "When you compare two movements, write at least one similarity and one ＿＿.",
+              "question": "If there is no verified artwork image, do not search for a picture and paste it as if it were a＿＿.",
               "options": [],
-              "answer": "difference",
+              "answer": "masterpiece",
+              "explain": "Writing in the panels is enough; you may also place your own sketch.",
               "wordBank": [
-                "difference",
-                "seat",
-                "advert",
-                "code"
-              ],
-              "explain": "Similarity and difference give the comparison evidence."
+                "masterpiece",
+                "sketch",
+                "words",
+                "method"
+              ]
             },
             {
               "type": "match",
-              "question": "Match a way of presentation with what you can note",
+              "question": "Match the three panels of a personal short timeline",
               "options": [
-                "Wall painting",
-                "Page",
-                "Design drawing"
+                "panel 1",
+                "panel 2",
+                "panel 3"
               ],
               "answer": {
-                "Wall painting": "How the image sits on a building",
-                "Page": "How image and words are read together",
-                "Design drawing": "How a plan becomes clear to someone"
+                "panel 1": "a method I have already tried",
+                "panel 2": "a method I want to try now",
+                "panel 3": "a theme direction I might develop later"
               },
-              "explain": "Presentation changes how a viewer meets the work."
+              "explain": "Use at least three panels. The content should be your own methods and directions."
             },
             {
               "type": "order",
-              "question": "Order one timeline cell: name the movement → note one formal feature → note the presentation → compare it with the next cell.",
+              "question": "Put the timeline practice steps in order.",
               "options": [
-                "Name the movement",
-                "Note one formal feature",
-                "Note the presentation",
-                "Compare it with the next cell"
+                "Write a method I have already tried",
+                "Write a method I want to try now",
+                "Write a theme direction I might develop later",
+                "Choose two ways of presenting, and write one sentence each: “I want to try this because…”"
               ],
-              "explain": "Name the movement → note one formal feature → note the presentation → compare it with the next cell"
+              "explain": "Write the three panels first, then choose two ways of presenting and write one sentence for each."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: left, Impressionism, Pissarro, The Boulevard Montmartre on a Winter Morning; right, Post-Impressionism, Cézanne, Still Life with Apples and a Pot of Primroses. In one line each: what formal traits do you see, and how does the way of presenting differ?",
+              "question": "On the left, write how this timeline helps your appreciation. On the right, write how it helps your making. One sentence each. If there is no verified image, you do not need to write while looking at a masterpiece picture.",
               "options": [
-                "Left",
-                "Right"
+                "how it helps my appreciation",
+                "how it helps my making"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · not a real exam paper. A fuller introduction to earlier Western and Chinese art will come later in the art-history unit.",
               "plate": {
                 "image": "/content/learning-map-illustrations/met-open/437310.jpg",
                 "title": "The Boulevard Montmartre on a Winter Morning",
@@ -364,448 +373,37 @@
             },
             {
               "type": "short",
-              "question": "Write one timeline cell. Hint: the movement, one formal feature, and one way of presentation.",
+              "question": "Complete a personal three-panel timeline, and one sentence for each of two ways of presenting: “I want to try this because…”. You may choose flat painting, relief or three-dimensional work, words and images together, a series of images or a combination of objects, or another method.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference. You do not need to hand in masterpiece pictures."
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F4-U2-DRAW-DESIGN",
       "title": "Drawing, Aesthetics and Design Thinking",
-      "intro": "This unit practises observational drawing, composition, aesthetics, design thinking and material exploration, and how you present your ideas. It first builds a foundation in looking and materials, then leads into later theme work.",
-      "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U2-DRAW-DESIGN.png",
-      "coverCredit": "Original · VA-Nexus",
-      "lessons": [
-        {
-          "id": "F4-U2-L1",
-          "title": "Observation and Drawing Basics: Line, Shape, Composition",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U2-L1.png",
-          "coverCredit": "Original · VA-Nexus",
-          "cards": [
-            "Drawing from observation starts with looking: overall shape and proportion first, details later—not deepest shadows first.",
-            "Basic visual elements: line, shape, colour, texture, space. Organising principles: contrast, rhythm, balance, emphasis.",
-            "Try compositions such as rule of thirds, diagonal guides and empty space. Different compositions change where viewers look first.",
-            "Guo Xi uses composition and distance in ink landscape, showing how structure can organise a picture.",
-            "Draw your own line-and-shape drill: big shape, proportion, one leading line. Design structure can organise a picture. Use words and your own line study in class."
-          ],
-          "quiz": [
-            {
-              "type": "mcq",
-              "question": "A better way to start observational drawing is to:",
-              "options": [
-                "Fill the darkest shadows first",
-                "Observe overall shape and proportion first",
-                "Ignore the subject and invent everything",
-                "Draw only the eyes"
-              ],
-              "answer": "Observe overall shape and proportion first",
-              "explain": "Stable overall proportions make details easier."
-            },
-            {
-              "type": "fill",
-              "question": "Visual elements include line, shape, colour, texture and ____.",
-              "options": [],
-              "answer": "space",
-              "explain": "Space (depth, layers, empty areas) is a key element.",
-              "wordBank": [
-                "password",
-                "space",
-                "exam mark",
-                "bus"
-              ]
-            },
-            {
-              "type": "mcq",
-              "question": "Guo Xi’s practice reminds us that:",
-              "options": [
-                "Design structure can organise a picture",
-                "Art needs no composition",
-                "Only watercolour is allowed",
-                "Traditional landscape cannot be referenced"
-              ],
-              "answer": "Design structure can organise a picture",
-              "explain": "He organises ink landscape with composition and distance."
-            },
-            {
-              "type": "match",
-              "question": "Match element/principle",
-              "options": [
-                "Contrast",
-                "Emphasis",
-                "Empty space"
-              ],
-              "answer": {
-                "Contrast": "Makes differences clearer",
-                "Emphasis": "Guides viewers to look somewhere first",
-                "Empty space": "Gives the picture breathing room"
-              },
-              "explain": "Organising principles control how people look."
-            },
-            {
-              "type": "order",
-              "question": "Order a drawing start: overall proportion → big shapes → main lines → local detail.",
-              "options": [
-                "Overall proportion",
-                "Big shapes",
-                "Main lines",
-                "Local detail"
-              ],
-              "explain": "Overall proportion → Big shapes → Main lines → Local detail"
-            },
-            {
-              "type": "dualRead",
-              "question": "Compare works: left, Van Gogh, Cypresses, with dense strokes; right, Gauguin, The Siesta, with large colour shapes. Which side feels heavier in the composition, and why?",
-              "options": [
-                "Which side feels heavier",
-                "Why"
-              ],
-              "explain": "Practice structure · not a real paper",
-              "plate": {
-                "image": "/content/learning-map-illustrations/f4-pd/met-437980-van-gogh-cypresses.jpg",
-                "title": "Cypresses",
-                "artist": "Vincent van Gogh",
-                "year": "1889",
-                "source": "Metropolitan Museum of Art, New York, NY",
-                "intro": "Two cypresses rise through the middle, built from dense short and curling strokes; hills and clouds on the right also show packed marks. Van Gogh uses dense lines to weight the left side."
-              },
-              "right": {
-                "image": "/content/learning-map-illustrations/f4-pd/met-436449-gauguin-the-siesta.jpg",
-                "title": "The Siesta",
-                "artist": "Paul Gauguin",
-                "year": "ca. 1892–94",
-                "source": "Metropolitan Museum of Art, New York, NY",
-                "intro": "Four figures on a veranda, with large colour shapes in the clothes, floor, and lawn beyond. Gauguin lays flat colour and clear outlines, so the foreground figure and floor feel heavier."
-              }
-            },
-            {
-              "type": "short",
-              "question": "Describe your next observational drawing with one sentence on an element and one on a principle. Hint: the element can be line, shape, or composition; the principle can be contrast, focus, or empty space.",
-              "options": [],
-              "explain": "Practice structure · not a real paper"
-            }
-          ],
-          "artistIds": [
-            "CN-GUOXI-01"
-          ],
-          "artistMedia": {
-            "CN-GUOXI-01": {
-              "thumb": "/content/learning-map-illustrations/f4-pd/met-39668-guo-xi-old-trees-level-distance.jpg",
-              "license": "Public Domain / CC0",
-              "credit": "Guo Xi — Old Trees, Level Distance (ca. 1080)",
-              "sourceUrl": "https://www.metmuseum.org/art/collection/search/39668",
-              "intro": "Guo Xi’s Old Trees, Level Distance sets bare trees, slopes, and a far shore in layers, organising ink landscape through composition and distance."
-            }
-          }
-        },
-        {
-          "id": "F4-U2-L2",
-          "title": "Aesthetics, Design Thinking and Material Exploration",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U2-L2.png",
-          "coverCredit": "Original · VA-Nexus",
-          "cards": [
-            "Aesthetic/design thinking: define a problem → generate several options → prototype → test/reflect → improve.",
-            "Material exploration: try the same theme in pencil, charcoal, ink, collage, etc., and note which medium best serves your intention.",
-            "Presentation skills: state your theme, why you chose the medium, and how composition and symbols carry meaning.",
-            "Practice: pick one everyday object; make it twice in two media; write three sentences comparing which fits your theme better.",
-            "Make your own material chart: name, texture, limit, and the feeling it can carry. Record it with your sample and a short note."
-          ],
-          "quiz": [
-            {
-              "type": "mcq",
-              "question": "Design thinking is closest to which flow?",
-              "options": [
-                "Submit a final once with no reflection",
-                "Propose options → prototype → test → improve",
-                "Only memorise definitions",
-                "Only copy a classmate’s finish"
-              ],
-              "answer": "Propose options → prototype → test → improve",
-              "explain": "Design thinking is iterative and reflective."
-            },
-            {
-              "type": "fill",
-              "question": "In material exploration, record which medium best expresses your ____.",
-              "options": [],
-              "answer": "intention",
-              "explain": "Medium choices should serve creative intention.",
-              "wordBank": [
-                "intention",
-                "lucky colour",
-                "form teacher",
-                "school motto"
-              ]
-            },
-            {
-              "type": "mcq",
-              "question": "In a presentation you should at least cover:",
-              "options": [
-                "Only your class number",
-                "Theme, reasons for medium, and how composition/symbols communicate",
-                "Only a full Wikipedia read-aloud",
-                "Comments on classmates’ looks"
-              ],
-              "answer": "Theme, reasons for medium, and how composition/symbols communicate",
-              "explain": "Link ideas to visual decisions."
-            },
-            {
-              "type": "match",
-              "question": "Match design-thinking steps to class actions (notice／ideate／prototype／reflect).",
-              "options": [
-                "Notice a problem",
-                "Ideate",
-                "Prototype",
-                "Reflect"
-              ],
-              "answer": {
-                "Notice a problem": "Name a situation you want to improve",
-                "Ideate": "Write a few ways to try",
-                "Prototype": "Make one small material try",
-                "Reflect": "Note which try is closer to your intent"
-              },
-              "explain": "Each step is a class action that serves your design intent."
-            },
-            {
-              "type": "order",
-              "question": "Order a material explore: touch → quick try → note feel／limits → choose what best carries intent.",
-              "options": [
-                "Touch the material",
-                "Quick try",
-                "Note the feel and limits",
-                "Choose what best carries your intent"
-              ],
-              "explain": "Touch the material → Quick try → Note the feel and limits → Choose what best carries your intent"
-            },
-            {
-              "type": "dualRead",
-              "question": "Compare works: two material swatches — which texture fits the feeling you mean, and why (one line)?",
-              "options": [
-                "Which texture",
-                "One reason"
-              ],
-              "explain": "Practice structure · not a real paper",
-              "structure": "school"
-            },
-            {
-              "type": "short",
-              "question": "Sum up one design cycle in three sentences. Hint: the problem you noticed, what you tried, and which material came closer to your intention.",
-              "options": [],
-              "explain": "Practice structure · not a real paper"
-            }
-          ]
-        },
-        {
-          "id": "F4-U2-L3",
-          "title": "November: Design drawing and design thinking",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U2-L3.png",
-          "coverCredit": "Original · VA-Nexus",
-          "subtitle": "Move from “looks real” to “communicates clearly”—ask who it is for, then draw.",
-          "cards": [
-            {
-              "title": "Ask the audience first",
-              "body": "Move from “looks real” to “communicates clearly”—ask who it is for and what you want them to do, then draw."
-            },
-            {
-              "title": "Design thinking in 3 steps",
-              "body": "Spot the need → sketch several options → deepen one (materials / colour / words).",
-              "image": "/content/learning-map-illustrations/f4-lesson-cards/F4-U2-L3-c1.png",
-              "imageCredit": "Self-made · VA-Nexus"
-            },
-            {
-              "title": "Try two materials",
-              "body": "Test the same theme in two materials (e.g. pencil + paper collage) and compare which carries the message better.",
-              "image": "/content/learning-map-illustrations/f4-lesson-cards/F4-U2-L3-c2.png",
-              "imageCredit": "Self-made · VA-Nexus"
-            },
-            {
-              "title": "Three design notes",
-              "body": "In short lines write: who it is for, what you want them to do, and which visual element helps."
-            },
-            {
-              "title": "Classroom practice",
-              "body": "This lesson practises design drawing and how a theme is expressed. The lesson does not use real exam papers."
-            }
-          ],
-          "quiz": [
-            {
-              "type": "mcq",
-              "question": "A strong start for design thinking is to:",
-              "options": [
-                "Jump straight to a final rendering",
-                "Clarify audience and need, then sketch options",
-                "Only copy a famous work",
-                "Skip sketches"
-              ],
-              "answer": "Clarify audience and need, then sketch options",
-              "explain": "Clear problem first; then options matter."
-            },
-            {
-              "type": "mcq",
-              "question": "Material exploration is for:",
-              "options": [
-                "Wasting supplies",
-                "Comparing which material fits the message",
-                "Exam formatting only",
-                "Avoiding comparison"
-              ],
-              "answer": "Comparing which material fits the message",
-              "explain": "Two trials show which message lands."
-            },
-            {
-              "type": "fill",
-              "question": "Design notes should name audience, what they should＿＿, and a visual element.",
-              "options": [],
-              "answer": "do",
-              "explain": "Audience + action + visual cue.",
-              "wordBank": [
-                "do",
-                "holiday",
-                "password",
-                "bus"
-              ]
-            },
-            {
-              "type": "match",
-              "question": "Match the three things a design drawing should make clear",
-              "options": [
-                "Audience",
-                "Function",
-                "Material"
-              ],
-              "answer": {
-                "Audience": "Who uses it",
-                "Function": "What it should do",
-                "Material": "Which texture helps"
-              },
-              "explain": "Name the audience, the job, and the material before the picture can be clear."
-            },
-            {
-              "type": "order",
-              "question": "Order one design drawing: ask who it is for → sketch several options → try two materials → write three critique lines.",
-              "options": [
-                "Ask who it is for",
-                "Sketch several options",
-                "Try two materials",
-                "Write three critique lines"
-              ],
-              "explain": "Ask who it is for → sketch several options → try two materials → write three critique lines"
-            },
-            {
-              "type": "dualRead",
-              "question": "Compare works: a plan sketch on the left, a material sample on the right. One line each — what should the plan say, and how does the material help?",
-              "options": [
-                "Plan",
-                "Material"
-              ],
-              "explain": "Practice structure · not a real paper",
-              "structure": "school"
-            },
-            {
-              "type": "short",
-              "question": "Write one design decision in three lines. Hint: who it is for, what it should do, and which visual element helps.",
-              "options": [],
-              "explain": "Practice structure · not a real paper"
-            }
-          ],
-          "artistIds": []
-        },
-        {
-          "id": "F4-U2-L4",
-          "title": "Design drawing, design thinking and materials",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U2-L4.png",
-          "coverCredit": "Original · VA-Nexus",
-          "cards": [
-            "This exercise brings design drawing, design thinking and materials into one practice: define the problem, draw options, then test how a material presents them.",
-            "A drawing should mark the viewpoint, a sense of size, and which element carries the message. It does not have to be a final piece yet.",
-            "When you choose a material, write a limit: it folds, it is clear, it is thick, or it is light. The limit changes the presentation.",
-            "Close with three lines: the problem, the option you chose, and how the material helps the message."
-          ],
-          "quiz": [
-            {
-              "type": "mcq",
-              "question": "A complete round of this exercise includes:",
-              "options": [
-                "Only a final picture",
-                "A problem, design drawings, a material test, and three lines",
-                "Only a memorised definition",
-                "Only a copied classmate piece"
-              ],
-              "answer": "A problem, design drawings, a material test, and three lines",
-              "explain": "Drawing, thinking, and materials belong together."
-            },
-            {
-              "type": "fill",
-              "question": "A design drawing should mark viewpoint, a sense of size, and which element carries the ＿＿.",
-              "options": [],
-              "answer": "message",
-              "wordBank": [
-                "message",
-                "seat",
-                "advert",
-                "code"
-              ],
-              "explain": "The element should serve the message."
-            },
-            {
-              "type": "match",
-              "question": "Match a material limit with a presentation",
-              "options": [
-                "Clear",
-                "Thick",
-                "Light"
-              ],
-              "answer": {
-                "Clear": "Layers can show through",
-                "Thick": "It can make near and far",
-                "Light": "It can hang or fold small"
-              },
-              "explain": "A limit is a reason for the material."
-            },
-            {
-              "type": "order",
-              "question": "Order this exercise: define the problem → draw two options → test one material → write three lines.",
-              "options": [
-                "Define the problem",
-                "Draw two options",
-                "Test one material",
-                "Write three lines"
-              ],
-              "explain": "Define the problem → draw two options → test one material → write three lines"
-            },
-            {
-              "type": "dualRead",
-              "question": "Compare works: a design drawing with a viewpoint on the left, a material test on the right. One line each — what the drawing makes clear, and what feeling the material changes.",
-              "options": [
-                "Drawing",
-                "Material"
-              ],
-              "explain": "Practice structure · not a real paper",
-              "structure": "school"
-            },
-            {
-              "type": "short",
-              "question": "Write the three lines for this exercise. Hint: the problem, the option you chose, and how the material helps the message.",
-              "options": [],
-              "explain": "Practice structure · not a real paper"
-            }
-          ]
-        }
-      ]
+      "status": "licence-HOLD",
+      "note": "Not rewritten in this draft. Typography such as using 定出問題 is recorded in the 字表 only. Do not silently substitute artists.",
+      "lessons": []
     },
     {
       "id": "F4-U3-COMMUNITY",
       "title": "Community Looking, Visual Diary and Topics",
       "intro": "This unit practises community observation and a weekly visual diary, then draws topics from community-related design or making. You can use photos and objects from everyday surroundings, or materials your teacher provides, and develop a theme in the classroom. It also connects to how Hong Kong artists attend to everyday space. Classroom practice includes photos, interviews, collecting and sketches.",
-      "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U3-COMMUNITY.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F4-U3-L1",
           "title": "Weekly Visual Diary: How to Observe and Record",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U3-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "A visual diary is a year-long habit: each week record what you see and feel, plus small experiments, in images and short notes.",
             "You can include quick compositions, colour notes, tiny material trials, and one “today I noticed…” line.",
@@ -910,19 +508,21 @@
               "options": [],
               "explain": "Practice structure · not a real paper"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F4-U3-L2",
           "title": "Community observation: finding a theme from the environment",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U3-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Classroom observation: use teacher-provided or already available photos, clips, objects, or sketches in class to record the environment and your learning.",
             "Making can relate to community: public space, neighbourhood routines, local signs—then reconnect to your theme.",
             "Caillebotte often observes rainy streets and passers-by, finding a theme from the public environment.",
             "Hammershøi often observes windows, doors, and floor-light in a domestic interior, finding a theme from everyday living space.",
-            "Practice: in class, use teacher-provided or already available photos, objects, or sketches. Note three symbols, objects, or sounds and how each could become a question for exploring the theme. Use the licensed reference works provided in class, together with their sources and introductions."
+            "Practice: in class, use teacher-provided or already available photos, objects, or sketches. Note three symbols, objects, or sounds and how each could become a question for exploring the theme. The Caillebotte image slot is still awaiting verification and stays empty in this lesson. Hammershøi’s Moonlight, Strandgade 30 is labelled Public Domain only, not CC0, following the museum Collection API."
           ],
           "quiz": [
             {
@@ -988,19 +588,20 @@
             },
             {
               "type": "dualRead",
-              "question": "Compare works: the rainy street in Paris Street; Rainy Day vs the interior window-light in Moonlight, Strandgade 30 — which is better as a “topic”, and why (one line)?",
+              "question": "Compare works: the rainy street in Caillebotte’s Paris Street; Rainy Day (image slot still awaiting verification and left empty) vs the interior window-light in Hammershøi’s Moonlight, Strandgade 30 — which is better as a “topic”, and why (one line)?",
               "options": [
                 "Which one for the topic",
                 "Why"
               ],
               "explain": "Practice structure · not a real paper",
               "plate": {
-                "image": "/content/learning-map-illustrations/f4-pd/commons-caillebotte-paris-street-rainy-day.jpg",
+                "image": "",
                 "title": "Paris Street; Rainy Day",
                 "artist": "Gustave Caillebotte",
                 "year": "1877",
-                "source": "Art Institute of Chicago / Wikimedia Commons",
-                "intro": "The picture is a rainy Paris street intersection: wet stone paving, walkers and umbrellas, a lamp-post, and corner buildings. Caillebotte observes a public street and forms a theme from that urban environment."
+                "source": "",
+                "intro": "The Caillebotte image slot is still awaiting verification and stays empty in this lesson. The lesson text already notes that he often observes rainy streets and public space to form a theme.",
+                "status": "TO VERIFY"
               },
               "right": {
                 "image": "/content/learning-map-illustrations/f4-pd/met-441933-hammershoi-moonlight-strandgade-30.jpg",
@@ -1024,496 +625,139 @@
           ],
           "artistMedia": {
             "FR-CAILLEBOTTE-01": {
-              "thumb": "/content/learning-map-illustrations/f4-pd/commons-caillebotte-paris-street-rainy-day.jpg",
-              "license": "Public Domain / CC0",
+              "thumb": "",
+              "license": "",
               "credit": "Gustave Caillebotte — Paris Street; Rainy Day (1877)",
-              "sourceUrl": "https://www.artic.edu/artworks/20684/paris-street-rainy-day"
+              "sourceUrl": "",
+              "status": "TO VERIFY",
+              "licenceNote": "Art Institute of Chicago page and API returned HTTP 403 (Cloudflare) on 2026-11-30 Asia/Hong_Kong; also previously HTTP 403. Licence not independently confirmed. Image slot left empty. Do not claim Public Domain or CC0."
             },
             "DK-HAMMERSHOI-01": {
               "thumb": "/content/learning-map-illustrations/f4-pd/met-441933-hammershoi-moonlight-strandgade-30.jpg",
-              "license": "Public Domain / CC0",
+              "license": "Public Domain",
               "credit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906)",
-              "sourceUrl": "https://www.metmuseum.org/art/collection/search/441933"
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/441933",
+              "licenceNote": "The Met Collection API field isPublicDomain=true (HTTP 200, checked 2026-11-30 Asia/Hong_Kong). CC0 is not claimed beyond the API public-domain flag. Object 441933, Moonlight, Strandgade 30, 1900–1906.",
+              "status": "Public Domain"
             }
-          }
+          },
+          "artworkStatus": "FR-CAILLEBOTTE-01 TO VERIFY (image left empty; AIC HTTP 403 this check and previously). DK-HAMMERSHOI-01 Public Domain (Met 441933). Homemade VA-Nexus cover left empty (licence not independently verified).",
+          "artworkNote": "Keep named artists already in the lesson. Do not silently substitute. Caillebotte image left empty; do not claim a verified licence or CC0. Hammershøi 441933: Met API isPublicDomain=true, labelled Public Domain only, not CC0."
         },
         {
           "id": "F4-U3-L3",
           "title": "November: community — research",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U3-L3.png",
-          "coverCredit": "Original · VA-Nexus",
-          "subtitle": "In class, learn how to go into the community, with past cases for reference. You do not need to go out and run a project.",
-          "cards": [
-            {
-              "title": "Themes in community",
-              "body": "A community theme comes from real life — people, places, habits and objects. Start in the classroom, the canteen, the school gate, the way to school, or a memory, and choose one community observation to look at.",
-              "image": "/content/learning-map-illustrations/met-open/437310.jpg",
-              "imageTitle": "The Boulevard Montmartre on a Winter Morning",
-              "imageArtist": "Camille Pissarro",
-              "imageYear": "1897",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            },
-            {
-              "title": "Ask before you shoot",
-              "body": "Use sketches and notes to look at a community observation: a corner of the classroom, a canteen seat, the school gate, the way to school, or a memory. Ask permission before photographing people, and respect privacy.",
-              "image": "/content/learning-map-illustrations/met-open/10450.jpg",
-              "imageTitle": "Fly Market",
-              "imageArtist": "William P. Chappel",
-              "imageYear": "1870s",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "The picture shows a city market and people on a bridge. When you observe a community, ask first before photographing people."
-            },
-            {
-              "title": "Short interviews",
-              "body": "A short classroom interview can ask a classmate which thing in the classroom, the canteen, the school gate, or the way to school they usually do not notice. Keep the questions short, leave pauses, and note the key sentences."
-            },
-            {
-              "title": "Take one observation",
-              "body": "Take one observation from the classroom, the canteen, the school gate, the way to school, or a memory: something you had not noticed before that relates to the community. Write clearly what you see, and why it relates to the place and the people."
-            },
-            {
-              "title": "Classroom practice",
-              "body": "This lesson is for going into the community in class. The visual diary continues each week. Practice starts from a community observation, for appreciation. The class does not use a real exam paper."
-            }
-          ],
-          "quiz": [
-            {
-              "type": "mcq",
-              "question": "Before photographing people you should:",
-              "options": [
-                "Never ask",
-                "Ask / respect privacy",
-                "Hide the camera",
-                "Only photograph children"
-              ],
-              "answer": "Ask / respect privacy",
-              "explain": "Respect and safety come first.",
-              "image": "/content/learning-map-illustrations/met-open/333987.jpg",
-              "imageTitle": "The Photographer Sescau (Le Photographe Sescau)",
-              "imageArtist": "Henri de Toulouse-Lautrec",
-              "imageYear": "1894",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "The poster shows a photographer taking a picture of an adult at close range. Use it to remember: in community research, ask first before photographing people, and respect privacy."
-            },
-            {
-              "type": "mcq",
-              "question": "After interviews, use the notes to:",
-              "options": [
-                "Post everything online",
-                "Select useful stories for your theme",
-                "Skip recording",
-                "Copy news headlines"
-              ],
-              "answer": "Select useful stories for your theme",
-              "explain": "Filter what serves the theme.",
-              "image": "/content/learning-map-illustrations/met-open/10460.jpg",
-              "imageTitle": "Tea Party",
-              "imageArtist": "William P. Chappel",
-              "imageYear": "1870s",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "People gather outside houses to talk and visit. After an interview, keep the stories that help your theme; do not publish everything."
-            },
-            {
-              "type": "fill",
-              "question": "Visual research often starts with＿＿, sketches and notes.",
-              "options": [],
-              "answer": "observation",
-              "explain": "Observe first.",
-              "wordBank": [
-                "observation",
-                "exam mark",
-                "password",
-                "shopping"
-              ],
-              "image": "/content/learning-map-illustrations/met-open/11618.jpg",
-              "imageTitle": "Artist Sketching at Stony Brook, New York (from McGuire Scrapbook)",
-              "imageArtist": "William Sidney Mount",
-              "imageYear": "1840",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "A person sketches a place from observation. Visual research often uses looking, sketching, and notes."
-            },
-            {
-              "type": "match",
-              "question": "Match community-research moves",
-              "options": [
-                "Looking",
-                "Interview",
-                "Write an observation"
-              ],
-              "answer": {
-                "Looking": "Use classroom materials to note people, places, habits, objects",
-                "Interview": "Short questions, ask first, keep only useful lines",
-                "Write an observation": "A community detail you had not noticed"
-              },
-              "explain": "All three are classroom research for a theme.",
-              "image": "/content/learning-map-illustrations/met-open/48893.jpg",
-              "imageTitle": "Woman Walking in the Snow",
-              "imageArtist": "Utagawa Hiroshige",
-              "imageYear": "1840s–early 1850s",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            },
-            {
-              "type": "order",
-              "question": "Order one classroom study: sort materials you already have → ask before you record a person → hold a short interview → write one observation.",
-              "options": [
-                "Sort materials you already have",
-                "Ask before you record a person",
-                "Hold a short interview",
-                "Write one observation"
-              ],
-              "explain": "Sort materials you already have → ask before you record a person → hold a short interview → write one observation",
-              "image": "/content/learning-map-illustrations/met-open/813060.jpg",
-              "imageTitle": "A View of the Nieuwe Korenbeurs on the Damrak, Amsterdam, the Tower of the Oude Kerk Beyond",
-              "imageArtist": "Hermanus Petrus Schouten",
-              "imageYear": "ca. 1770",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            },
-            {
-              "type": "dualRead",
-              "question": "Compare works: both sides relate to the community. One line each — which visual elements or organisational principles do you see? How does the work relate to place and people?",
-              "options": [
-                "Left image",
-                "Right image"
-              ],
-              "plate": {
-                "image": "/content/learning-map-illustrations/f4-pd/met-435839-canaletto-piazza-san-marco.jpg",
-                "title": "Piazza San Marco",
-                "artist": "Canaletto (Giovanni Antonio Canal)",
-                "year": "late 1720s",
-                "source": "Metropolitan Museum of Art, New York, NY",
-                "intro": "The piazza is organised by the paved floor and the arcades on both sides, with the basilica and campanile closing the far end. Tiny figures walk or gather across the open square. The painting presents a Venetian public place as a space of everyday meeting and passage."
-              },
-              "right": {
-                "image": "/content/learning-map-illustrations/f4-pd/met-37093-hiroshige-fireworks-ryogoku.jpg",
-                "title": "Fireworks at Ryōgoku Bridge, from the series One Hundred Famous Views of Edo",
-                "artist": "Utagawa Hiroshige",
-                "year": "1858",
-                "source": "Metropolitan Museum of Art, New York, NY",
-                "intro": "The upper half is night sky, with fireworks and smoke opening out; the lower half is the river, boats, and lights along both banks. Many small spectators gather on the bridge and in the boats. The print presents Ryōgoku Bridge in Edo as a public place where people watch a summer night display together."
-              },
-              "explain": "Practice structure · not a real paper"
-            },
-            {
-              "type": "short",
-              "question": "Write one observation. Prompt: first write what you saw in the classroom materials, then how it relates to the community.",
-              "options": [],
-              "explain": "Practice structure · not a real paper",
-              "image": "/content/learning-map-illustrations/met-open/36005.jpg",
-              "imageTitle": "Mountain Market, Clearing Mist",
-              "imageArtist": "Xia Gui",
-              "imageYear": "early 13th century",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            }
-          ],
-          "artistIds": []
+          "status": "already-live-official",
+          "note": "F4-U3 community-art official lesson text is not rewritten in this draft. Typography may be recorded only."
         },
         {
           "id": "F4-U3-L4",
           "title": "November: community — develop and make",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U3-L4.png",
-          "coverCredit": "Original · VA-Nexus",
-          "subtitle": "In class, look at past cases, then use a classroom exercise to turn that recognition into making. You do not need to go out and run a project.",
-          "cards": [
-            {
-              "title": "Research into making",
-              "body": "Use a material trial to turn an observation into a visual arts making task — paper, a pen, clay, or other classroom materials. Write down which materials and skills you use.",
-              "image": "/content/learning-map-illustrations/met-open/44601.jpg",
-              "imageTitle": "The Cassia Grove Studio",
-              "imageArtist": "Wen Zhengming",
-              "imageYear": "ca. 1532",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            },
-            {
-              "title": "Research workbook",
-              "body": "Write development into the research workbook: word and image sketches, material trials, and why you changed course.",
-              "image": "/content/learning-map-illustrations/met-open/437755.jpg",
-              "imageTitle": "In the Studio",
-              "imageArtist": "Alfred Stevens",
-              "imageYear": "1888",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            },
-            {
-              "title": "Learn methods, don’t copy",
-              "body": "When using an artist’s approach: learn the method, don’t copy their images; use legal or self-made references only.",
-              "image": "/content/learning-map-illustrations/met-open/41484.jpg",
-              "imageTitle": "Lofty Scholar among Streams and Mountains, in the manner of Juran",
-              "imageArtist": "Wang Jian",
-              "imageYear": "late 17th century",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            },
-            {
-              "title": "Say it in three lines",
-              "body": "Use three sentences for how you tried materials: the theme, how you made it, and what you want the audience to feel. Check the short criteria, then self-assess or ask a classmate to write one sentence."
-            },
-            {
-              "title": "Classroom practice",
-              "body": "This lesson practises ways to develop and make in class, with a material trial and a three-sentence talk. The class does not claim an official public-exam result."
-            }
-          ],
-          "quiz": [
-            {
-              "type": "mcq",
-              "question": "Writing development in the research workbook helps to:",
-              "options": [
-                "Submit a blank book",
-                "Show how ideas evolved",
-                "Hide the process",
-                "Only show a final photo"
-              ],
-              "answer": "Show how ideas evolved",
-              "explain": "School-based assessment research workbooks need development written down.",
-              "image": "/content/learning-map-illustrations/met-open/11141.jpg",
-              "imageTitle": "The Studio",
-              "imageArtist": "Winslow Homer",
-              "imageYear": "1867",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            },
-            {
-              "type": "mcq",
-              "question": "Safer use of an artist’s style is to:",
-              "options": [
-                "Download their work as yours",
-                "Learn the method and remake with your subject",
-                "Paste without credit",
-                "Rename the file"
-              ],
-              "answer": "Learn the method and remake with your subject",
-              "explain": "Method yes; their image no.",
-              "image": "/content/learning-map-illustrations/met-open/51482.jpg",
-              "imageTitle": "Immortals' Studio by Stream and Bamboo",
-              "imageArtist": "Unidentified artist",
-              "imageYear": "18th century or later",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            },
-            {
-              "type": "mcq",
-              "question": "A three-line artist talk should cover:",
-              "options": [
-                "Only marks",
-                "Theme, method, viewer feeling",
-                "Only weather",
-                "Only price"
-              ],
-              "answer": "Theme, method, viewer feeling",
-              "explain": "Clear intent for the viewer.",
-              "image": "/content/learning-map-illustrations/met-open/853798.jpg",
-              "imageTitle": "The Studio of Prolonged Soughing",
-              "imageArtist": "You Yin",
-              "imageYear": "dated 1851",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            },
-            {
-              "type": "fill",
-              "question": "A development record should record the ＿＿ for each change.",
-              "options": [],
-              "answer": "reason",
-              "wordBank": [
-                "reason",
-                "weather",
-                "seat",
-                "advert"
-              ],
-              "explain": "The workbook should show why you changed something.",
-              "image": "/content/learning-map-illustrations/met-open/10453.jpg",
-              "imageTitle": "House Raising",
-              "imageArtist": "William P. Chappel",
-              "imageYear": "1870s",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "Neighbours raise a house frame together, a process of making in a community. When you develop visual arts making, write down the reason for each change in the research workbook."
-            },
-            {
-              "type": "match",
-              "question": "Match making records",
-              "options": [
-                "Sketch",
-                "Material test",
-                "Three lines"
-              ],
-              "answer": {
-                "Sketch": "Show how an idea changed",
-                "Material test": "Compare which medium is clearer",
-                "Three lines": "Theme, method, and what you want a viewer to feel"
-              },
-              "explain": "Writing development in the research workbook makes the assignment visible as visual arts making.",
-              "image": "/content/learning-map-illustrations/met-open/49549.jpg",
-              "imageTitle": "Anchorage on a rainy night",
-              "imageArtist": "Shen Zhou",
-              "imageYear": "dated 1477",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            },
-            {
-              "type": "order",
-              "question": "Order research into a work: choose one idea → try one medium → record why you changed it → say the work in three lines.",
-              "options": [
-                "Choose one idea",
-                "Try one medium",
-                "Record why you changed it",
-                "Say the work in three lines"
-              ],
-              "explain": "Choose one idea → try one medium → record why you changed it → say the work in three lines",
-              "image": "/content/learning-map-illustrations/met-open/40053.jpg",
-              "imageTitle": "Xiantang Estuary",
-              "imageArtist": "Xia Gui",
-              "imageYear": "ca. 1200",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            },
-            {
-              "type": "dualRead",
-              "question": "Compare works: both sides relate to the community. One line each — which visual elements or organisational principles do you see? What does the work bring out?",
-              "options": [
-                "Left image",
-                "Right image"
-              ],
-              "plate": {
-                "image": "/content/learning-map-illustrations/f4-pd/met-436095-daumier-third-class-carriage.jpg",
-                "title": "The Third-Class Carriage",
-                "artist": "Honoré Daumier",
-                "year": "1864",
-                "source": "Metropolitan Museum of Art, New York, NY",
-                "intro": "In the carriage, three travellers sit close in the foreground; their bodies and a basket fill much of the picture, with more figures behind. Light enters from a window at the left, and the poses stay quiet. The painting presents a third-class public train compartment as a situation where ordinary people travel together."
-              },
-              "right": {
-                "image": "/content/learning-map-illustrations/f4-pd/met-435702-bonheur-horse-fair.jpg",
-                "title": "The Horse Fair",
-                "artist": "Rosa Bonheur",
-                "year": "1852–55",
-                "source": "Metropolitan Museum of Art, New York, NY",
-                "intro": "The large canvas spreads a controlled yet running herd of horses from left to right, with riders and handlers woven into a diagonal movement. Dust on the ground and a line of trees at the back mark an outdoor site. The painting presents a Paris horse market as a public place of sale, strength, and skill."
-              },
-              "explain": "Practice structure · not a real paper"
-            },
-            {
-              "type": "short",
-              "question": "Say one classroom work in three lines. Hint: theme, method, and what you want a viewer to feel.",
-              "options": [],
-              "explain": "Practice structure · not a real paper",
-              "image": "/content/learning-map-illustrations/met-open/53223.jpg",
-              "imageTitle": "Mountain Landscape",
-              "imageArtist": "Tenshō Shūbun",
-              "imageYear": "early–mid-15th century",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access"
-            }
-          ],
-          "artistIds": []
+          "status": "already-live-official",
+          "note": "F4-U3 community-art official lesson text is not rewritten in this draft. Typography may be recorded only."
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F4-U4-SELF-RESEARCH",
       "title": "Self-Portrait, Artist Research and Theme Development",
       "intro": "This unit uses self-portrait to explore identity, and practises proper artist research (cite sources, compare views) to start SBA theme development. You can begin from three themes: self, relationship and story. Lessons do not use high-score student exemplars.",
-      "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U4-SELF-RESEARCH.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F4-U4-L1",
           "title": "Self-Portrait and Identity: Self, Relationship, Story",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U4-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "A self-portrait is more than likeness: it can speak about identity, bodily experience, roles and social gaze.",
             "A theme can begin from three themes: self (a curiosity collection), relationship (a family object) and story (conflict or tension).",
             "Frida Kahlo used self-portrait to speak personal experience and cultural identity—the learning goal is how symbols tell a self, not copying a style for marks.",
             "Rembrandt uses self-portrait to speak identity, role, and looking; Van Gogh’s La Berceuse shows a person beside a cradle, useful for a “relationship” theme.",
-            "The artist grid now uses verified Public Domain works: Frida Kahlo, Rembrandt’s self-portrait, and Van Gogh’s La Berceuse. Contemporary works without a verified free licence stay off the grid."
+            "The Frida Kahlo image slot is still awaiting verification and stays empty in this lesson. Rembrandt’s Self-Portrait (1660) and Van Gogh’s La Berceuse (1889) are labelled Public Domain only, not CC0, following the museum Collection API. Contemporary works without a verified free licence stay off the grid."
           ],
           "quiz": [
             {
               "type": "mcq",
-              "question": "A self-portrait can explore:",
+              "question": "Which set is this lesson’s three entry points?",
               "options": [
-                "Only shading drills, never identity",
-                "Identity, relationships, personal story and social gaze",
-                "Only landscapes",
-                "Only black ballpoint"
+                "Only memorise years and skip everything else",
+                "Self, relationship, and story",
+                "Real exam papers, high-score exemplars, and admin forms",
+                "Copy a full biography and stop there"
               ],
-              "answer": "Identity, relationships, personal story and social gaze",
-              "explain": "Self-portrait is a common entry to theme and identity research."
+              "answer": "Self, relationship, and story",
+              "explain": "Write one sentence for each of the three entry points. You may keep the writing fairly broad, and you do not have to write anything too private."
             },
             {
               "type": "fill",
-              "question": "The three themes include self, relationship and ____.",
+              "question": "A self-portrait does not have to show only a＿＿; you can also use objects or space to talk about identity.",
               "options": [],
-              "answer": "Story",
-              "explain": "Story can mean conflict, tension or a narrative line.",
+              "answer": "face",
+              "explain": "Two kinds of sketch: one closer to a face or a gesture; one that uses objects or space to talk about identity.",
               "wordBank": [
-                "Story",
-                "Spam",
-                "Sport only",
-                "Silence forever"
+                "face",
+                "landscape",
+                "exam paper",
+                "exemplar"
               ]
             },
             {
               "type": "match",
-              "question": "Match artist to entry point",
+              "question": "Match the three entry points",
               "options": [
-                "Frida Kahlo",
-                "Rembrandt",
-                "Vincent van Gogh"
+                "self",
+                "relationship",
+                "story"
               ],
               "answer": {
-                "Frida Kahlo": "Self-portrait and personal/cultural identity",
-                "Rembrandt": "Self-portrait, role, and looking",
-                "Vincent van Gogh": "Family care and relationships"
+                "self": "how I see myself",
+                "relationship": "myself and another person, or a group",
+                "story": "an event with tension, which may be something that happened or something imagined"
               },
-              "explain": "All three can inform self-portrait or relationship themes, in different entry points and contexts."
+              "explain": "The three entry sentences start identity research. Do not pre-fill artist names."
             },
             {
               "type": "mcq",
-              "question": "When referencing artists, the right move is to:",
+              "question": "If the class does not yet have a verified reference image, what should you do?",
               "options": [
-                "Understand how they use symbols, then develop your own view",
-                "Copy a work exactly as your own",
-                "Make claims with no sources",
-                "Only paste images with no thinking"
+                "Search for an image and treat it as a famous self-portrait",
+                "Use your own looking and sketches, leave empty slots empty, and do not pre-fill an artist’s name",
+                "Fill in any artist’s name at random",
+                "Hand in masterpiece pictures in place of the two kinds of sketch"
               ],
-              "answer": "Understand how they use symbols, then develop your own view",
-              "explain": "Research is for dialogue and inspiration, not cloning."
+              "answer": "Use your own looking and sketches, leave empty slots empty, and do not pre-fill an artist’s name",
+              "explain": "The Kahlo image slot is still awaiting verification and stays empty in this lesson. If no verified image is available, use your own sketch and leave the slot empty."
             },
             {
               "type": "order",
-              "question": "Order a self-portrait start: choose a theme → draw a draft → mark one symbol → write one identity line.",
+              "question": "Put this lesson’s practice steps in order.",
               "options": [
-                "Choose a theme",
-                "Draw a draft",
-                "Mark one symbol",
-                "Write one identity line"
+                "Write one sentence for each of the three entry points",
+                "Make two kinds of sketch",
+                "Write which kind I will continue, and why",
+                "Mark which of the six steps I am on now"
               ],
-              "explain": "Choose a theme → draw a draft → mark one symbol → write one identity line"
+              "explain": "Write the entry points first, then make two kinds of sketch, then choose one to continue and mark your place in the six steps."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: a self-portrait draft on the left, an object tied to identity on the right. One line each — what the pose says, and what relationship the object holds.",
+              "question": "On the left, write the identity the face-or-gesture sketch wants to talk about. On the right, write the identity the objects-or-space sketch wants to talk about. One sentence each.",
               "options": [
-                "Self-portrait draft (school student work)",
-                "An object tied to identity (school student work)"
+                "face or gesture",
+                "objects or space"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · school practice. If no verified image is available, use your own sketch.",
               "structure": "school"
             },
             {
               "type": "short",
-              "question": "Pick one theme from self, relationship, or story and write two lines. Hint: the object or experience you chose, then how it speaks about identity.",
+              "question": "Write one sentence: which kind I will continue, and why. Then mark which of the six steps you are on now.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference."
             }
           ],
           "artistIds": [
@@ -1523,32 +767,40 @@
           ],
           "artistMedia": {
             "WEST-KAHLO-01": {
-              "thumb": "/content/learning-map-illustrations/artist-thumbs/WEST-KAHLO-01-artwork.png",
-              "license": "Public Domain / CC0",
+              "thumb": "",
+              "license": "",
               "credit": "Frida Kahlo — Self-Portrait Dedicated to Leon Trotsky (1937)",
-              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frida_Kahlo_-_Autoportrait_d%C3%A9di%C3%A9_%C3%A0_L%C3%A9on_Trotsky.png"
+              "sourceUrl": "",
+              "status": "TO VERIFY",
+              "licenceNote": "No independently verified Public Domain or free-licence source in this draft. Image slot left empty. Do not claim Public Domain or CC0."
             },
             "NL-REMBRANDT-01": {
               "thumb": "/content/learning-map-illustrations/f4-pd/met-437397-rembrandt-self-portrait.jpg",
-              "license": "Public Domain / CC0",
+              "license": "Public Domain",
               "credit": "Rembrandt — Self-Portrait (1660)",
               "sourceUrl": "https://www.metmuseum.org/art/collection/search/437397",
-              "intro": "Rembrandt paints himself in 1660: a dark hat and collar frame the face, and the gaze meets the viewer. The self-portrait uses light and dress to speak identity and role."
+              "intro": "Rembrandt paints himself in 1660: a dark hat and collar frame the face, and the gaze meets the viewer. The self-portrait uses light and dress to speak identity and role.",
+              "licenceNote": "The Met Collection API field isPublicDomain=true (HTTP 200, checked 2026-11-30 Asia/Hong_Kong). CC0 is not claimed beyond the API public-domain flag. Object 437397, Self-Portrait, 1660.",
+              "status": "Public Domain"
             },
             "NL-VANGOGH-01": {
               "thumb": "/content/learning-map-illustrations/f4-pd/met-437984-van-gogh-la-berceuse.jpg",
-              "license": "Public Domain / CC0",
+              "license": "Public Domain",
               "credit": "Vincent van Gogh — La Berceuse, 1889",
               "sourceUrl": "https://www.metmuseum.org/art/collection/search/437984",
-              "intro": "Van Gogh paints Madame Roulin beside a cradle, a cord in her hands, with large flowers and colour shapes behind her. The work enters through care and relationship, not likeness alone."
+              "intro": "Van Gogh paints Madame Roulin beside a cradle, a cord in her hands, with large flowers and colour shapes behind her. The work enters through care and relationship, not likeness alone.",
+              "licenceNote": "The Met Collection API field isPublicDomain=true (HTTP 200, checked 2026-11-30 Asia/Hong_Kong). CC0 is not claimed beyond the API public-domain flag. Object 437984, La Berceuse, 1889.",
+              "status": "Public Domain"
             }
-          }
+          },
+          "artworkStatus": "WEST-KAHLO-01 TO VERIFY (image left empty); NL-REMBRANDT-01 Public Domain (Met 437397); NL-VANGOGH-01 Public Domain (Met 437984). Homemade VA-Nexus cover left empty (licence not independently verified).",
+          "artworkNote": "Keep named artists already in the lesson. Do not silently substitute. Kahlo image slot left empty (TO VERIFY). Rembrandt 437397 and Van Gogh 437984: Met API isPublicDomain=true, labelled Public Domain only, not CC0. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F4-U4-L2",
           "title": "How to Do Artist Research and a Theme Presentation",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U4-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Artist-research steps: choose relevant artists → record basics → study form and context → link to your theme → write a personal view with evidence.",
             "Use reliable sources: museums, galleries, textbooks, teacher notes; separate facts from opinions.",
@@ -1559,90 +811,90 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "Artist research should end with:",
+              "question": "What is artist research mainly for?",
               "options": [
-                "A personal view with evidence, linked to your theme",
-                "An unsourced online paragraph only",
-                "Only birthday and star sign",
-                "Comments on classmates’ families"
+                "Copying a biography, the longer the better",
+                "Looking at methods, then deciding what you will use and what you will not",
+                "Dropping an unverified masterpiece image straight into your own work",
+                "Pre-filling a famous artist’s name before it counts as research"
               ],
-              "answer": "A personal view with evidence, linked to your theme",
-              "explain": "Research must serve theme development."
+              "answer": "Looking at methods, then deciding what you will use and what you will not",
+              "explain": "Research is not copying a biography. Do not pre-fill artist names."
             },
             {
               "type": "fill",
-              "question": "A presentation should include a question for exploring the theme, entry point, artist comparison and next ____ experiments.",
+              "question": "The four research columns are method, what I will use, what I will not use, and＿＿.",
               "options": [],
-              "answer": "media",
-              "explain": "Media experiments turn research into making.",
+              "answer": "source",
+              "explain": "A source may be a book, a collection note, a verified image, or “my own sketch”.",
               "wordBank": [
-                "media",
-                "dictation",
-                "password",
-                "gossip"
+                "source",
+                "marks",
+                "Only memorise years and skip everything else",
+                "school name"
               ]
             },
             {
               "type": "mcq",
-              "question": "A research workbook should show:",
+              "question": "If there is no verified artwork image yet, what should the first research be?",
               "options": [
-                "Only finals, hiding all drafts",
-                "Drafts, experiments, reflection and progression",
-                "Only unrelated memes",
-                "Confidential real public exam papers"
+                "Search for a masterpiece image and use it as the research object",
+                "First research your own Lesson 1 sketch, and write the source as “my own sketch”",
+                "Fill in any artist’s name at random",
+                "Skip research until a high-score exemplar is available"
               ],
-              "answer": "Drafts, experiments, reflection and progression",
-              "explain": "Progression and reflection matter in SBA."
+              "answer": "First research your own Lesson 1 sketch, and write the source as “my own sketch”",
+              "explain": "Reference-image slots are still awaiting verification and stay empty in this lesson."
             },
             {
               "type": "match",
-              "question": "Match research steps",
+              "question": "Match the three sentences of the first 主題簡報 (theme briefing)",
               "options": [
-                "Choose artists",
-                "Analyse works",
-                "Link to theme"
+                "sentence 1",
+                "sentence 2",
+                "sentence 3"
               ],
               "answer": {
-                "Choose artists": "Relevant to your theme",
-                "Analyse works": "Form + context",
-                "Link to theme": "State what it sparks for your making"
+                "sentence 1": "my theme in one sentence",
+                "sentence 2": "how this research helps me",
+                "sentence 3": "what I want to try in the next sketch"
               },
-              "explain": "These steps stop research from becoming a dump of facts."
+              "explain": "The official lesson name “主題簡報” is locked. The product label remains “投影片” (slides) and does not replace that lesson name. Speaking or writing is both fine."
             },
             {
               "type": "order",
-              "question": "Order one artist study: choose a relevant artist → note a reliable source → describe form and context → link your theme.",
+              "question": "Put the research and theme-briefing steps in order.",
               "options": [
-                "Choose a relevant artist",
-                "Note a reliable source",
-                "Describe form and context",
-                "Link your theme"
+                "Fill the four columns on method and choices",
+                "Write the source clearly",
+                "Give the first 主題簡報 in three sentences",
+                "Place it in the research workbook"
               ],
-              "explain": "Choose a relevant artist → note a reliable source → describe form and context → link your theme"
+              "explain": "Write the four columns and the source first, then give the theme briefing in three sentences, and finally place it in the research workbook."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: artist notes on the left, your question for exploring the theme on the right. One line each — their method, and what you will borrow it for.",
+              "question": "On the left, write one thing “I will use”. On the right, write one thing “I will not use”. One sentence each.",
               "options": [
-                "Method",
-                "Your theme"
+                "I will use",
+                "I will not use"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · not a real exam paper.",
               "structure": "practice"
             },
             {
               "type": "short",
-              "question": "Write the skeleton of the first presentation. Hint: one question for exploring the theme, one artist method, and the medium you will try next.",
+              "question": "Write the first 主題簡報 in three sentences: my theme in one sentence; how this research helps me; what I want to try in the next sketch.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference."
             }
           ]
         },
         {
           "id": "F4-U4-L3",
-          "title": "Theme development and a second presentation",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U4-L3.png",
-          "coverCredit": "Original · VA-Nexus",
+          "title": "Theme development and Briefing 2",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "The second presentation is about development. Compared with the first presentation, what question changed, what evidence you added, and what you let go.",
             "The research workbook should show the path: an older draft, a newer test, and one sentence on why you changed it.",
@@ -1652,181 +904,183 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "What is the main difference in the second presentation?",
+              "question": "What is the most suitable reading of the official lesson name “簡報二”?",
               "options": [
-                "Repeating the same sentences",
-                "Showing how the theme developed, what changed, and the new evidence",
-                "Only reading out a class number",
-                "Pasting a real paper"
+                "簡報二 must start an entirely new theme",
+                "簡報二 is a real public-exam paper",
+                "簡報二 should replace the product name 投影片 (slides)",
+                "簡報二 is a move forward on the same theme, not a brand-new topic"
               ],
-              "answer": "Showing how the theme developed, what changed, and the new evidence",
-              "explain": "The second presentation has to show a path."
+              "answer": "簡報二 is a move forward on the same theme, not a brand-new topic",
+              "explain": "The official lesson name is “簡報二”. The product label remains “投影片” (slides) and does not replace that lesson name."
             },
             {
               "type": "fill",
-              "question": "The workbook should show an older draft, a newer test, and one sentence on why you ＿＿.",
+              "question": "The official lesson name is “＿＿”; do not change it to “投影片”.",
               "options": [],
-              "answer": "changed",
+              "answer": "簡報二",
+              "explain": "“投影片” is the product label only. “簡報二” in the lesson name is a locked wording.",
               "wordBank": [
-                "changed",
-                "holiday",
-                "advert",
-                "code"
-              ],
-              "explain": "A change needs a reason."
+                "簡報二",
+                "投影片",
+                "a real exam paper",
+                "a high-score exemplar"
+              ]
             },
             {
               "type": "match",
-              "question": "Match the parts of the second presentation",
+              "question": "Match the first three sentences of 簡報二",
               "options": [
-                "Question now",
-                "New evidence",
-                "Next step"
+                "sentence 1",
+                "sentence 2",
+                "sentence 3"
               ],
               "answer": {
-                "Question now": "What you are chasing",
-                "New evidence": "Material you collected recently",
-                "Next step": "What the next work will try"
+                "sentence 1": "my earlier theme in one sentence",
+                "sentence 2": "what has changed now",
+                "sentence 3": "which method I am keeping"
               },
-              "explain": "The three parts show development, not a repeat."
+              "explain": "A fourth sentence then says what you want to try next. In the plan for the four pieces, at least one must be an artwork."
             },
             {
               "type": "order",
-              "question": "Order the second presentation: look back at the old question → show the change → add new evidence → name the next work.",
+              "question": "Put the 簡報二 practice steps in order.",
               "options": [
-                "Look back at the old question",
-                "Show the change",
-                "Add new evidence",
-                "Name the next work"
+                "Choose one development action and complete it",
+                "Write the four sentences of 簡報二",
+                "Check the provisional plan for the four pieces",
+                "Update which of the six steps I am on"
               ],
-              "explain": "Look back at the old question → show the change → add new evidence → name the next work"
+              "explain": "Choose one of three development actions: draw another composition; change one object or one relationship; or try a small material test and record what works and what fails."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: an earlier draft on the left, a current test on the right. One line each — what the old draft chased, and what the new test changed.",
+              "question": "On the left, write your earlier theme in one sentence. On the right, write what has changed now. One sentence each.",
               "options": [
-                "Earlier draft",
-                "Current test"
+                "earlier theme",
+                "what has changed now"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · school practice. 簡報二 is a move forward on the same theme.",
               "structure": "school"
             },
             {
               "type": "short",
-              "question": "Write four slots for the second presentation. Hint: the old question, one change, one new piece of evidence, and the next work.",
+              "question": "Write the four sentences of 簡報二, and confirm that at least one of the four pieces is an artwork. Update which of the six steps you are on.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference. It does not claim an official assessment mark, and it will not use high-score exemplars or real exam papers."
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F4-U5-ART-HIST",
       "title": "Art History Intro: Ancient West and Chinese Art",
       "intro": "This unit uses a compact timeline and keywords to introduce ancient cave art, Egypt, Greece and Rome, plus an introduction to Chinese art. Practise looking at form, function and cultural context, with a brief introduction to calligraphy and painting as visual language (pictographs, oracle-bone script, silk painting). This is an introduction only, not a complete technique course. Lessons do not use real exam papers.",
-      "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U5-ART-HIST.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F4-U5-L1",
           "title": "Ancient West: Cave, Egypt, Greek, Roman",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U5-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Start art history by asking what images solved for people: record, belief, power, beauty or commemoration.",
             "Prehistoric cave images often show animals and handprints; notice space, repetition and ritual feel—not photo-likeness.",
             "Egyptian art often stresses order, proportional rules and afterlife / sacred hierarchy; profile figures and scale hierarchy are common visual codes.",
             "Greek art often seeks balanced, idealised human proportion; Roman art often emphasises realistic portraiture, public architecture and imperial narrative.",
-            "Task: for each of the four periods, write one keyword plus one sentence on function. Later you can turn that into a group art dictionary or a personal timeline. Organise form, function, and context in words. A museum webpage is only a classroom reference."
+            "Task: for each of the four periods, write one keyword plus one sentence on function. Later you can turn that into a group appreciation word notes or a personal timeline. Organise form, function, and context in words. A museum webpage is only a classroom reference."
           ],
           "quiz": [
             {
               "type": "mcq",
-              "question": "A good starting question for ancient art is?",
+              "question": "What does the lesson “Earlier West: cave, Egypt, Greece, Rome” mainly teach you?",
               "options": [
-                "Only memorise dates",
-                "What function and context did the work serve?",
-                "Only count colours",
-                "Demand a real public exam paper"
+                "Memorise a complete Western art-history timeline",
+                "Use four stations as an introduction, and learn how to ask about form, function and context",
+                "Search for masterpiece images yourself to fill every famous work",
+                "Use real exam papers to compare marks across the four stations"
               ],
-              "answer": "What function and context did the work serve?",
-              "explain": "Form should connect to function, belief and social context."
+              "answer": "Use four stations as an introduction, and learn how to ask about form, function and context",
+              "explain": "This lesson is only a short introduction. It is not a complete Western art history."
             },
             {
               "type": "fill",
-              "question": "Egyptian art often uses proportion and pose to show ____ and sacred order.",
+              "question": "Choose one station and write three sentences: what form do I see? what function might it have? in what＿＿ does it appear?",
               "options": [],
-              "answer": "hierarchy",
-              "explain": "Hierarchical scale and fixed poses are common visual rules.",
+              "answer": "context",
+              "explain": "Ask about form, function and context together. If the class has no verified image, write only about method.",
               "wordBank": [
-                "hierarchy",
-                "Wi‑Fi",
-                "bus route",
-                "password"
+                "context",
+                "marks",
+                "Only memorise years and skip everything else",
+                "school name"
               ]
             },
             {
               "type": "match",
-              "question": "Match period to a common focus",
+              "question": "Match three stations with an introductory way of looking",
               "options": [
-                "Cave images",
-                "Greek",
-                "Roman"
+                "cave",
+                "Egypt",
+                "Rome"
               ],
               "answer": {
-                "Cave images": "Ritual / recording animals and handprints",
-                "Greek": "Ideal human proportion and balance",
-                "Roman": "Realistic portraiture and public narrative"
+                "cave": "animals and people on a wall, and how seeing or activity might be recorded",
+                "Egypt": "how bodies and ruled proportions are arranged in a tomb or temple",
+                "Rome": "how a portrait or public monument tells an event"
               },
-              "explain": "Each period has different functions and aesthetic priorities."
+              "explain": "The Greece station can ask how body and architectural proportions are organised. If no verified image is available, write only about method."
             },
             {
               "type": "mcq",
-              "question": "An art dictionary / timeline mainly trains you to?",
+              "question": "If the class does not yet have a verified artwork image, what should you do?",
               "options": [
-                "Only copy answer keys",
-                "Organise keywords, period traits and simple presentation",
-                "Replace all making",
-                "Upload high-score exemplars"
+                "Download any picture and treat it as verified",
+                "Substitute an image by an artist from another period",
+                "Write only about method, leave empty slots empty, and do not paste a searched image as a masterpiece",
+                "Skip the three sentences on form, function and context"
               ],
-              "answer": "Organise keywords, period traits and simple presentation",
-              "explain": "Dictionary and timeline are starter organising tools."
+              "answer": "Write only about method, leave empty slots empty, and do not paste a searched image as a masterpiece",
+              "explain": "Reference-image slots are still awaiting verification and stay empty in this lesson. If the teacher has already shown a verified image, first check that the name and the picture match."
             },
             {
               "type": "order",
-              "question": "Order this intro: cave → Egypt → Greek → Roman.",
+              "question": "Put the steps for one-station introductory notes in order.",
               "options": [
-                "Cave",
-                "Egypt",
-                "Greek",
-                "Roman"
+                "Choose one station",
+                "Write what form I see",
+                "Write what function it might have",
+                "Write in what context it appears"
               ],
-              "explain": "Cave → Egypt → Greek → Roman"
+              "explain": "After choosing a station, write three sentences on form, function and context."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: compare two periods in words. One line each — a formal feature, and a possible use.",
+              "question": "On the left, write what form you see. On the right, write what function it might have. One sentence each. If there is no verified image, write only about method; you do not need to write while looking at a masterpiece picture.",
               "options": [
-                "Period one · write the formal traits in words",
-                "Period two · write a possible use in words"
+                "form",
+                "function"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · not a real exam paper.",
               "structure": "practice"
             },
             {
               "type": "short",
-              "question": "For one period, write a keyword plus one function sentence. Hint: the keyword names a form; the sentence says what the work may have been for.",
+              "question": "Copy the class’s three sentences into the research workbook, and add one sentence: what this station’s way of presenting suggests for my later making. If there is no verified image, you do not need to hand in a picture.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference. The class will not use real exam papers."
             }
           ]
         },
         {
           "id": "F4-U5-L2",
           "title": "Chinese Art Intro and Calligraphy–Painting Visual Language",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U5-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "A gentle Chinese art entry point: writing and image telling stories together—pictographs, oracle-bone script and bronze motifs are visual communication.",
             "Early images such as Warring States silk paintings often link ritual, afterlife and identity—look at line, symbol and spatial layout.",
@@ -1837,75 +1091,75 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "In VA class, pictographs / oracle-bone script are best treated as?",
+              "question": "Which set belongs to an introductory way of looking at writing and painting?",
               "options": [
-                "Dictation only",
-                "Early visual signs and communication",
-                "Irrelevant to art",
-                "English-only explanations"
+                "Only memorise years and skip everything else",
+                "How the line moves, where space is left open, whether words and images can appear together, and what the material is",
+                "Official assessment marks and deadlines",
+                "Model-answer sentence patterns from a high-score exemplar"
               ],
-              "answer": "Early visual signs and communication",
-              "explain": "Writing and image form a shared visual-language tradition."
+              "answer": "How the line moves, where space is left open, whether words and images can appear together, and what the material is",
+              "explain": "This lesson is only an introduction. It will not turn the year into a calligraphy course."
             },
             {
               "type": "fill",
-              "question": "Beyond character shape, calligraphy–painting intro also watches brush energy, rhythm and ____.",
+              "question": "Today you first learn types and ways of looking, across four kinds of object: pictographs, oracle bones, Shang–Zhou bronzes, and Warring States＿＿.",
               "options": [],
-              "answer": "empty space",
-              "explain": "Empty space (void) is part of pictorial structure.",
+              "answer": "silk painting",
+              "explain": "First remember the types and ways of looking. If there is no verified image, write only the type and the method.",
               "wordBank": [
-                "empty space",
-                "school idol",
-                "detention",
-                "ad copy"
+                "silk painting",
+                "a real exam paper",
+                "Only memorise years and skip everything else",
+                "school name"
               ]
             },
             {
               "type": "mcq",
-              "question": "When describing an early Chinese image, include?",
+              "question": "If the class does not yet have a verified artwork image, what should you do?",
               "options": [
-                "Only ‘pretty’",
-                "Formal looking (line/symbol/space) plus possible context",
-                "A real exam stem copied whole",
-                "Hide all sources"
+                "Search for an image and treat it as an authentic original",
+                "Write only the type and the method, and leave empty slots empty",
+                "Substitute an image from another period",
+                "Skip observation of material and line"
               ],
-              "answer": "Formal looking (line/symbol/space) plus possible context",
-              "explain": "Criticism needs visible evidence and contextual hypotheses."
+              "answer": "Write only the type and the method, and leave empty slots empty",
+              "explain": "If it is not verified, do not search for an image and treat it as an authentic original. If a verified image is already available, the name must match the picture."
             },
             {
               "type": "match",
-              "question": "Match intro focus",
+              "question": "Match three kinds of object with an introductory way of looking",
               "options": [
-                "Oracle bone / pictograph",
-                "Silk painting",
-                "Brush energy"
+                "pictograph",
+                "oracle bone",
+                "Shang–Zhou bronze"
               ],
               "answer": {
-                "Oracle bone / pictograph": "How signs hold meaning",
-                "Silk painting": "Ritual / identity imagery",
-                "Brush energy": "Line and rhythm organise the surface"
+                "pictograph": "using a recognisable shape to record a thing",
+                "oracle bone": "script cut into bone or shell; notice the knife-cut line and how characters are arranged",
+                "Shang–Zhou bronze": "the shape and pattern of a ritual vessel, and how the pattern wraps the body"
               },
-              "explain": "Three doors into reading visual language."
+              "explain": "For Warring States silk painting you can ask how figures and signs are arranged on silk."
             },
             {
               "type": "order",
-              "question": "Order one visual-language drill: name the sign → trace the line → write the form → write a possible meaning.",
+              "question": "Put the steps for one-type introductory notes in order.",
               "options": [
-                "Name the sign",
-                "Trace the line",
-                "Write the form",
-                "Write a possible meaning"
+                "Choose one type",
+                "Write what the material is",
+                "Write how the line or pattern moves",
+                "Write what function it might have"
               ],
-              "explain": "Name the sign → trace the line → write the form → write a possible meaning"
+              "explain": "After choosing a type, write three sentences on material, line or pattern, and function."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: left, a Shang oracle-bone inscription; right, ornament on a Shang bronze ding. In one line each: how do the lines travel, and what might they record?",
+              "question": "On the left, write the material and how the line or pattern moves. On the right, write what function it might have. One sentence each. If there is no verified image, write only the type and the method; the question does not depend on any one picture.",
               "options": [
-                "Pictograph",
-                "Motif"
+                "material and line",
+                "possible function"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · not a real exam paper. The question can be answered without any one unverified or still-to-verify image.",
               "plate": {
                 "image": "/content/learning-map-illustrations/f4-pd/met-42022-shang-oracle-bone.jpg",
                 "title": "Oracle Bone Fragment",
@@ -1925,17 +1179,19 @@
             },
             {
               "type": "short",
-              "question": "Write two lines. Hint: first only the line or empty space you see; second a possible meaning.",
+              "question": "Complete three sentences for one type, and add one sentence: in this visual language, what line or open space I want to try in my own sketch.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference."
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F4-U5-L3",
           "title": "Chinese calligraphy and painting history intro: Qin–Han to Wei–Jin",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U5-L3.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "This is a compact intro only. For Qin and Han, start with narrative scenes in wall painting, and the visual shift of clerical-script strokes from round to square.",
             "For Wei and Jin, three names are enough to start looking: early Dunhuang story scenes, Gu Kaizhi’s outlined figures, and the rhythm of Wang Xizhi’s writing.",
@@ -1945,78 +1201,78 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "What is this lesson trying to do with Qin–Han to Wei–Jin?",
+              "question": "What is this lesson’s aim for Qin–Han to Wei–Jin?",
               "options": [
-                "Work through every technique from the start",
-                "Use a few examples to practise describing line, space, and narrative",
-                "Copy a full set of stone rubbings as the assignment",
-                "Memorise every reign title"
+                "Memorise a complete chronology and every reign title",
+                "Use a short two-panel timeline as a brief introduction: Qin–Han; Wei–Jin",
+                "Drill every technique from the start, one by one",
+                "Copy an unverified stele or copybook and treat it as a verified image"
               ],
-              "answer": "Use a few examples to practise describing line, space, and narrative",
-              "explain": "It stays a compact intro."
+              "answer": "Use a short two-panel timeline as a brief introduction: Qin–Han; Wei–Jin",
+              "explain": "This lesson is only a short introduction. You do not need to memorise a complete chronology."
             },
             {
               "type": "fill",
-              "question": "A clerical-script intro can notice strokes turning from round to ＿＿.",
+              "question": "For the Qin–Han introduction, first remember two forms: wall painting, and＿＿.",
               "options": [],
-              "answer": "square",
+              "answer": "clerical script",
+              "explain": "Clerical script is only about how to look at structure today. It will not turn the year into a calligraphy course.",
               "wordBank": [
-                "square",
-                "code",
-                "advert",
-                "seat"
-              ],
-              "explain": "Round and square are visible form, used as an introductory observation."
+                "clerical script",
+                "a real exam paper",
+                "Only memorise years and skip everything else",
+                "star chasing"
+              ]
             },
             {
               "type": "match",
-              "question": "Match an intro observation",
+              "question": "Match each name with the correct practice today (when no verified artwork image is available)",
               "options": [
-                "Qin–Han wall painting",
+                "Dunhuang",
                 "Gu Kaizhi",
                 "Wang Xizhi"
               ],
               "answer": {
-                "Qin–Han wall painting": "Narrative scene and where figures sit",
-                "Gu Kaizhi": "How outline describes a person",
-                "Wang Xizhi": "Rhythm and density of the stroke"
+                "Dunhuang": "Record only the name and period, and leave the slot empty",
+                "Gu Kaizhi": "Record only the name and period; do not substitute another artist’s image",
+                "Wang Xizhi": "Record only the name and period; do not treat an original autograph as already shown"
               },
-              "explain": "Three starting points, not a complete history of writing."
+              "explain": "If no verified artwork image is available today, record only names and periods. Do not look at unverified images, and do not substitute another artist’s image. Wang Xizhi survives mainly in later copies; do not pretend an original has been shown in class."
             },
             {
               "type": "order",
-              "question": "Order one intro note: choose one example → describe line or space → write a possible narrative → stop at the compact range.",
+              "question": "Put this lesson’s note-taking steps in order.",
               "options": [
-                "Choose one example",
-                "Describe line or space",
-                "Write a possible narrative",
-                "Stop at the compact range"
+                "Write a common Qin–Han form and one question",
+                "Write a common Wei–Jin form and one question",
+                "Write a possible difference between wall painting and painting on paper or silk",
+                "Do not paste any unverified image"
               ],
-              "explain": "Choose one example → describe line or space → write a possible narrative → stop at the compact range"
+              "explain": "Write the two-panel timeline first, then a difference in ways of presenting, and leave unverified images empty."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: a wall-painting scene on the left, the rhythm of a piece of writing on the right. One line each — how the figures or the line are arranged.",
+              "question": "On the left, write what form is common in this stretch. On the right, write a function or context question you want to ask. One sentence each. If there is no verified image, record only the name and period.",
               "options": [
-                "Wall painting",
-                "Writing"
+                "common form",
+                "a function or context question"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · not a real exam paper.",
               "structure": "practice"
             },
             {
               "type": "short",
-              "question": "Write one compact note. Hint: the example, one formal feature, and one point you see in the form.",
+              "question": "Complete the two-panel timeline and three short sentences. You do not need to hand in masterpiece images downloaded from the internet.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference."
             }
           ]
         },
         {
           "id": "F4-U5-L4",
           "title": "Chinese calligraphy and painting history and technique intro: Tang to Five Dynasties",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U5-L4.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "A Tang intro can look at figure, landscape, or writing for openness and order: how the composition leaves near and far.",
             "A Five Dynasties intro can start with texture strokes and ink layers: how foreground, middle, and distance separate.",
@@ -2026,87 +1282,89 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "What does the Tang to Five Dynasties lesson practise?",
+              "question": "The four opening questions in the Tang-to-Five-Dynasties methods introduction concern which four things?",
               "options": [
-                "Copy every famous painting, one by one, and hand them in",
-                "Describing composition and ink with a few technique words",
-                "Memorising every reign title",
-                "Handing in a replica that matches a famous painting"
+                "Only memorise years and skip everything else",
+                "Brush, ink, composition, and the main subject",
+                "Exam-paper year, paper type, word count, and grade",
+                "School admin steps, the year calendar, the class name, and the school name"
               ],
-              "answer": "Describing composition and ink with a few technique words",
-              "explain": "The words serve an intro description."
+              "answer": "Brush, ink, composition, and the main subject",
+              "explain": "Both parts are only a start. This will not turn the year into a calligraphy course, and it will not cover every famous name."
             },
             {
               "type": "fill",
-              "question": "A Five Dynasties landscape intro can notice how foreground, middle ground, and ＿＿ separate.",
+              "question": "The four small trial panels are your own trials, not a request to copy a particular＿＿.",
               "options": [],
-              "answer": "distance",
+              "answer": "masterpiece",
+              "explain": "The four panels are: one dense line, one pale line, one composition with open space, and one placement of the main subject.",
               "wordBank": [
-                "distance",
-                "seat",
-                "advert",
-                "code"
-              ],
-              "explain": "Near and far are layers you can see in the composition."
+                "masterpiece",
+                "sketch",
+                "dense line",
+                "open space"
+              ]
             },
             {
               "type": "match",
-              "question": "Match intro words",
+              "question": "Match three introductory method questions",
               "options": [
-                "Line",
-                "Ink",
-                "Empty space"
+                "brush",
+                "ink",
+                "composition"
               ],
               "answer": {
-                "Line": "Contour and rhythm",
-                "Ink": "Dark and light layers",
-                "Empty space": "Air in the picture"
+                "brush": "whether the line moves fast or slow, and whether it is centre-tip or side-tip",
+                "ink": "what difference dense, pale, dry and wet ink make",
+                "composition": "where space is left open"
               },
-              "explain": "Three words are enough for a compact description."
+              "explain": "A further question about the main subject can ask where a figure or landscape sits in the picture."
             },
             {
               "type": "order",
-              "question": "Order one technique description: Look at the overall near and far → find one main line → note dark and light ink → sum it up in one sentence.",
+              "question": "Put the four method-trial panels in order.",
               "options": [
-                "Look at the overall near and far",
-                "Find one main line",
-                "Note dark and light ink",
-                "Sum it up in one sentence"
+                "Make one dense line",
+                "Make one pale line",
+                "Make one composition with open space",
+                "Write one placement of the main subject"
               ],
-              "explain": "Look at the overall near and far → find one main line → note dark and light ink → sum it up in one sentence"
+              "explain": "After the four panels, write which two you tried, and what effect they might have if used on your own theme."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: a Tang composition feature on the left, a Five Dynasties ink feature on the right. One line each about the form you see.",
+              "question": "On the left, write which two methods you tried today. On the right, write what effect they might have if used on your own theme. One sentence each.",
               "options": [
-                "Tang",
-                "Five Dynasties"
+                "which two I tried",
+                "possible effect"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · not a real exam paper. If there is no verified image, do not search for one and paste it.",
               "structure": "practice"
             },
             {
               "type": "short",
-              "question": "Describe one work with three words. Hint: choose from line, ink, empty space, and near and far, and give each word one piece of evidence you see.",
+              "question": "Tidy the four method-trial panels, write two sentences estimating effect, and one question about Tang or the Five Dynasties to answer when a verified artwork image is available.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "You may record this in the research workbook under “reference research” or “media trials”. This is school practice and a school reference."
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F4-U6-THEME-SEEDS",
       "title": "Themes: Self, Relationship, Story",
       "intro": "This unit starts from everyday objects and experiences, and practises drawing out a topic you can keep using to explore a theme. The three themes are: self (a curiosity collection), relationship (a family object) and story (conflict or tension). The practice above can go with the visual diary, and can prepare later self-portrait research. Lessons practise structure and method only, and do not use real exam papers.",
-      "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U6-THEME-SEEDS.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F4-U6-L1",
           "title": "Three topics: collection, family object, conflict",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U6-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "A topic should be small and real: start from an object or experience you truly care about, not a vague mega-topic.",
             "Self: gather a small ‘curiosity collection’ (tickets, stones, packaging, old things). Ask: why keep this? which side of me does it show?",
@@ -2117,90 +1375,90 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "What do the three themes self / relationship / story mainly do?",
+              "question": "In this unit’s official name, which set is the three entry points?",
               "options": [
-                "Replace all art history",
-                "Draw a topic out of everyday experience",
-                "Only memorise birthdays",
-                "Submit a real exam paper"
+                "Only memorise years and skip everything else",
+                "Self, Relationship, and Story",
+                "Real exam papers, high-score exemplars, and admin forms",
+                "Surrealism, abstraction, and assemblage"
               ],
-              "answer": "Draw a topic out of everyday experience",
-              "explain": "The three themes are tools for finding a topic."
+              "answer": "Self, Relationship, and Story",
+              "explain": "The official unit name keeps the three entry points Self, Relationship and Story. Surrealism and abstraction are methods, not unverified core works."
             },
             {
               "type": "fill",
-              "question": "The relationship theme often uses a ____ object to tell a story.",
+              "question": "Write one sentence for each of the three entry points, and each sentence must be written as a＿＿.",
               "options": [],
-              "answer": "family",
-              "explain": "Family objects carry relations and memory.",
+              "answer": "question",
+              "explain": "For example: if identity is told through objects, what kind of picture might it become? You may keep the writing fairly broad, and you do not have to write anything too private.",
               "wordBank": [
-                "family",
-                "Mars",
-                "password",
-                "school bus"
+                "question",
+                "marks",
+                "Only memorise years and skip everything else",
+                "school name"
               ]
             },
             {
               "type": "match",
-              "question": "Match theme to practice",
+              "question": "Match the three entry points",
               "options": [
                 "Self",
                 "Relationship",
                 "Story"
               ],
               "answer": {
-                "Self": "Curiosity collection and facets of self",
-                "Relationship": "Family object and who uses it",
-                "Story": "Conflict / tension scene narrative"
+                "Self": "how I see myself",
+                "Relationship": "myself and another person, or a group",
+                "Story": "an event with tension, which may be something that happened or something imagined"
               },
-              "explain": "The three themes can later merge into one direction to explore."
+              "explain": "The three entry points are locked official names. Do not pre-fill artist names."
             },
             {
               "type": "mcq",
-              "question": "When choosing a topic, the better one is usually?",
+              "question": "What is the most suitable way to use the three entry points?",
               "options": [
-                "As huge and empty as possible",
-                "Small, real, and worth sustained exploring",
-                "Copied from a classmate only",
-                "Identical to an exam paper"
+                "Write all three as theme questions, then choose one to continue",
+                "You may choose only one, and the other two must be deleted",
+                "A famous artist’s name must be filled in before it counts",
+                "Start at once by copying an unverified masterpiece"
               ],
-              "answer": "Small, real, and worth sustained exploring",
-              "explain": "Sustainable inquiry fits portfolio development."
+              "answer": "Write all three as theme questions, then choose one to continue",
+              "explain": "Write all three as theme questions, then choose one to continue."
             },
             {
               "type": "order",
-              "question": "Order from theme to topic: choose a theme → name the object → write one question → decide a next step.",
+              "question": "Put this lesson’s starting steps in order.",
               "options": [
-                "Choose a theme",
-                "Name the object",
-                "Write one question",
-                "Decide a next step"
+                "Write one question for each of the three entry points",
+                "Choose one entry point to continue",
+                "Make two very simple sketches",
+                "Write which sketch I will continue, and why"
               ],
-              "explain": "Choose a theme → name the object → write one question → decide a next step"
+              "explain": "Write the three entry questions first, choose one to continue, then make two sketches and choose one."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: a curiosity collection on the left, a family object on the right. One line each — does it speak about self or about a relationship?",
+              "question": "On the left, write which entry point you chose to continue. On the right, write why. One sentence each. Do not pre-fill an artist’s name.",
               "options": [
-                "Collection",
-                "Family object"
+                "which entry point I chose",
+                "because…"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · school practice.",
               "structure": "school"
             },
             {
               "type": "short",
-              "question": "Write one topic. Hint: the theme name, one real object, and a question you are willing to keep asking.",
+              "question": "Write the three entry-point questions, and one sentence: which sketch I will continue, and why.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference. If a slot is not yet verified, leave it empty."
             }
           ]
         },
         {
           "id": "F4-U6-L2",
           "title": "Turn a topic into a question for exploring the theme",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U6-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Turn a topic into one question for exploring the theme—e.g. ‘How does this family object define care?’ ‘What tension sits in bodies and space while waiting?’",
             "A strong question opens research and making: observe, interview, test media—not a one-word answer.",
@@ -2211,90 +1469,90 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "A good question for exploring the theme is usually?",
+              "question": "Turning a seed into a theme question is mainly about doing what?",
               "options": [
-                "Ends after a yes/no answer",
-                "Drives observation, research and media experiments",
-                "Must be a copied web headline",
-                "Must be a real exam stem"
+                "Copying a real exam-paper question",
+                "Writing the seed as a question you can draw or make",
+                "Pre-filling an artist’s name before it counts as a theme",
+                "Copying the question wording from a high-score exemplar"
               ],
-              "answer": "Drives observation, research and media experiments",
-              "explain": "A question for exploring the theme drives the portfolio process."
+              "answer": "Writing the seed as a question you can draw or make",
+              "explain": "A seed becomes a theme question. The official lesson name uses “seed”."
             },
             {
               "type": "fill",
-              "question": "A mini presentation draft includes the topic, a question for exploring the theme, materials you have, and the next ____.",
+              "question": "A theme question should be written so that it can be＿＿ or made.",
               "options": [],
-              "answer": "media",
-              "explain": "Media trials turn the question into making.",
+              "answer": "drawn",
+              "explain": "Do not write only an abstract slogan.",
               "wordBank": [
-                "media",
-                "dictation",
-                "idol",
-                "ad"
+                "drawn",
+                "scored",
+                "Only memorise years and skip everything else",
+                "star chasing"
               ]
             },
             {
               "type": "mcq",
-              "question": "After a topic, the most natural next move is?",
+              "question": "What does it mean for a theme question to be “narrow enough”?",
               "options": [
-                "Throw it away",
-                "Carry it into the research workbook and develop it",
-                "Only post memes",
-                "Demand high-score exemplars"
+                "The question is short enough to be only one word",
+                "The scope is narrow enough to start drawing or making",
+                "You must write a private secret",
+                "You must align it to one unverified masterpiece"
               ],
-              "answer": "Carry it into the research workbook and develop it",
-              "explain": "A topic has to become trackable progress."
+              "answer": "The scope is narrow enough to start drawing or making",
+              "explain": "A theme question should be narrow enough, and it should be possible to draw or make it."
             },
             {
               "type": "match",
-              "question": "Match next tool",
+              "question": "Match three checks for a theme question",
               "options": [
-                "Visual diary",
-                "Artist research",
-                "Material trial"
+                "narrow enough",
+                "can be drawn or made",
+                "next step"
               ],
               "answer": {
-                "Visual diary": "Keep collecting observations",
-                "Artist research": "Compare methods and symbols",
-                "Material trial": "Test which medium fits"
+                "narrow enough": "the scope is narrow enough to start drawing or making",
+                "can be drawn or made": "it is not only an abstract slogan",
+                "next step": "whether the next trial will start with composition, material, or a way of presenting"
               },
-              "explain": "Three tracks advance the theme together."
+              "explain": "All three should be in place before the theme question is treated as ready."
             },
             {
               "type": "order",
-              "question": "Order from topic to the next step: write the topic → turn it into a question for exploring the theme → list materials you have → choose the next medium.",
+              "question": "Put the theme-question practice steps in order.",
               "options": [
-                "Write the topic",
-                "Turn it into a question for exploring the theme",
-                "List materials you have",
-                "Choose the next medium"
+                "Write the seed as one theme question",
+                "Check whether the question is narrow enough",
+                "Check whether it can be drawn or made",
+                "Write what the next trial will try first"
               ],
-              "explain": "Write the topic → turn it into a question for exploring the theme → list materials you have → choose the next medium"
+              "explain": "Write it as a question, then check that it is narrow enough and can be drawn or made, and finally write the next trial."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: a question for exploring the theme on the left, materials you already have on the right. One line each — what the question chases, and what the materials show.",
+              "question": "On the left, write your theme question in one sentence. On the right, write whether the next trial will start with composition, material, or a way of presenting.",
               "options": [
-                "Question",
-                "Materials"
+                "theme question",
+                "next trial"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · not a real exam paper. Do not pre-fill artist names.",
               "structure": "practice"
             },
             {
               "type": "short",
-              "question": "Turn a topic into one question for exploring the theme. Hint: it should lead to looking, research, or a material test, not a yes-or-no ending.",
+              "question": "Write your theme question in one sentence, and write what the next trial will try first.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference."
             }
           ]
         },
         {
           "id": "F4-U6-L3",
           "title": "Extend, wish and assemble",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U6-L3.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Extend: stretch one topic into a surreal or abstract picture that still answers your question for exploring the theme.",
             "Wish and imagination: write an “if” sentence, then decide which visual element carries that wish.",
@@ -2304,89 +1562,91 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "How do extend, wish, and assemble connect to a topic?",
+              "question": "In the official lesson name, what is the most suitable reading of “derivation, wish, and assemblage”?",
               "options": [
-                "Drop the original question",
-                "Still answer the original question for exploring the theme, with a different presentation",
-                "Copy one surrealist painting",
-                "Become decoration with no theme"
+                "Derivation means starting an entirely new theme",
+                "Derivation means growing a related direction from the same theme",
+                "Assemblage must use an unverified masterpiece as material",
+                "A wish equals a public-exam mark target"
               ],
-              "answer": "Still answer the original question for exploring the theme, with a different presentation",
-              "explain": "The new presentation returns to the topic."
+              "answer": "Derivation means growing a related direction from the same theme",
+              "explain": "The official lesson name uses “derivation” and “assemblage”. A derivation should still connect back to the original theme."
             },
             {
               "type": "fill",
-              "question": "A wish sentence can start with “if”, then name the visual ＿＿ that carries it.",
+              "question": "The four assemblage-trial panels should be made from your own sketches, words or objects; do not use an unverified＿＿ image.",
               "options": [],
-              "answer": "element",
+              "answer": "masterpiece",
+              "explain": "The four panels may include: one combination, one object added into the picture, one short phrase, and one material or way of presenting.",
               "wordBank": [
-                "element",
-                "seat",
-                "advert",
-                "code"
-              ],
-              "explain": "Imagination has to land on something you can see."
+                "masterpiece",
+                "sketch",
+                "combination",
+                "phrase"
+              ]
             },
             {
               "type": "match",
-              "question": "Match the three paths",
+              "question": "Match the three practices in the lesson name",
               "options": [
-                "Extend",
-                "Wish",
-                "Assemble"
+                "derivation",
+                "wish",
+                "assemblage"
               ],
               "answer": {
-                "Extend": "Stretch the topic into a surreal or abstract picture",
-                "Wish": "Use an if-sentence to lead the imagination",
-                "Assemble": "Join scraps and write why"
+                "derivation": "grow a related direction from the same theme",
+                "wish": "one thing I want to try but have not yet done",
+                "assemblage": "put images, objects, words or materials together"
               },
-              "explain": "All three paths serve the same question for exploring the theme."
+              "explain": "Surrealism and abstraction may be tried as methods, but they are not unverified core works."
             },
             {
               "type": "order",
-              "question": "Order one assembly: choose scraps → try two arrangements → write why each material is there → look back at the question for exploring the theme.",
+              "question": "Put this lesson’s practice steps in order.",
               "options": [
-                "Choose scraps",
-                "Try two arrangements",
-                "Write why each material is there",
-                "Look back at the question for exploring the theme"
+                "Write one derived direction",
+                "Write one wish",
+                "Make four assemblage-trial panels",
+                "Write one sentence: “this set of trials turns the theme into…”"
               ],
-              "explain": "Choose scraps → try two arrangements → write why each material is there → look back at the question for exploring the theme"
+              "explain": "Write the derivation and the wish first, then make the four assemblage panels, and close with one sentence."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: a wish sentence on the left, an assembled sample on the right. One line each — what the wish says, and which material carries it.",
+              "question": "On the left, write one derived direction. On the right, write one wish. One sentence each. Do not pre-fill an artist’s name.",
               "options": [
-                "Wish",
-                "Assemble"
+                "derived direction",
+                "wish"
               ],
-              "explain": "Practice structure · not a real paper",
+              "explain": "Practice structure · school practice.",
               "structure": "school"
             },
             {
               "type": "short",
-              "question": "Choose extend, wish, or assemble and write three lines. Hint: the original question for exploring the theme, the presentation you changed, and one piece of visible evidence.",
+              "question": "Complete the four assemblage panels, and write one sentence: this set of trials turns the theme into…. Update which of the six steps you are on.",
               "options": [],
-              "explain": "Practice structure · not a real paper"
+              "explain": "This is school practice and a school reference. It does not claim an official assessment mark."
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F4-U7-EXAM-STRUCT",
-      "title": "Exam practice ground: visual presentation of a theme and appreciation writing",
+      "title": "Appreciation writing and theme inquiry: method and structure only",
       "intro": "The exam practice ground teaches structure only: how appreciation writing is organised, how a theme exploration unfolds, and how making chooses a medium and presentation. Use a question framework you write yourself. No real exam papers or high-score exemplars.",
-      "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U7-EXAM-STRUCT.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F4-U7-L1",
           "title": "Appreciation writing and theme exploration structure",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U7-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
-            "Appreciation writing can use four moves: describe the form you see, analyse how it is organised, interpret a possible meaning, then judge with evidence.",
+            "Appreciation writing that follows the public-exam assessment objective’s four official terms can use four moves: describe the form you see, analyse how it is organised, interpret a possible meaning, then evaluate with evidence. Classroom teaching still uses the Guide’s five appreciation activities, which may be reordered.",
             "A theme-exploration shape: a question for exploring the theme → materials you already have → one artist method → the visual point you want to present.",
             "Compare the two shapes. The appreciation paragraphs talk about a work. The exploration slots talk about how your own question opens.",
             "Structure only. Do not use a real paper or a high-score exemplar. The practice stays on writing structure."
@@ -2396,13 +1656,13 @@
               "type": "mcq",
               "question": "A steadier order for four appreciation moves is:",
               "options": [
-                "Judge, copy the prompt, paste a picture, stop",
-                "Describe, analyse, interpret, judge",
+                "Give a mark, copy the prompt, paste a picture, stop",
+                "Describe, analyse, interpret, evaluate",
                 "Feeling only, with no evidence",
                 "Score first, then describe"
               ],
-              "answer": "Describe, analyse, interpret, judge",
-              "explain": "A judgement rests on evidence you can see."
+              "answer": "Describe, analyse, interpret, evaluate",
+              "explain": "An evaluation rests on evidence you can see."
             },
             {
               "type": "fill",
@@ -2434,14 +1694,14 @@
             },
             {
               "type": "order",
-              "question": "Order a short appreciation: describe → analyse → interpret → judge.",
+              "question": "Put a short appreciation in order: describe → analyse → interpret → evaluate.",
               "options": [
-                "Describe",
-                "Analyse",
-                "Interpret",
-                "Judge"
+                "describe",
+                "analyse",
+                "interpret",
+                "evaluate"
               ],
-              "explain": "Describe → analyse → interpret → judge"
+              "explain": "describe → analyse → interpret → evaluate"
             },
             {
               "type": "dualRead",
@@ -2455,7 +1715,7 @@
             },
             {
               "type": "short",
-              "question": "Write four headings on a prompt skeleton you invent. Hint: describe, analyse, interpret, judge. Do not use a real paper or a high-score exemplar.",
+              "question": "Write four headings on a prompt skeleton you invent. Hint: describe, analyse, interpret, evaluate. Do not use a real paper or a high-score exemplar.",
               "options": [],
               "explain": "Practice structure · not a real paper"
             }
@@ -2464,8 +1724,8 @@
         {
           "id": "F4-U7-L2",
           "title": "Making structure practice and media",
-          "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U7-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "A making structure can be four steps: one theme sentence, an audience, a medium, and a way of presentation.",
             "Media practice: try the same theme sentence in two media, then say which one is clearer.",
@@ -2542,7 +1802,9 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     }
   ]
 }

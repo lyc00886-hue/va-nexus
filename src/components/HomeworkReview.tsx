@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { contentJson } from '../i18n/content'
+import { f4ContentPack } from '../game/f4Demo'
 import { useT, type MessageKey } from '../i18n'
 import { pullClassShellMarks, pushClassShellMark } from '../lib/classShellMarks'
 import {
@@ -700,7 +701,7 @@ function CompareReview({ submission }: { submission: HwSubmission }) {
   const { t } = useT()
   const works = useMemo(() => {
     const listed = verifiedAppreciationList(
-      contentJson<AppreciationPack>('f4-demo'),
+      f4ContentPack() as AppreciationPack,
       contentJson<AppreciationPack>('f5-demo'),
     )
     return lessonComparisonWorks(listed)

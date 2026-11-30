@@ -1,17 +1,22 @@
 {
+  "draftKind": "corrected-in-map-lessons-cards-and-quizzes",
+  "status": "content-draft-only-s2-not-issued",
+  "liveBaseSha": "6ec340464971c06e2beca6b472aa18bec3e7ea67",
+  "locale": "en",
+  "note": "s2 content-correction copy of F5. Homemade VA-Nexus covers and self-made dual-read images left empty (licence not independently verified). F5-U3-L2: student-facing 'verified' claim removed; Wu Bin remains TO VERIFY (images left empty); Bada Shanren Met works labelled Public Domain only, not CC0. No Soft GO, typography PASS, branch, PR, or deploy.",
   "units": [
     {
       "id": "F5-U1-ORIENT",
       "title": "Form 5 VA start: public-exam structure and visual diary",
-      "intro": "This unit starts Form 5 visual arts. You will revisit the two learning strands (appreciation and making), learn how the two public-exam papers are structured, and continue a weekly visual diary. Lessons teach structure and method only. They do not use real public exam papers or high-score student exemplars.",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U1-ORIENT.png",
-      "coverCredit": "Original · VA-Nexus",
+      "intro": "This unit starts Secondary 5 Visual Arts. You will revisit the three learning areas (visual arts knowledge, visual arts appreciation, and visual arts making), learn how the two public-exam papers differ in structure, and continue the weekly visual diary. Lessons cover structure and method only, and will not use real exam papers or high-score student samples.",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U1-L1",
           "title": "Form 5 start: course review and the two public-exam papers",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U1-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Form 5 visual arts starts with a review. The two strands are still appreciation and making, and you keep practising both.",
             "The public exam has two papers. You choose Paper 1 or Paper 2. Paper 1 begins with a flat-work requirement; Paper 2 follows the design task as set.",
@@ -21,79 +26,78 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "What do you do with the two public-exam papers?",
+              "question": "How many papers does the public exam have, and how do students usually choose within each paper?",
               "options": [
-                "Hand in both papers at once",
-                "Choose Paper 1 or Paper 2",
-                "Only an oral exam is allowed",
-                "The difference does not matter"
+                "There is only one paper, and every question must be done",
+                "There are two papers; in each paper you usually complete one question",
+                "There are three papers, and a high-score exemplar must be submitted",
+                "The number of papers is announced only at the last minute each year"
               ],
-              "answer": "Choose Paper 1 or Paper 2",
-              "explain": "The structure is a choice of one paper."
+              "answer": "There are two papers; in each paper you usually complete one question",
+              "explain": "The public exam has two papers. In each paper you usually complete one question. This lesson will not use real exam papers or high-score exemplars."
             },
             {
               "type": "fill",
-              "question": "Paper 1 begins with a requirement for ＿＿ work.",
+              "question": "The exam-practice field is labelled “＿＿”; the class will not use real exam papers.",
               "options": [],
-              "answer": "flat",
-              "explain": "Paper 1 starts from flat work.",
+              "answer": "not real papers",
+              "explain": "The label is “exam-practice field (not real papers)”. Today you learn structure only.",
               "wordBank": [
-                "flat",
-                "sound-only",
-                "random",
-                "blank"
+                "not real papers",
+                "a high-score exemplar",
+                "Only memorise years and skip everything else",
+                "school name"
               ]
             },
             {
               "type": "match",
-              "question": "Match each strand to a practice",
+              "question": "Match the two main parts",
               "options": [
-                "Appreciation",
-                "Making",
-                "Two-paper structure"
+                "public exam",
+                "school-based assessment"
               ],
               "answer": {
-                "Appreciation": "Describe form and context",
-                "Making": "Try one step in a medium",
-                "Two-paper structure": "Choose Paper 1 or Paper 2"
+                "public exam": "there are two papers; in each paper you usually complete one question",
+                "school-based assessment": "it has another structure, which you will learn in a later unit"
               },
-              "explain": "Review both strands and the paper structure together."
+              "explain": "The public exam and school-based assessment are two different structures. Today you only learn the two public-exam papers first."
             },
             {
               "type": "order",
-              "question": "Order the Form 5 start steps.",
+              "question": "Put today's classroom practice steps in order. This is one classroom plan, not a single required official order.",
               "options": [
-                "Review appreciation and making",
-                "Tell Paper 1 from Paper 2",
-                "Note how you would choose",
-                "Continue the weekly visual diary"
+                "Choose a classroom object or your own sketch",
+                "Look closely",
+                "Write down what you can see",
+                "Then write a feeling or judgement, with a reason",
+                "Put it into your visual diary or research workbook"
               ],
-              "explain": "Review, distinguish the papers, note a choice, then keep the diary."
+              "explain": "This sequence is one way to practise. The guide's appreciation activities are related and may be used flexibly. There is no single required official order."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: left, one line on what you notice; right, one making step.",
+              "question": "On the left, write how many papers the public exam has, and how a question is usually chosen in each paper. On the right, write whether school-based assessment uses the same structure as the public exam. One sentence each.",
               "options": [
-                "What I notice",
-                "A making step"
+                "public-exam structure",
+                "school-based assessment"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U1-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
-              "explain": "Practice structure · lessons do not use a real exam paper"
+              "explain": "Practice structure · not a real exam paper. If a class diagram appears beside the question, treat it only as structure practice, not as a verified masterpiece.",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "In two sentences, say how you review appreciation and making together, and how Paper 1 differs from Paper 2. Hint: sentence one names the strands; sentence two names the structural difference.",
+              "question": "Write how many papers the public exam has, and how a question is usually chosen in each paper. Then, using a classroom object or your own sketch, write one sentence for each of the appreciation activities.",
               "options": [],
-              "explain": "Practice structure · lessons do not use a real exam paper"
+              "explain": "This is school practice and a school reference. 0 real exam papers, 0 high-score exemplars."
             }
           ]
         },
         {
           "id": "F5-U1-L2",
           "title": "Weekly visual diary: research and record",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U1-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "A weekly visual diary is a habit of research and record. One page can hold a sketch, one observation, and one open question.",
             "Keep the record in class. Use photos and objects you already have, or materials your teacher provides.",
@@ -103,88 +107,90 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "What is a weekly visual diary mainly for?",
+              "question": "What is the most suitable relationship between the visual diary and the portfolio?",
               "options": [
-                "Copying out a full essay",
-                "Research and record",
-                "Pasting a score sheet only",
-                "Collecting real exam papers"
+                "The visual diary can fully replace the portfolio",
+                "The visual diary is for recording process; later you choose useful pages for the portfolio",
+                "The visual diary is only for pasting high-score exemplars",
+                "The visual diary must be marked every day"
               ],
-              "answer": "Research and record",
-              "explain": "The diary serves research and record."
+              "answer": "The visual diary is for recording process; later you choose useful pages for the portfolio",
+              "explain": "The visual diary does not replace the portfolio; it is for recording process."
             },
             {
               "type": "fill",
-              "question": "One diary page can hold a sketch, an observation, and one ＿＿.",
+              "question": "The visual diary does not＿＿ the portfolio.",
               "options": [],
-              "answer": "question",
-              "explain": "An open question carries the work into next week.",
+              "answer": "replace",
+              "explain": "Later you choose useful pages for the portfolio.",
               "wordBank": [
-                "question",
+                "replace",
+                "cancel",
                 "score",
-                "crest",
-                "slogan"
+                "Only memorise years and skip everything else"
               ]
             },
             {
               "type": "match",
-              "question": "Match the diary parts",
+              "question": "Match starting practices for the visual diary",
               "options": [
-                "Sketch",
-                "Observation",
-                "Materials"
+                "each page should have",
+                "today’s three panels",
+                "later"
               ],
               "answer": {
-                "Sketch": "Note the forms you see",
-                "Observation": "One sentence on what you noticed",
-                "Materials": "Objects or photos already in class"
+                "each page should have": "date, materials, observation, and next step",
+                "today’s three panels": "observation, trial, and next step",
+                "later": "choose useful pages for the portfolio"
               },
-              "explain": "All three records happen in class."
+              "explain": "You may also add a sketch. This lesson is still structure practice."
             },
             {
               "type": "order",
-              "question": "Order one visual-diary entry.",
+              "question": "Put today’s visual-diary page steps in order.",
               "options": [
-                "Choose one material in the classroom",
-                "Sketch the forms you see",
-                "Write one observation",
-                "Leave one question for next week"
+                "Write the date and materials",
+                "Write an observation",
+                "Write a trial",
+                "Write the next step"
               ],
-              "explain": "Material, sketch, observation, then a question."
+              "explain": "After the date and materials, write the three panels: observation, trial, and next step."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: left is a sketch page, right is a research question. One note each.",
+              "question": "On the left, write what you observed today. On the right, write what you want to try next. One sentence each.",
               "options": [
-                "Sketch record",
-                "Research question"
+                "observation",
+                "next step"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U1-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
-              "explain": "Practice structure · lessons do not use a real exam paper"
+              "explain": "Practice structure · not a real exam paper. Do not hand in a real exam paper or a high-score exemplar.",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "Use “material + observation + next-week question” to say how you will keep this week’s visual diary. Hint: all three must be possible in class.",
+              "question": "Complete today’s visual-diary page: date, materials, observation, trial, and next step.",
               "options": [],
-              "explain": "Practice structure · lessons do not use a real exam paper"
+              "explain": "This is school practice and a school reference. 0 real exam papers, 0 high-score exemplars."
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U2-AESTHETIC",
       "title": "What is aesthetic: Chinese and Western views, plus Song–Yuan art intro",
       "intro": "This unit asks how beauty can be understood in Chinese and Western societies, then uses a compact timeline to introduce Song–Yuan art. Practise looking at form, function and cultural context. This is an introduction only, not a complete technique course. Lessons do not use real exam papers.",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U2-AESTHETIC.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U2-L1",
           "title": "What is aesthetic: how Chinese and Western societies see beauty",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U2-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Beauty can be understood differently in Chinese and Western societies. One view may stress harmony and character; another may stress personal feeling or experiments with form.",
             "In practice, separate three things: form (what you see), function (what it is for), and cultural context (the kind of life it belongs to).",
@@ -250,8 +256,8 @@
                 "One line on form",
                 "One line on context"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U2-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -265,8 +271,8 @@
         {
           "id": "F5-U2-L2",
           "title": "An introduction to Song–Yuan art",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U2-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "The Song–Yuan introduction uses a compact timeline: learn a rough order first, then look at form in one work.",
             "Song and Yuan can sit side by side. Court, literati, and popular visual choices can differ. Name the point you are comparing.",
@@ -332,8 +338,8 @@
                 "Song · form",
                 "Yuan · form"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U2-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -344,20 +350,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U3-HERITAGE",
       "title": "Self, heritage and society",
       "intro": "This unit starts from how tradition and society shape everyday life. Practise gathering material in a visual journal, developing a theme, and testing ideas in ink and mixed media. You will compare methods in strange-stone images with Surrealism and Cubism, rather than copying a picture. Interviews, observation and collecting stay as classroom practice. Lessons do not use high-score exemplars.",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-HERITAGE.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U3-L1",
           "title": "How tradition and society shape everyday life",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "Everyday influence",
@@ -513,24 +521,26 @@
               "imageSource": "Metropolitan Museum of Art, New York, NY",
               "imageLicense": "Public Domain · The Met Open Access"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F5-U3-L2",
-          "title": "Strange-stone comparison: Wu Bin and Bada Shanren (Zhu Da)",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "title": "Strange stones compared: Wu Bin and Bada Shanren (Zhu Da)",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "Compare methods",
               "body": "The strange-stone comparison is about method, not copying a picture. Look at how Wu Bin makes a stone look strange, then at how Bada Shanren (Zhu Da) uses abbreviated brushwork and reserved space for rocks and fish.",
-              "image": "/content/learning-map-illustrations/met-open/35990.jpg",
-              "imageTitle": "Azure Cliff with Red Maples",
-              "imageArtist": "Wu Bin",
-              "imageYear": "dated 1603",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "Wu Bin paints a steep, unusual cliff with ink washes and red maples, yet it remains readable as rock. Use this fan painting to see how he makes stone look strange. It is not the reserved front detail of Ten Views of a Lingbi Rock."
+              "image": "",
+              "imageTitle": "",
+              "imageArtist": "",
+              "imageYear": "",
+              "imageSource": "",
+              "imageLicense": "",
+              "imageIntro": ""
             },
             {
               "title": "Ask about exaggeration",
@@ -556,7 +566,7 @@
             },
             {
               "title": "Real artwork images",
-              "body": "The comparison grid uses verified freely licensed real artworks. The lesson does not present a high-score exemplar.",
+              "body": "The Wu Bin image slot is still awaiting verification and stays empty in this lesson. Bada Shanren (Zhu Da) images are labelled Public Domain only, not CC0, following the museum Collection API. The lesson does not present a high-score exemplar.",
               "image": "/content/learning-map-illustrations/met-open/49145-dp160560.jpg",
               "imageTitle": "Landscape album（其中一頁：山石）",
               "imageArtist": "Bada Shanren (Zhu Da)",
@@ -618,13 +628,13 @@
                 "Bada Shanren (Zhu Da)": "Use abbreviated brushwork and reserved space for rocks and fish"
               },
               "explain": "Both are methods, not pictures to copy.",
-              "image": "/content/learning-map-illustrations/met-open/35990.jpg",
-              "imageTitle": "Azure Cliff with Red Maples",
-              "imageArtist": "Wu Bin",
-              "imageYear": "dated 1603",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "Wu Bin paints a steep, unusual cliff with ink washes and red maples, yet it remains readable as rock. Use this fan painting to see how he makes stone look strange. It is not the reserved front detail of Ten Views of a Lingbi Rock."
+              "image": "",
+              "imageTitle": "",
+              "imageArtist": "",
+              "imageYear": "",
+              "imageSource": "",
+              "imageLicense": "",
+              "imageIntro": ""
             },
             {
               "type": "order",
@@ -646,18 +656,19 @@
             },
             {
               "type": "dualRead",
-              "question": "Compare works: on the left, write one method from Wu Bin's strange stones; on the right, write one method from Bada Shanren (Zhu Da). Write from the images; do not copy a picture.",
+              "question": "Compare works: on the left, write one method from Wu Bin's strange stones (the Wu Bin image slot is still awaiting verification and stays empty in this lesson); on the right, write one method from the Bada Shanren (Zhu Da) image. Do not copy a picture.",
               "options": [
                 "Strange-stone method",
                 "Abbreviated method"
               ],
               "plate": {
-                "image": "/content/learning-map-illustrations/f5-pd/wubin-ten-views-lingbi-front-detail.jpg",
-                "title": "Ten Views of a Lingbi Stone (front-view detail, not the full handscroll)",
+                "image": "",
+                "title": "Wu Bin’s strange stones (image slot still awaiting verification; left empty)",
                 "artist": "Wu Bin (1573–1620)",
                 "year": "c. 1610",
-                "source": "Unidentified private collection · Wikimedia Commons",
-                "intro": "The plate shows a lingbi stone filling the front-view detail of the handscroll; hollows and ridges are built with darker and lighter ink. The form twists, yet it remains recognisable as stone. The work uses close looking and exaggeration to make the strange stone look strange."
+                "source": "",
+                "intro": "The Wu Bin image slot is still awaiting verification and stays empty in this lesson. Write from the method in the lesson text; do not search for an image on your own.",
+                "status": "TO VERIFY"
               },
               "right": {
                 "image": "/content/learning-map-illustrations/f5-pd/met-41491-bada-shanren-fish-and-rocks.jpg",
@@ -674,21 +685,23 @@
               "question": "In two sentences, compare Wu Bin with Bada Shanren (Zhu Da). Hint: sentence one is the form of the stone; sentence two is a method, and say you are not copying a picture.",
               "options": [],
               "explain": "Practice structure · lessons do not use a real exam paper",
-              "image": "/content/learning-map-illustrations/met-open/35990.jpg",
-              "imageTitle": "Azure Cliff with Red Maples",
-              "imageArtist": "Wu Bin",
-              "imageYear": "dated 1603",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "Wu Bin paints a steep, unusual cliff with ink washes and red maples, yet it remains readable as rock. Use this fan painting to see how he makes stone look strange. It is not the reserved front detail of Ten Views of a Lingbi Rock."
+              "image": "",
+              "imageTitle": "",
+              "imageArtist": "",
+              "imageYear": "",
+              "imageSource": "",
+              "imageLicense": "",
+              "imageIntro": ""
             }
-          ]
+          ],
+          "artworkStatus": "Wu Bin remains TO VERIFY / later (student-facing image slots left empty; Met 35990 isPublicDomain=true recorded as draft-internal evidence only, not a lift). Bada Shanren (Zhu Da) Met 51803, 49145, 41491 Public Domain (API isPublicDomain=true, checked 2026-11-30). Homemade VA-Nexus cover left empty (licence not independently verified).",
+          "artworkNote": "Draft-internal evidence only, not a lift of TO VERIFY: The Met Collection API for object 35990 Azure Cliff with Red Maples, dated 1603, artist Wu Bin, returned isPublicDomain=true (HTTP 200, checked 2026-11-30 Asia/Hong_Kong, metadataDate 2026-10-02T04:59:41.64Z). The word list still lists Wu Bin as TO VERIFY / later. Student-facing Wu Bin image slots stay empty, aligned with F6-U3-L4 (name only, no artwork image)."
         },
         {
           "id": "F5-U3-L3",
           "title": "Visual journal: how to gather material and develop a theme",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L3.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "Gather, then narrow",
@@ -846,13 +859,15 @@
               "imageSource": "Metropolitan Museum of Art, New York, NY",
               "imageLicense": "Public Domain · The Met Open Access"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F5-U3-L4",
           "title": "Ink experiments and the first portfolio piece",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L4.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "Try an ink effect",
@@ -1008,22 +1023,26 @@
               "imageSource": "Metropolitan Museum of Art, New York, NY",
               "imageLicense": "Public Domain · The Met Open Access"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U4-SYMBOL",
       "title": "Traditional symbols, colour and pattern",
       "intro": "This unit looks at signs and symbols in traditional colour, pattern and painting, then continues Song–Yuan observation. Practise describing the forms you see and the meanings they might carry. All of it happens in class.",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U4-SYMBOL.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U4-L1",
           "title": "Signs and symbols in traditional colour, pattern and painting",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U4-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Traditional colour, pattern, and painting can carry signs. The same colour can mean different things in different lives.",
             "Separate the form you see from a meaning you suggest. Write the meaning as “might”, not as the only answer.",
@@ -1089,8 +1108,8 @@
                 "Form I see",
                 "A meaning it might carry"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U4-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1104,8 +1123,8 @@
         {
           "id": "F5-U4-L2",
           "title": "Song–Yuan art, continued",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U4-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Song–Yuan art, continued, means choosing one more formal detail after the introduction.",
             "Compare one similarity and one difference, such as empty space, the density of lines, or the proportion of figures to landscape.",
@@ -1171,8 +1190,8 @@
                 "A shared form",
                 "A different form"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U4-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1183,20 +1202,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U5-ROLE",
-      "title": "Role-taking: re-presenting a person in a Chinese context",
+      "title": "How to re-present a person in a Chinese art context",
       "intro": "This unit practises role-taking: how to re-present a person in a Chinese context. You will try wet and dry media, and use research and making structures to develop the second portfolio piece. Lessons do not use high-score student exemplars.",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-ROLE.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U5-L1",
-          "title": "Role and identity: how to re-present a person",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "title": "Role and identity: re-presenting a person in a Chinese art context",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Role-taking asks how a person can be re-presented: identity, clothing, pose, and how a viewer might read them.",
             "Re-presenting in a Chinese context may borrow a traditional pose, sign, or setting. Say what you borrowed and what you changed.",
@@ -1262,8 +1283,8 @@
                 "What I borrow",
                 "What I change"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U5-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1277,8 +1298,8 @@
         {
           "id": "F5-U5-L2",
           "title": "Wet and dry media experiments",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Dry media such as pencil, pastel, and charcoal often keep a clear edge. Wet media such as ink and watercolour spread.",
             "In a test, change one condition: dry or wet, light or heavy pressure, or whether the paper is damp.",
@@ -1344,8 +1365,8 @@
                 "Dry-media effect",
                 "Wet-media effect"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U5-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1359,8 +1380,8 @@
         {
           "id": "F5-U5-L3",
           "title": "Song–Yuan art and the second portfolio piece",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-L3.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "This lesson brings a Song–Yuan observation into the second portfolio piece. You still describe one formal detail, then use it to develop a role or a picture.",
             "The second piece uses research and making: one theme sentence, one piece of research evidence, one dry or wet test, and a next step.",
@@ -1426,8 +1447,8 @@
                 "Song–Yuan detail",
                 "Second portfolio piece"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U5-L3.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1438,20 +1459,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U6-CONTEMP",
       "title": "Contemporary China and innovative heritage",
       "intro": "This unit introduces Xu Bing and contemporary Chinese calligraphy, plus a first look at global contemporary art, then practises innovative heritage through three-dimensional collage and installation. All of it happens in class. It also closes the Song–Yuan observation thread.",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-CONTEMP.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U6-L1",
           "title": "Xu Bing and contemporary Chinese calligraphy",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Xu Bing and contemporary Chinese calligraphy are studied in class. You look at how writing becomes a visual form.",
             "Ask: can the writing still be read, how are strokes repeated or reassembled, and how is a viewer asked to look?",
@@ -1517,8 +1540,8 @@
                 "Can it be read",
                 "Strokes reassembled"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1532,8 +1555,8 @@
         {
           "id": "F5-U6-L2",
           "title": "An introduction to global contemporary art",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "An introduction to global contemporary art is one comparison. Choose a classroom diagram and ask how its form speaks to a viewer.",
             "A comparison can ask: is the material an everyday object, do you need to move closer to see it whole, and does a title change your reading?",
@@ -1599,8 +1622,8 @@
                 "Form",
                 "Way of looking"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1613,9 +1636,9 @@
         },
         {
           "id": "F5-U6-L3",
-          "title": "Innovative heritage: three-dimensional collage and installation",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L3.png",
-          "coverCredit": "Original · VA-Nexus",
+          "title": "Relief collage and installation: turn signs or writing methods into a class work",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Innovative heritage turns a sign or a writing method you have studied into a classroom piece you can walk around: a three-dimensional collage or an installation.",
             "Xu Bing’s approach to writing can be a conceptual reference: can the writing be read, and can parts be reassembled? You do not copy one artwork.",
@@ -1681,8 +1704,8 @@
                 "Writing method",
                 "One material"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L3.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1696,8 +1719,8 @@
         {
           "id": "F5-U6-L4",
           "title": "Song–Yuan art, closing look",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L4.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "The closing look returns to one form you observed this year: empty space, line, proportion, or one difference among court, literati, and popular work.",
             "Closing is not another memorised timeline. Write one detail into your research workbook and say how it helps your making.",
@@ -1763,8 +1786,8 @@
                 "Song–Yuan detail",
                 "Use in the workbook"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L4.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1775,20 +1798,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U7-PORTFOLIO",
       "title": "Portfolio review and year reflection",
       "intro": "This unit practises reviewing a year of learning: what went well, what can improve, and how to write a short portfolio overview. Lessons do not use real exam papers or high-score exemplars.",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U7-PORTFOLIO.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U7-L1",
           "title": "How to review your strengths and next steps",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U7-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "A review looks at your year: which practice feels steady, and which step is still messy.",
             "A strength needs one piece of evidence: a diary page, one ink test, or a theme sentence you wrote clearly.",
@@ -1854,8 +1879,8 @@
                 "Strength and evidence",
                 "Next step"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U7-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1869,8 +1894,8 @@
         {
           "id": "F5-U7-L2",
           "title": "Structure for a portfolio overview",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U7-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "A portfolio overview uses four moves: one theme sentence, what the research workbook did, what the artwork or critical study shows, and the next step.",
             "The research workbook and the artwork or critical study are the two parts of the portfolio. The overview says how they support each other.",
@@ -1936,8 +1961,8 @@
                 "Workbook",
                 "Artwork or critical study"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U7-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1948,7 +1973,9 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     }
   ]
 }

@@ -1,0 +1,381 @@
+{
+  "lessons": [
+    {
+      "id": "F4-U3-L3",
+      "title": "十一月：走進社區——研究",
+      "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U3-L3.png",
+      "coverCredit": "自制 · VA-Nexus",
+      "subtitle": "喺課堂認識點樣走進社區，配過往案例參考。唔使出外做計劃。",
+      "cards": [
+        {
+          "title": "主題喺社區",
+          "body": "走進社區嘅主題由真實生活開始——人物、地方、習慣、物件。先由課室、食堂、校門、返學路或記憶入面，揀一件同社區有關嘅細節嚟睇。",
+          "image": "/content/learning-map-illustrations/met-open/437310.jpg",
+          "imageTitle": "The Boulevard Montmartre on a Winter Morning",
+          "imageArtist": "Camille Pissarro",
+          "imageYear": "1897",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "title": "觀察要問准",
+          "body": "用速寫同筆記睇同社區有關嘅細節：課室角落、食堂座位、校門、返學路，或者一段記憶。影人之前要問准，尊重私隱。",
+          "image": "/content/learning-map-illustrations/met-open/10450.jpg",
+          "imageTitle": "Fly Market",
+          "imageArtist": "William P. Chappel",
+          "imageYear": "1870s",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access",
+          "imageIntro": "畫面係城市街市同橋上人流，小販同路過嘅人都喺公共地方活動。觀察社區時，影人之前要問准。"
+        },
+        {
+          "title": "短訪問",
+          "body": "課堂短訪問可以問同學：課室、食堂、校門或返學路有邊件你平時冇留意嘅嘢。短問題、留白、記錄關鍵句。"
+        },
+        {
+          "title": "做一次直接觀察",
+          "body": "由課室、食堂、校門、返學路或記憶做一次直接觀察：一件你以前冇留意、但同社區有關嘅細節。寫清楚你見到咩、點解同地方同人有關。"
+        },
+        {
+          "title": "課堂練習",
+          "body": "呢課喺課堂走進社區，視覺日記每週繼續。練習由同社區有關嘅細節出發去做視覺藝術評賞。課堂唔用真實試卷。"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "社區研究時影人之前應該？",
+          "options": [
+            "唔使問",
+            "問准／尊重私隱",
+            "偷偷影",
+            "只影小朋友"
+          ],
+          "answer": "問准／尊重私隱",
+          "explain": "尊重同安全係研究底線。",
+          "image": "/content/learning-map-illustrations/met-open/333987.jpg",
+          "imageTitle": "The Photographer Sescau (Le Photographe Sescau)",
+          "imageArtist": "Henri de Toulouse-Lautrec",
+          "imageYear": "1894",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access",
+          "imageIntro": "海報見到攝影師正對住一個大人影相，鏡頭同人好近。呢幅提醒：社區研究時影人之前要問准，尊重私隱。"
+        },
+        {
+          "type": "mcq",
+          "question": "訪問之後點用資料？",
+          "options": [
+            "全部貼上網",
+            "揀有用故事發展主題",
+            "唔使記錄",
+            "照抄新聞標題"
+          ],
+          "answer": "揀有用故事發展主題",
+          "explain": "篩選同主題有關嘅內容。",
+          "image": "/content/learning-map-illustrations/met-open/10460.jpg",
+          "imageTitle": "Tea Party",
+          "imageArtist": "William P. Chappel",
+          "imageYear": "1870s",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access",
+          "imageIntro": "一班人喺屋外聚埋傾偈同作客。訪問之後要揀有用嘅故事嚟發展主題，唔好全部公開。"
+        },
+        {
+          "type": "fill",
+          "question": "視覺研究常用＿＿、速寫同筆記。",
+          "options": [],
+          "answer": "觀察",
+          "explain": "先觀察再記錄。",
+          "wordBank": [
+            "觀察",
+            "考試分",
+            "密碼",
+            "購物"
+          ],
+          "image": "/content/learning-map-illustrations/met-open/11618.jpg",
+          "imageTitle": "Artist Sketching at Stony Brook, New York (from McGuire Scrapbook)",
+          "imageArtist": "William Sidney Mount",
+          "imageYear": "1840",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access",
+          "imageIntro": "一個寫生嘅人對住地方做速寫。視覺研究常用觀察、速寫同筆記。"
+        },
+        {
+          "type": "match",
+          "question": "配對社區研究做法",
+          "options": [
+            "觀察",
+            "訪問",
+            "寫觀察"
+          ],
+          "answer": {
+            "觀察": "用課室材料記人物、地方、習慣、物件",
+            "訪問": "短問題，先問准，只留有用嘅句子",
+            "寫觀察": "一件你以前冇留意、但同社區有關嘅細節"
+          },
+          "explain": "三種做法都係課室研究，服務主題。",
+          "image": "/content/learning-map-illustrations/met-open/48893.jpg",
+          "imageTitle": "Woman Walking in the Snow",
+          "imageArtist": "Utagawa Hiroshige",
+          "imageYear": "1840s–early 1850s",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "order",
+          "question": "排好一次課室研究：整理已有材料 → 記錄前先問准 → 做短訪問 → 寫一次觀察。",
+          "options": [
+            "整理已有材料",
+            "記錄前先問准",
+            "做短訪問",
+            "寫一次觀察"
+          ],
+          "explain": "整理已有材料 → 記錄前先問准 → 做短訪問 → 寫一次觀察",
+          "image": "/content/learning-map-illustrations/met-open/813060.jpg",
+          "imageTitle": "A View of the Nieuwe Korenbeurs on the Damrak, Amsterdam, the Tower of the Oude Kerk Beyond",
+          "imageArtist": "Hermanus Petrus Schouten",
+          "imageYear": "ca. 1770",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "dualRead",
+          "question": "藝術評賞比較：左、右都同社區有關。各寫一句——你見到邊種視覺元素或組織原理？作品同地方、人有咩關係？",
+          "options": [
+            "左圖一句",
+            "右圖一句"
+          ],
+          "plate": {
+            "image": "/content/learning-map-illustrations/f4-pd/met-435839-canaletto-piazza-san-marco.jpg",
+            "title": "Piazza San Marco",
+            "artist": "Canaletto (Giovanni Antonio Canal)",
+            "year": "late 1720s",
+            "source": "Metropolitan Museum of Art, New York, NY",
+            "intro": "畫面以廣場地磚同兩旁拱廊拉開空間，遠景聖馬可教堂同鐘樓立喺正中。無數細小人影散落廣場，有人行過、有人聚埋。作品將威尼斯公共廣場寫成日常聚集同路過嘅地方。"
+          },
+          "right": {
+            "image": "/content/learning-map-illustrations/f4-pd/met-37093-hiroshige-fireworks-ryogoku.jpg",
+            "title": "Fireworks at Ryōgoku Bridge, from the series One Hundred Famous Views of Edo",
+            "artist": "Utagawa Hiroshige",
+            "year": "1858",
+            "source": "Metropolitan Museum of Art, New York, NY",
+            "intro": "夜空佔畫面上半，煙火同煙霞散開；下半係河面、船隻同兩岸燈火。橋同舟上聚集好多細小觀者。作品將江戶兩國橋寫成夏夜公眾一齊睇煙火嘅地方。"
+          },
+          "explain": "練習結構 · 唔係真題"
+        },
+        {
+          "type": "short",
+          "question": "寫你嘅觀察。提示：先寫你喺課室材料見到嘅細節，再寫佢點樣同社區有關。",
+          "options": [],
+          "explain": "練習結構 · 唔係真題",
+          "image": "/content/learning-map-illustrations/met-open/36005.jpg",
+          "imageTitle": "Mountain Market, Clearing Mist",
+          "imageArtist": "Xia Gui",
+          "imageYear": "early 13th century",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        }
+      ],
+      "artistIds": []
+    },
+    {
+      "id": "F4-U3-L4",
+      "title": "十一月：走進社區——發展同創作",
+      "coverImage": "/content/learning-map-illustrations/f4-covers/F4-U3-L4.png",
+      "coverCredit": "自制 · VA-Nexus",
+      "subtitle": "喺課堂睇過往案例，再用課堂練習將認識發展成創作。唔使出外做計劃。",
+      "cards": [
+        {
+          "title": "研究變創作",
+          "body": "用試驗物料，將直接觀察變成視覺藝術創作練習——紙、筆、黏土或其他課堂物料都可以。寫低你用咩物料同技巧。",
+          "image": "/content/learning-map-illustrations/met-open/44601.jpg",
+          "imageTitle": "The Cassia Grove Studio",
+          "imageArtist": "Wen Zhengming",
+          "imageYear": "ca. 1532",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "title": "寫入工作簿",
+          "body": "概念發展要寫入工作簿：文字／圖象草圖、試驗物料、改動原因。",
+          "image": "/content/learning-map-illustrations/met-open/437755.jpg",
+          "imageTitle": "In the Studio",
+          "imageArtist": "Alfred Stevens",
+          "imageYear": "1888",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "title": "學方法唔抄圖",
+          "body": "參考風格時：學方法，唔抄圖像；只用合法／自制參考。",
+          "image": "/content/learning-map-illustrations/met-open/41484.jpg",
+          "imageTitle": "Lofty Scholar among Streams and Mountains, in the manner of Juran",
+          "imageArtist": "Wang Jian",
+          "imageYear": "late 17th century",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "title": "三句講作品",
+          "body": "用三句講你點樣試驗物料：主題、做法、想觀眾感受到咩。對住簡短準則先自評或請同學寫一句。"
+        },
+        {
+          "title": "課堂練習",
+          "body": "呢課喺課堂練習發展同創作方法，並試驗物料同三句講解。課堂唔用公開試正式成績聲稱。"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "喺研究工作簿寫低發展，係為咗？",
+          "options": [
+            "交白卷",
+            "顯示諗法點演變",
+            "隱藏過程",
+            "只交成品相"
+          ],
+          "answer": "顯示諗法點演變",
+          "explain": "校本評核工作簿要寫低發展。",
+          "image": "/content/learning-map-illustrations/met-open/11141.jpg",
+          "imageTitle": "The Studio",
+          "imageArtist": "Winslow Homer",
+          "imageYear": "1867",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "mcq",
+          "question": "用藝術家風格時較穩妥係？",
+          "options": [
+            "直接下載他人作品當自己",
+            "學方法再用自己題材重做",
+            "唔標來源亂貼",
+            "改檔名就得"
+          ],
+          "answer": "學方法再用自己題材重做",
+          "explain": "學方法、用自己內容同合法圖。",
+          "image": "/content/learning-map-illustrations/met-open/51482.jpg",
+          "imageTitle": "Immortals' Studio by Stream and Bamboo",
+          "imageArtist": "Unidentified artist",
+          "imageYear": "18th century or later",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "mcq",
+          "question": "交作品時三句講解應包括？",
+          "options": [
+            "只講分數",
+            "主題、做法、想觀眾感受",
+            "只講天氣",
+            "只講價錢"
+          ],
+          "answer": "主題、做法、想觀眾感受",
+          "explain": "清楚溝通創作意圖。",
+          "image": "/content/learning-map-illustrations/met-open/853798.jpg",
+          "imageTitle": "The Studio of Prolonged Soughing",
+          "imageArtist": "You Yin",
+          "imageYear": "dated 1851",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "fill",
+          "question": "概念發展要記下改動嘅＿＿。",
+          "options": [],
+          "answer": "原因",
+          "wordBank": [
+            "原因",
+            "天氣",
+            "座號",
+            "廣告"
+          ],
+          "explain": "研究工作簿要見到你點解改。",
+          "image": "/content/learning-map-illustrations/met-open/10453.jpg",
+          "imageTitle": "House Raising",
+          "imageArtist": "William P. Chappel",
+          "imageYear": "1870s",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access",
+          "imageIntro": "街坊一齊撑起屋架，係社區入面共同做嘢嘅過程。發展視覺藝術創作時都要喺工作簿寫低改動原因。"
+        },
+        {
+          "type": "match",
+          "question": "配對創作記錄",
+          "options": [
+            "草圖",
+            "物料試驗",
+            "三句講解"
+          ],
+          "answer": {
+            "草圖": "記下想法點樣變",
+            "物料試驗": "比較邊種媒介更清楚",
+            "三句講解": "主題、做法、想觀眾感受"
+          },
+          "explain": "喺工作簿寫低發展，令課業變成睇得見嘅視覺藝術創作。",
+          "image": "/content/learning-map-illustrations/met-open/49549.jpg",
+          "imageTitle": "Anchorage on a rainy night",
+          "imageArtist": "Shen Zhou",
+          "imageYear": "dated 1477",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "order",
+          "question": "排好由研究到作品：揀一個想法 → 試一種媒介 → 記錄改動原因 → 用三句講作品。",
+          "options": [
+            "揀一個想法",
+            "試一種媒介",
+            "記錄改動原因",
+            "用三句講作品"
+          ],
+          "explain": "揀一個想法 → 試一種媒介 → 記錄改動原因 → 用三句講作品",
+          "image": "/content/learning-map-illustrations/met-open/40053.jpg",
+          "imageTitle": "Xiantang Estuary",
+          "imageArtist": "Xia Gui",
+          "imageYear": "ca. 1200",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        },
+        {
+          "type": "dualRead",
+          "question": "藝術評賞比較：左、右都同社區有關。各寫一句——你見到邊種視覺元素或組織原理？作品想帶出咩？",
+          "options": [
+            "左圖一句",
+            "右圖一句"
+          ],
+          "plate": {
+            "image": "/content/learning-map-illustrations/f4-pd/met-436095-daumier-third-class-carriage.jpg",
+            "title": "The Third-Class Carriage",
+            "artist": "Honoré Daumier",
+            "year": "1864",
+            "source": "Metropolitan Museum of Art, New York, NY",
+            "intro": "車廂入面，前景三位旅客坐得接近，身形同籃子佔去大部分畫面；後排仲有更多人影。光線由左面窗戶入嚟，衣著同姿勢對比較靜。作品將公共列車三等車廂寫成普通人一齊上路嘅情境。"
+          },
+          "right": {
+            "image": "/content/learning-map-illustrations/f4-pd/met-435702-bonheur-horse-fair.jpg",
+            "title": "The Horse Fair",
+            "artist": "Rosa Bonheur",
+            "year": "1852–55",
+            "source": "Metropolitan Museum of Art, New York, NY",
+            "intro": "巨大畫面由左至右排開奔走同受控嘅馬群，人同馬交織成斜向動勢。地面塵土同遠景樹列托出室外場地。作品將巴黎馬市寫成公開買賣、展示力氣同技藝嘅場所。"
+          },
+          "explain": "練習結構 · 唔係真題"
+        },
+        {
+          "type": "short",
+          "question": "用三句講一件課室作品。提示：主題一句、做法一句、想觀眾感受到咩一句。",
+          "options": [],
+          "explain": "練習結構 · 唔係真題",
+          "image": "/content/learning-map-illustrations/met-open/53223.jpg",
+          "imageTitle": "Mountain Landscape",
+          "imageArtist": "Tenshō Shūbun",
+          "imageYear": "early–mid-15th century",
+          "imageSource": "Metropolitan Museum of Art, New York, NY",
+          "imageLicense": "Public Domain · The Met Open Access"
+        }
+      ],
+      "artistIds": []
+    }
+  ]
+}
