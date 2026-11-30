@@ -618,9 +618,9 @@ html[data-soft-screen='focus'] main [data-ai-screen] {
   top: var(--platform-header-offset, 0px);
   z-index: 4;
   isolation: isolate;
-  background-color: #FFF9E9;
-  /* Cover the hairline where a rounded title can meet the plate edge. */
-  box-shadow: 0 0.4rem 0 #FFF9E9;
+  background-color: #ffffff;
+  /* Cover the hairline under the pinned controls. The year plate and the homework card carry their own cream. */
+  box-shadow: 0 0.4rem 0 #ffffff;
 }
 .quest-map-under {
   position: relative;
