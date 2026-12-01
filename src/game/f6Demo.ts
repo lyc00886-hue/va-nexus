@@ -7,8 +7,14 @@ import { contentJson } from '../i18n/content'
 import { perLocale } from '../i18n'
 import { fillAnswersOf, type ContentLesson } from './content'
 import { lessonFromContent } from './curriculum'
-import { artistsFromLesson, coverFromUnit } from './f4Media'
+import { f2f6SlidesPack } from './f2f6Slides'
+import { artistsFromLesson } from './f4Media'
+import { issuedF6File } from './issuedSources'
+import { coverForStudent } from './issuedPackImage'
+import { overlayIssuedUnits } from './issuedUnits'
 import type { Unit } from './types'
+
+const F6_SIGNED_UNIT_IDS = ['F6-U1-ORIENT'] as const
 
 export const F6_UNIT_IDS = [
   'F6-U1-ORIENT',
@@ -60,11 +66,11 @@ export function unitsFromF6File(raw: YearFile | null | undefined): Unit[] {
       id: unit.id ?? '',
       title: unit.title ?? '',
       subtitle: unit.intro ?? '',
-      ...coverFromUnit(unit),
+      ...coverForStudent(unit),
       nodes: lessons.map((lesson) => {
         const node = lessonFromContent(lesson, pool)
         const artists = artistsFromLesson(lesson)
-        return { ...node, demo: false, ...coverFromUnit(lesson), ...(artists ? { artists } : {}) }
+        return { ...node, demo: false, ...coverForStudent(lesson), ...(artists ? { artists } : {}) }
       }),
     }
   })
@@ -76,4 +82,9 @@ export function unitsFromF6File(raw: YearFile | null | undefined): Unit[] {
 }
 
 /** F.6 units for the active locale (memoised per locale). */
-export const getF6Units = perLocale<Unit[]>(() => unitsFromF6File(contentJson<YearFile>('f6-demo')))
+export const getF6Units = perLocale<Unit[]>((locale) => {
+  f2f6SlidesPack()
+  const live = contentJson<YearFile>('f6-demo', locale)
+  const issued = issuedF6File(locale)
+  return unitsFromF6File({ ...live, units: overlayIssuedUnits(live.units, issued.units, F6_SIGNED_UNIT_IDS) })
+})

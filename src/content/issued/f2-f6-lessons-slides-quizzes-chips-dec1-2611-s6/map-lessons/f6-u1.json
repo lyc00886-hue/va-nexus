@@ -1,0 +1,187 @@
+{
+  "draftKind": "issued-f2-f6-content-soft-go-dec1-2611-s6",
+  "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff",
+  "locale": "zh-Hant",
+  "note": "呢份係中二至中六課堂卡面嘅已簽發學生面文案草稿 s6。只將檔案頭同單元狀態字改成已簽發用字，跟已簽發中一課堂慣例。課文、封面同題目正文唔改。已改走舊專名，改用三個學習範疇同指引 4.3.2 五項互相關連、次序可以靈活調動嘅評賞活動。簽發用字唔等於 typography 再核、Doc QA、Soft GO 明示簽發、開線、Live Soft QA、prod-spot、CLOSE。未過 Soft Coord typography 再核同明示簽發之前，唔覆寫十八套 Gamma 原片。中四單元二仍然暫停不上線。中四單元三第 3、4 課仍然 HOLD。",
+  "sourceDraft": "/workspace/va-nexus-qa/edb-guide-corrected-copy-dec1-2611/map-lessons/f6-corrected.json",
+  "sourceSha256": "e9ce4d8cfbbc06da4a6bcf663bcc2353bef9880a3d01b9ade6f25b7fe6dfffe7",
+  "units": [
+    {
+      "id": "F6-U1-ORIENT",
+      "title": "中六視藝起步：視覺日記同作品集整理",
+      "intro": "呢個單元帶你開始中六視藝。你會繼續每週視覺日記，並用結構去檢查同整理作品集。課堂只講方法，唔會放入學校行政程序或學年日程。",
+      "coverImage": "images/frames/classroom-object-frame.png",
+      "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F6-U1-L1",
+          "title": "中六起步：視覺日記同學習習慣",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "中六起步係將每週視覺日記繼續落去，並將學習習慣寫得具體：幾時記、記幾多、下週問咩。",
+            "一頁仍然可以有速寫、一句觀察、同一個未解問題。習慣係重複呢三樣，唔係一次寫很長。",
+            "記錄留喺課室，用已有材料就得。",
+            "課堂只講方法。日記慢慢記就得。",
+            "呢課以視覺日記習慣同作品集整理清單為核心。畫面用課室物件框，唔放作品集示例或真實試卷圖。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "中六呢課視覺日記最主要嘅用途係？",
+              "options": [
+                "只背年份，其他唔使睇",
+                "整理已經做過嘅試驗同決定，方便之後揀頁放入作品集",
+                "用嚟交真實試卷同只寫分數",
+                "取代整份作品集"
+              ],
+              "answer": "整理已經做過嘅試驗同決定，方便之後揀頁放入作品集",
+              "explain": "視覺日記用嚟整理已經做過嘅試驗同決定。呢課仍然係校內練習同學校參考。"
+            },
+            {
+              "type": "fill",
+              "question": "視覺日記頁尾要寫：下一步，同＿＿。",
+              "options": [],
+              "answer": "依據",
+              "explain": "依據講你點樣決定下一步。唔好只寫「繼續畫」。",
+              "wordBank": [
+                "依據",
+                "分數",
+                "只背年份，其他唔使睇",
+                "只抄標題就算完"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配對整理頁三項",
+              "options": [
+                "已完成",
+                "未完成",
+                "缺口"
+              ],
+              "answer": {
+                "已完成": "已經做過同已經決定咗嘅",
+                "未完成": "仲未做完或仲未決定",
+                "缺口": "仲欠證據、試驗或出處嘅位置"
+              },
+              "explain": "今日用一頁整理，唔使一次過重做全年。"
+            },
+            {
+              "type": "order",
+              "question": "將中六視覺日記整理步驟排好。",
+              "options": [
+                "列已完成",
+                "列未完成",
+                "列缺口",
+                "寫下一步同依據"
+              ],
+              "explain": "三欄先寫，再寫下一步同依據。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫一個缺口。右邊寫下一步同依據。各寫一句。",
+              "options": [
+                "缺口",
+                "下一步同依據"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。頁尾註「校內練習 · 學校參考」。",
+              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L1.png",
+              "imageCredit": "自製 · VA-Nexus"
+            },
+            {
+              "type": "short",
+              "question": "完成一頁整理：已完成、未完成、缺口，同下一步加依據。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。課堂只練方法，唔會當考試卷或只寫分數。"
+            }
+          ]
+        },
+        {
+          "id": "F6-U1-L2",
+          "title": "作品集檢查同整理",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "作品集檢查係用一份清單睇自己有咩、缺咩：主題句、研究證據、媒介試驗、作品／評賞頁。",
+            "整理係將已有材料分組，唔係填一份行政表格，亦唔係抄學年日程。",
+            "缺嘅一項只寫一個補法，而且係課室做得到嘅。",
+            "課堂只講方法，唔會放入學校行政程序。",
+            "呢課以視覺日記習慣同作品集整理清單為核心。畫面用課室物件框，唔放作品集示例或真實試卷圖。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "作品集缺口檢查，最主要係做咩？",
+              "options": [
+                "同同學比分數同名次",
+                "對住作品集兩部分同六步，找出仲欠嘅證據或步驟",
+                "交真實試卷取代缺口表",
+                "用只寫分數填滿所有空位"
+              ],
+              "answer": "對住作品集兩部分同六步，找出仲欠嘅證據或步驟",
+              "explain": "缺口檢查係結構練習，唔係官方評核。"
+            },
+            {
+              "type": "fill",
+              "question": "作品集兩部分係研究工作簿，同四件（藝術作品／評賞研究）；四件入面最少一件要係＿＿。",
+              "options": [],
+              "answer": "藝術作品",
+              "explain": "檢查時要確認最少一件係藝術作品。",
+              "wordBank": [
+                "藝術作品",
+                "只寫分數",
+                "真實試卷",
+                "行政表格"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配對作品集檢查三項",
+              "options": [
+                "兩部分",
+                "六步",
+                "下一步"
+              ],
+              "answer": {
+                "兩部分": "研究工作簿，同四件（藝術作品／評賞研究）",
+                "六步": "主題探索、參考研究、草圖發展、媒材試驗、作品製作、反思評鑑",
+                "下一步": "最快可補嘅一項，同依據"
+              },
+              "explain": "六步鎖定名稱唔好改。揀一項最快可補，寫依據。"
+            },
+            {
+              "type": "order",
+              "question": "將作品集缺口檢查步驟排好。",
+              "options": [
+                "核對兩部分齊唔齊",
+                "核對最少一件係藝術作品",
+                "沿六步逐項標示完成、進行中或缺口",
+                "寫最快可補嘅一項同依據"
+              ],
+              "explain": "先核對結構，再沿六步檢查，最後寫最快可補嘅一項同依據。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫你揀咗邊一項最快可補。右邊寫依據。各寫一句。",
+              "options": [
+                "最快可補嘅一項",
+                "依據"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。呢課仍然係校內練習同學校參考。",
+              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L2.png",
+              "imageCredit": "自製 · VA-Nexus"
+            },
+            {
+              "type": "short",
+              "question": "完成缺口檢查表，並寫一句：最快可補嘅一項，同依據。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。課堂只練方法，唔會當考試卷或只寫分數。"
+            }
+          ]
+        }
+      ],
+      "draftKind": "issued-f2-f6-content-soft-go-dec1-2611-s6",
+      "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff"
+    }
+  ]
+}

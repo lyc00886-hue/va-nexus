@@ -3,6 +3,7 @@ import type { Unit } from '../../game/types'
 import { t, type MessageKey } from '../../i18n'
 import { UnitImageCard, LessonTrail } from './ClassroomTrail'
 import { F4SlidesEntry } from './F4SlidesEntry'
+import { IssuedSlidesEntry } from './IssuedSlidesEntry'
 import { LessonPlayer } from './LessonPlayer'
 import { OfficialUnitHeader } from './OfficialFormat'
 
@@ -37,6 +38,7 @@ export function F4YearList({
         </p>
       ) : null}
       {gradeKey === 'map.grade.f4' ? <F4SlidesEntry /> : null}
+      <IssuedSlidesEntry unitIds={units.map((unit) => unit.id)} />
       <ol data-classroom-units className="space-y-3">
         {units.map((unit) => {
           const selected = unit.id === open?.id

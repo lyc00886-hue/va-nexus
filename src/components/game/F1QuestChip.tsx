@@ -9,7 +9,7 @@ export function F1QuestChip({ form, onChoose }: { form: QuestFormId; onChoose: (
   const { locale } = useT()
   const selected = form === F1_QUEST_CHIP.id
   return (
-    <div data-f1-quest-chip className="mt-2">
+    <div data-f1-quest-chip className="mt-2 w-fit">
       <button
         type="button"
         data-quest-chip={F1_QUEST_CHIP.id}
