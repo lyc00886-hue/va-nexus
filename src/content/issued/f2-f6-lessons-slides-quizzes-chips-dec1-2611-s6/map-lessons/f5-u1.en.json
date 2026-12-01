@@ -1,0 +1,185 @@
+{
+  "draftKind": "issued-f2-f6-content-soft-go-dec1-2611-s6",
+  "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff",
+  "locale": "en",
+  "note": "This is the issued Form 2 to Form 6 classroom-card student-facing copy draft s6. Only the file header and unit status wording are retargeted to issued-status wording, following the issued Form 1 lesson convention. Lesson cards, covers, and question bodies are unchanged. Issuance wording is not typography rematch, Doc QA, an express Soft GO sign-off, a wire-open, Live Soft QA, prod-spot, or CLOSE. Until Soft Coord typography rematch and an express sign-off, do not overwrite the eighteen original Gamma decks. Form 4 Unit 2 remains paused off the live line. Form 4 Unit 3 Lessons 3 and 4 remain on HOLD.",
+  "sourceDraft": "/workspace/va-nexus-qa/edb-guide-corrected-copy-dec1-2611/map-lessons/f5-corrected.en.json",
+  "sourceSha256": "de1a4d20bee4c6b621fe27f7a4d6525f5c7c2fd65346ad0c977e9e5cabf918c1",
+  "units": [
+    {
+      "id": "F5-U1-ORIENT",
+      "title": "Form 5 VA start: public-exam structure and visual diary",
+      "intro": "This unit starts Secondary 5 Visual Arts. You will revisit the three learning areas (visual arts knowledge, visual arts appreciation, and visual arts making), learn how the two public-exam papers differ in structure, and continue the weekly visual diary. Lessons cover structure and method only, and will not use real exam papers or mark-only student sheets.",
+      "coverImage": "images/frames/classroom-object-frame.png",
+      "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F5-U1-L1",
+          "title": "Form 5 start: course review and the two public-exam papers",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Form 5 visual arts starts with a review. The three learning areas are still visual arts knowledge, visual arts appreciation, and visual arts making, and you keep practising all three.",
+            "The public exam has two papers. You choose Paper 1 or Paper 2. Paper 1 begins with a flat-work requirement; Paper 2 follows the design task as set.",
+            "Appreciation practice: describe the forms you see, then note a possible cultural situation. Making practice: choose one medium and try one small step.",
+            "Lessons teach structure and method only. They do not use real public exam papers or mark-only student sheets."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "How many papers does the public exam have, and how do students usually choose within each paper?",
+              "options": [
+                "There is only one paper, and every question must be done",
+                "There are two papers; in each paper you usually complete one question",
+                "There are three papers, and a a mark-only sheet must be submitted",
+                "The number of papers is announced only at the last minute each year"
+              ],
+              "answer": "There are two papers; in each paper you usually complete one question",
+              "explain": "The public exam has two papers. In each paper you usually complete one question. This lesson will not use real exam papers or mark-only sheets."
+            },
+            {
+              "type": "fill",
+              "question": "The exam-practice field is labelled “＿＿”; the class will not use real exam papers.",
+              "options": [],
+              "answer": "not real papers",
+              "explain": "The label is “exam-practice field (not real papers)”. Today you learn structure only.",
+              "wordBank": [
+                "not real papers",
+                "a a mark-only sheet",
+                "Only memorise years and skip everything else",
+                "only the title"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the two main parts",
+              "options": [
+                "public exam",
+                "school-based assessment"
+              ],
+              "answer": {
+                "public exam": "there are two papers; in each paper you usually complete one question",
+                "school-based assessment": "it has another structure, which you will learn in a later unit"
+              },
+              "explain": "The public exam and school-based assessment are two different structures. Today you only learn the two public-exam papers first."
+            },
+            {
+              "type": "order",
+              "question": "Put today's classroom practice steps in order. This is one classroom plan, not a single required official order.",
+              "options": [
+                "Choose a classroom object or your own sketch",
+                "Look closely",
+                "Write down what you can see",
+                "Then write a feeling or judgement, with a reason",
+                "Put it into your visual diary or research workbook"
+              ],
+              "explain": "This sequence is one way to practise. The guide's appreciation activities are related and may be used flexibly. There is no single required official order."
+            },
+            {
+              "type": "dualRead",
+              "question": "On the left, write how many papers the public exam has, and how a question is usually chosen in each paper. On the right, write whether school-based assessment uses the same structure as the public exam. One sentence each.",
+              "options": [
+                "public-exam structure",
+                "school-based assessment"
+              ],
+              "explain": "Practice structure · not a real exam paper. If a class diagram appears beside the question, treat it only as structure practice, not as a verified masterpiece.",
+              "image": "/content/learning-map-illustrations/f5-dualread/F5-U1-L1.png",
+              "imageCredit": "Self-made · VA-Nexus"
+            },
+            {
+              "type": "short",
+              "question": "Write how many papers the public exam has, and how a question is usually chosen in each paper. Then, using a classroom object or your own sketch, write one sentence each for description, analysis, interpretation, and evaluation.",
+              "options": [],
+              "explain": "This is school practice and a school reference. 0 real exam papers, 0 mark-only sheets.",
+              "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+            }
+          ]
+        },
+        {
+          "id": "F5-U1-L2",
+          "title": "Weekly visual diary: research and record",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "A weekly visual diary is a habit of research and record. One page can hold a sketch, one observation, and one open question.",
+            "Keep the record in class. Use photos and objects you already have, or materials your teacher provides.",
+            "Research can ask: what forms do you see, what might they be for, and which medium will you try next week?",
+            "Note the diary gently. This page does not use a real exam paper as a model."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What is the most suitable relationship between the visual diary and the portfolio?",
+              "options": [
+                "The visual diary can fully replace the portfolio",
+                "The visual diary is for recording process; later you choose useful pages for the portfolio",
+                "The visual diary is only for pasting mark-only sheets",
+                "The visual diary must be marked every day"
+              ],
+              "answer": "The visual diary is for recording process; later you choose useful pages for the portfolio",
+              "explain": "The visual diary does not replace the portfolio; it is for recording process."
+            },
+            {
+              "type": "fill",
+              "question": "The visual diary does not＿＿ the portfolio.",
+              "options": [],
+              "answer": "replace",
+              "explain": "Later you choose useful pages for the portfolio.",
+              "wordBank": [
+                "replace",
+                "cancel",
+                "score",
+                "Only memorise years and skip everything else"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match starting practices for the visual diary",
+              "options": [
+                "each page should have",
+                "today’s three panels",
+                "later"
+              ],
+              "answer": {
+                "each page should have": "date, materials, observation, and next step",
+                "today’s three panels": "observation, trial, and next step",
+                "later": "choose useful pages for the portfolio"
+              },
+              "explain": "You may also add a sketch. This lesson is still structure practice."
+            },
+            {
+              "type": "order",
+              "question": "Put today’s visual-diary page steps in order.",
+              "options": [
+                "Write the date and materials",
+                "Write an observation",
+                "Write a trial",
+                "Write the next step"
+              ],
+              "explain": "After the date and materials, write the three panels: observation, trial, and next step."
+            },
+            {
+              "type": "dualRead",
+              "question": "On the left, write what you observed today. On the right, write what you want to try next. One sentence each.",
+              "options": [
+                "observation",
+                "next step"
+              ],
+              "explain": "Practice structure · not a real exam paper. Do not hand in a real exam paper or a a mark-only sheet.",
+              "image": "/content/learning-map-illustrations/f5-dualread/F5-U1-L2.png",
+              "imageCredit": "Self-made · VA-Nexus"
+            },
+            {
+              "type": "short",
+              "question": "Complete today’s visual-diary page: date, materials, observation, trial, and next step.",
+              "options": [],
+              "explain": "This is school practice and a school reference. 0 real exam papers, 0 mark-only sheets."
+            }
+          ]
+        }
+      ],
+      "draftKind": "issued-f2-f6-content-soft-go-dec1-2611-s6",
+      "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff"
+    }
+  ]
+}

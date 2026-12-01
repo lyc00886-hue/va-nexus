@@ -10,12 +10,18 @@
  * The map chrome and unit cards do not show a syllabus year.
  */
 import { contentJson } from '../i18n/content'
-import { perLocale, t, type MessageKey } from '../i18n'
+import { getLocale, perLocale, t, type MessageKey } from '../i18n'
 import { applyCommunityLessonCopy } from './communityCases'
 import { fillAnswersOf, type ContentLesson } from './content'
 import { lessonFromContent } from './curriculum'
-import { artistsFromLesson, coverFromUnit } from './f4Media'
+import { f2f6SlidesPack } from './f2f6Slides'
+import { artistsFromLesson } from './f4Media'
+import { issuedF4File } from './issuedSources'
+import { coverForStudent } from './issuedPackImage'
+import { overlayIssuedUnits } from './issuedUnits'
 import type { Unit } from './types'
+
+const F4_SIGNED_UNIT_IDS = ['F4-U1-ORIENT', 'F4-U4-SELF-RESEARCH', 'F4-U5-ART-HIST', 'F4-U6-THEME-SEEDS'] as const
 
 export const F4_UNIT_IDS = [
   'F4-U1-ORIENT',
@@ -83,9 +89,15 @@ function mergeCommunityHold(raw: F4File, hold: HoldFile): F4File {
   }
 }
 
-/** Issued pack plus the held community-art lessons. Unit 2 stays an empty pause. */
+/** Live pack, with signed units replaced. Unit 2 stays an empty pause. Unit 3 lessons 3 and 4 stay the community hold. */
 export function f4ContentPack(): F4File {
-  return mergeCommunityHold(contentJson<F4File>('f4-demo'), contentJson<HoldFile>('f4-u3-community-live'))
+  const locale = getLocale()
+  const live = contentJson<F4File>('f4-demo', locale)
+  const issued = issuedF4File(locale)
+  return mergeCommunityHold(
+    { ...live, units: overlayIssuedUnits(live.units, issued.units, F4_SIGNED_UNIT_IDS) },
+    contentJson<HoldFile>('f4-u3-community-live', locale),
+  )
 }
 
 export function unitsFromF4File(raw: F4File | null | undefined): Unit[] {
@@ -104,12 +116,12 @@ export function unitsFromF4File(raw: F4File | null | undefined): Unit[] {
         id: unit.id ?? '',
         title: unit.title ?? '',
         subtitle: unit.intro ?? '',
-        ...coverFromUnit(unit),
+        ...coverForStudent(unit),
         nodes: lessons.map((lesson) => {
           const node = lessonFromContent(lesson, pool)
           const artists = artistsFromLesson(lesson)
           return applyCommunityLessonCopy(
-            { ...node, demo: false, ...coverFromUnit(lesson), ...(artists ? { artists } : {}) },
+            { ...node, demo: false, ...coverForStudent(lesson), ...(artists ? { artists } : {}) },
             (key) => t(key as MessageKey),
           )
         }),
@@ -119,4 +131,7 @@ export function unitsFromF4File(raw: F4File | null | undefined): Unit[] {
 }
 
 /** F.4 units for the active locale (memoised per locale). */
-export const getF4Units = perLocale<Unit[]>(() => unitsFromF4File(f4ContentPack()))
+export const getF4Units = perLocale<Unit[]>(() => {
+  f2f6SlidesPack()
+  return unitsFromF4File(f4ContentPack())
+})

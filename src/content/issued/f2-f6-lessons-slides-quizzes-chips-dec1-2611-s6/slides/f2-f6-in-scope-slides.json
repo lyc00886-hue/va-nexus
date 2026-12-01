@@ -1,0 +1,4324 @@
+{
+  "draftKind": "issued-f2-f6-content-soft-go-slide-copy-dec1-2611-s6",
+  "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff",
+  "keep": {
+    "cream": "#FFF9E9",
+    "teal": "#0D9488"
+  },
+  "doNotOverwriteGamma": true,
+  "note": {
+    "zh-Hant": "呢份係中二至中六範圍投影片嘅已簽發學生面文案草稿 s6。只刪走標題卡上面學生可見嘅草稿說明，並將檔案頭改成已簽發狀態字，跟已簽發中一投影片慣例。單元標題、「校內練習 · 學校參考」同其後單元介紹正文唔改。簽發用字唔等於 typography 再核、Doc QA、Soft GO 明示簽發、開線、Live Soft QA、prod-spot、CLOSE。未過 Soft Coord typography 再核同明示簽發之前，唔覆寫十八套 Gamma 原片，亦唔覆寫官方 CCMF 同已上線社區藝術投影片。官方 SoftMotion 仍然 OFF。中四單元二仍然暫停不上線。中四單元三第 3、4 課仍然 HOLD。",
+    "zh-Hans": "这份是中二至中六范围投影片的已签发学生面文案草稿 s6。只删走标题卡上学生可见的草稿说明，并把档案头改成已签发状态字，跟已签发中一投影片惯例。单元标题、「校内练习 · 学校参考」和其后单元介绍正文不改。签发用字不等于 typography 再核、Doc QA、Soft GO 明示签发、开线、Live Soft QA、prod-spot、CLOSE。未过 Soft Coord typography 再核和明示签发之前，不覆写十八套 Gamma 原片，也不覆写官方 CCMF 和已上线社区艺术投影片。官方 SoftMotion 仍然 OFF。中四单元二仍然暂停不上线。中四单元三第 3、4 课仍然 HOLD。",
+    "en": "This is the issued Form 2 to Form 6 slide student-facing copy draft s6. Only the student-visible draft disclaimer on title cards is removed, and the file header is retargeted to issued-status wording, following the issued Form 1 slides convention. Unit titles, the school-practice line, and the unit intro body are unchanged. Issuance wording is not typography rematch, Doc QA, an express Soft GO sign-off, a wire-open, Live Soft QA, prod-spot, or CLOSE. Until Soft Coord typography rematch and an express sign-off, do not overwrite the eighteen original Gamma decks, the official CCMF deck, or the live community-art deck. Official SoftMotion stays OFF. Form 4 Unit 2 remains paused off the live line. Form 4 Unit 3 Lessons 3 and 4 remain on HOLD."
+  },
+  "units": [
+    {
+      "id": "F2-U1-PEN",
+      "gammaId": "4wlzmrsallyafm2",
+      "title": {
+        "zh-Hant": "針筆同線：慢慢畫、清楚記"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F2-U1-PEN.read.txt",
+      "imageDefault": "images/pd/met-370468.jpg",
+      "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageLicense": "Public Domain",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "針筆同線：慢慢畫、清楚記 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元用針筆（或幼纖維筆）學慢慢畫、清楚記。墨水難擦，先用鉛筆輕輕起稿，再落墨。\n\n筆尖唔好大力撳。蓋好筆蓋，唔對住人揮。\n\n呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F2-U1-L1",
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "先起淡稿，再落穩定幼線",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "針筆墨水難擦。請先用鉛筆輕輕定大形，再沿輪廓慢慢落墨。筆尖唔好大力撳。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "若線顫抖或走出邊緣，唔使即刻丟紙。你可將佢當成第二條結構線，或喺旁邊註「呢段較抖」。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "寫一句：邊一段線最穩，你當時畫得較慢定較快？"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "蓋好筆蓋。呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "課堂以你自己嘅針筆線稿為核心。另外可對照林布蘭鋼筆淡墨習作《Study Sheet with Three Women and a Boy》（約 1638–39，The Met object 370468，Public Domain），睇點、線點樣慢慢記。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F2-U1-L2",
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "點、短線、排線：記錄質感",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "用針筆做三格，每格對住一種課室表面：\n\n- 點：疏同密；\n- 短線：可跟住紋理方向；\n- 排線：平行或輕輕交叉。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "寫一句：邊種方法較適合記錄粗糙表面？點解？"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "筆尖唔好當鑽子大力戳紙。呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "課堂以你自己嘅針筆線稿為核心。另外可對照林布蘭鋼筆淡墨習作《Study Sheet with Three Women and a Boy》（約 1638–39，The Met object 370468，Public Domain），睇點、線點樣慢慢記。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 13,
+          "role": "lesson-title",
+          "lessonId": "F2-U1-L3",
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "清楚線稿小挑戰：一件物件，一個畫面",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "挑戰：完成一幅令人一眼見到主體嘅線稿。只畫一件物件。背景可以好簡，甚至留空。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "先淡稿，再落墨。喺一處加上點、短線或排線，幫個表面更清楚，唔使全圖填滿。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "寫一句形式分析：你點樣令主體先行出嚟？"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F2-U1-L3",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/met-370468.jpg",
+          "imageCredit": "Rembrandt — Study Sheet with Three Women and a Boy, ca. 1638–39, pen and brown ink · Public Domain · https://www.metmuseum.org/art/collection/search/370468",
+          "zh-Hant": [
+            "課堂以你自己嘅針筆線稿為核心。另外可對照林布蘭鋼筆淡墨習作《Study Sheet with Three Women and a Boy》（約 1638–39，The Met object 370468，Public Domain），睇點、線點樣慢慢記。"
+          ],
+          "imageLicense": "Public Domain"
+        }
+      ]
+    },
+    {
+      "id": "F2-U2-PRINTMAKING",
+      "gammaId": "jbr97fgchvbst5s",
+      "title": {
+        "zh-Hant": "簡單版畫：泡沫、印章、單刷"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F2-U2-PRINTMAKING.read.txt",
+      "imageDefault": "images/pd/met-45434.jpg",
+      "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageLicense": "Public Domain",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "簡單版畫：泡沫、印章、單刷 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元用課室方便嘅簡單版畫：泡沫壓線、印章、同單刷。唔需要腐刻機或大型壓印機。\n\n顏料薄薄一層，先試印再正式印。桌要墊紙，手洗乾淨先摸其他作業。\n\n呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F2-U2-L1",
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "泡沫壓線：一塊可印嘅版",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "用鉛筆或筆尾，喺泡沫上面慢慢壓線，令線凹陷。唔好穿破。今日先製版，下一課先印。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "圖案請自己設計：可以係你名嘅一個字母變形、一件課室物件，或一個有趣符號。唔好將國旗、國徽或其他國家象徵剪出嚟、塗改或隨意當裝飾。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "寫一句：你壓得較深嘅線，預計印出嚟會點？"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "課堂用泡沫、印章或單刷完成你自己嘅印。另外可對照葛飾北齋《神奈川沖浪裏》（約 1830–32，The Met object 45434，Public Domain），睇一塊版點樣印成畫面。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F2-U2-L2",
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "試印同正式印：壓力同顏料",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "先薄薄上色，印一張試印。睇清楚邊度太淡、邊度太糊，再調整顏料或壓力，印第二張。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "用匙羹背或指腹喺紙背均勻畫圈，唔好大力一戳。兩張並排，寫一句：調整之後有咩分別？"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "印完洗手再摸日記。呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "課堂用泡沫、印章或單刷完成你自己嘅印。另外可對照葛飾北齋《神奈川沖浪裏》（約 1830–32，The Met object 45434，Public Domain），睇一塊版點樣印成畫面。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 13,
+          "role": "lesson-title",
+          "lessonId": "F2-U2-L3",
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "單刷一次：獨一無二嘅痕跡",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "單刷通常只得一次較清楚嘅印，同可以重複蓋嘅印章唔同。今日喺墊板或膠袋薄薄畫畫，蓋紙，由一角慢慢揭起。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "你可以將痕跡留作抽象，或加少少線令佢變成一個形。寫一句：單刷同上一課可重複嘅印，有咩分別？"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F2-U2-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/met-45434.jpg",
+          "imageCredit": "Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print · Public Domain · https://www.metmuseum.org/art/collection/search/45434",
+          "zh-Hant": [
+            "課堂用泡沫、印章或單刷完成你自己嘅印。另外可對照葛飾北齋《神奈川沖浪裏》（約 1830–32，The Met object 45434，Public Domain），睇一塊版點樣印成畫面。"
+          ],
+          "imageLicense": "Public Domain"
+        }
+      ]
+    },
+    {
+      "id": "F2-U3-INK",
+      "gammaId": "gvl83i77qud1ii3",
+      "title": {
+        "zh-Hant": "課堂水墨：濃淡、留白、一筆試驗"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F2-U3-INK.read.txt",
+      "imageDefault": "images/pd/cma-1982.54.jpg",
+      "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageLicense": "CC0",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "課堂水墨：濃淡、留白、一筆試驗 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元用課堂水墨套裝，試濃淡、留白同一筆。呢度只作入門試驗，唔會變成全年書法課，亦唔會講完所有名家。\n\n畫面用學生素描框。今日以你自己嘅試驗為核心，唔好自行搜圖當作真跡。\n\n呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F2-U3-L1",
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "濃淡同筆毛：先認識工具",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "課堂水墨係一種源遠流長嘅傳統媒介。今日我哋先認識工具，學調濃同淡，再試中鋒同一筆側鋒。呢唔係全年書法課。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "請你完成：兩格濃淡、一筆中鋒、一筆側鋒。每格用三幾個字記發生咗咩。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "畫面用學生素描框。今日以你自己嘅試驗為核心，唔好自行搜圖當作真跡。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "用完洗筆、墊桌清理。呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "課堂以你自己嘅濃淡、留白同一次性筆試驗為核心。另外可對照鄭燮《竹石圖》（1765，Cleveland accession 1982.54，CC0），睇竹葉濃淡同留白。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F2-U3-L2",
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "留白同乾濕：令畫面可以透氣",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "先用極淡鉛筆輕輕圈出一塊你想留空嘅位置，再開始落墨。留白係你安排嘅，唔係畫漏。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "再試：一筆較濕，一筆較乾。寫一句形式分析：留白令畫面望落點？"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "仍然以你自己嘅試驗為核心。唔好自行補上未核對授權嘅圖。呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "課堂以你自己嘅濃淡、留白同一次性筆試驗為核心。另外可對照鄭燮《竹石圖》（1765，Cleveland accession 1982.54，CC0），睇竹葉濃淡同留白。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 13,
+          "role": "lesson-title",
+          "lessonId": "F2-U3-L3",
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "一筆之後：完成細試驗畫",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "挑戰：用盡量少嘅筆，完成一幅細試驗畫，並留有一塊清楚留白。主題可以係一條枝、一件課室物件、一塊石形，或抽象結構。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "畫完寫兩句：\n\n- 整體感受；\n- 我學方法，自己試；我用自己試驗，唔假裝見過真跡。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "呢句幫你記住：認識同尊重傳統媒介，係靠認真試驗，唔係靠隨便下載一幅圖。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F2-U3-L3",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/cma-1982.54.jpg",
+          "imageCredit": "Zheng Xie — Bamboo and Rock (1765) · CC0 · https://clevelandart.org/art/1982.54",
+          "zh-Hant": [
+            "課堂以你自己嘅濃淡、留白同一次性筆試驗為核心。另外可對照鄭燮《竹石圖》（1765，Cleveland accession 1982.54，CC0），睇竹葉濃淡同留白。"
+          ],
+          "imageLicense": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "F2-U4-CLAY",
+      "gammaId": "wvwwjqy6dogfxzl",
+      "title": {
+        "zh-Hant": "可以捏嘅形：風乾泥或橡皮泥"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F2-U4-CLAY.read.txt",
+      "imageDefault": "images/frames/student-sketch-frame.png",
+      "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "可以捏嘅形：風乾泥或橡皮泥 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元用風乾泥或橡皮泥捏形。唔需要窯。重點係手感、接位同可以站穩。\n\n風乾泥會乾硬，未完成要用膠袋包好。橡皮泥可重用，但唔好混入沙石。\n\n呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F2-U4-L1",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "捏、壓、接：三個手勢",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "用風乾泥或橡皮泥，做三個細樣本：捏、壓、接。接位要摩擦至有少少熱或黏，風乾泥可加一丁點水。然後輕輕提起，睇會唔會掉。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "桌要墊板。碎泥掃返喺墊板上，唔好掉入地或水槽大量沖走。未完成就包好。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "寫一句：邊一個接位最穩，你做咗咩？"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "課堂以你自己捏、壓、接嘅風乾泥或橡皮泥為核心。今次未放入歷史名窯作品，避免將石胎釉下彩器當成風乾泥示範。畫面用學生素描框記錄你自己嘅形。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F2-U4-L2",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "一件可以站或躺穩嘅細立體",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "組合至少兩種手勢，完成一件細立體。建議先做底座，再接部件。大細約一隻手掌到一本書。主題可以係生物、細容器、想象機械，或純粹形。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "輕輕測試：可以站定或躺穩，唔好用力拍桌。風乾泥未乾透之前小心搬。橡皮泥完成後可重塑，但今日請保留一件作為記錄。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "寫一句：我用咗邊兩種手勢。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 13,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L2",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "課堂以你自己捏、壓、接嘅風乾泥或橡皮泥為核心。今次未放入歷史名窯作品，避免將石胎釉下彩器當成風乾泥示範。畫面用學生素描框記錄你自己嘅形。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 14,
+          "role": "lesson-title",
+          "lessonId": "F2-U4-L3",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "兩個角度速寫，記住可以捏嘅形",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "對住你自己嘅泥立體，畫兩個角度。喺速寫旁邊標出接位。寫一句：換角度之後你新見到咩結構？"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "將物料名稱、接位經驗同速寫放入過程記錄。呢度仍然係初中基礎，唔係高中作品集評核。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F2-U4-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "課堂以你自己捏、壓、接嘅風乾泥或橡皮泥為核心。今次未放入歷史名窯作品，避免將石胎釉下彩器當成風乾泥示範。畫面用學生素描框記錄你自己嘅形。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        }
+      ]
+    },
+    {
+      "id": "F2-U5-THEME-STORY",
+      "gammaId": "7wkb3rpyg5qrx78",
+      "title": {
+        "zh-Hant": "小主題同小故事：由物件變成畫面"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F2-U5-THEME-STORY.read.txt",
+      "imageDefault": "images/pd/cma-1980.37.jpg",
+      "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageLicense": "CC0",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "小主題同小故事：由物件變成畫面 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元幫你由一件物件出發，寫一條小主題問題，再畫成畫面或小故事。主題要夠窄，先至可以堂內完成。\n\n媒介請喺已學過嘅範圍揀。呢唔係公開試訓練。\n\n呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F2-U5-L1",
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "由一件物件寫成主題問題",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "揀一件可見物件。寫三條主題問題草案，再揀一條最窄、可以畫或做出嚟嘅。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "主題問題唔係空泛口號。例如唔好只寫「成長」，可以寫：「若呢件物件放喺窗台過夜，第二朝會見到咩痕跡？」"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "問自己：聽完呢條問題，可唔可以即刻想象一幅畫？若唔可以，再收窄。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "寫低你揀嘅媒介。呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "課堂由你自己揀一件物件寫成主題同畫面。另外可對照夏爾丹《Kitchen Utensils with Leeks, Fish, and Eggs》（Cleveland accession 1980.37，CC0），睇日常物件點樣組成畫面。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F2-U5-L2",
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "畫成畫面或三格小故事",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "用你選定嘅主題問題，完成一幅，或最多三格。畫面要令人感覺到問題嘅方向，例如物件、時間、或一件發生緊嘅事。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "過程中若物料唔順，只做一次小調整，例如換較乾嘅筆、或少用一層貼。寫低你改咗咩。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "課堂由你自己揀一件物件寫成主題同畫面。另外可對照夏爾丹《Kitchen Utensils with Leeks, Fish, and Eggs》（Cleveland accession 1980.37，CC0），睇日常物件點樣組成畫面。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 13,
+          "role": "lesson-title",
+          "lessonId": "F2-U5-L3",
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "對住自己嘅稿，寫三句短評賞",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "對住你自己完成嘅畫面，至少寫三句：\n\n- 整體感受；\n- 形式分析；\n- 價值判斷（用課堂準則，例如方法清唔清楚、主題問題可唔可以喺畫面見到；唔打分數）。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "有時間可以再補表象描述同意義詮釋，令評賞寫得更齊。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "將主題問題、畫面、評賞同下一步一齊放入過程記錄。呢唔係公開試答卷。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F2-U5-L3",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "課堂由你自己揀一件物件寫成主題同畫面。另外可對照夏爾丹《Kitchen Utensils with Leeks, Fish, and Eggs》（Cleveland accession 1980.37，CC0），睇日常物件點樣組成畫面。"
+          ],
+          "imageLicense": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "F2-U6-SHARED-PLACES",
+      "gammaId": "z5h58fkvy5045kv",
+      "title": {
+        "zh-Hant": "共用地方：課室、校園角同尊重"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F2-U6-SHARED-PLACES.read.txt",
+      "imageDefault": "images/pd/met-441933.jpg",
+      "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageLicense": "Public Domain",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "共用地方：課室、校園角同尊重 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元帶你認真看一個大家一齊用嘅地方：課室或校園指定角落。你會記錄佢，並想一想點樣尊重呢個空間。\n\n只可以喺教師指定範圍活動。唔准喺牆、欄或植物上面留下痕跡。\n\n呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F2-U6-L1",
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "指定範圍觀察：邊度共用、點樣行",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "喺教師指定範圍，觀察一個共用角落。畫一張簡單位置圖：邊度係通道、邊度可以短暫停、你準備記錄嘅位置喺邊。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "再寫兩條你會遵守嘅規則，要具體，例如：唔喺通道中央企定；唔觸摸未批准嘅植物或展示品。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "呢度係大家一齊用嘅地方。觀察時保持安靜，唔影響其他課。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "課堂以你自己觀察嘅課室或校園角為核心。另外可對照哈默修伊《Moonlight, Strandgade 30》（1900–1906，The Met object 441933，Public Domain），睇共用室內空間點樣被慢慢睇。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F2-U6-L2",
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "記錄一個角落：速寫或一張照片",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "先用硬紙觀景框揀取景，再記錄。以地方為主。若畫到人或要用攝影，要避開清楚人面，或先得到同意；唔准偷拍。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "學校若未安排攝影，就用速寫完成，同樣有效。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "寫兩句：表象描述（只寫見到嘅）；形式分析（框入面，主體放喺邊、線點走）。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "離開前檢查：有冇紙屑、椅或公物被移走未歸位。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 13,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L2",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L2",
+          "cardIndex": 6,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "課堂以你自己觀察嘅課室或校園角為核心。另外可對照哈默修伊《Moonlight, Strandgade 30》（1900–1906，The Met object 441933，Public Domain），睇共用室內空間點樣被慢慢睇。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 15,
+          "role": "lesson-title",
+          "lessonId": "F2-U6-L3",
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "尊重呢個地方：一項具體做法",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "對住你記錄過嘅角落，想一項可以做到、又唔會損壞場地嘅做法。例如：若要展示畫，用可移動板，而唔直接將膠紙貼上牆；或者參觀時將袋放喺指定位置，唔擋通道。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "用一張細草圖說明。寫一句價值判斷：呢項做法點樣令共用地方更安全、更暢通，或更唔易損壞。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "呢唔係口號練習，而係一項你真係做得到嘅安排。亦唔當本課係國安專科。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 19,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "imageLicense": "Public Domain"
+        },
+        {
+          "n": 20,
+          "role": "lesson-card",
+          "lessonId": "F2-U6-L3",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/met-441933.jpg",
+          "imageCredit": "Vilhelm Hammershøi — Moonlight, Strandgade 30 (1900–1906) · Public Domain · https://www.metmuseum.org/art/collection/search/441933",
+          "zh-Hant": [
+            "課堂以你自己觀察嘅課室或校園角為核心。另外可對照哈默修伊《Moonlight, Strandgade 30》（1900–1906，The Met object 441933，Public Domain），睇共用室內空間點樣被慢慢睇。"
+          ],
+          "imageLicense": "Public Domain"
+        }
+      ]
+    },
+    {
+      "id": "F3-U1-MIXED-MEDIA",
+      "gammaId": "ga8z00gmji3eke5",
+      "title": {
+        "zh-Hant": "媒介組合：兩種物料一齊試"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F3-U1-MIXED-MEDIA.read.txt",
+      "imageDefault": "images/frames/classroom-object-frame.png",
+      "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "媒介組合：兩種物料一齊試 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元請你揀兩種已經學過嘅課室媒介，先試驗點樣接得住，再完成一件細作品。\n\n唔使一次用晒全部物料。兩種就得。呢唔係公開試訓練。\n\n呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F3-U1-L1",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "接合試驗：兩種物料點相遇",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "揀兩種你已學過嘅課室媒介。做至少三格接合試驗，例如：先線後色、先色後線、拼貼邊緣遇水色或木顏色。"
+          ]
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "寫一句：邊一種接合最清楚，點解？記下先後次序。"
+          ]
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "唔使一次用晒所有物料。試驗格細就得。用完收拾。"
+          ]
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "今次未揀歷史名作。畫面用課室物件框，核心仍然係你自己用兩種物料做嘅接合試驗。"
+          ]
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F3-U1-L2",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "完成一件兩種媒介嘅細作品",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "用你選定嘅接合方法，完成一件細作品。主題要夠窄，例如一件課室物件、一個小角色，或一個簡單天氣場景。面積唔使大。"
+          ]
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "過程中若要改，只做一次小調整，並寫低改咗咩。"
+          ]
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "今次未揀歷史名作。畫面用課室物件框，核心仍然係你自己用兩種物料做嘅接合試驗。"
+          ]
+        },
+        {
+          "n": 13,
+          "role": "lesson-title",
+          "lessonId": "F3-U1-L3",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "對住組合作品寫短評賞",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "對住你自己嘅細作品，盡量就五項評賞活動各寫一句：整體感受、表象描述、形式分析、意義詮釋、價值判斷。可以按需要調動。若時間緊，至少寫整體感受、形式分析、價值判斷。形式分析要提到兩種媒介點相遇。"
+          ]
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "價值判斷用課堂準則，例如接合清唔清楚、主題夠唔夠窄；唔打分數。"
+          ]
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "將試驗格、作品同評賞放入過程記錄。呢唔係公開試答卷。"
+          ]
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ]
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F3-U1-L3",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "今次未揀歷史名作。畫面用課室物件框，核心仍然係你自己用兩種物料做嘅接合試驗。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F3-U2-HERITAGE-PATTERN",
+      "gammaId": "k4m4t2wdktoeb3o",
+      "title": {
+        "zh-Hant": "傳統媒介同紋樣：認識、尊重、自己試"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F3-U2-HERITAGE-PATTERN.read.txt",
+      "imageDefault": "images/pd/cma-1960.288.jpg",
+      "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageLicense": "CC0",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "傳統媒介同紋樣：認識、尊重、自己試 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元幫你認識傳統媒介同紋樣組織方法，再自己試一段重複或對稱紋樣。\n\n若講到敦煌等文化遺產，今日只記名稱同方法，例如重複、對稱、節奏。紋樣可以對照本課已出示嘅商代銅鼎，或以你自己嘅試驗為核心，唔好自行搜圖當作壁畫真跡。亦唔好將國旗、國徽當材料去剪、塗或隨意裝飾。\n\n呢係校內練習同學校參考。呢唔係國安專科。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F3-U2-L1",
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "重複同對稱：先認方法",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "傳統紋樣常常用重複、對稱同節奏去組織。例如「雲紋」係一種傳統紋樣類型，常見卷曲、連綿嘅形。今日先學重複、對稱、節奏，並可以對照本課已出示嘅青銅器紋樣，或以你自己嘅試驗為核心。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "若提到敦煌等文化遺產，我哋只記名稱同時期方法。可以對照本課已出示嘅青銅器紋樣，或以你自己嘅試驗為核心，唔好自行搜圖當作壁畫真跡。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "請你：喺課室搵一處重複或對稱；再畫兩格——一格用一個自創細單元重複至少三次；一格做左右對稱。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "寫一句：重複同對稱有咩分別？"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 8,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L1",
+          "cardIndex": 6,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "課堂以你自己試一段紋樣為核心，並且尊重文化遺產，唔抄國家象徵。另外可對照商代青銅鼎（Cleveland accession 1960.288，CC0）睇重複、對稱同器表紋樣。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 9,
+          "role": "lesson-title",
+          "lessonId": "F3-U2-L2",
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "自己試一段紋樣：印、畫或貼",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "用印章、泡沫版、水墨或色紙，將你自創嘅細單元做成一段紋樣帶，或一塊可延續嘅面。可以受重複、對稱、節奏啟發，但請自己畫或剪，唔抄未核對授權嘅圖，亦唔用國旗國徽做單元。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "寫一句形式分析：單元點重複？中間留咗幾多空位？有冇對稱？"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 13,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "課堂以你自己試一段紋樣為核心，並且尊重文化遺產，唔抄國家象徵。另外可對照商代青銅鼎（Cleveland accession 1960.288，CC0）睇重複、對稱同器表紋樣。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 14,
+          "role": "lesson-title",
+          "lessonId": "F3-U2-L3",
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "尊重文化遺產：方法、自己試、唔假裝見過真跡",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "對住你自己嘅紋樣帶，寫三句：整體感受、形式分析、價值判斷（用準則，例如單元係咪自己設計、重複清唔清楚；唔打分數）。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "再寫一句具體做法：我學方法，自己試，唔假裝見過真跡。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "呢句講嘅係認真學習同尊重，唔係口號。亦唔當本課係國安專科。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "若教師出示官方文化機構網站，只作認識文化保育嘅可選觀摩，唔好截圖當自己作品。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 19,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L3",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 20,
+          "role": "lesson-card",
+          "lessonId": "F3-U2-L3",
+          "cardIndex": 6,
+          "imageSlot": "images/pd/cma-1960.288.jpg",
+          "imageCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "zh-Hant": [
+            "課堂以你自己試一段紋樣為核心，並且尊重文化遺產，唔抄國家象徵。另外可對照商代青銅鼎（Cleveland accession 1960.288，CC0）睇重複、對稱同器表紋樣。"
+          ],
+          "imageLicense": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "F3-U3-ASSEMBLAGE",
+      "gammaId": "olpujahwpmj170o",
+      "title": {
+        "zh-Hant": "立體組裝：紙皮、紙、現成物"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F3-U3-ASSEMBLAGE.read.txt",
+      "imageDefault": "images/frames/classroom-object-frame.png",
+      "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "立體組裝：紙皮、紙、現成物 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元用紙皮、紙同安全嘅現成物做立體組裝。物件要乾淨、無銳利缺口，並經教師同意。\n\n熱熔膠如需使用，只由教師操作。作品保持細件，方便堂內完成。\n\n呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F3-U3-L1",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "選件同接合試驗",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "揀至少三件經教師同意嘅物料，例如紙皮、厚紙、紙筒或布碎。先試兩種接合：膠水或膠紙、插槽、或繩綁。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "寫一句：邊一種接合較穩，點解？今日未需要完成大作品。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "銳利、不潔或未同意嘅物件唔用。碎料放入指定箱。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "今次未揀歷史名作。畫面用課室物件框，核心仍然係你用紙皮、紙或現成物組裝嘅細立體。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F3-U3-L2",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "組裝一件可站穩嘅細立體",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "用至少三件物料，完成一件手掌到書本大小嘅組裝。建議先做底座。主題可以係小屋、生物、想象機械，或純粹結構。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "輕輕測試可唔可以站穩。行路用兩手捧。熱熔膠如需使用，請教師幫手，自己唔好操作。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "寫一句：三件物料點樣互相支撐。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 13,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L2",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "今次未揀歷史名作。畫面用課室物件框，核心仍然係你用紙皮、紙或現成物組裝嘅細立體。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 14,
+          "role": "lesson-title",
+          "lessonId": "F3-U3-L3",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "兩個角度記錄組裝",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "對住你嘅組裝，畫兩個角度；若學校容許拍照，可改為兩張以作品為主嘅照片，避開未同意嘅人面。寫一句形式分析：物料點支撐？邊度留空？"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "列出物料清單，連同速寫或照片放入過程記錄。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F3-U3-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "今次未揀歷史名作。畫面用課室物件框，核心仍然係你用紙皮、紙或現成物組裝嘅細立體。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        }
+      ]
+    },
+    {
+      "id": "F3-U4-PHOTO",
+      "gammaId": "eqm9vsoba14s6do",
+      "title": {
+        "zh-Hant": "課室攝影：框、光、一組照片"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F3-U4-PHOTO.read.txt",
+      "imageDefault": "images/pd/cma-1984.166.jpg",
+      "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageLicense": "CC0",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "課室攝影：框、光、一組照片 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元學框同光。若學校容許攝影，教師會統一安排設備。若未安排，用硬紙觀景框加速寫，同樣有效。\n\n以地方或物件為主，避開未同意嘅清楚人面。唔公開未批准嘅相片。\n\n呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F3-U4-L1",
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "觀景框：先揀再記",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "用硬紙觀景框，對住同一物件或角落，試三種框：較近、較遠、以及橫框或直框。每種記錄一次：學校容許就影一張，否則速寫。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "寫一句：邊一個框令主體最清楚，點解？"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "以物件或地方為主。唔偷拍人面。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "課堂以你喺課室拍嘅一組照片為核心。另外可對照朱利亞·卡梅倫蛋白相《Queen of the May》（1875，Cleveland accession 1984.166，CC0），睇框、光同裝扮點樣影響身份表達。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F3-U4-L2",
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "三種光：同一角落",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "對住同一指定角落，記錄三種光，例如：較近窗、背光、同課室原有燈光。唔拆燈，唔對住猛烈陽光長望。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "每種光記錄一次（照片或速寫）。寫一句表象描述：明暗邊度較清楚？主體輪廓有咩轉變？"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "課堂以你喺課室拍嘅一組照片為核心。另外可對照朱利亞·卡梅倫蛋白相《Queen of the May》（1875，Cleveland accession 1984.166，CC0），睇框、光同裝扮點樣影響身份表達。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 13,
+          "role": "lesson-title",
+          "lessonId": "F3-U4-L3",
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "一組三個畫面，講一個小主題",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "由你已有嘅框同光記錄，揀三個畫面組成一組。寫一條夠窄嘅主題問題，例如：「呢個窗台喺唔同光下面，物件邊緣點變？」將三個畫面排好順序。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "寫一句形式分析：框或光點樣幫你講呢條問題？"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "整理時以地方或物件為主。未批准嘅相片唔公開。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F3-U4-L3",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/cma-1984.166.jpg",
+          "imageCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "zh-Hant": [
+            "課堂以你喺課室拍嘅一組照片為核心。另外可對照朱利亞·卡梅倫蛋白相《Queen of the May》（1875，Cleveland accession 1984.166，CC0），睇框、光同裝扮點樣影響身份表達。"
+          ],
+          "imageLicense": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "F3-U5-THEME-DESIGN",
+      "gammaId": "4feo2t80bpsvwxt",
+      "title": {
+        "zh-Hant": "主題、故事同校園小設計"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F3-U5-THEME-DESIGN.read.txt",
+      "imageDefault": "images/frames/classroom-object-frame.png",
+      "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "主題、故事同校園小設計 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元請你為校園或課室範圍做一個小設計：一幅有圖例同路線嘅小地圖，講人同地方點樣相遇。\n\n設計要令通道清楚、地方被尊重。呢唔係口號海報，亦唔當國安專科。\n\n呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F3-U5-L1",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "主題問題同地圖語言",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "寫三條同校園或課室共用地方有關嘅主題問題，揀一條最窄。例如：「若新生第一次去視覺藝術室，邊條路線最唔擋人，又最容易記得？」"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "認識三種地圖語言：圖例、路線、重點標記。用極簡平面草圖試一次，唔使畫到好似正式測量圖。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "示意用教師自畫課室殼或課室物件框。唔好自行搜名家地圖去貼。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "今次未揀歷史名作。畫面用課室物件框，核心仍然係你自己嘅校園小設計。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F3-U5-L2",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "混合媒介完成校園小地圖",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "用至少兩種已學媒介，完成一幅校園或課室小地圖。上面要有：圖例、至少一條路線、一個重點標記，同一項尊重場地嘅安排，例如展示板放喺可移動位置，唔擋通道。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "地圖講人同地方點相遇，可以有趣，例如「最靜嘅閱讀角點行到」。但請保持友善，亦唔好將國旗國徽當裝飾貼紙。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "今次未揀歷史名作。畫面用課室物件框，核心仍然係你自己嘅校園小設計。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 13,
+          "role": "lesson-title",
+          "lessonId": "F3-U5-L3",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "講你嘅設計：短評賞同期望一句",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "對住你自己嘅小地圖，寫三句：整體感受、形式分析（圖例、路線、重點點組織）、價值判斷（用準則：清唔清楚、暢唔暢通、有冇尊重場地；唔打分數）。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "再寫一句對校園生活嘅具體期望，要連回你嘅設計，例如希望邊條路線令換課時唔撞埋。呢句要具體，唔好變成空泛口號。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "將問題、地圖、評賞同期望放入過程記錄。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。呢唔係國安專科。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F3-U5-L3",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "今次未揀歷史名作。畫面用課室物件框，核心仍然係你自己嘅校園小設計。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        }
+      ]
+    },
+    {
+      "id": "F3-U6-PROCESS",
+      "gammaId": "kjjjpj97k8hnbl7",
+      "title": {
+        "zh-Hant": "過程整理：視覺日記升級（唔係 SBA）"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f2-f3/F3-U6-PROCESS.read.txt",
+      "imageDefault": "images/frames/student-sketch-frame.png",
+      "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "過程整理：視覺日記升級（唔係 SBA） · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元幫你將初中三年嘅過程記錄升級：睇清楚做過咩、仲欠咩、下一步點走。\n\n呢度仍然係校內練習同學校參考。唔會變成高中作品集評核，亦唔會用真實試卷或只寫分數。\n\n呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F3-U6-L1",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "回看：已完成、未完成、缺口",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "翻你嘅視覺日記或過程頁，列出至少六項記錄。分成三欄：已完成、未完成、缺口。缺口請寫具體，例如「紙構件未畫側面速寫」，唔好只寫「未夠好」。"
+          ]
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係整理方法，唔打分數，亦唔同人比較頁數。呢唔係高中作品集評核。"
+          ]
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中三單元六唔當 SBA。畫面用學生素描框整理你自己嘅過程，唔放未核對授權嘅名作。"
+          ]
+        },
+        {
+          "n": 7,
+          "role": "lesson-title",
+          "lessonId": "F3-U6-L2",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "下一步同依據",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 8,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "由缺口欄揀一項最快可補嘅。只揀一項。"
+          ]
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "寫：我下一步會做咩；依據係咩。依據要連回你見到嘅記錄，例如「側面速寫缺失，所以我先補一個角度，先至再談組裝穩唔穩」。唔好只寫「繼續畫」。"
+          ]
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。"
+          ]
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中三單元六唔當 SBA。畫面用學生素描框整理你自己嘅過程，唔放未核對授權嘅名作。"
+          ]
+        },
+        {
+          "n": 12,
+          "role": "lesson-title",
+          "lessonId": "F3-U6-L3",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "對接高中視藝：方法可以帶走，評核唔提前",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 13,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "寫一段短結：你最穩陣嘅一種課室媒介，同最想再發展嘅一個主題方向。再列出三項你會帶走嘅方法，例如：五項評賞活動、視覺日記四格（日期、物料、觀察、下一步）、先試驗再完成。"
+          ]
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "高中視藝仍然有三個學習範疇：視覺藝術知識、視覺藝術評賞、視覺藝術創作。作品集點組成，到時先學。今日唔開始 SBA，亦唔會用真實試卷或只寫分數。你而家帶走嘅係方法同過程記錄。"
+          ]
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ]
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F3-U6-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中三單元六唔當 SBA。畫面用學生素描框整理你自己嘅過程，唔放未核對授權嘅名作。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-U1-ORIENT",
+      "gammaId": "y0zyx0s5vnqg7e1",
+      "title": {
+        "zh-Hant": "中四視藝入門：課程同 SBA 作品集"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f4-f6-extract/y0zyx0s5vnqg7e1.txt",
+      "officialReadDec1Path": "official-reads/f4-f6-official-read/F4-U1-ORIENT.read.txt",
+      "imageDefault": "images/frames/classroom-object-frame.png",
+      "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中四視藝入門：課程同 SBA 作品集 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元帶你認識中四視藝。你會見到三個學習範疇：視覺藝術知識、視覺藝術評賞、視覺藝術創作。亦會認識課程重視嘅價值同態度，同埋 SBA 作品集（研究工作簿＋作品／評賞）嘅基本結構。課堂唔會用真實試卷或現成示例去代替你自己練習。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F4-U1-L1",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "三個學習範疇：知識、評賞、創作",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中四視藝跟官方課程，有三個學習範疇：視覺藝術知識、視覺藝術評賞、視覺藝術創作。評賞同創作都要用到視覺藝術知識。"
+          ]
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "評賞：學習睇作品，用整體感受、表象描述、形式分析、意義詮釋、價值判斷去回應。呢五項互相關連，可以按學與教需要靈活調動。"
+          ]
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "創作：學習用物料同技巧表達意念，將經驗、情緒同想法變成視覺形式。可以用再現、表情、表現等表現模式。"
+          ]
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "過程入面要培養開放、尊重唔同文化同觀點嘅態度。視覺藝術知識——例如視覺元素同組織原理——會用喺評賞同創作。"
+          ]
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "三個範疇可以並排寫：左邊記你見到嘅形式同情境，右邊記你想試嘅物料同步驟。呢張卡用文字講清楚做法。"
+          ]
+        },
+        {
+          "n": 8,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L1",
+          "cardIndex": 6,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢個單元以課程結構同方法為核心。畫面用課室物件框，唔放未對齊嘅名作，亦唔用真實試卷。"
+          ]
+        },
+        {
+          "n": 9,
+          "role": "lesson-title",
+          "lessonId": "F4-U1-L2",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "SBA 作品集：研究工作簿同作品／評賞",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "學校評估（SBA）通常係一個作品集：研究工作簿，加作品／評賞。"
+          ]
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "作品／評賞：同一個主題下大約四件作品；其中可以有書寫／評賞部分（跟學校同官方指引）。"
+          ]
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "研究工作簿會顯示：主題探索、相關作品研究、媒介實驗、同反思進度。"
+          ]
+        },
+        {
+          "n": 13,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "評分關注：媒介技巧、視覺表達、情境連結、創意同想像、整體主題表現，以及學習進程。"
+          ]
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L2",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "本課只講結構同學習重點，唔提供真實試卷，亦唔放現成示例代替你自己練習。"
+          ]
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L2",
+          "cardIndex": 6,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢個單元以課程結構同方法為核心。畫面用課室物件框，唔放未對齊嘅名作，亦唔用真實試卷。"
+          ]
+        },
+        {
+          "n": 16,
+          "role": "lesson-title",
+          "lessonId": "F4-U1-L3",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "評賞用語筆記：詞語同寫作",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "評賞用語筆記係課堂整理工具：每個詞寫一句意思、一個你見過嘅例子，同你會點樣用佢寫評賞。呢個係課堂方法，唔係指引專名。"
+          ]
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "評賞寫作可以由詞語起步。先做表象描述，再寫形式分析，之後先詮釋意義。五項活動可以按學與教需要調動。"
+          ]
+        },
+        {
+          "n": 19,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "同一個詞可以有兩個例子。比較邊個例子令意思更清楚，並寫低原因。"
+          ]
+        },
+        {
+          "n": 20,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢課只練結構。用你自己嘅用語卡，唔會用真實試卷或只寫分數。"
+          ]
+        },
+        {
+          "n": 21,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L3",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢個單元以課程結構同方法為核心。畫面用課室物件框，唔放未對齊嘅名作，亦唔用真實試卷。"
+          ]
+        },
+        {
+          "n": 22,
+          "role": "lesson-title",
+          "lessonId": "F4-U1-L4",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "藝術時間線：藝術運動同表現模式",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 23,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L4",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "藝術時間線將藝術運動排成可以比較嘅順序：每個運動寫時期、一個形式特徵、同一種表現模式。"
+          ]
+        },
+        {
+          "n": 24,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L4",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "表現模式可以係再現、表情或表現；媒介可以係壁畫、雕塑、設計圖、書頁或投影。重點係形式點樣同觀眾見面。"
+          ]
+        },
+        {
+          "n": 25,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L4",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "比較兩個運動時，寫一個相同同一個相異，避免只背年份。"
+          ]
+        },
+        {
+          "n": 26,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L4",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "時間線係入門整理，揀重點寫，唔使寫滿所有時期。用你自己嘅卡，唔抄真實試卷。"
+          ]
+        },
+        {
+          "n": 27,
+          "role": "lesson-card",
+          "lessonId": "F4-U1-L4",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢個單元以課程結構同方法為核心。畫面用課室物件框，唔放未對齊嘅名作，亦唔用真實試卷。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-U4-SELF-RESEARCH",
+      "gammaId": "6iaqj4n8kaklv2k",
+      "title": {
+        "zh-Hant": "自畫像、藝術家研究同主題發展"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f4-f6-extract/6iaqj4n8kaklv2k.txt",
+      "officialReadDec1Path": "official-reads/f4-f6-official-read/F4-U4-SELF-RESEARCH.read.txt",
+      "imageDefault": "images/frames/student-sketch-frame.png",
+      "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "自畫像、藝術家研究同主題發展 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元用自畫像探索身份，並用正當方法做藝術家研究（引用出處、比較觀點），開始發展 SBA 主題。你可以由三個主題入手：自我、關係、故事。課堂唔放現成示例代替你自己練習。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F4-U4-L1",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "自畫像同身份：自我、關係、故事",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "自畫像唔止係「似唔似」：可以講身份、身體經驗、角色同社會目光。"
+          ]
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "主題可以由三個主題入手：自我（自己嘅好奇收藏）、關係（家庭物件）、故事（衝突或張力）。"
+          ]
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/met-436532.jpg",
+          "imageLicense": "Public Domain",
+          "imageCredit": "Vincent van Gogh — Self-Portrait with a Straw Hat (1887) · Public Domain · https://www.metmuseum.org/art/collection/search/436532",
+          "zh-Hant": [
+            "梵谷《Self-Portrait with a Straw Hat》用帽同衣著去講自己當時嘅身份同角色；學習重點係「點樣用可見細節說自己」，唔係抄風格交作業。"
+          ]
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/met-437397.jpg",
+          "imageLicense": "Public Domain",
+          "imageCredit": "Rembrandt — Self-Portrait (1660) · Public Domain · https://www.metmuseum.org/art/collection/search/437397",
+          "zh-Hant": [
+            "林布蘭《Self-Portrait》（1660，The Met object 437397，Public Domain）以自畫像講身份、角色同目光。以館方 Public Domain 為準，唔標 CC0。"
+          ]
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "林布蘭《Self-Portrait》（1660，The Met object 437397）同梵谷《Self-Portrait with a Straw Hat》（1887，The Met object 436532）以館方 Public Domain 為準，唔標 CC0。未核對授權嘅當代作品唔放上評賞格。"
+          ]
+        },
+        {
+          "n": 8,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L1",
+          "cardIndex": 6,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "自畫像同身份練習以你自己嘅草圖為核心。另外對照梵谷《Self-Portrait with a Straw Hat》（1887，The Met object 436532，Public Domain），同林布蘭《Self-Portrait》（1660，The Met object 437397，Public Domain），睇帽、衣領同目光點樣講身份。"
+          ]
+        },
+        {
+          "n": 9,
+          "role": "lesson-title",
+          "lessonId": "F4-U4-L2",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "點樣做藝術家研究同主題簡報",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "藝術家研究步驟：揀相關藝術家 → 記錄基本資料 → 睇作品形式同情境 → 連結自己主題 → 寫個人觀點（有證據）。"
+          ]
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "出處要可靠：博物館、美術館、教科書、老師筆記；分清事實同意見。"
+          ]
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "第一次簡報建議結構：探討主題嘅問題 → 自我／關係切入 → 1–2 位藝術家比較 → 下一步媒介實驗。"
+          ]
+        },
+        {
+          "n": 13,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "研究工作簿要見到進程：草稿、實驗、失敗同改良，而唔係只貼最終靚相。"
+          ]
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L2",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "提醒：唔提供真實試卷題目全文，亦唔放「只寫分數」學生作品。"
+          ]
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L2",
+          "cardIndex": 6,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "自畫像同身份練習以你自己嘅草圖為核心。另外對照梵谷《Self-Portrait with a Straw Hat》（1887，The Met object 436532，Public Domain），同林布蘭《Self-Portrait》（1660，The Met object 437397，Public Domain），睇帽、衣領同目光點樣講身份。"
+          ]
+        },
+        {
+          "n": 16,
+          "role": "lesson-title",
+          "lessonId": "F4-U4-L3",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "主題發展同簡報二",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "簡報二睇主題發展：比起簡報一，你改咗咩問題、加咗咩證據、捨棄咗咩做法。"
+          ]
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "用研究工作簿顯示進程：舊草稿、新試驗、一句點解改。"
+          ]
+        },
+        {
+          "n": 19,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "結構可以係：而家探討主題嘅問題 → 新證據 → 藝術家方法點樣被你改用 → 下一步作品。"
+          ]
+        },
+        {
+          "n": 20,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "只講你自己嘅發展。唔用真實試卷／只寫分數。"
+          ]
+        },
+        {
+          "n": 21,
+          "role": "lesson-card",
+          "lessonId": "F4-U4-L3",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "自畫像同身份練習以你自己嘅草圖為核心。另外對照梵谷《Self-Portrait with a Straw Hat》（1887，The Met object 436532，Public Domain），同林布蘭《Self-Portrait》（1660，The Met object 437397，Public Domain），睇帽、衣領同目光點樣講身份。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-U5-ART-HIST",
+      "gammaId": "0etomidwz368oio",
+      "title": {
+        "zh-Hant": "藝術史入門：古代西方同中國藝術"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f4-f6-extract/0etomidwz368oio.txt",
+      "officialReadDec1Path": "official-reads/f4-f6-official-read/F4-U5-ART-HIST.read.txt",
+      "imageDefault": "images/frames/student-sketch-frame.png",
+      "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "藝術史入門：古代西方同中國藝術 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元用精簡時間線同關鍵字，認識古代洞穴壁畫、埃及、希臘、羅馬，同中國藝術入門。練習睇形式、功能同文化情境，亦會簡介書畫視覺語言（象形、甲骨、帛畫）。呢度只係入門，唔會逐件技法從頭練。課堂唔會用真實試卷。\n\n單元封面用學生素描框；各課畫面跟該課已出示而且課文已寫名嘅作品或課堂框。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F4-U5-L1",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "古代西方：洞穴、埃及、希臘、羅馬",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "藝術史入門先建立時間感：唔同時代嘅人用圖像解決咩問題——記錄、信仰、權力、美學定紀念。"
+          ]
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "史前洞穴圖像：常見動物同手印；重點係空間、重複同儀式感，而唔係「似唔似照片」。今次未有已核證、可以免費使用而且主題相符嘅洞穴壁畫圖，所以用學生素描框練習手印同動物大形，唔假裝已有洞窟原圖。"
+          ]
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1963.100.jpg",
+          "imageLicense": "CC0",
+          "imageCredit": "Tomb Relief of the Chief Physician Amenhotep and Family, c. 1279–1257 BCE, Egypt, Dynasty 19 · CC0 · https://clevelandart.org/art/1963.100",
+          "zh-Hant": [
+            "埃及藝術常強調秩序、比例規則同死後信仰／神權象徵；側寫人物同層級比例係常見視覺語言。今次對照 Cleveland 一件第十九王朝石灰石浮雕《Tomb Relief of the Chief Physician Amenhotep and Family》（約公元前 1279–1257，accession 1963.100，CC0）。"
+          ]
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/met-253370.jpg",
+          "imageLicense": "Public Domain",
+          "imageCredit": "Marble statue of a kouros (youth), ca. 590–580 BCE · Public Domain · https://www.metmuseum.org/art/collection/search/253370",
+          "zh-Hant": [
+            "希臘藝術重視人體比例、平衡同理想美。今次希臘用 The Met 一尊大理石青年立像 kouros（約公元前 590–580，object 253370，Public Domain）。"
+          ]
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/met-248118.jpg",
+          "imageLicense": "Public Domain",
+          "imageCredit": "Marble portrait bust of a man, mid-3rd century CE · Public Domain · https://www.metmuseum.org/art/collection/search/248118",
+          "zh-Hant": [
+            "羅馬藝術常強調寫實肖像、公共建築同帝國敘事。今次羅馬用 The Met 一件男性大理石胸像（公元三世紀中期，object 248118，Public Domain）。"
+          ]
+        },
+        {
+          "n": 8,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L1",
+          "cardIndex": 6,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "練習：為四個時期各寫一個「關鍵字＋一句功能」。洞穴用你自己嘅素描框；埃及、希臘、羅馬對照上面已標出處嘅圖。用文字整理形式、功能同情境。"
+          ]
+        },
+        {
+          "n": 9,
+          "role": "lesson-title",
+          "lessonId": "F4-U5-L2",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中國藝術入門同書畫視覺語言",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中國藝術入門可由「文字同圖像一齊講故事」開始：象形、甲骨文同青銅器紋飾，都係視覺溝通。"
+          ]
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "戰國帛畫等早期圖像，常連生死、儀式同人物身份——睇線條、符號同空間佈局。"
+          ]
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "書法同繪畫往往互通：筆勢、留白、節奏唔單止係「寫字」，亦係畫面結構。"
+          ]
+        },
+        {
+          "n": 13,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "入門目標：認得幾種視覺語言（線、符號、留白），並用短句描述一件作品嘅形式同可能情境。"
+          ]
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L2",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "練習：揀一個象形字或器物紋飾，畫一次，寫兩句「我見到嘅線」同「可能表達嘅意思」。用你自己嘅線稿。"
+          ]
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L2",
+          "cardIndex": 6,
+          "imageSlot": "images/pd/met-42026.jpg",
+          "imageLicense": "Public Domain",
+          "imageCredit": "Oracle bone fragment, 13th–11th century BCE · Public Domain · https://www.metmuseum.org/art/collection/search/42026",
+          "zh-Hant": [
+            "今次象形同文字入門，對照 The Met 一件商代甲骨殘片（object 42026，Public Domain）。"
+          ]
+        },
+        {
+          "n": 16,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L2",
+          "cardIndex": 7,
+          "imageSlot": "images/pd/met-61323.jpg",
+          "imageLicense": "Public Domain",
+          "imageCredit": "Wine vessel (Zun), 13th–10th century BCE · Public Domain · https://www.metmuseum.org/art/collection/search/61323",
+          "zh-Hant": [
+            "青銅器紋飾同甲骨一樣係視覺溝通。今次對照 The Met 一件商至西周青銅尊（object 61323，Public Domain）。"
+          ]
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L2",
+          "cardIndex": 8,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "戰國帛畫今次未有已核證免費圖，請用你自己嘅線稿練習線同符號，唔假裝已有原帛。"
+          ]
+        },
+        {
+          "n": 18,
+          "role": "lesson-title",
+          "lessonId": "F4-U5-L3",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中國書畫史入門：秦漢至魏晉",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 19,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢課只係精簡入門。秦漢可以先用文字同你自己嘅線稿，練習壁畫敘事場面，同隸書線條由圓轉方嘅視覺變化。今次未有已核證、可以免費使用嘅秦漢壁畫原圖，所以唔假裝已有原壁。"
+          ]
+        },
+        {
+          "n": 20,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/met-39899.jpg",
+          "imageLicense": "Public Domain",
+          "imageCredit": "Wang Xizhi, On the Seventeenth Day, 13th-century rubbing · Public Domain · https://www.metmuseum.org/art/collection/search/39899",
+          "zh-Hant": [
+            "魏晉入門仍然記三個觀察起點，並且對齊而家真正放入嘅畫面：敦煌早期洞窟壁畫今次未有已核證免費圖，請用學生素描框練習故事場面；顧愷之仍然留作線描人物嘅觀察起點，今次未有已核證、可以免費使用而且確定係佢或可信摹本嘅作品圖，請用學生素描框練線，唔默默換人；王羲之用 The Met 一件十三世紀拓本《十七日帖》相關書跡（object 39899，Public Domain）睇行筆節奏，並且寫明呢份係後世拓本，唔係親筆真跡。"
+          ]
+        },
+        {
+          "n": 21,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "練習係描述形式：線、疏密、人物點樣被放喺空間。呢度只係入門。"
+          ]
+        },
+        {
+          "n": 22,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "顧愷之同早期敦煌用你自己嘅線稿；王羲之對照上述拓本。唔抄名畫交作業。"
+          ]
+        },
+        {
+          "n": 23,
+          "role": "lesson-title",
+          "lessonId": "F4-U5-L4",
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中國書畫史同技法入門：唐至五代",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 24,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L4",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/met-73823.jpg",
+          "imageLicense": "Public Domain",
+          "imageCredit": "Banner with Bodhisattva, possibly Mahamayuri, 9th–10th century, Dunhuang area · Public Domain · https://www.metmuseum.org/art/collection/search/73823",
+          "zh-Hant": [
+            "唐朝至五代入門可以睇人物、山水或書跡入面嘅開闊、法度同遠近。今次放入 The Met 一件九至十世紀敦煌地區絹幡《Banner with Bodhisattva, possibly Mahamayuri》（object 73823，Public Domain）。呢件係晚唐至五代左右嘅敦煌地區絹畫，唔冒充初唐中原山水原作。"
+          ]
+        },
+        {
+          "n": 25,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L4",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "五代山水皴法同墨色層次，今次未有已核證、可以免費使用而且確定屬五代山水嘅作品圖，請用你自己嘅小稿練習近景、中景、遠景點樣分開，唔默默換入其他時期名家。"
+          ]
+        },
+        {
+          "n": 26,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L4",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "技法詞只取幾個：線、墨、留白、遠近。用嚟描述你見到嘅形式，包括上述絹幡同你自己嘅小稿。"
+          ]
+        },
+        {
+          "n": 27,
+          "role": "lesson-card",
+          "lessonId": "F4-U5-L4",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/student-sketch-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "用文字同你自己嘅小稿。唔抄名畫交作業。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-U6-THEME-SEEDS",
+      "gammaId": "3rxbxcvnyiabyzy",
+      "title": {
+        "zh-Hant": "主題：自我、關係、故事"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f4-f6-extract/3rxbxcvnyiabyzy.txt",
+      "officialReadDec1Path": "official-reads/f4-f6-official-read/F4-U6-THEME-SEEDS.read.txt",
+      "imageDefault": "images/pd/cma-1980.37.jpg",
+      "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageLicense": "CC0",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "主題：自我、關係、故事 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元由日常物件同經驗，練習抽出可以繼續探討主題嘅課題。三個主題係：自我（好奇收藏）、關係（家庭物件）、故事（衝突或張力）。以上練習可以配合視覺日記，亦可以為之後嘅自畫像研究做準備。課堂只練習結構同方法，亦唔用真實試卷。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F4-U6-L1",
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "三個課題：收藏、家庭物件、衝突",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "課題要細同真實：由你真正放喺心上嘅物件或經驗起步，而唔係空泛大題。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "自我：整理一小盒「好奇收藏」（票根、石頭、包裝、舊物），問：點解留低佢？佢講咗我邊一面？"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "關係：揀一件家庭物件，記錄誰用、何時用、有冇規則或回憶——物件可以講關係。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "故事：用一個「小人物視角」觀察環境入面嘅衝突或張力（擁擠、等待、規則、誤解），速寫場景同情緒。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "三個主題可以自己畫工作紙：收藏、家庭物件、衝突。每欄寫物件、一句問題、下一步。呢張卡用文字列出欄位。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 8,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L1",
+          "cardIndex": 6,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "主題種子以你自己由物件入題嘅稿為核心。另外可對照夏爾丹廚房靜物（Cleveland accession 1980.37，CC0）睇點樣由日常物件寫成畫面。L3 超現實或抽象只當操作方法，唔默默換入其他名家。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 9,
+          "role": "lesson-title",
+          "lessonId": "F4-U6-L2",
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "由課題寫成探討主題嘅問題",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "將課題寫成一條探討主題嘅問題：例如「呢件家物點樣定義『關懷』？」「等待時身體同空間有咩張力？」"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "好問題可以帶出研究同創作：你可以觀察、訪問、實驗媒介，而唔係一句答完。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "下一步可以連：繼續寫視覺日記、做藝術家比較同自畫像實驗、做物料試作。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 13,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "簡報雛形：我嘅課題 → 探討主題嘅問題 → 我已收集嘅材料 → 下一步想試嘅媒介。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 14,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L2",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "提醒：呢課只教結構同方法；唔提供真實試卷，亦唔放現成示例代替你自己練習。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 15,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L2",
+          "cardIndex": 6,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "主題種子以你自己由物件入題嘅稿為核心。另外可對照夏爾丹廚房靜物（Cleveland accession 1980.37，CC0）睇點樣由日常物件寫成畫面。L3 超現實或抽象只當操作方法，唔默默換入其他名家。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 16,
+          "role": "lesson-title",
+          "lessonId": "F4-U6-L3",
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "延伸、願望同拼湊",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 17,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L3",
+          "cardIndex": 1,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "延伸：由一個課題伸出去，試超現實或抽象嘅畫面，但仍然答到你探討主題嘅問題。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 18,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L3",
+          "cardIndex": 2,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "願望同想像：寫一個「如果」句子，再決定邊個視覺元素負責呢個願望。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 19,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L3",
+          "cardIndex": 3,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "拼湊自畫像：用現成碎料、紙同你自己嘅圖像拼合，記錄每件物料點解喺度。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 20,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L3",
+          "cardIndex": 4,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "三條路可以揀一條深入。唔用只寫分數當唯一步驟。"
+          ],
+          "imageLicense": "CC0"
+        },
+        {
+          "n": 21,
+          "role": "lesson-card",
+          "lessonId": "F4-U6-L3",
+          "cardIndex": 5,
+          "imageSlot": "images/pd/cma-1980.37.jpg",
+          "imageCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "zh-Hant": [
+            "主題種子以你自己由物件入題嘅稿為核心。另外可對照夏爾丹廚房靜物（Cleveland accession 1980.37，CC0）睇點樣由日常物件寫成畫面。L3 超現實或抽象只當操作方法，唔默默換入其他名家。"
+          ],
+          "imageLicense": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "F5-U1-ORIENT",
+      "gammaId": "m05tee81s2clos4",
+      "title": {
+        "zh-Hant": "中五視藝起步：公開試結構同視覺日記"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f4-f6-extract/m05tee81s2clos4.txt",
+      "officialReadDec1Path": "official-reads/f4-f6-official-read/F5-U1-ORIENT.read.txt",
+      "imageDefault": "images/frames/classroom-object-frame.png",
+      "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中五視藝起步：公開試結構同視覺日記 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元帶你開始中五視藝。你會複習三個學習範疇（視覺藝術知識、視覺藝術評賞、視覺藝術創作），認識公開試兩卷嘅結構分別，亦會繼續每週視覺日記。課堂只講結構同方法，唔會用真實試卷或現成示例去代替你自己練習。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F5-U1-L1",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中五起步：課程複習同公開試兩卷結構",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F5-U1-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中五視藝由複習開始。三個學習範疇仍然係視覺藝術知識、視覺藝術評賞、視覺藝術創作，三方面都要繼續練。"
+          ]
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F5-U1-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "公開試有兩卷。你選卷一或卷二。卷一先有平面作品嘅規定；卷二按題目要求交設計。"
+          ]
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F5-U1-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "評賞練習：描述你見到嘅形式，再寫作品可能處身嘅文化情境。創作練習：揀一種媒介，試一個細步驟。"
+          ]
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F5-U1-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "課堂只講結構同方法。唔會用真實試卷，亦唔放現成示例代替你自己練習。"
+          ]
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F5-U1-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢課以公開試兩卷結構同視覺日記方法為核心。畫面用課室物件框。公開試評賞寫作分開寫考評局四詞：描述、分析、詮釋、評價。課堂評賞活動仍然可以按指引 4.3.2 五項互相關連、次序靈活嘅活動嚟練，但唔將「價值判斷」代替「評價」，亦唔引用含禁碼嘅考試原句。唔用真實試卷。"
+          ]
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F5-U1-L2",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "每週視覺日記：研究同記錄",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ]
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F5-U1-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "每週視覺日記係研究同記錄嘅習慣。一頁可以有速寫、一句觀察、同一個未解嘅問題。"
+          ]
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F5-U1-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "記錄留喺課室：用已有相片、物件或教師提供嘅材料，唔使為咗記一頁而離開課室。"
+          ]
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F5-U1-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "研究可以係：你見到咩形式、佢可能有咩用途、你下週想試咩媒介。"
+          ]
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F5-U1-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "日記慢慢記就得。呢度唔用真實試卷做範例。"
+          ]
+        },
+        {
+          "n": 13,
+          "role": "lesson-card",
+          "lessonId": "F5-U1-L2",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢課以公開試兩卷結構同視覺日記方法為核心。畫面用課室物件框。公開試評賞寫作分開寫考評局四詞：描述、分析、詮釋、評價。課堂評賞活動仍然可以按指引 4.3.2 五項互相關連、次序靈活嘅活動嚟練，但唔將「價值判斷」代替「評價」，亦唔引用含禁碼嘅考試原句。唔用真實試卷。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F6-U1-ORIENT",
+      "gammaId": "cuxfj8n3etbssxf",
+      "title": {
+        "zh-Hant": "中六視藝起步：視覺日記同作品集整理"
+      },
+      "doNotOverwriteGamma": true,
+      "officialReadPath": "official-reads/f4-f6-extract/cuxfj8n3etbssxf.txt",
+      "officialReadDec1Path": "official-reads/f4-f6-official-read/F6-U1-ORIENT.read.txt",
+      "imageDefault": "images/frames/classroom-object-frame.png",
+      "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageLicense": "自制 · VA-Nexus",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中六視藝起步：視覺日記同作品集整理 · 投影片",
+            "校內練習 · 學校參考",
+            "呢個單元帶你開始中六視藝。你會繼續每週視覺日記，並用結構去檢查同整理作品集。課堂只講方法，唔會放入學校行政程序或學年日程。"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "lesson-title",
+          "lessonId": "F6-U1-L1",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中六起步：視覺日記同學習習慣",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 3,
+          "role": "lesson-card",
+          "lessonId": "F6-U1-L1",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "中六起步係將每週視覺日記繼續落去，並將學習習慣寫得具體：幾時記、記幾多、下週問咩。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 4,
+          "role": "lesson-card",
+          "lessonId": "F6-U1-L1",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "一頁仍然可以有速寫、一句觀察、同一個未解問題。習慣係重複呢三樣，唔係一次寫很長。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 5,
+          "role": "lesson-card",
+          "lessonId": "F6-U1-L1",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "記錄留喺課室，用已有材料就得。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 6,
+          "role": "lesson-card",
+          "lessonId": "F6-U1-L1",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "課堂只講方法。日記慢慢記就得。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 7,
+          "role": "lesson-card",
+          "lessonId": "F6-U1-L1",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢課以視覺日記習慣同作品集整理清單為核心。畫面用課室物件框，唔放作品集示例或真實試卷圖。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 8,
+          "role": "lesson-title",
+          "lessonId": "F6-U1-L2",
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "作品集檢查同整理",
+            "呢課嘅學生面卡片如下。畫面已對齊課文。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 9,
+          "role": "lesson-card",
+          "lessonId": "F6-U1-L2",
+          "cardIndex": 1,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "作品集檢查係用一份清單睇自己有咩、缺咩：主題句、研究證據、媒介試驗、作品／評賞頁。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 10,
+          "role": "lesson-card",
+          "lessonId": "F6-U1-L2",
+          "cardIndex": 2,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "整理係將已有材料分組，唔係填一份行政表格，亦唔係抄學年日程。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 11,
+          "role": "lesson-card",
+          "lessonId": "F6-U1-L2",
+          "cardIndex": 3,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "缺嘅一項只寫一個補法，而且係課室做得到嘅。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 12,
+          "role": "lesson-card",
+          "lessonId": "F6-U1-L2",
+          "cardIndex": 4,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "課堂只講方法，唔會放入學校行政程序。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        },
+        {
+          "n": 13,
+          "role": "lesson-card",
+          "lessonId": "F6-U1-L2",
+          "cardIndex": 5,
+          "imageSlot": "images/frames/classroom-object-frame.png",
+          "imageCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "zh-Hant": [
+            "呢課以視覺日記習慣同作品集整理清單為核心。畫面用課室物件框，唔放作品集示例或真實試卷圖。"
+          ],
+          "imageLicense": "自制 · VA-Nexus"
+        }
+      ]
+    }
+  ]
+}

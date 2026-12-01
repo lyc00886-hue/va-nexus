@@ -4,7 +4,7 @@
  * Section nicknames stay student-safe: S6 is 中六練習 (no 奪星).
  */
 
-export const QUEST_FORMS = ['s4', 's5', 's6', 's1'] as const
+export const QUEST_FORMS = ['s4', 's5', 's6', 's1', 's2', 's3'] as const
 
 export type QuestFormId = (typeof QUEST_FORMS)[number]
 
@@ -130,6 +130,22 @@ export const F1_QUEST_CHIP = {
   chip: 'S1' as const,
   short: L(['中一', '中一', 'Form 1']),
   name: L(['中一基礎', '中一基础', 'Form 1 foundations']),
+}
+
+/** Form 2 chip. Sits beside Form 1. Not a year button. */
+export const F2_QUEST_CHIP = {
+  id: 's2' as const,
+  chip: 'S2' as const,
+  short: L(['中二', '中二', 'Form 2']),
+  name: L(['中二基礎', '中二基础', 'Form 2 foundations']),
+}
+
+/** Form 3 chip. Sits beside Form 1. Not a year button. */
+export const F3_QUEST_CHIP = {
+  id: 's3' as const,
+  chip: 'S3' as const,
+  short: L(['中三', '中三', 'Form 3']),
+  name: L(['中三基礎', '中三基础', 'Form 3 foundations']),
 }
 
 function section(
@@ -480,7 +496,7 @@ export function questActiveId(section: QuestSection): string {
 
 export function questFormFromSearch(search: string): QuestFormId {
   const raw = new URLSearchParams(search.startsWith('?') ? search.slice(1) : search).get('form')
-  if (raw === 's1' || raw === 's4' || raw === 's5' || raw === 's6') return raw
+  if (raw === 's1' || raw === 's2' || raw === 's3' || raw === 's4' || raw === 's5' || raw === 's6') return raw
   return 's4'
 }
 
