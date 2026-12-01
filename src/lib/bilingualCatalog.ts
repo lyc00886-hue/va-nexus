@@ -1,4 +1,5 @@
 import { getUnits } from '../game/curriculum'
+import { getF1Units } from '../game/f1Demo'
 import { getF4Units } from '../game/f4Demo'
 import { getF5Units } from '../game/f5Demo'
 import { getF6Units } from '../game/f6Demo'
@@ -11,7 +12,7 @@ import { pairUnitCopy } from './lessonCopyPairs'
 function unitsFor(locale: Locale): Unit[] {
   return withLocale(locale, () => {
     const packs: Unit[][] = []
-    for (const load of [getUnits, getF4Units, getF5Units, getF6Units, getMediaUnits]) {
+    for (const load of [getUnits, getF4Units, getF5Units, getF6Units, getF1Units, getMediaUnits]) {
       try {
         packs.push(load())
       } catch {

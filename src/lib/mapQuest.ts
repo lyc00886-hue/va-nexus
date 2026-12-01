@@ -124,6 +124,14 @@ function unit(
 
 const CHEST_LINE: Trio = ['完成可開', '完成可开', 'Opens when the unit is done']
 
+/** Form 1 quest-map chip copy. Not a year button and not a unit tree. */
+export const F1_QUEST_CHIP = {
+  id: 's1' as const,
+  chip: 'S1' as const,
+  short: L(['中一', '中一', 'Form 1']),
+  name: L(['中一基礎', '中一基础', 'Form 1 foundations']),
+}
+
 function section(
   id: QuestFormId,
   chip: QuestSection['chip'],
