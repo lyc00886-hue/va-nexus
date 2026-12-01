@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useGame } from '../../context/GameContext'
 import { getUnits } from '../../game/curriculum'
+import { getF1Units } from '../../game/f1Demo'
 import { getF4Units } from '../../game/f4Demo'
 import { isSequentialUnlocked } from '../../game/mediaCatalog'
 import { getMediaUnits } from '../../game/mediaIntro'
@@ -8,8 +9,10 @@ import { getResearchQuests } from '../../game/research'
 import type { Unit } from '../../game/types'
 import { t } from '../../i18n'
 import { pickEasyEmpty, showOfflineNote } from '../../lib/easyReadMode'
+import { useQuestForm } from '../../lib/useQuestForm'
 import { FeldmanWriter } from '../FeldmanWriter'
 import { ResearchToolPair } from '../game/ResearchToolPair'
+import { F1QuestChip } from '../game/F1QuestChip'
 import { MapOneLesson } from '../game/MapOneLesson'
 import { EasyReadBar } from './EasyReadBar'
 import { EasyReadEmpty } from './EasyReadEmpty'
@@ -38,14 +41,16 @@ function currentOf(lessons: { id: string; unlocked: boolean; done: boolean }[]) 
 export function StepMap() {
   const { state, isUnlocked } = useGame()
   const offline = useOffline()
+  const [form, chooseForm] = useQuestForm()
   const [track, setTrack] = useState<Track>('history')
   const [lessonId, setLessonId] = useState<string | null>(null)
   const completed = (id: string) => Boolean(state.nodes[id]?.completed)
 
   const history = getUnits()
+  const f1 = getF1Units()
   const f4 = getF4Units()
   const media = getMediaUnits().filter((unit) => !unit.pending)
-  const units: Unit[] = track === 'f4' ? f4 : track === 'media' ? media : history
+  const units: Unit[] = form === 's1' ? f1 : track === 'f4' ? f4 : track === 'media' ? media : history
   const rows = units.flatMap((unit) => {
     const ids = unit.nodes.map((node) => node.id)
     return unit.nodes.map((node) => ({
@@ -89,14 +94,18 @@ export function StepMap() {
           {t('er.empty.offline')}
         </p>
       ) : null}
+      <F1QuestChip form={form} onChoose={chooseForm} />
       <div className="inline-flex max-w-full flex-wrap rounded-full bg-slate-100 p-1 ring-1 ring-slate-200" role="tablist" aria-label={t('map.track.aria')}>
         {(['history', 'media', 'f4'] as const).map((id) => (
           <button
             key={id}
             type="button"
             role="tab"
-            aria-selected={track === id}
-            onClick={() => setTrack(id)}
+            aria-selected={form === 's1' ? false : track === id}
+            onClick={() => {
+              if (form === 's1') chooseForm('s4')
+              setTrack(id)
+            }}
             className={
               track === id
                 ? 'min-h-11 rounded-full bg-white px-4 text-sm font-semibold text-teal-800 shadow'

@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { describe, it } from 'node:test'
 import { fileURLToPath } from 'node:url'
-import { F1_QUEST_CHIP, QUEST_FORMS } from '../lib/mapQuest.ts'
+import { F1_QUEST_CHIP, QUEST_FORMS, questFormFromSearch } from '../lib/mapQuest.ts'
 import { SOFT_GO_GRADES } from '../lib/softGoMaps.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..')
@@ -181,12 +181,34 @@ describe('Form 1 issued pack', () => {
     assert.equal(F1_QUEST_CHIP.name['zh-Hant'], '中一基礎')
     assert.equal(F1_QUEST_CHIP.name['zh-Hans'], '中一基础')
     assert.equal(F1_QUEST_CHIP.name.en, 'Form 1 foundations')
-    assert.deepEqual([...QUEST_FORMS], ['s4', 's5', 's6'])
+    assert.deepEqual([...QUEST_FORMS], ['s4', 's5', 's6', 's1'])
+    assert.equal(questFormFromSearch('?ux=map1'), 's4')
+    assert.equal(questFormFromSearch('?ux=map1&form=s1'), 's1')
+    assert.equal(questFormFromSearch('?form=s2'), 's4')
     assert.deepEqual([...SOFT_GO_GRADES], ['all', 'f4', 'f5', 'f6'])
     const chrome = read('src/components/game/MapQuestChrome.tsx')
+    const quest = read('src/components/game/MapQuest.tsx')
+    const map = read('src/components/game/LearningMap.tsx')
+    const steps = read('src/components/easy-read/StepPath.tsx')
+    const player = read('src/components/game/LessonPlayer.tsx')
+    const chip = read('src/components/game/F1QuestChip.tsx')
+    const slides = read('src/components/game/F1SlidesEntry.tsx')
     assert.equal(chrome.includes('map.grade.f1'), false)
     assert.equal(chrome.includes('map.grade.f2'), false)
     assert.equal(chrome.includes('map.grade.f3'), false)
+    assert.equal(chrome.includes('map.chip.f1'), false)
+    assert.match(quest, /form === 's1' \? getF1Units\(\)/)
+    assert.match(quest, /<F1QuestChip /)
+    assert.match(quest, /form === 's1' && !openYear/)
+    assert.match(map, /getF1Units\(\)/)
+    assert.match(map, /<F1QuestChip /)
+    assert.match(steps, /getF1Units\(\)/)
+    assert.match(player, /getF1Units\(\)/)
+    assert.match(chip, /map\.chip\.f1/)
+    assert.equal(chip.includes('map.grade.f1'), false)
+    assert.match(slides, /f1SlidesPack\(\)/)
+    assert.equal(slides.includes('gamma.app'), false)
+    assert.equal(quest.includes('gamma.app'), false)
     assert.equal(hant['qtype.chip.dualRead'], '藝術評賞比較')
     assert.equal(hans['qtype.chip.dualRead'], '艺术评赏比较')
     assert.equal(en['qtype.chip.dualRead'], 'Compare works')

@@ -14,13 +14,25 @@ export const F1_SLIDE_UNIT_IDS = [
   'F1-U6-PAPER-SCULPTURE',
 ] as const
 
-type F1SlideUnit = {
-  id?: string
-  gammaId?: string
-  cards?: unknown[]
+export type F1SlideLocale = 'zh-Hant' | 'zh-Hans' | 'en'
+
+export type F1SlideCard = {
+  n?: number
+  role?: string
+  imageSlot?: string
+  'zh-Hant'?: string[]
+  'zh-Hans'?: string[]
+  en?: string[]
 }
 
-type F1SlidesFile = {
+export type F1SlideUnit = {
+  id?: string
+  gammaId?: string
+  title?: Partial<Record<F1SlideLocale, string>>
+  cards?: F1SlideCard[]
+}
+
+export type F1SlidesFile = {
   doNotOverwriteGamma?: boolean
   gammaIds?: Record<string, string>
   units?: F1SlideUnit[]

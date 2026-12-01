@@ -5,6 +5,7 @@ import { useGame } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
 import { OTTER_CHEST_XP } from '../../game/otterMascot'
 import { isCommunityCaseLesson } from '../../game/communityCases'
+import { getF1Units } from '../../game/f1Demo'
 import { getF4Units } from '../../game/f4Demo'
 import { getF5Units } from '../../game/f5Demo'
 import { getF6Units } from '../../game/f6Demo'
@@ -50,6 +51,8 @@ import {
 } from '../HomeworkStudent'
 import { InspectMapEntry } from '../InspectMapEntry'
 import { BiKey, BiSpan } from './BilingualText'
+import { F1QuestChip } from './F1QuestChip'
+import { F1SlidesEntry } from './F1SlidesEntry'
 import { F4SlidesEntry } from './F4SlidesEntry'
 import { LessonPlayer } from './LessonPlayer'
 import { OfficialUnitHeader } from './OfficialFormat'
@@ -272,7 +275,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
     setChestPhase('offer')
   }
   const chrome = QUEST_CHROME[locale]
-  const yearUnits = form === 's5' ? getF5Units() : form === 's6' ? getF6Units() : getF4Units()
+  const yearUnits = form === 's1' ? getF1Units() : form === 's5' ? getF5Units() : form === 's6' ? getF6Units() : getF4Units()
   const openYear = yearUnits.find((unit) => unit.id === openUnitId)
   const openLesson = openYear?.nodes.find((node) => node.id === lessonId) ?? null
   const spacing = questPathSpacing(pathWidth, bilingual)
@@ -359,6 +362,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
       >
         <div data-quest-grade-plate className="rounded-2xl border-2 border-[#0D9488] bg-[#FFF9E9] px-3 py-2.5">
           <QuestSectionSwitch form={form} onChoose={chooseForm} />
+          <F1QuestChip form={form} onChoose={chooseForm} />
         </div>
         <div
           data-quest-chrome={folded ? 'folded' : 'open'}
@@ -416,6 +420,11 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         {form === 's4' && !openYear ? (
           <div className="mt-3">
             <F4SlidesEntry />
+          </div>
+        ) : null}
+        {form === 's1' && !openYear ? (
+          <div className="mt-3">
+            <F1SlidesEntry />
           </div>
         ) : null}
         {openYear ? (
@@ -517,7 +526,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         </>
         )}
         <div data-quest-follow className="mt-4 space-y-3">
-          <InspectMapEntry grade={form === 's5' ? 'f5' : form === 's6' ? 'f6' : 'f4'} />
+          {form === 's1' ? null : <InspectMapEntry grade={form === 's5' ? 'f5' : form === 's6' ? 'f6' : 'f4'} />}
         </div>
         <CommitmentFooter dataLine={t(isSupabaseConfigured ? 'app.footer.live' : 'app.footer.mock')} />
         </div>

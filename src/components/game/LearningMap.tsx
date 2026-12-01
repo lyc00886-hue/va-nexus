@@ -3,6 +3,7 @@ import { useLayoutEffect, useState, type ReactNode } from 'react'
 import { useGame } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
 import { getNodeById, getUnits } from '../../game/curriculum'
+import { getF1Units } from '../../game/f1Demo'
 import { getF4Units } from '../../game/f4Demo'
 import { getF5Units } from '../../game/f5Demo'
 import { getF6Units } from '../../game/f6Demo'
@@ -35,7 +36,10 @@ import { CommitmentBanner } from '../CommitmentBadges'
 import { softShellFromSearch, type SoftShell } from '../../lib/softAtlas'
 import { HomeworkMapEntry } from '../HomeworkStudent'
 import { InspectMapEntry } from '../InspectMapEntry'
+import { useQuestForm } from '../../lib/useQuestForm'
 import { ClassicGrades } from './ClassicGrades'
+import { F1QuestChip } from './F1QuestChip'
+import { F1SlidesEntry } from './F1SlidesEntry'
 import { F4YearList } from './F4YearList'
 import { MapPath } from './MapPath'
 import { MapQuest } from './MapQuest'
@@ -89,9 +93,11 @@ export function LearningMap() {
   const [grade, setGrade] = useState<SoftGoGrade>(() =>
     typeof window === 'undefined' ? 'all' : softGoGradeFromSearch(window.location.search),
   )
+  const [form, chooseForm] = useQuestForm()
 
   function chooseGrade(next: SoftGoGrade) {
     setGrade(next)
+    if (form === 's1') chooseForm('s4')
     if (typeof window === 'undefined') return
     const params = new URLSearchParams(window.location.search)
     if (next === 'all') params.delete('grade')
@@ -164,6 +170,7 @@ export function LearningMap() {
     focusTunnel && f4Current ? f4All.filter((unit) => unit.nodes.some((node) => node.id === f4Current.id)) : f4All
 
   function chooseTrack(next: Track) {
+    if (form === 's1') chooseForm('s4')
     setTrack(next)
     remember(next, next === 'media' ? mediaId : null)
   }
@@ -242,6 +249,7 @@ export function LearningMap() {
       <div className="space-y-5 rounded-[2rem] bg-[#FFF9E9] p-4 sm:p-5">
         <MapVersionToggle mapOne={false} />
         <ClassicGrades grade={grade} onGrade={chooseGrade} />
+        <F1QuestChip form={form} onChoose={chooseForm} />
         <InspectMapEntry grade={grade === 'f5' || grade === 'f6' ? grade : 'f4'} />
         <HomeworkMapEntry />
       </div>
@@ -255,7 +263,12 @@ export function LearningMap() {
         </TrackTab>
       </div>
 
-      {domain === 'history' ? (
+      {form === 's1' ? (
+        <div className="space-y-4">
+          <F1SlidesEntry />
+          <F4YearList units={getF1Units()} gradeKey="map.chip.f1" />
+        </div>
+      ) : domain === 'history' ? (
         grade === 'f4' ? (
           <F4YearList units={f4Units} />
         ) : grade === 'f5' ? (
