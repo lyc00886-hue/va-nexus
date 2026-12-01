@@ -4,7 +4,7 @@
  * Section nicknames stay student-safe: S6 is 中六練習 (no 奪星).
  */
 
-export const QUEST_FORMS = ['s4', 's5', 's6'] as const
+export const QUEST_FORMS = ['s4', 's5', 's6', 's1'] as const
 
 export type QuestFormId = (typeof QUEST_FORMS)[number]
 
@@ -123,6 +123,14 @@ function unit(
 }
 
 const CHEST_LINE: Trio = ['完成可開', '完成可开', 'Opens when the unit is done']
+
+/** Form 1 quest-map chip copy. Not a year button and not a unit tree. */
+export const F1_QUEST_CHIP = {
+  id: 's1' as const,
+  chip: 'S1' as const,
+  short: L(['中一', '中一', 'Form 1']),
+  name: L(['中一基礎', '中一基础', 'Form 1 foundations']),
+}
 
 function section(
   id: QuestFormId,
@@ -472,7 +480,7 @@ export function questActiveId(section: QuestSection): string {
 
 export function questFormFromSearch(search: string): QuestFormId {
   const raw = new URLSearchParams(search.startsWith('?') ? search.slice(1) : search).get('form')
-  if (raw === 's4' || raw === 's5' || raw === 's6') return raw
+  if (raw === 's1' || raw === 's4' || raw === 's5' || raw === 's6') return raw
   return 's4'
 }
 

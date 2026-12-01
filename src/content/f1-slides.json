@@ -1,0 +1,1507 @@
+{
+  "draftKind": "issued-f1-content-soft-go-slide-copy-dec1-2611-s3",
+  "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff",
+  "keep": {
+    "cream": "#FFF9E9",
+    "teal": "#0D9488"
+  },
+  "doNotOverwriteGamma": true,
+  "gammaIds": {
+    "F1-U1-LOOK-RECORD": "l8zfpsoqhvnozku",
+    "F1-U2-ELEMENTS": "71x3mr9kwya7a7y",
+    "F1-U3-APPRECIATE": "0aouk1ofwpxubqk",
+    "F1-U4-WATERCOLOUR": "wt1rrjuqypkpg9g",
+    "F1-U5-COLLAGE": "94kzn94e7bzfjvd",
+    "F1-U6-PAPER-SCULPTURE": "tvq7ryzi98ca9ha"
+  },
+  "note": {
+    "zh-Hant": "呢份係六套中一投影片嘅已發出內容 Soft GO 正文 s3 學生面文案。內容實質跟 typography 已過關嘅 s2，只改簽發用字。對齊已核對課堂同指引 4.3.2。簽發唔等於 typography 再核、Doc QA、Soft SCOUT、開線、Live Soft QA、prod-spot、CLOSE。未過 Soft Coord typography 再核同明示簽發之前，唔覆寫六套 Gamma 原片，亦唔覆寫官方 CCMF 同已上線社區藝術投影片。圖位未核證仍然留空。",
+    "zh-Hans": "这份是六套中一投影片的已发出内容 Soft GO 正文 s3 学生面文案。内容实质跟 typography 已过关的 s2，只改签发用字。对齐已核对课堂和指引 4.3.2。签发不等于 typography 再核、Doc QA、Soft SCOUT、开线、Live Soft QA、prod-spot、CLOSE。未过 Soft Coord typography 再核和明示签发之前，不覆写六套 Gamma 原片，也不覆写官方 CCMF 和已上线社区艺术投影片。图位未核证仍然留空。",
+    "en": "This is the issued Form 1 content Soft GO body s3 student-facing copy for the six slide decks. The substance follows typography-cleared s2; only the issuance wording is changed. It follows the checked lessons and Guide 4.3.2. Issuance is not typography rematch, Doc QA, Soft SCOUT, a wire-open, Live Soft QA, prod-spot, or CLOSE. Until Soft Coord typography rematch and an express sign-off, do not overwrite the six original Gamma decks, the official CCMF deck, or the live community-art deck. Unverified image slots stay empty."
+  },
+  "units": [
+    {
+      "id": "F1-U1-LOOK-RECORD",
+      "gammaId": "l8zfpsoqhvnozku",
+      "title": {
+        "zh-Hant": "看同記：觀察遊戲同速寫",
+        "zh-Hans": "看和记：观察游戏与速写",
+        "en": "Looking and Recording: Observation Games and Sketching"
+      },
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "看同記：觀察遊戲同速寫 · 投影片",
+            "Looking and Recording: Observation Games and Sketching",
+            "校內練習 · 學校參考 · 用鉛筆記低你見到嘅"
+          ],
+          "zh-Hans": [
+            "看和记：观察游戏与速写 · 投影片",
+            "Looking and Recording: Observation Games and Sketching",
+            "校内练习 · 学校参考 · 用铅笔记下你见到的"
+          ],
+          "en": [
+            "Looking and Recording: Observation Games and Sketching · Slides",
+            "School practice and a school reference. Use a pencil to record what you can see."
+          ]
+        },
+        {
+          "n": 2,
+          "role": "overview",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "今日你會學到咩",
+            "F1-U1-L1 三分鐘觀察遊戲：線、形、質感",
+            "F1-U1-L2 兩種速寫：慢慢睇同快快記",
+            "F1-U1-L3 畫一個共用角落，並愛護空間",
+            "用具：鉛筆、橡皮、速寫紙或視覺日記頁；每人一套鉛筆同紙。",
+            "視藝課程有三個學習範疇：視覺藝術知識、視覺藝術評賞、視覺藝術創作。今日用創作去看同記，亦用評賞寫一句你見到咩。知識會用喺兩樣做法入面。唔使同人比分數。"
+          ],
+          "zh-Hans": [
+            "今天你会学到什么",
+            "F1-U1-L1 三分钟观察游戏：线、形、质感",
+            "F1-U1-L2 两种速写：慢慢看和快快记",
+            "F1-U1-L3 画一个共用角落，并爱护空间",
+            "用具：铅笔、橡皮、速写纸或视觉日记页；每人一套铅笔和纸。",
+            "视艺课程有三个学习范畴：视觉艺术知识、视觉艺术评赏、视觉艺术创作。今天用创作去看和记，也用评赏写一句你见到什么。知识会用在两种做法里面。不必和别人比分数。"
+          ],
+          "en": [
+            "What you will learn today",
+            "F1-U1-L1 A three-minute looking game: line, shape, and texture",
+            "F1-U1-L2 Two kinds of sketch: looking slowly and noting quickly",
+            "F1-U1-L3 Sketch a shared corner, and take care of the space",
+            "Materials: pencil, eraser, sketch paper or a visual-diary page; one set of pencil and paper each.",
+            "The visual arts course has three learning areas: visual arts knowledge, appreciation, and making. Today you look and record through making, and you write one appreciation sentence about what you see. Knowledge is used in both. You do not need to compare marks with others."
+          ]
+        },
+        {
+          "n": 3,
+          "role": "L1",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "三分鐘觀察遊戲：喺課室搵三樣嘢",
+            "一條線；一個形；一種質感。",
+            "每樣畫一小格，再寫一句「我見到……」。",
+            "只寫見到嘅，未解釋意思：呢一步叫表象描述。",
+            "用鉛筆就得，唔使畫成完整風景。"
+          ],
+          "zh-Hans": [
+            "三分钟观察游戏：在课室找三样东西",
+            "一条线；一个形；一种质感。",
+            "每样画一小格，再写一句「我见到……」。",
+            "只写见到的，尚未解释意思：这一步叫表象描述。",
+            "用铅笔即可，不必画成完整风景。"
+          ],
+          "en": [
+            "A three-minute looking game: find three things in the classroom",
+            "One line; one shape; one texture.",
+            "Draw a small box for each, then write one sentence: “I see …”.",
+            "Write only what is visible, without explaining meaning: this step is called description of appearance.",
+            "A pencil is enough. You do not need a finished landscape."
+          ]
+        },
+        {
+          "n": 4,
+          "role": "L1-task",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "觀察遊戲：課堂要完成同視覺日記",
+            "用三分鐘搵到三樣可見事物，各畫一小格。旁邊用一句寫你見到咩。",
+            "日記寫：日期、用咗咩鉛筆、搵到嘅一種質感、下一步想再畫邊一樣。"
+          ],
+          "zh-Hans": [
+            "观察游戏：课堂要完成和视觉日记",
+            "用三分钟找到三样可见事物，各画一小格。旁边用一句写你见到什么。",
+            "日记写：日期、用了什么铅笔、找到的一种质感、下一步想再画哪一样。"
+          ],
+          "en": [
+            "Looking game: finish in class, and in the visual diary",
+            "In three minutes, find three visible things and draw a small box for each. Beside it, write one sentence about what you see.",
+            "In the diary, write the date, which pencil you used, one texture you found, and what you want to draw next."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 5,
+          "role": "L2",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "兩種速寫：慢慢睇同快快記",
+            "較慢嘅輪廓速寫：線跟住物件邊緣走。慢幫你睇細節。",
+            "兩幅限時短記：大約一分鐘一幅，只捉大形。快幫你捉住大形。",
+            "畫完，對住較慢嘅一幅，寫兩句：整體感受（第一眼有咩氣氛）；表象描述（只寫線同形）。"
+          ],
+          "zh-Hans": [
+            "两种速写：慢慢看和快快记",
+            "较慢的轮廓速写：线跟着物件边缘走。慢帮你看细节。",
+            "两幅限时短记：大约一分钟一幅，只捉大形。快帮你捉住大形。",
+            "画完，对着较慢的一幅，写两句：整体感受（第一眼有什么气氛）；表象描述（只写线和形）。"
+          ],
+          "en": [
+            "Two kinds of sketch: looking slowly and noting quickly",
+            "A slower contour sketch: the line follows the edge of the object. Slow looking helps you see detail.",
+            "Two timed quick notes: about one minute each, catching only the big shape. Speed helps you hold the big shape.",
+            "When you finish, look at the slower sketch and write two sentences: a first impression (the mood at first glance), and a description of appearance (lines and shapes only)."
+          ]
+        },
+        {
+          "n": 6,
+          "role": "L2-task",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "速寫：課堂要完成同視覺日記",
+            "完成一幅較慢輪廓速寫，同兩幅限時短記。講得出兩種方法各幫到你咩。",
+            "喺自己嘅稿上寫「整體感受」同「表象描述」各一句。",
+            "日記寫：今日用咗邊種速度較順手？下一步想再試邊種？"
+          ],
+          "zh-Hans": [
+            "速写：课堂要完成和视觉日记",
+            "完成一幅较慢轮廓速写，和两幅限时短记。能讲出两种方法各帮到你什么。",
+            "在自己的稿上写「整体感受」和「表象描述」各一句。",
+            "日记写：今天用了哪种速度比较顺手？下一步想再试哪种？"
+          ],
+          "en": [
+            "Sketching: finish in class, and in the visual diary",
+            "Complete one slower contour sketch and two timed quick notes. Be able to say how each method helped you.",
+            "On your own page, write one first-impression sentence and one description-of-appearance sentence.",
+            "In the diary: which speed felt steadier today? Which do you want to try next?"
+          ]
+        },
+        {
+          "n": 7,
+          "role": "L3",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "畫一個共用角落，並愛護空間",
+            "教師會指定範圍。呢幅速寫記錄你見到嘅線、形同光，唔使畫成旅遊明信片。畫完寫兩句：整體感受，同表象描述。",
+            "用完鉛筆、膠擦同椅，交返原位。",
+            "唔阻擋通道。",
+            "唔喺牆、桌或公物上面留下痕跡。"
+          ],
+          "zh-Hans": [
+            "画一个共用角落，并爱护空间",
+            "教师会指定范围。这幅速写记录你见到的线、形和光，不必画成旅游明信片。画完写两句：整体感受，和表象描述。",
+            "用完铅笔、橡皮和椅，交回原位。",
+            "不要阻挡通道。",
+            "不要在墙、桌或公物上面留下痕迹。"
+          ],
+          "en": [
+            "Sketch a shared corner, and take care of the space",
+            "The teacher will set the area. This sketch records the lines, shapes, and light you can see. It does not need to look like a tourist postcard. Then write two sentences: a first impression, and a description of appearance.",
+            "Put the pencils, erasers, and chairs back when you finish.",
+            "Do not block the walkway.",
+            "Do not leave marks on walls, desks, or shared property."
+          ]
+        },
+        {
+          "n": 8,
+          "role": "L3-task",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "共用角落：課堂要完成同視覺日記四格",
+            "完成一幅指定共用角落嘅速寫。用完物品交返原位，唔阻擋通道。",
+            "未畫完大形，可再花十分鐘補大形，唔使塗實。",
+            "日記四格：日期、物料、觀察、下一步。"
+          ],
+          "zh-Hans": [
+            "共用角落：课堂要完成和视觉日记四格",
+            "完成一幅指定共用角落的速写。用完物品交回原位，不要阻挡通道。",
+            "若大形尚未画完，可再花十分钟补大形，不必涂实。",
+            "日记四格：日期、材料、观察、下一步。"
+          ],
+          "en": [
+            "Shared corner: finish in class, and four diary boxes",
+            "Complete one sketch of the shared corner you were given. Put things back, and do not block the walkway.",
+            "If the big shape is not finished, you may spend ten more minutes on it. You do not need to shade it in.",
+            "Four diary boxes: date, materials, looking, and next step."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 9,
+          "role": "close",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "收結",
+            "呢係校內練習同學校參考。唔使同人比分數。",
+            "將今日過程放入視覺日記：試驗、作品或速寫、一句評賞、下一步。",
+            "一句評賞可以由五項評賞活動入面一項入手。五項評賞活動係：整體感受、表象描述、形式分析、意義詮釋、價值判斷。佢哋互相關連，可以按學與教需要靈活調動，唔規定單一固定次序。",
+            "尊重共用地方，愛護物料。"
+          ],
+          "zh-Hans": [
+            "收结",
+            "这是校内练习和学校参考。不必和别人比分数。",
+            "将今天的过程放入视觉日记：试验、作品或速写、一句评赏、下一步。",
+            "一句评赏可以从五项评赏活动中的一项入手。五项评赏活动是：整体感受、表象描述、形式分析、意义诠释、价值判断。它们互相关联，可以按学与教需要灵活调动，不规定单一固定次序。",
+            "尊重共用地方，爱护材料。"
+          ],
+          "en": [
+            "Close",
+            "This is school practice and a school reference. You do not need to compare marks with others.",
+            "Put today’s process in the visual diary: trials, the work or sketch, one appreciation sentence, and a next step.",
+            "One appreciation sentence may start from any of the five appreciation activities. The five appreciation activities are: first impression, description of appearance, formal analysis, interpretation, and value judgement. They are linked, and the order can be adjusted for teaching and learning. There is no single fixed official order.",
+            "Respect shared places, and take care of materials."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F1-U2-ELEMENTS",
+      "gammaId": "71x3mr9kwya7a7y",
+      "title": {
+        "zh-Hant": "視覺元素：線、形、色、質感",
+        "zh-Hans": "视觉元素：线、形、色、质感",
+        "en": "Visual Elements: Line, Shape, Colour, and Texture"
+      },
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "初中視覺藝術",
+            "視覺元素：線、形、色、質感 · 投影片",
+            "F1-U2 單元 · 校內練習 · 學校參考"
+          ],
+          "zh-Hans": [
+            "初中视觉艺术",
+            "视觉元素：线、形、色、质感 · 投影片",
+            "F1-U2 单元 · 校内练习 · 学校参考"
+          ],
+          "en": [
+            "Junior secondary visual arts",
+            "Visual Elements: Line, Shape, Colour, and Texture · Slides",
+            "F1-U2 · School practice and a school reference"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "overview",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "今日你會學到咩",
+            "單元共 3 課，只講基礎方法同可完成嘅短任務。",
+            "F1-U2-L1 線同形：兩種線、兩種形",
+            "F1-U2-L2 色同質感：小格並排試驗",
+            "F1-U2-L3 組合兩種元素，完成小構圖",
+            "媒介：鉛筆、木顏色或粉彩，加紙；用粉彩要注意粉塵同收拾。",
+            "評賞同創作一齊行。評賞用語跟五項評賞活動，可以按需要靈活調動：整體感受、表象描述、形式分析、意義詮釋、價值判斷。"
+          ],
+          "zh-Hans": [
+            "今天你会学到什么",
+            "单元共 3 课，只讲基础方法和可完成的短任务。",
+            "F1-U2-L1 线和形：两种线、两种形",
+            "F1-U2-L2 色和质感：小格并排试验",
+            "F1-U2-L3 组合两种元素，完成小构图",
+            "媒介：铅笔、木颜色或粉彩，加纸；用粉彩要注意粉尘和收拾。",
+            "评赏和创作一起进行。评赏用语跟五项评赏活动，可以按需要灵活调动：整体感受、表象描述、形式分析、意义诠释、价值判断。"
+          ],
+          "en": [
+            "What you will learn today",
+            "This unit has three lessons. They cover basic methods and short tasks you can finish.",
+            "F1-U2-L1 Line and shape: two kinds of line, two kinds of shape",
+            "F1-U2-L2 Colour and texture: trial boxes side by side",
+            "F1-U2-L3 Combine two elements to finish a small composition",
+            "Media: pencil, coloured pencil or pastel, and paper. With pastel, watch the dust and tidy up.",
+            "Appreciation and making go together. Appreciation language follows the five appreciation activities, and the order can be adjusted: first impression, description of appearance, formal analysis, interpretation, and value judgement."
+          ]
+        },
+        {
+          "n": 3,
+          "role": "L1",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "L1 線同形：兩種線、兩種形",
+            "用鉛筆就得，唔使塗滿成頁。",
+            "四格線：快、慢、連續、斷開。兩格形：一格較接近幾何，一格跟住一件課室物件嘅輪廓。",
+            "揀一格線同一個形，寫一句：「呢條線令呢個形望落……」",
+            "呢句屬形式分析，講你點組織元素，未解釋成個大故事。"
+          ],
+          "zh-Hans": [
+            "L1 线和形：两种线、两种形",
+            "用铅笔即可，不必涂满整页。",
+            "四格线：快、慢、连续、断开。两格形：一格较接近几何，一格跟着一件课室物件的轮廓。",
+            "选一格线和一个形，写一句：「这条线让这个形看起来……」",
+            "这句属形式分析，讲你怎样组织元素，尚未解释整个大故事。"
+          ],
+          "en": [
+            "L1 Line and shape: two kinds of line, two kinds of shape",
+            "A pencil is enough. You do not need to fill the page.",
+            "Four line boxes: fast, slow, continuous, and broken. Two shape boxes: one closer to a geometric shape, and one that follows the outline of a classroom object.",
+            "Choose one line box and one shape, and write: “This line makes this shape look …”.",
+            "That sentence is formal analysis. It is about how you organise elements, not a whole story."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 4,
+          "role": "L1-task",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "L1 課堂要完成",
+            "畫出至少兩種唔同性格嘅線，同兩種形。講得出線可以快或慢、連續或斷開。",
+            "用課室物件對證：你嘅線有冇跟住物件走？",
+            "由課室再搵一條有趣嘅線，速寫一格，寫一句形式分析。",
+            "校內練習 · 學校參考"
+          ],
+          "zh-Hans": [
+            "L1 课堂要完成",
+            "画出至少两种不同性格的线，和两种形。能讲出线可以快或慢、连续或断开。",
+            "用课室物件对证：你的线有没有跟着物件走？",
+            "由课室再找一条有趣的线，速写一格，写一句形式分析。",
+            "校内练习 · 学校参考"
+          ],
+          "en": [
+            "L1 Finish in class",
+            "Draw at least two lines with different character, and two shapes. Be able to say that a line can be fast or slow, continuous or broken.",
+            "Check against a classroom object: did your line follow it?",
+            "Find one more interesting line in the room, sketch one box, and write one formal-analysis sentence.",
+            "School practice and a school reference."
+          ]
+        },
+        {
+          "n": 5,
+          "role": "L2",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "L2 色同質感：小格並排試驗",
+            "用木顏色或粉彩，畫兩至四格色：至少一格較淺、一格較深，並排睇。",
+            "一格畫你見到嘅質感。教師批准後，墊紙喺堅固表面上面，用鉛筆輕擦，記錄質感。",
+            "寫一句：並排之後，邊種色先行出嚟？質感令表面望落點？",
+            "粉彩要輕輕試，畫完洗手同抹桌；唔好喺未批准嘅公物上面擦。"
+          ],
+          "zh-Hans": [
+            "L2 色和质感：小格并排试验",
+            "用木颜色或粉彩，画两至四格色：至少一格较浅、一格较深，并排看。",
+            "一格画你见到的质感。教师批准后，垫纸在坚固表面上面，用铅笔轻擦，记录质感。",
+            "写一句：并排之后，哪种色先跳出来？质感让表面看起来怎样？",
+            "粉彩要轻轻试，画完洗手和抹桌；不要在未批准的公物上面擦。"
+          ],
+          "en": [
+            "L2 Colour and texture: trial boxes side by side",
+            "With coloured pencil or pastel, make two to four colour boxes: at least one lighter and one darker, and look at them side by side.",
+            "In one box, draw a texture you can see. After the teacher agrees, pad a firm surface and rub lightly with a pencil to record texture.",
+            "Write one sentence: after they sit side by side, which colour comes forward? How does texture make the surface look?",
+            "Try pastel gently. Wash your hands and wipe the desk when you finish. Do not rub on shared property without approval."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 6,
+          "role": "L2-task",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "L2 課堂要完成",
+            "並排試至少兩種色，同兩種質感。講得出色可以較亮或較暗、較近或較遠。",
+            "用文字或摩擦拓印記錄一種質感，唔損壞物件。",
+            "寫下你最想留喺下一課用嘅一種色同一種質感。",
+            "校內練習 · 學校參考"
+          ],
+          "zh-Hans": [
+            "L2 课堂要完成",
+            "并排试至少两种色，和两种质感。能讲出色可以较亮或较暗、较近或较远。",
+            "用文字或摩擦拓印记录一种质感，不损坏物件。",
+            "写下你最想留在下一课用的一种色和一种质感。",
+            "校内练习 · 学校参考"
+          ],
+          "en": [
+            "L2 Finish in class",
+            "Try at least two colours and two textures side by side. Be able to say that colour can look lighter or darker, nearer or farther.",
+            "Record one texture in words or by a light rubbing, without damaging the object.",
+            "Write down one colour and one texture you most want to keep for the next lesson.",
+            "School practice and a school reference."
+          ]
+        },
+        {
+          "n": 7,
+          "role": "L3",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "L3 組合兩種元素，完成小構圖",
+            "由試驗格揀兩種元素，例如慢線同深色，或斷開線同質感。",
+            "先用鉛筆定大形，再完成細構圖：畫課室物件、想象生物，或者只玩元素本身。",
+            "寫兩句形式分析：我主要用咗邊兩種元素？佢哋喺畫面點樣互相幫襯？",
+            "重點係組織清楚，唔係畫得最大。唔使同人比分數；試驗格同小構圖一齊放入視覺日記。"
+          ],
+          "zh-Hans": [
+            "L3 组合两种元素，完成小构图",
+            "由试验格选两种元素，例如慢线和深色，或断开线和质感。",
+            "先用铅笔定大形，再完成小构图：画课室物件、想象生物，或者只玩元素本身。",
+            "写两句形式分析：我主要用了哪两种元素？它们在画面怎样互相帮衬？",
+            "重点是组织清楚，不是画得最大。不必和别人比分数；试验格和小构图一起放入视觉日记。"
+          ],
+          "en": [
+            "L3 Combine two elements to finish a small composition",
+            "From your trial boxes, choose two elements, such as a slow line and a dark colour, or a broken line and a texture.",
+            "Block in the big shape in pencil first, then finish a small composition: a classroom object, an imagined creature, or the elements themselves.",
+            "Write two formal-analysis sentences: which two elements did I mainly use? How do they support each other in the picture?",
+            "The point is clear organisation, not the largest drawing. You do not need to compare marks. Put the trial boxes and the small composition in the visual diary together."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 8,
+          "role": "L3-task",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "L3 課堂要完成",
+            "揀兩種元素組合成一幅可完成嘅小構圖。用形式分析兩句，講你點組織。",
+            "將試驗格同完成小構圖一齊放入視覺日記。喺日記寫下一步：若再畫一次，會換邊一種元素？",
+            "校內練習 · 學校參考"
+          ],
+          "zh-Hans": [
+            "L3 课堂要完成",
+            "选两种元素组合成一幅可完成的小构图。用形式分析两句，讲你怎样组织。",
+            "将试验格和完成的小构图一起放入视觉日记。在日记写下一步：若再画一次，会换哪一种元素？",
+            "校内练习 · 学校参考"
+          ],
+          "en": [
+            "L3 Finish in class",
+            "Choose two elements and combine them into a small composition you can finish. Write two formal-analysis sentences about how you organised them.",
+            "Put the trial boxes and the finished small composition in the visual diary. Write a next step: if you drew once more, which element would you change?",
+            "School practice and a school reference."
+          ]
+        },
+        {
+          "n": 9,
+          "role": "close",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "收結",
+            "呢係校內練習同學校參考。唔使同人比分數。",
+            "將今日過程放入視覺日記：試驗、作品或速寫、一句評賞、下一步。",
+            "一句評賞可以由五項評賞活動入面一項入手。五項評賞活動係：整體感受、表象描述、形式分析、意義詮釋、價值判斷。佢哋互相關連，可以按學與教需要靈活調動，唔規定單一固定次序。"
+          ],
+          "zh-Hans": [
+            "收结",
+            "这是校内练习和学校参考。不必和别人比分数。",
+            "将今天的过程放入视觉日记：试验、作品或速写、一句评赏、下一步。",
+            "一句评赏可以从五项评赏活动中的一项入手。五项评赏活动是：整体感受、表象描述、形式分析、意义诠释、价值判断。它们互相关联，可以按学与教需要灵活调动，不规定单一固定次序。"
+          ],
+          "en": [
+            "Close",
+            "This is school practice and a school reference. You do not need to compare marks with others.",
+            "Put today’s process in the visual diary: trials, the work or sketch, one appreciation sentence, and a next step.",
+            "One appreciation sentence may start from any of the five appreciation activities. The five appreciation activities are: first impression, description of appearance, formal analysis, interpretation, and value judgement. They are linked, and the order can be adjusted for teaching and learning. There is no single fixed official order."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F1-U3-APPRECIATE",
+      "gammaId": "0aouk1ofwpxubqk",
+      "title": {
+        "zh-Hant": "評賞活動入門：由課室物件開始",
+        "zh-Hans": "评赏活动入门：从课室物件开始",
+        "en": "An Introduction to Appreciation Activities: Starting from Classroom Objects"
+      },
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "初中視覺藝術 · 評賞方法",
+            "評賞活動入門：由課室物件開始"
+          ],
+          "zh-Hans": [
+            "初中视觉艺术 · 评赏方法",
+            "评赏活动入门：从课室物件开始"
+          ],
+          "en": [
+            "Junior secondary visual arts · Appreciation methods",
+            "An Introduction to Appreciation Activities: Starting from Classroom Objects"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "overview",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "今日你會學到咩",
+            "3 課，只講基礎方法同可完成嘅短任務。",
+            "F1-U3-L1 評賞活動名稱：認識五項活動",
+            "F1-U3-L2 形式分析同意義詮釋：分開寫",
+            "F1-U3-L3 價值判斷：用準則，唔打分數",
+            "用品：鉛筆、紙、一件可見課室物件。評賞同創作一齊行。",
+            "校內練習，學校參考。五項評賞活動係：整體感受、表象描述、形式分析、意義詮釋、價值判斷。佢哋互相關連，可以按學與教需要靈活調動，唔規定單一固定次序。"
+          ],
+          "zh-Hans": [
+            "今天你会学到什么",
+            "3 课，只讲基础方法和可完成的短任务。",
+            "F1-U3-L1 评赏活动名称：认识五项活动",
+            "F1-U3-L2 形式分析和意义诠释：分开写",
+            "F1-U3-L3 价值判断：用准则，不打分数",
+            "用品：铅笔、纸、一件可见课室物件。评赏和创作一起进行。",
+            "校内练习，学校参考。五项评赏活动是：整体感受、表象描述、形式分析、意义诠释、价值判断。它们互相关联，可以按学与教需要灵活调动，不规定单一固定次序。"
+          ],
+          "en": [
+            "What you will learn today",
+            "Three lessons, covering basic methods and short tasks you can finish.",
+            "F1-U3-L1 Names of the activities: meeting the five activities",
+            "F1-U3-L2 Formal analysis and interpretation: write them separately",
+            "F1-U3-L3 Value judgement: use criteria, not a mark",
+            "Materials: pencil, paper, and one visible classroom object. Appreciation and making go together.",
+            "School practice and a school reference. The five appreciation activities are: first impression, description of appearance, formal analysis, interpretation, and value judgement. They are linked, and the order can be adjusted for teaching and learning. There is no single fixed official order."
+          ]
+        },
+        {
+          "n": 3,
+          "role": "L1",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "評賞活動名稱：認識五項活動",
+            "今日認識五項評賞活動。五項評賞活動係：整體感受、表象描述、形式分析、意義詮釋、價值判斷。佢哋互相關連，可以按學與教需要靈活調動，唔規定單一固定次序。",
+            "練習對象用課室物件，或你自己嘅草圖。未有已核證作品圖，就唔好自行搜圖當作名作。"
+          ],
+          "zh-Hans": [
+            "评赏活动名称：认识五项活动",
+            "今天认识五项评赏活动。五项评赏活动是：整体感受、表象描述、形式分析、意义诠释、价值判断。它们互相关联，可以按学与教需要灵活调动，不规定单一固定次序。",
+            "练习对象用课室物件，或你自己的草图。未有已核证作品图，就不要自行搜图当作名作。"
+          ],
+          "en": [
+            "Names of the activities: meeting the five activities",
+            "Today you meet the five appreciation activities. The five appreciation activities are: first impression, description of appearance, formal analysis, interpretation, and value judgement. They are linked, and the order can be adjusted for teaching and learning. There is no single fixed official order.",
+            "Use a classroom object, or your own sketch, as the thing you look at. If there is no verified artwork image, do not search for a famous work and treat it as if it were verified."
+          ]
+        },
+        {
+          "n": 4,
+          "role": "L1-task",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "先寫整體感受同表象描述：各一句",
+            "整體感受：第一眼，你覺得帶嚟咩氣氛？",
+            "表象描述：只寫見到嘅可見事物，未解釋意思。",
+            "揀一件課室物件。未有已核證作品圖，就唔好自行搜圖當作名作。"
+          ],
+          "zh-Hans": [
+            "先写整体感受和表象描述：各一句",
+            "整体感受：第一眼，你觉得带来什么气氛？",
+            "表象描述：只写见到的可见事物，尚未解释意思。",
+            "选一件课室物件。未有已核证作品图，就不要自行搜图当作名作。"
+          ],
+          "en": [
+            "First write a first impression and a description of appearance: one sentence each",
+            "First impression: at first glance, what mood does it give you?",
+            "Description of appearance: write only what is visible, without explaining meaning.",
+            "Choose one classroom object. If there is no verified artwork image, do not search for a famous work and treat it as if it were verified."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 5,
+          "role": "L2",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "形式分析同意義詮釋：分開寫",
+            "形式分析：寫兩句，講「點組成」——線點走、色邊度較深、主體放喺邊度。",
+            "意義詮釋：寫一句，講「可能意思」，連回所見。可以用：我推測……，因為我見到……。",
+            "示意，唔係評賞對象。"
+          ],
+          "zh-Hans": [
+            "形式分析和意义诠释：分开写",
+            "形式分析：写两句，讲「怎样组成」——线怎样走、色哪里较深、主体放在哪里。",
+            "意义诠释：写一句，讲「可能意思」，连回所见。可以用：我推测……，因为我见到……。",
+            "示意，不是评赏对象。"
+          ],
+          "en": [
+            "Formal analysis and interpretation: write them separately",
+            "Formal analysis: write two sentences about how it is built — how the lines move, where the colour is darker, and where the main part sits.",
+            "Interpretation: write one sentence about a possible meaning, tied back to what you can see. You may use: I think … because I can see ….",
+            "A placeholder, not an artwork to critique."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 6,
+          "role": "L1L2-task",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "課堂要完成：前兩課",
+            "講得出五項評賞活動名稱，並明白佢哋互相關連，可以按學與教需要靈活調動，唔規定單一固定次序。",
+            "寫整體感受同表象描述各一句，講得出表象描述未解釋意思。",
+            "寫形式分析兩句，另寫意義詮釋一句，標明「呢個係我推測」。",
+            "將五項名稱同兩欄抄入視覺日記，標明校內練習同學校參考。"
+          ],
+          "zh-Hans": [
+            "课堂要完成：前两课",
+            "能讲出五项评赏活动名称，并明白它们互相关联，可以按学与教需要灵活调动，不规定单一固定次序。",
+            "写整体感受和表象描述各一句，能讲出表象描述尚未解释意思。",
+            "写形式分析两句，另写意义诠释一句，标明「这个是我推测」。",
+            "将五项名称和两栏抄入视觉日记，标明校内练习和学校参考。"
+          ],
+          "en": [
+            "Finish in class: the first two lessons",
+            "Be able to name the five appreciation activities, and to say that they are linked, that the order can be adjusted, and that there is no single fixed official order.",
+            "Write one first-impression sentence and one description-of-appearance sentence, and be able to say that description of appearance does not yet explain meaning.",
+            "Write two formal-analysis sentences and one interpretation sentence, marked “this is my suggestion”.",
+            "Copy the five names and the two columns into the visual diary, and mark them as school practice and a school reference."
+          ]
+        },
+        {
+          "n": 7,
+          "role": "L3",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "價值判斷：用準則，唔打分數",
+            "價值判斷唔係打分數，亦唔係比較邊個較高分。",
+            "可以問：方法清唔清楚？組織穩唔穩？有冇愛護物料？",
+            "對住同一個練習對象，用課堂準則先寫價值判斷一句。"
+          ],
+          "zh-Hans": [
+            "价值判断：用准则，不打分数",
+            "价值判断不是打分数，也不是比较谁较高分。",
+            "可以问：方法清不清楚？组织稳不稳？有没有爱护材料？",
+            "对着同一个练习对象，用课堂准则先写价值判断一句。"
+          ],
+          "en": [
+            "Value judgement: use criteria, not a mark",
+            "Value judgement is not giving a mark, and it is not comparing who scored higher.",
+            "You may ask: is the method clear? is the organisation steady? did you take care of the materials?",
+            "Looking at the same practice object, first write one value-judgement sentence using the class criteria."
+          ]
+        },
+        {
+          "n": 8,
+          "role": "L3-task",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "用五項評賞活動寫一段短評賞",
+            "整體感受、表象描述、形式分析、意義詮釋、價值判斷：各可寫一句。次序可以按學與教需要調動。",
+            "放入視覺日記，標明校內練習同學校參考。唔使同人比分數。"
+          ],
+          "zh-Hans": [
+            "用五项评赏活动写一段短评赏",
+            "整体感受、表象描述、形式分析、意义诠释、价值判断：各可写一句。次序可以按学与教需要调动。",
+            "放入视觉日记，标明校内练习和学校参考。不必和别人比分数。"
+          ],
+          "en": [
+            "Write a short appreciation using the five appreciation activities",
+            "You may write one sentence each for first impression, description of appearance, formal analysis, interpretation, and value judgement. The order can be adjusted for teaching and learning.",
+            "Put it in the visual diary, and mark it as school practice and a school reference. You do not need to compare marks with others."
+          ]
+        },
+        {
+          "n": 9,
+          "role": "close",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "收結",
+            "將今日過程放入視覺日記：試驗、作品或速寫、一句評賞、下一步。",
+            "呢係校內練習同學校參考。唔使同人比分數。",
+            "五項評賞活動係：整體感受、表象描述、形式分析、意義詮釋、價值判斷。佢哋互相關連，可以按學與教需要靈活調動，唔規定單一固定次序。"
+          ],
+          "zh-Hans": [
+            "收结",
+            "将今天的过程放入视觉日记：试验、作品或速写、一句评赏、下一步。",
+            "这是校内练习和学校参考。不必和别人比分数。",
+            "五项评赏活动是：整体感受、表象描述、形式分析、意义诠释、价值判断。它们互相关联，可以按学与教需要灵活调动，不规定单一固定次序。"
+          ],
+          "en": [
+            "Close",
+            "Put today’s process in the visual diary: trials, the work or sketch, one appreciation sentence, and a next step.",
+            "This is school practice and a school reference. You do not need to compare marks with others.",
+            "The five appreciation activities are: first impression, description of appearance, formal analysis, interpretation, and value judgement. They are linked, and the order can be adjusted for teaching and learning. There is no single fixed official order."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F1-U4-WATERCOLOUR",
+      "gammaId": "wt1rrjuqypkpg9g",
+      "title": {
+        "zh-Hant": "水色同廣告彩：透明同覆蓋試驗",
+        "zh-Hans": "水色和广告彩：透明和覆盖试验",
+        "en": "Watercolour and Poster Colour: Transparent and Covering Trials"
+      },
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "校內練習 · 學校參考",
+            "水色同廣告彩：透明同覆蓋試驗"
+          ],
+          "zh-Hans": [
+            "校内练习 · 学校参考",
+            "水色和广告彩：透明和覆盖试验"
+          ],
+          "en": [
+            "School practice and a school reference",
+            "Watercolour and Poster Colour: Transparent and Covering Trials"
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 2,
+          "role": "overview",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "今日你會學到咩",
+            "3 課：水多同水少、意外水痕、透明或覆蓋。",
+            "媒介：水彩或廣告彩，課堂有邊樣用邊樣。",
+            "必須設備：顏料一種、畫筆、水、墊桌紙。",
+            "可選延伸：專業水彩紙、瓷碟調色（學校已有先用）。",
+            "只講基礎方法同可完成嘅短任務。"
+          ],
+          "zh-Hans": [
+            "今天你会学到什么",
+            "3 课：水多和水少、意外水痕、透明或覆盖。",
+            "媒介：水彩或广告彩，课堂有哪种用哪种。",
+            "必须设备：颜料一种、画笔、水、垫桌纸。",
+            "可选延伸：专业水彩纸、瓷碟调色（学校已有先用）。",
+            "只讲基础方法和可完成的短任务。"
+          ],
+          "en": [
+            "What you will learn today",
+            "Three lessons: more water and less water, an unexpected water mark, and transparent or covering.",
+            "Media: watercolour or poster colour, whichever the class has.",
+            "Must-have equipment: one paint, brushes, water, and desk padding.",
+            "Optional extras: specialist watercolour paper, or a ceramic mixing dish, if the school already has them.",
+            "This unit covers basic methods and short tasks you can finish."
+          ]
+        },
+        {
+          "n": 3,
+          "role": "L1",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "水多同水少：一頁試驗",
+            "今日只做試驗頁，唔急住畫完整風景。完成四格，每格寫三幾個字記低發生咗咩。",
+            "水多：睇顏料點樣散開。",
+            "水少：睇形清唔清楚。",
+            "兩色相疊：等第一層稍乾再疊，或輕輕相撞。",
+            "一塊留白：預先留空一處，唔塗滿。",
+            "水罐放穩，桌要墊紙，用完洗筆。"
+          ],
+          "zh-Hans": [
+            "水多和水少：一页试验",
+            "今天只做试验页，不必急着画完整风景。完成四格，每格写几个字记下发生了什么。",
+            "水多：看颜料怎样散开。",
+            "水少：看形清不清楚。",
+            "两色相叠：等第一层稍干再叠，或轻轻相撞。",
+            "一块留白：预先留空一处，不要涂满。",
+            "水罐放稳，桌要垫纸，用完洗笔。"
+          ],
+          "en": [
+            "More water and less water: one trial page",
+            "Today is a trial page only. You do not need a finished landscape. Complete four boxes, and write a few words in each about what happened.",
+            "More water: watch how the paint spreads.",
+            "Less water: see whether the shape stays clear.",
+            "Two colours overlapping: wait until the first layer is a little dry, then overlap, or let them meet gently.",
+            "One reserved white: leave a place empty on purpose, and do not paint over everything.",
+            "Keep the water pot steady, pad the desk, and wash the brushes when you finish."
+          ]
+        },
+        {
+          "n": 4,
+          "role": "L1-task",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "水多同水少：課堂要完成",
+            "完成至少四格：水多、水少、兩色相疊、一塊留白。",
+            "講得出水多時顏料點走，水少時邊度較清楚。",
+            "安全使用水罐同墊紙。",
+            "日記：水多同水少，你較想再試邊一種，點解？標明校內練習同學校參考。"
+          ],
+          "zh-Hans": [
+            "水多和水少：课堂要完成",
+            "完成至少四格：水多、水少、两色相叠、一块留白。",
+            "能讲出水多时颜料怎样走，水少时哪里较清楚。",
+            "安全使用水罐和垫纸。",
+            "日记：水多和水少，你比较想再试哪一种，为什么？标明校内练习和学校参考。"
+          ],
+          "en": [
+            "More water and less water: finish in class",
+            "Complete at least four boxes: more water, less water, two colours overlapping, and one reserved white.",
+            "Be able to say how the paint moves with more water, and where the shape is clearer with less water.",
+            "Use the water pot and padding safely.",
+            "In the diary: which do you want to try again, more water or less water, and why? Mark it as school practice and a school reference."
+          ]
+        },
+        {
+          "n": 5,
+          "role": "L2",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "意外水痕變成起點",
+            "試驗有時會走出你預咗以外嘅形，今日唔好即刻當成失敗。",
+            "輕輕造一個水色痕跡，等佢行一陣。",
+            "轉動紙，睇佢似咩，寫一句：我見到嘅痕跡令我想起……",
+            "用較少水嘅筆，沿住痕跡加最少線，變成生物、物件或抽象形。",
+            "留住一部分原痕跡，唔好完全蓋過。"
+          ],
+          "zh-Hans": [
+            "意外水痕变成起点",
+            "试验有时会走出你预想以外的形，今天不要立刻当成失败。",
+            "轻轻做一个水色痕迹，等它走一会儿。",
+            "转动纸，看它像什么，写一句：我见到的痕迹让我想起……",
+            "用较少水的笔，沿着痕迹加最少的线，变成生物、物件或抽象形。",
+            "留住一部分原痕迹，不要完全盖过。"
+          ],
+          "en": [
+            "An unexpected water mark becomes a starting point",
+            "A trial sometimes makes a shape you did not plan. Today, do not treat that as a failure at once.",
+            "Make a light water mark and let it move for a moment.",
+            "Turn the paper, see what it suggests, and write: the mark I see reminds me of ….",
+            "With a drier brush, add as few lines as you can along the mark, and turn it into a creature, an object, or an abstract shape.",
+            "Keep part of the original mark. Do not cover all of it."
+          ]
+        },
+        {
+          "n": 6,
+          "role": "L2-task",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "意外水痕：課堂要完成",
+            "保留一次意外水痕，唔好將整頁丟掉。",
+            "由痕跡發展出一個可見形或小場景。",
+            "寫一句：我見到嘅痕跡令我想起咩形。",
+            "形式分析一句：水痕同你後加嘅線，點樣一齊組成個形？標明校內練習同學校參考。"
+          ],
+          "zh-Hans": [
+            "意外水痕：课堂要完成",
+            "保留一次意外水痕，不要将整页丢掉。",
+            "由痕迹发展出一个可见形或小场景。",
+            "写一句：我见到的痕迹让我想起什么形。",
+            "形式分析一句：水痕和你后加的线，怎样一起组成这个形？标明校内练习和学校参考。"
+          ],
+          "en": [
+            "Unexpected water mark: finish in class",
+            "Keep one unexpected water mark. Do not throw the whole page away.",
+            "Develop a visible shape or a small scene from the mark.",
+            "Write one sentence: what shape does the mark remind me of?",
+            "Write one formal-analysis sentence: how do the water mark and the lines you added later build the shape together? Mark it as school practice and a school reference."
+          ]
+        },
+        {
+          "n": 7,
+          "role": "L3",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "透明或覆蓋：完成一小幅",
+            "先揀一種策略，寫喺紙角：以透明為主，或以覆蓋為主。",
+            "揀主題：課室物件、上次嘅水痕再發展，或小天氣場景。",
+            "用極淡鉛筆定大形。面積唔使大，重點係策略清楚，堂內完成。",
+            "寫兩句：整體感受；形式分析（主要用透明，定覆蓋？）。",
+            "用完洗筆、倒水、抹桌。唔使同人比分數。"
+          ],
+          "zh-Hans": [
+            "透明或覆盖：完成一小幅",
+            "先选一种策略，写在纸角：以透明为主，或以覆盖为主。",
+            "选主题：课室物件、上次的水痕再发展，或小天气场景。",
+            "用极淡铅笔定大形。面积不必大，重点是策略清楚，堂内完成。",
+            "写两句：整体感受；形式分析（主要用透明，还是覆盖？）。",
+            "用完洗笔、倒水、抹桌。不必和别人比分数。"
+          ],
+          "en": [
+            "Transparent or covering: finish one small painting",
+            "First choose a strategy and write it in the corner: mainly transparent, or mainly covering.",
+            "Choose a subject: a classroom object, last time’s water mark taken further, or a small weather scene.",
+            "Block in the big shape with very light pencil. The area does not need to be large. The point is a clear strategy, finished in the lesson.",
+            "Write two sentences: a first impression, and formal analysis (mainly transparent, or mainly covering?).",
+            "Wash the brushes, empty the water, and wipe the desk when you finish. You do not need to compare marks with others."
+          ]
+        },
+        {
+          "n": 8,
+          "role": "L3-task",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "透明或覆蓋：課堂要完成",
+            "揀以透明為主，或以覆蓋為主，完成一幅細畫。",
+            "寫形式分析同整體感受各一句。獨立完成收拾。",
+            "日記寫策略同下一步想改邊一處。標明校內練習同學校參考。"
+          ],
+          "zh-Hans": [
+            "透明或覆盖：课堂要完成",
+            "选以透明为主，或以覆盖为主，完成一幅小画。",
+            "写形式分析和整体感受各一句。独立完成收拾。",
+            "日记写策略和下一步想改哪一处。标明校内练习和学校参考。"
+          ],
+          "en": [
+            "Transparent or covering: finish in class",
+            "Choose mainly transparent or mainly covering, and finish one small painting.",
+            "Write one formal-analysis sentence and one first-impression sentence. Tidy up on your own.",
+            "In the diary, write the strategy and which place you want to change next. Mark it as school practice and a school reference."
+          ]
+        },
+        {
+          "n": 9,
+          "role": "close",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "收結：放入視覺日記",
+            "試驗、作品或速寫、一句評賞、下一步。",
+            "一句評賞可以由五項評賞活動入面一項入手。五項評賞活動係：整體感受、表象描述、形式分析、意義詮釋、價值判斷。佢哋互相關連，可以按學與教需要靈活調動，唔規定單一固定次序。",
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "zh-Hans": [
+            "收结：放入视觉日记",
+            "试验、作品或速写、一句评赏、下一步。",
+            "一句评赏可以从五项评赏活动中的一项入手。五项评赏活动是：整体感受、表象描述、形式分析、意义诠释、价值判断。它们互相关联，可以按学与教需要灵活调动，不规定单一固定次序。",
+            "这是校内练习和学校参考。不必和别人比分数。"
+          ],
+          "en": [
+            "Close: put it in the visual diary",
+            "Trials, the work or sketch, one appreciation sentence, and a next step.",
+            "One appreciation sentence may start from any of the five appreciation activities. The five appreciation activities are: first impression, description of appearance, formal analysis, interpretation, and value judgement. They are linked, and the order can be adjusted for teaching and learning. There is no single fixed official order.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F1-U5-COLLAGE",
+      "gammaId": "94kzn94e7bzfjvd",
+      "title": {
+        "zh-Hant": "拼貼小故事：剪、貼、再組合",
+        "zh-Hans": "拼贴小故事：剪、贴、再组合",
+        "en": "Collage Mini-Stories: Cut, Stick, and Recombine"
+      },
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "初中視覺藝術",
+            "拼貼小故事：剪、貼、再組合 · 投影片",
+            "Collage Mini-Stories: Cut, Stick, Recombine",
+            "校內練習 · 學校參考"
+          ],
+          "zh-Hans": [
+            "初中视觉艺术",
+            "拼贴小故事：剪、贴、再组合 · 投影片",
+            "Collage Mini-Stories: Cut, Stick, Recombine",
+            "校内练习 · 学校参考"
+          ],
+          "en": [
+            "Junior secondary visual arts",
+            "Collage Mini-Stories: Cut, Stick, and Recombine · Slides",
+            "School practice and a school reference"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "overview",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "今日你會學到咩",
+            "單元有 3 課，只講基礎方法同可完成嘅短任務。",
+            "F1-U5-L1 剪、撕、疊：三種紙方法",
+            "F1-U5-L2 三塊紙形變成一個角色",
+            "F1-U5-L3 一頁小故事：開始、轉變、結果",
+            "物料：廢紙、教師揀好嘅雜誌碎張、色紙、剪刀、膠水棒、墊板。",
+            "評賞同創作一齊行。評賞用語跟五項評賞活動，可以按需要靈活調動：整體感受、表象描述、形式分析、意義詮釋、價值判斷。"
+          ],
+          "zh-Hans": [
+            "今天你会学到什么",
+            "单元有 3 课，只讲基础方法和可完成的短任务。",
+            "F1-U5-L1 剪、撕、叠：三种纸方法",
+            "F1-U5-L2 三块纸形变成一个角色",
+            "F1-U5-L3 一页小故事：开始、转变、结果",
+            "材料：废纸、教师选好的杂志碎张、色纸、剪刀、胶水棒、垫板。",
+            "评赏和创作一起进行。评赏用语跟五项评赏活动，可以按需要灵活调动：整体感受、表象描述、形式分析、意义诠释、价值判断。"
+          ],
+          "en": [
+            "What you will learn today",
+            "This unit has three lessons, covering basic methods and short tasks you can finish.",
+            "F1-U5-L1 Cut, tear, and stack: three paper methods",
+            "F1-U5-L2 Three paper shapes become a character",
+            "F1-U5-L3 One-page mini-story: start, change, and result",
+            "Materials: scrap paper, magazine pieces the teacher has already chosen, coloured paper, scissors, a glue stick, and a pad.",
+            "Appreciation and making go together. Appreciation language follows the five appreciation activities, and the order can be adjusted: first impression, description of appearance, formal analysis, interpretation, and value judgement."
+          ]
+        },
+        {
+          "n": 3,
+          "role": "L1",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "L1 剪、撕、疊：三種紙方法",
+            "今日先做方法試驗，未講長故事。每種方法至少做兩塊紙形。",
+            "剪：邊較清楚。",
+            "撕：邊較柔或較唔規則。",
+            "疊：兩至三層疊埋，睇邊層先行出嚟。",
+            "坐定用剪刀，尖向內；膠水薄薄一層；紙碎放入桶。"
+          ],
+          "zh-Hans": [
+            "L1 剪、撕、叠：三种纸方法",
+            "今天先做方法试验，尚未讲长故事。每种方法至少做两块纸形。",
+            "剪：边较清楚。",
+            "撕：边较柔或较不规则。",
+            "叠：两至三层叠在一起，看哪一层先跳出来。",
+            "坐定用剪刀，尖向内；胶水薄薄一层；纸屑放入桶。"
+          ],
+          "en": [
+            "L1 Cut, tear, and stack: three paper methods",
+            "Today is a method trial first, not a long story. Make at least two shapes for each method.",
+            "Cut: the edge looks clearer.",
+            "Tear: the edge looks softer or less regular.",
+            "Stack: two or three layers together; see which layer comes forward.",
+            "Sit still to use scissors, with the points turned in. Use a thin layer of glue. Put scraps in the bin."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 4,
+          "role": "L1-task",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "L1 課堂要完成",
+            "每種方法至少做兩塊紙形。寫一句：剪邊同撕邊，望落有咩分別？",
+            "安全用剪刀同膠水。",
+            "喺日記寫你最想用嚟講故事嘅一種邊。標明「校內練習」同「學校參考」。"
+          ],
+          "zh-Hans": [
+            "L1 课堂要完成",
+            "每种方法至少做两块纸形。写一句：剪边和撕边，看起来有什么分别？",
+            "安全用剪刀和胶水。",
+            "在日记写你最想用来讲故事的一种边。标明「校内练习」和「学校参考」。"
+          ],
+          "en": [
+            "L1 Finish in class",
+            "Make at least two shapes for each method. Write one sentence: how do a cut edge and a torn edge look different?",
+            "Use scissors and glue safely.",
+            "In the diary, write which kind of edge you most want to use for a story. Mark it as school practice and a school reference."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 5,
+          "role": "L2",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "L2 三塊紙形變成一個角色",
+            "主要只用三塊紙形，組成一個角色或一件物件。",
+            "先試位置：未抹膠水，先移動兩次，睇邊個位置較清楚。",
+            "貼穩主體：可加兩條線或兩塊好細嘅飾，主體仍然係呢三塊。",
+            "寫一句小故事：呢個角色想……"
+          ],
+          "zh-Hans": [
+            "L2 三块纸形变成一个角色",
+            "主要只用三块纸形，组成一个角色或一件物件。",
+            "先试位置：未抹胶水，先移动两次，看哪个位置更清楚。",
+            "贴稳主体：可加两条线或两块很小的饰，主体仍然是这三块。",
+            "写一句小故事：这个角色想……"
+          ],
+          "en": [
+            "L2 Three paper shapes become a character",
+            "Use mainly three paper shapes to make a character or an object.",
+            "Try the placement first: before you glue, move the pieces twice and see which placement is clearer.",
+            "When the main body is stuck down, you may add two lines or two very small extras, but these three shapes should still be the main body.",
+            "Write one short story sentence: this character wants …"
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 6,
+          "role": "L2-task",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "L2 課堂要完成",
+            "只用三塊主要紙形組成一個角色或物件。寫一句：呢個角色想做一件事。",
+            "調整前後層次至少一次。",
+            "為角色再想一個下一步動作，用一句寫喺日記。標明「校內練習」同「學校參考」。"
+          ],
+          "zh-Hans": [
+            "L2 课堂要完成",
+            "只用三块主要纸形组成一个角色或物件。写一句：这个角色想做一件事。",
+            "调整前后层次至少一次。",
+            "为角色再想一个下一步动作，用一句写在日记。标明「校内练习」和「学校参考」。"
+          ],
+          "en": [
+            "L2 Finish in class",
+            "Use only three main paper shapes to make a character or an object. Write one sentence: this character wants to do one thing.",
+            "Adjust the front and back layers at least once.",
+            "Think of one next action for the character, and write it in one sentence in the diary. Mark it as school practice and a school reference."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 7,
+          "role": "L3",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "L3 一頁小故事：開始、轉變、結果",
+            "用三格，或喺一頁分三區，講一個好短嘅故事。每格都要有拼貼，唔可以只寫字。",
+            "開始：角色一開始喺做咩？",
+            "一件轉變：有一件咩事發生？",
+            "結果：最後變成點？",
+            "你可以繼續用上次嘅角色。例如：角色搵唔到座位、紙形突然變大，或者兩個形終於疊埋一齊。",
+            "保持友善，唔好用故事故意傷害人。校內練習 · 學校參考。"
+          ],
+          "zh-Hans": [
+            "L3 一页小故事：开始、转变、结果",
+            "用三格，或在一页分三区，讲一个很短的故事。每格都要有拼贴，不可以只写字。",
+            "开始：角色一开始在做什么？",
+            "一件转变：有一件什么事发生？",
+            "结果：最后变成怎样？",
+            "你可以继续用上次的角色。例如：角色找不到座位、纸形突然变大，或者两个形终于叠在一起。",
+            "保持友善，不要用故事故意伤害人。校内练习 · 学校参考。"
+          ],
+          "en": [
+            "L3 One-page mini-story: start, change, and result",
+            "Use three panels, or divide one page into three areas, to tell a very short story. Every panel must have collage; it cannot be words only.",
+            "Start: what is the character doing at first?",
+            "One change: what happens?",
+            "Result: what does it become at the end?",
+            "You may keep using the character from last time. For example: the character cannot find a seat, a paper shape suddenly grows, or two shapes finally overlap.",
+            "Keep it kind. Do not use the story to hurt someone on purpose. School practice and a school reference."
+          ]
+        },
+        {
+          "n": 8,
+          "role": "L3-task",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "L3 課堂要完成",
+            "用三格或一頁分區，講開始、轉變、結果。每格都有拼貼，唔只係文字。",
+            "寫一句形式分析：邊格用咗疊？邊格留空較多？",
+            "將故事一句同形式分析一句抄入日記。標明「校內練習」同「學校參考」。唔使同人比分數。"
+          ],
+          "zh-Hans": [
+            "L3 课堂要完成",
+            "用三格或一页分区，讲开始、转变、结果。每格都有拼贴，不只是文字。",
+            "写一句形式分析：哪格用了叠？哪格留空较多？",
+            "将故事一句和形式分析一句抄入日记。标明「校内练习」和「学校参考」。不必和别人比分数。"
+          ],
+          "en": [
+            "L3 Finish in class",
+            "Use three panels, or one divided page, to show start, change, and result. Every panel has collage, not words only.",
+            "Write one formal-analysis sentence: which panel uses stacking, and which leaves more empty space?",
+            "Copy one story sentence and one formal-analysis sentence into the diary. Mark it as school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 9,
+          "role": "close",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "收結",
+            "將今日過程放入視覺日記：試驗、作品或速寫、一句評賞、下一步。",
+            "一句評賞可以由五項評賞活動入面一項入手。五項評賞活動係：整體感受、表象描述、形式分析、意義詮釋、價值判斷。佢哋互相關連，可以按學與教需要靈活調動，唔規定單一固定次序。",
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "zh-Hans": [
+            "收结",
+            "将今天的过程放入视觉日记：试验、作品或速写、一句评赏、下一步。",
+            "一句评赏可以从五项评赏活动中的一项入手。五项评赏活动是：整体感受、表象描述、形式分析、意义诠释、价值判断。它们互相关联，可以按学与教需要灵活调动，不规定单一固定次序。",
+            "这是校内练习和学校参考。不必和别人比分数。"
+          ],
+          "en": [
+            "Close",
+            "Put today’s process in the visual diary: trials, the work or sketch, one appreciation sentence, and a next step.",
+            "One appreciation sentence may start from any of the five appreciation activities. The five appreciation activities are: first impression, description of appearance, formal analysis, interpretation, and value judgement. They are linked, and the order can be adjusted for teaching and learning. There is no single fixed official order.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F1-U6-PAPER-SCULPTURE",
+      "gammaId": "tvq7ryzi98ca9ha",
+      "title": {
+        "zh-Hant": "紙可以站起：紙雕同立體紙藝",
+        "zh-Hans": "纸可以站起：纸雕和立体纸艺",
+        "en": "Paper Can Stand: Paper Sculpture and Three-dimensional Paper Forms"
+      },
+      "cards": [
+        {
+          "n": 1,
+          "role": "title",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "紙可以站起：紙雕同立體紙藝 · 投影片",
+            "校內練習 · 學校參考"
+          ],
+          "zh-Hans": [
+            "纸可以站起：纸雕和立体纸艺 · 投影片",
+            "校内练习 · 学校参考"
+          ],
+          "en": [
+            "Paper Can Stand: Paper Sculpture and Three-dimensional Paper Forms · Slides",
+            "School practice and a school reference"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "overview",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "今日你會學到咩",
+            "單元有 3 課，只講基礎方法同可完成嘅短任務。",
+            "F1-U6-L1 摺、捲、插：令紙離開平面",
+            "F1-U6-L2 一件可以站穩嘅細紙構件",
+            "F1-U6-L3 兩個角度速寫，記住立體",
+            "用剪刀就得，唔好用未批准嘅刀。底座要穩，行路時用兩手捧。"
+          ],
+          "zh-Hans": [
+            "今天你会学到什么",
+            "单元有 3 课，只讲基础方法和可完成的短任务。",
+            "F1-U6-L1 折、卷、插：让纸离开平面",
+            "F1-U6-L2 一件可以站稳的细纸构件",
+            "F1-U6-L3 两个角度速写，记住立体",
+            "用剪刀即可，不要用未批准的刀。底座要稳，走路时用两手捧。"
+          ],
+          "en": [
+            "What you will learn today",
+            "This unit has three lessons, covering basic methods and short tasks you can finish.",
+            "F1-U6-L1 Fold, roll, and slot: let the paper leave the flat page",
+            "F1-U6-L2 One small paper form that can stand steadily",
+            "F1-U6-L3 Sketch two angles, and remember the three-dimensional form",
+            "Scissors are enough. Do not use a knife that has not been approved. Keep the base steady, and carry the form with two hands when you walk."
+          ]
+        },
+        {
+          "n": 3,
+          "role": "L1",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "L1 摺、捲、插：令紙離開平面",
+            "紙唔一定要貼喺一頁上面。今日用三種方法，各做一個細樣本。",
+            "摺：令紙出現稜同面。",
+            "捲：將紙捲起，變成一個筒。",
+            "插：喺兩塊紙剪槽，沿住槽互相插入扣住。",
+            "每種方法各做一個細樣本，留低做下一頁嘅站立測試。"
+          ],
+          "zh-Hans": [
+            "L1 折、卷、插：让纸离开平面",
+            "纸不一定要贴在一页上面。今天用三种方法，各做一个小样本。",
+            "折：让纸出现棱和面。",
+            "卷：将纸卷起，变成一个筒。",
+            "插：在两块纸剪槽，沿着槽互相插入扣住。",
+            "每种方法各做一个小样本，留下来做下一页的站立测试。"
+          ],
+          "en": [
+            "L1 Fold, roll, and slot: let the paper leave the flat page",
+            "Paper does not have to stay stuck to one page. Today, try three methods, and make one small sample of each.",
+            "Fold: let the paper make edges and faces.",
+            "Roll: roll the paper into a tube.",
+            "Slot: cut slots in two pieces and lock them together along the slots.",
+            "Keep each small sample for the standing test on the next card."
+          ]
+        },
+        {
+          "n": 4,
+          "role": "L1-task",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "測試：邊一件可以自己站三秒？",
+            "逐件放手試，睇吓邊一件可以自己站三秒或以上。",
+            "寫一句：邊種方法較穩，點解？",
+            "畫一格，記錄最穩嘅一件樣本。",
+            "測試時唔好推倒其他同學嘅樣本。",
+            "底座或桌面要清爽。"
+          ],
+          "zh-Hans": [
+            "测试：哪一件可以自己站三秒？",
+            "逐件放手试，看看哪一件可以自己站三秒或以上。",
+            "写一句：哪种方法较稳，为什么？",
+            "画一格，记录最稳的一件样本。",
+            "测试时不要推倒其他同学的样本。",
+            "底座或桌面要清爽。"
+          ],
+          "en": [
+            "Test: which piece can stand on its own for three seconds?",
+            "Try each one, and see which can stand on its own for three seconds or more.",
+            "Write one sentence: which method is steadier, and why?",
+            "Draw one box to record the steadiest sample.",
+            "During the test, do not push over someone else’s sample.",
+            "Keep the base or desk clear."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 5,
+          "role": "L2",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "F1-U6-L2 一件可以站穩嘅細紙構件",
+            "組合方法：至少兩種，例如摺加插，或者捲加摺。",
+            "大小：大概一隻手掌到一本書咁高。",
+            "主題：自由揀——小屋、頭飾形、想象生物，或者純粹做個結構。",
+            "重點：作品要站得穩、結構要清楚。唔係愈大愈好。"
+          ],
+          "zh-Hans": [
+            "F1-U6-L2 一件可以站稳的细纸构件",
+            "组合方法：至少两种，例如折加插，或者卷加折。",
+            "大小：大概一只手掌到一本书那么高。",
+            "主题：自由选——小屋、头饰形、想象生物，或者纯粹做一个结构。",
+            "重点：作品要站得稳、结构要清楚。不是越大越好。"
+          ],
+          "en": [
+            "F1-U6-L2 One small paper form that can stand steadily",
+            "Combine at least two methods, for example fold plus slot, or roll plus fold.",
+            "Size: about a hand’s length to the height of a book.",
+            "Subject: you may choose a small house, a head-piece shape, an imagined creature, or a structure on its own.",
+            "The point is that it stands steadily and the structure is clear. Bigger is not better."
+          ]
+        },
+        {
+          "n": 6,
+          "role": "L2-task",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "課堂要完成：細紙構件",
+            "做一件細紙構件，喺底座上面站穩或扣穩。",
+            "寫一句：我用嘅兩種方法係＿＿同＿＿。",
+            "如果未夠穩，寫低下一步想加邊一個支撐。",
+            "喺記錄上標明「校內練習同學校參考」。行路用兩手捧。唔好用未批准嘅刀。"
+          ],
+          "zh-Hans": [
+            "课堂要完成：细纸构件",
+            "做一件细纸构件，在底座上面站稳或扣稳。",
+            "写一句：我用的两种方法是＿＿和＿＿。",
+            "如果还不够稳，写下下一步想加哪一个支撑。",
+            "在记录上标明「校内练习和学校参考」。走路用两手捧。不要用未批准的刀。"
+          ],
+          "en": [
+            "Finish in class: a small paper form",
+            "Make one small paper form that stands or locks steadily on a base.",
+            "Write one sentence: the two methods I used are ____ and ____.",
+            "If it is not steady enough, write which support you want to add next.",
+            "Mark the record as school practice and a school reference. Carry it with two hands when you walk. Do not use a knife that has not been approved."
+          ]
+        },
+        {
+          "n": 7,
+          "role": "L3",
+          "imageSlot": "empty-frame",
+          "zh-Hant": [
+            "F1-U6-L3 兩個角度速寫，記住立體",
+            "對住你自己嘅紙構件，畫兩個角度，例如正面同側面，亦可以加一個俯視。唔使畫成精細插圖。",
+            "寫一句：換角度之後，你新見到咩？例如一條摺、一個插位，或者一塊原本睇唔到嘅面。"
+          ],
+          "zh-Hans": [
+            "F1-U6-L3 两个角度速写，记住立体",
+            "对着你自己的纸构件，画两个角度，例如正面和侧面，也可以加一个俯视。不必画成精细插图。",
+            "写一句：换角度之后，你新见到什么？例如一条折、一个插位，或者一块原本看不到的面。"
+          ],
+          "en": [
+            "F1-U6-L3 Sketch two angles, and remember the three-dimensional form",
+            "Looking at your own paper form, sketch two angles, such as the front and the side. You may also add a view from above. You do not need a detailed illustration.",
+            "Write one sentence: after you change angle, what do you newly see? For example a fold, a slot, or a face that was hidden before."
+          ],
+          "imageLabel": {
+            "zh-Hant": "留空（示意，唔係評賞對象）",
+            "zh-Hans": "留空（示意，不是评赏对象）",
+            "en": "Left empty (a placeholder, not an artwork to critique)"
+          }
+        },
+        {
+          "n": 8,
+          "role": "L3-task",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "課堂要完成：兩個角度",
+            "先放穩自己嘅紙構件，由第一個角度畫一幅速寫，再換第二個角度再畫一幅。",
+            "寫你新見到咩，並將構件同速寫放入過程記錄。",
+            "若學校容許拍照，只影作品，唔公開未同意嘅人面。",
+            "校內練習 · 學校參考。唔使同人比分數。"
+          ],
+          "zh-Hans": [
+            "课堂要完成：两个角度",
+            "先放稳自己的纸构件，由第一个角度画一幅速写，再换第二个角度再画一幅。",
+            "写你新见到什么，并将构件和速写放入过程记录。",
+            "若学校容许拍照，只拍作品，不公开未同意的人脸。",
+            "校内练习 · 学校参考。不必和别人比分数。"
+          ],
+          "en": [
+            "Finish in class: two angles",
+            "Set your own paper form steadily, sketch it from the first angle, then change to the second angle and sketch again.",
+            "Write what you newly see, and place the form and the sketches in your process record.",
+            "If the school allows a photo, photograph only the work, and do not publish a face without agreement.",
+            "School practice and a school reference. You do not need to compare marks with others."
+          ]
+        },
+        {
+          "n": 9,
+          "role": "close",
+          "imageSlot": "blank",
+          "zh-Hant": [
+            "收結：放入視覺日記",
+            "日記要放：試驗記錄、作品或速寫、一句評賞、下一步想點改。",
+            "一句評賞可以由五項評賞活動入面一項入手。五項評賞活動係：整體感受、表象描述、形式分析、意義詮釋、價值判斷。佢哋互相關連，可以按學與教需要靈活調動，唔規定單一固定次序。",
+            "呢係校內練習同學校參考。唔使同人比分數。"
+          ],
+          "zh-Hans": [
+            "收结：放入视觉日记",
+            "日记要放：试验记录、作品或速写、一句评赏、下一步想怎么改。",
+            "一句评赏可以从五项评赏活动中的一项入手。五项评赏活动是：整体感受、表象描述、形式分析、意义诠释、价值判断。它们互相关联，可以按学与教需要灵活调动，不规定单一固定次序。",
+            "这是校内练习和学校参考。不必和别人比分数。"
+          ],
+          "en": [
+            "Close: put it in the visual diary",
+            "The diary should hold: trial notes, the work or sketch, one appreciation sentence, and what you want to change next.",
+            "One appreciation sentence may start from any of the five appreciation activities. The five appreciation activities are: first impression, description of appearance, formal analysis, interpretation, and value judgement. They are linked, and the order can be adjusted for teaching and learning. There is no single fixed official order.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ]
+        }
+      ]
+    }
+  ]
+}

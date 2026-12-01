@@ -1,0 +1,1638 @@
+{
+  "draftKind": "issued-f1-content-soft-go-dec1-2611-s3",
+  "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff",
+  "locale": "en",
+  "note": "This is the issued Form 1 content Soft GO body s3 for the lessons and in-map quizzes. The substance follows typography-cleared s2; it is copied from s2, with only the issuance wording changed. dualRead and short items stay as school practice, are not auto-marked, and have no invented model answers. Cover images stay empty. Form 2 to Form 6 are not included. Form 4 Unit 2 remains paused off the live site. Issuance is not typography rematch, Doc QA, Soft SCOUT, a wire-open, Live Soft QA, prod-spot, or CLOSE.",
+  "units": [
+    {
+      "id": "F1-U1-LOOK-RECORD",
+      "title": "Looking and Recording: Observation Games and Sketching",
+      "intro": "This unit helps you learn how to look, and how to record what you see with a pencil.\n\nYou will play short looking games, then make sketches. You are not asked to finish a perfect work in one go.\n\nThis is school practice and a school reference. You do not need to compare marks with others.",
+      "coverImage": "",
+      "coverCredit": "",
+      "lessons": [
+        {
+          "id": "F1-U1-L1",
+          "title": "A Three-Minute Looking Game: Line, Shape, Texture",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "The Visual Arts curriculum has three learning areas: visual arts knowledge, visual arts appreciation, and visual arts making. Today you look and record through making, and you also write one sentence of what you see through appreciation. Knowledge is used in both.",
+            "The game: find three things in the classroom — one line, one shape, and one texture. Draw a small panel for each, then write one sentence: “I see…”",
+            "In that sentence, record only what is visible, without explaining meaning. That step is called description of appearances.",
+            "A pencil is enough. You do not need a finished landscape, and you do not need to compare whose panel looks better.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "In the three-minute looking game, which three things do you find in the classroom?",
+              "options": [
+                "Weather, mood, and a mark",
+                "One line, one shape, and one texture",
+                "Only memorise years and skip everything else",
+                "Copy a full biography and stop there"
+              ],
+              "answer": "One line, one shape, and one texture",
+              "explain": "Find one line, one shape, and one texture, and sketch each in a small box."
+            },
+            {
+              "type": "fill",
+              "question": "The step that only writes what you can see, without explaining meaning, is called ＿＿.",
+              "options": [],
+              "answer": "surface description",
+              "explain": "Surface description records only what is visible, before any interpretation.",
+              "wordBank": [
+                "first impression",
+                "surface description",
+                "interpretation",
+                "giving a mark"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match today three looking goals",
+              "options": [
+                "line",
+                "shape",
+                "texture"
+              ],
+              "answer": {
+                "line": "the edge or direction of an object",
+                "shape": "an outline or a geometric form",
+                "texture": "how a surface looks smooth, rough, or otherwise"
+              },
+              "explain": "Find all three in the classroom and record them in pencil."
+            },
+            {
+              "type": "order",
+              "question": "Put the looking-game steps in order.",
+              "options": [
+                "Find one line, one shape, and one texture in the classroom",
+                "Draw each one in a small box",
+                "Write one sentence: I can see …",
+                "Write only what you see, without explaining meaning"
+              ],
+              "explain": "Find, sketch, write what you see, and do not interpret yet.",
+              "answer": [
+                "Find one line, one shape, and one texture in the classroom",
+                "Draw each one in a small box",
+                "Write one sentence: I can see …",
+                "Write only what you see, without explaining meaning"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: sketch in pencil a line or shape you can see. Right: write one I-can-see sentence, with no interpretation yet.",
+              "options": [
+                "Left: draw what you see",
+                "Right: write a surface description"
+              ],
+              "explain": "Use a classroom object or your own small box. Do not rely on an unverified masterpiece."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence about a line you can see, and one sentence about a texture. Both should describe only what is visible.",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare whose sketch looks better."
+            }
+          ]
+        },
+        {
+          "id": "F1-U1-L2",
+          "title": "Two Kinds of Sketch: Looking Slowly and Recording Quickly",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Making can happen at different speeds. Today you will draw:\n\n- one slower outline sketch, with the line following the edge of the object;\n- two timed quick records, about one minute each, catching only the big shape.",
+            "Then, looking at your slower sketch, write two sentences:\n\n1. Overall impression: at first glance, what atmosphere does it give you?\n2. Description of appearances: record only the lines and shapes you see, without explaining meaning.",
+            "Both methods are useful. Slow looking helps you notice detail; quick recording helps you catch the big shape. You do not need to compare whose page looks more complete.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "In a slower contour sketch, how should the line move?",
+              "options": [
+                "Without looking at the object, from imagination only",
+                "The line follows the edge of the object",
+                "You must fill a whole landscape",
+                "It only counts if you use oil paint"
+              ],
+              "answer": "The line follows the edge of the object",
+              "explain": "A slower contour sketch follows the edge of the object and helps you see detail."
+            },
+            {
+              "type": "fill",
+              "question": "The sentence about the mood you get at first glance is called ＿＿.",
+              "options": [],
+              "answer": "first impression",
+              "explain": "A first impression names the mood before you write a surface description.",
+              "wordBank": [
+                "first impression",
+                "value judgement",
+                "comparing marks",
+                "a mark"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match each kind of sketch with what it helps you do",
+              "options": [
+                "slower contour sketch",
+                "timed quick record"
+              ],
+              "answer": {
+                "slower contour sketch": "slowness helps you see detail",
+                "timed quick record": "speed helps you catch the big shape"
+              },
+              "explain": "Both methods are useful. You do not need to compare whose drawing looks more complete."
+            },
+            {
+              "type": "order",
+              "question": "Put today sketching steps in order.",
+              "options": [
+                "Make one slower contour sketch",
+                "Then make two one-minute quick records",
+                "Write a first impression of the slower sketch",
+                "Then write a surface description of line and shape only"
+              ],
+              "explain": "Finish both kinds of sketch, then write two appreciation sentences on the slower one.",
+              "answer": [
+                "Make one slower contour sketch",
+                "Then make two one-minute quick records",
+                "Write a first impression of the slower sketch",
+                "Then write a surface description of line and shape only"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: what does the slower sketch help you see? Right: what does the quick record help you catch? One sentence each, from a classroom object or your own page.",
+              "options": [
+                "Left: slower contour",
+                "Right: timed quick record"
+              ],
+              "explain": "Slow work helps with detail; quick work helps with the big shape. This is school practice."
+            },
+            {
+              "type": "short",
+              "question": "Write which speed felt more natural today, and which one you want to try next. One sentence each.",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare marks."
+            }
+          ]
+        },
+        {
+          "id": "F1-U1-L3",
+          "title": "Sketch a Shared Corner, and Care for the Space",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "You will sketch a corner that everyone uses. The teacher will set the area. The sketch records the lines, shapes and light you see. It does not have to look like a travel postcard.",
+            "Then write two sentences about your own sketch: overall impression, and description of appearances.",
+            "This is a shared space. Please:\n\n- put pencils, erasers and chairs back when you finish;\n- do not block the walkway;\n- do not leave marks on walls, desks, or shared property.",
+            "Finally, write four items in your visual diary: date, materials, observation, and next step.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "When you sketch a shared corner, what should the sketch mainly record?",
+              "options": [
+                "It only counts if it looks like a tourist postcard",
+                "The lines, shapes, and light you can see",
+                "You must draw the national flag as decoration",
+                "You must hand in a mark sheet only"
+              ],
+              "answer": "The lines, shapes, and light you can see",
+              "explain": "The sketch records lines, shapes, and light. It does not need to look like a postcard."
+            },
+            {
+              "type": "fill",
+              "question": "After using a pencil, eraser, and chair, you should ＿＿, and you should not block the walkway.",
+              "options": [],
+              "answer": "put them back",
+              "explain": "Caring for a shared place starts with putting things back and keeping paths clear.",
+              "wordBank": [
+                "put them back",
+                "leave them in the walkway",
+                "stick them on the wall",
+                "take school property away"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match each concrete way of caring for a shared corner",
+              "options": [
+                "stationery and chairs",
+                "walkway",
+                "walls, desks, or shared property"
+              ],
+              "answer": {
+                "stationery and chairs": "put them back after use",
+                "walkway": "do not block people passing",
+                "walls, desks, or shared property": "do not leave marks"
+              },
+              "explain": "Keep the action concrete, not a vague slogan. This is not a national-security specialist lesson."
+            },
+            {
+              "type": "order",
+              "question": "Put this shared-corner lesson in order.",
+              "options": [
+                "Look in the area the teacher sets",
+                "Sketch the lines, shapes, and light you see",
+                "Write one first impression and one surface description",
+                "Tidy up, put things back, and keep the walkway clear"
+              ],
+              "explain": "Look, sketch, write two sentences, then care for the place.",
+              "answer": [
+                "Look in the area the teacher sets",
+                "Sketch the lines, shapes, and light you see",
+                "Write one first impression and one surface description",
+                "Tidy up, put things back, and keep the walkway clear"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: from your own corner sketch, write one surface description. Right: write one caring action you can actually do, such as putting things back or keeping the path clear.",
+              "options": [
+                "Left: lines, shapes, and light",
+                "Right: one caring action"
+              ],
+              "explain": "Use your own sketch, not an unverified picture. Keep the action concrete."
+            },
+            {
+              "type": "short",
+              "question": "In your visual diary, write four items: date, materials, observation, and next step. The observation should say what you saw; the next step should be concrete.",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare marks."
+            }
+          ]
+        }
+      ],
+      "draftKind": "issued-f1-content-soft-go-dec1-2611-s3",
+      "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff"
+    },
+    {
+      "id": "F1-U2-ELEMENTS",
+      "title": "Visual Elements: Line, Shape, Colour, Texture",
+      "intro": "This unit helps you meet four visual elements: line, shape, colour and texture.\n\nYou will make small trial panels, then combine two elements in a small composition. You are not asked to memorise definitions.\n\nThis is school practice and a school reference.",
+      "coverImage": "",
+      "coverCredit": "",
+      "lessons": [
+        {
+          "id": "F1-U2-L1",
+          "title": "Line and Shape: Two Lines, Two Shapes",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Visual elements are basic conditions of a picture. Today you try line and shape first.",
+            "Please draw:\n\n- four line panels: fast, slow, continuous, and broken;\n- two shape panels: one closer to a geometric shape, and one following the outline of a classroom object.",
+            "Then choose one line and one shape, and write one sentence: this line makes this shape look… That sentence is formal analysis. It says how you organised the elements, without turning them into a long story.",
+            "A pencil is enough. You do not need to fill the whole page.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "Which four kinds of line do you try in today's line boxes?",
+              "options": [
+                "Only the most beautiful line counts",
+                "Fast, slow, continuous, and broken",
+                "You must use a fineliner and a kiln",
+                "Only copy a masterpiece outline"
+              ],
+              "answer": "Fast, slow, continuous, and broken",
+              "explain": "Make four line boxes: fast, slow, continuous, and broken. Pencil is enough."
+            },
+            {
+              "type": "fill",
+              "question": "A sentence about how you organise elements, without turning it into a big story, belongs to ＿＿.",
+              "options": [],
+              "answer": "formal analysis",
+              "explain": "Formal analysis is about how elements are organised, not a full interpretation.",
+              "wordBank": [
+                "formal analysis",
+                "interpretation",
+                "giving a mark",
+                "Only memorise years and skip everything else"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match today's two shape boxes",
+              "options": [
+                "a more geometric shape",
+                "a shape that follows a classroom object"
+              ],
+              "answer": {
+                "a more geometric shape": "a more regular form such as a circle, square, or triangle",
+                "a shape that follows a classroom object": "the line follows the edge of a real object"
+              },
+              "explain": "One box is more geometric; the other follows a classroom object's outline."
+            },
+            {
+              "type": "order",
+              "question": "Put the line-and-shape trial in order.",
+              "options": [
+                "Make four line boxes: fast, slow, continuous, and broken",
+                "Make two shape boxes: geometric and object outline",
+                "Choose one line and one shape",
+                "Write one formal-analysis sentence about how the line makes the shape look"
+              ],
+              "explain": "Try lines and shapes first, then choose one pair and write one formal-analysis sentence.",
+              "answer": [
+                "Make four line boxes: fast, slow, continuous, and broken",
+                "Make two shape boxes: geometric and object outline",
+                "Choose one line and one shape",
+                "Write one formal-analysis sentence about how the line makes the shape look"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: choose one of your line boxes and name it as fast, slow, continuous, or broken. Right: pair it with a shape and write how the line makes the shape look.",
+              "options": [
+                "Left: line",
+                "Right: shape and formal analysis"
+              ],
+              "explain": "Use your own trial boxes or a classroom object. This sentence is formal analysis."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: how does the line you chose make the shape you chose look? Talk about organisation only, not a story.",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to fill the whole page."
+            }
+          ]
+        },
+        {
+          "id": "F1-U2-L2",
+          "title": "Colour and Texture: Trial Panels Side by Side",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Today you use colour pencils or pastels to try colour and texture.",
+            "Please:\n\n- make two to four colour panels, with at least one lighter and one darker, set side by side;\n- draw one panel of a texture you can see;\n- if the teacher allows it, place paper over a firm surface and rub lightly with a pencil to record the texture.",
+            "Write one sentence: after you set them side by side, which colour comes forward? What does the texture make the surface look like?",
+            "If you use pastels, work lightly, then wash your hands and wipe the desk. Do not rub on shared property that has not been approved.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "In the side-by-side colour trial, what contrast should you include?",
+              "options": [
+                "At least one lighter box and one darker box, seen side by side",
+                "Only one colour at the same darkness",
+                "You must fire colour powder in a kiln",
+                "You must paint the national emblem as a colour sample"
+              ],
+              "answer": "At least one lighter box and one darker box, seen side by side",
+              "explain": "Make two to four colour boxes, with at least one lighter and one darker, and look at them side by side."
+            },
+            {
+              "type": "fill",
+              "question": "A box that records how a surface feels or looks, sometimes by a light pencil rubbing, is a ＿＿ box.",
+              "options": [],
+              "answer": "texture",
+              "explain": "Make one box of a texture you can see. If the teacher allows it, place paper on a firm surface and rub lightly.",
+              "wordBank": [
+                "texture",
+                "Only memorise years and skip everything else",
+                "a prize star",
+                "Copy a full biography and stop there"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match each material with the care it needs",
+              "options": [
+                "coloured pencils or pastels",
+                "pastel dust",
+                "shared property without approval"
+              ],
+              "answer": {
+                "coloured pencils or pastels": "use whichever the class already has",
+                "pastel dust": "try lightly, then wash hands and wipe the desk",
+                "shared property without approval": "do not rub on it"
+              },
+              "explain": "Keep the medium classroom-friendly, and care for desks and shared property."
+            },
+            {
+              "type": "order",
+              "question": "Put the colour-and-texture trial in order.",
+              "options": [
+                "Make two to four colour boxes, light and dark side by side",
+                "Add one texture box",
+                "If allowed, make a light rubbing on paper",
+                "Write one sentence: which colour comes forward, and how the texture makes the surface look"
+              ],
+              "explain": "Make the colour and texture boxes first, then write one observation.",
+              "answer": [
+                "Make two to four colour boxes, light and dark side by side",
+                "Add one texture box",
+                "If allowed, make a light rubbing on paper",
+                "Write one sentence: which colour comes forward, and how the texture makes the surface look"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: look at your light and dark colour boxes and write which colour comes forward. Right: look at the texture box and write how the surface looks.",
+              "options": [
+                "Left: colour",
+                "Right: texture"
+              ],
+              "explain": "Use your own trial boxes. After pastels, wash hands and wipe the desk."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: after you place the boxes side by side, which colour comes forward, and how does the texture make the surface look?",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F1-U2-L3",
+          "title": "Combine Two Elements in a Small Composition",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "From your earlier trial panels, choose two elements, for example a slow line and a dark colour, or a broken line and a texture.",
+            "Sketch the big shape in pencil first, then finish a small composition. You may draw a classroom object, an invented creature, or simply play with the elements themselves. The point is clear organisation, not the largest picture.",
+            "Write two sentences of formal analysis:\n\n- Which two elements did I mainly use?\n- How do they help each other in the picture?",
+            "Place the trial panels and this small composition together in your visual diary.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "Before you start the small composition, what should you do first?",
+              "options": [
+                "Fill the largest area as soon as you begin",
+                "Choose two elements from your trial boxes, then block in the big shape in pencil",
+                "It must be bigger than everyone else's",
+                "It must copy a ready-made drawing exactly"
+              ],
+              "answer": "Choose two elements from your trial boxes, then block in the big shape in pencil",
+              "explain": "Pick two elements from earlier trial boxes, lightly block in the big shape, then finish a small composition."
+            },
+            {
+              "type": "fill",
+              "question": "After the small composition, write two sentences of ＿＿: which two elements you used, and how they help each other.",
+              "options": [],
+              "answer": "formal analysis",
+              "explain": "The two formal-analysis sentences are about elements and organisation, not about comparing marks.",
+              "wordBank": [
+                "formal analysis",
+                "a prize star",
+                "only the title",
+                "Only memorise years and skip everything else"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the focus of the small composition",
+              "options": [
+                "trial boxes",
+                "small composition",
+                "visual diary"
+              ],
+              "answer": {
+                "trial boxes": "give you elements you can choose",
+                "small composition": "clear organisation matters more than size",
+                "visual diary": "keep the trial boxes and the composition together"
+              },
+              "explain": "Clear organisation matters more than making the biggest picture."
+            },
+            {
+              "type": "order",
+              "question": "Put the small-composition steps in order.",
+              "options": [
+                "Choose two elements from your trial boxes",
+                "Block in the big shape in pencil",
+                "Finish one small composition",
+                "Write two formal-analysis sentences and place the work in your visual diary"
+              ],
+              "explain": "Choose and block in first, then finish and write the analysis.",
+              "answer": [
+                "Choose two elements from your trial boxes",
+                "Block in the big shape in pencil",
+                "Finish one small composition",
+                "Write two formal-analysis sentences and place the work in your visual diary"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: name the two main elements you used. Right: write how they help each other in the picture. Use your own small composition.",
+              "options": [
+                "Left: two elements",
+                "Right: how they help each other"
+              ],
+              "explain": "Both sides are formal analysis. Use your own work."
+            },
+            {
+              "type": "short",
+              "question": "Write two formal-analysis sentences about your small composition: which two elements you used, and how they help each other.",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare marks."
+            }
+          ]
+        }
+      ],
+      "draftKind": "issued-f1-content-soft-go-dec1-2611-s3",
+      "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff"
+    },
+    {
+      "id": "F1-U3-APPRECIATE",
+      "title": "Appreciation Activities: Starting from Classroom Objects",
+      "intro": "This unit helps you write a short appreciation using the appreciation activities listed in the Education Bureau guide: overall impression, description of appearances, formal analysis, interpretation of meaning, and value judgement. These activities are related and may be used flexibly as teaching and learning need.\n\nThe practice object is a classroom object or your own sketch. If there is no verified artwork image, do not search for a picture and treat it as a masterpiece.\n\nThis is school practice and a school reference.",
+      "coverImage": "",
+      "coverCredit": "",
+      "lessons": [
+        {
+          "id": "F1-U3-L1",
+          "title": "Appreciation Activity Names: Learn the Five Activities",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Today you learn five appreciation activities: overall impression, description of appearances, formal analysis, interpretation of meaning, and value judgement. They are related and may be used flexibly as teaching and learning need. There is no single required official order.",
+            "Overall impression: at first glance, what atmosphere does it give you? Description of appearances: record only visible things, without explaining meaning.",
+            "Today, looking at a classroom object, write an overall impression and one sentence of description of appearances. This is only one classroom arrangement, not a required official order.",
+            "If there is no verified artwork image, use a classroom object. Do not search for a picture and treat it as a masterpiece.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "Following the Education Bureau guide, which is the correct order of the five appreciation steps?",
+              "options": [
+                "Give a mark, copy a masterpiece, rank people, chase stars, and hand in",
+                "First impression, surface description, formal analysis, interpretation, and value judgement",
+                "Invent four steps of your own, then add mark grades",
+                "Value judgement first, and first impression last"
+              ],
+              "answer": "First impression, surface description, formal analysis, interpretation, and value judgement",
+              "explain": "The appreciation activities are first impression, surface description, formal analysis, interpretation, and value judgement. Do not use other framework names."
+            },
+            {
+              "type": "fill",
+              "question": "The step that names the mood you get at first glance is ＿＿.",
+              "options": [],
+              "answer": "first impression",
+              "explain": "Today, facing a classroom object, write one first impression and one surface description.",
+              "wordBank": [
+                "first impression",
+                "value judgement",
+                "mark grades",
+                "invented four steps"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the first two steps with how you write them",
+              "options": [
+                "first impression",
+                "surface description",
+                "what you look at"
+              ],
+              "answer": {
+                "first impression": "the mood you get at first glance",
+                "surface description": "only visible things, with no interpretation yet",
+                "what you look at": "use a classroom object; do not search for an unverified masterpiece"
+              },
+              "explain": "If no verified artwork is available, use a classroom object."
+            },
+            {
+              "type": "order",
+              "question": "Put the Education Bureau five appreciation steps in the correct order.",
+              "options": [
+                "first impression",
+                "surface description",
+                "formal analysis",
+                "interpretation",
+                "value judgement"
+              ],
+              "explain": "Keep this official order. This question uses five items because the appreciation activities in the guide are the point.",
+              "answer": [
+                "first impression",
+                "surface description",
+                "formal analysis",
+                "interpretation",
+                "value judgement"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at one classroom object. Left: write one first impression. Right: write one surface description.",
+              "options": [
+                "Left: first impression",
+                "Right: surface description"
+              ],
+              "explain": "Use a classroom object or your own sketch. Do not search for an unverified masterpiece."
+            },
+            {
+              "type": "short",
+              "question": "List the five appreciation step names in order, then write one sentence each for the first two steps, looking at a classroom object.",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F1-U3-L2",
+          "title": "Formal Analysis and Interpretation: Write Them Apart",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Use the same classroom object, or one of your own sketches.",
+            "On the left, write two sentences of formal analysis, only about organisation: how the line moves, where the colour is darker, where the main subject sits.",
+            "On the right, write one sentence of interpretation of meaning. Please use this pattern: I suggest…, because I can see…",
+            "Formal analysis talks about how it is put together. Interpretation talks about possible meaning, and it must connect back to what you can see. Keep the two columns apart for now.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What does formal analysis mainly talk about?",
+              "options": [
+                "Only giving a mark",
+                "How the work is organised, such as how lines move, where colour is darker, and where the main part sits",
+                "It must become a hero story",
+                "Replace the appreciation activities with steps you invent yourself"
+              ],
+              "answer": "How the work is organised, such as how lines move, where colour is darker, and where the main part sits",
+              "explain": "Formal analysis is about organisation. Interpretation comes next, and talks about possible meaning."
+            },
+            {
+              "type": "fill",
+              "question": "A useful sentence for interpretation is: I infer … because I can see ＿＿.",
+              "options": [],
+              "answer": "something visible",
+              "explain": "Interpretation should link back to something you can actually see.",
+              "wordBank": [
+                "something visible",
+                "Only memorise years and skip everything else",
+                "only the title",
+                "only a mark"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match each step with its focus",
+              "options": [
+                "formal analysis",
+                "interpretation"
+              ],
+              "answer": {
+                "formal analysis": "how it is organised; write two sentences on the left",
+                "interpretation": "possible meaning, linked back to what you can see"
+              },
+              "explain": "Keep the two columns apart at first."
+            },
+            {
+              "type": "order",
+              "question": "Put the split-writing method in order.",
+              "options": [
+                "Choose the same classroom object or your own sketch",
+                "Write two formal-analysis sentences on the left",
+                "Write one interpretation on the right, using I infer … because I can see …",
+                "Check that the two columns have not been mixed"
+              ],
+              "explain": "Choose the object first, then write organisation and possible meaning apart.",
+              "answer": [
+                "Choose the same classroom object or your own sketch",
+                "Write two formal-analysis sentences on the left",
+                "Write one interpretation on the right, using I infer … because I can see …",
+                "Check that the two columns have not been mixed"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Use the same classroom object or your own sketch. Left: two formal-analysis sentences. Right: one interpretation, linked to what you can see.",
+              "options": [
+                "Left: formal analysis",
+                "Right: interpretation"
+              ],
+              "explain": "Keep the columns apart. Do not search for an unverified picture."
+            },
+            {
+              "type": "short",
+              "question": "Write one interpretation using I infer … because I can see …, about a classroom object or your own sketch.",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F1-U3-L3",
+          "title": "Value Judgement: Use Criteria, Do Not Give a Mark",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Value judgement is not giving a mark, and it is not comparing who scored higher. You will speak with class criteria, for example: is the method clear, is the organisation steady, and did you care for the materials?",
+            "Looking at the same practice object, first write one sentence of value judgement, then join one sentence from each of the five activities into a short appreciation. This is only one classroom arrangement, not a required official order.",
+            "The five activities remain: overall impression, description of appearances, formal analysis, interpretation of meaning, and value judgement. They are related and may be used flexibly.",
+            "The practice object may be a classroom object or your own sketch. If it is not verified, do not search for an image yourself.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "Which sentence correctly explains value judgement?",
+              "options": [
+                "It means giving a mark and ranking who scored higher",
+                "You use class criteria, such as whether the method is clear, the organisation is steady, and materials were cared for",
+                "Only memorise years and skip everything else",
+                "Replace the appreciation activities with steps you invent yourself"
+              ],
+              "answer": "You use class criteria, such as whether the method is clear, the organisation is steady, and materials were cared for",
+              "explain": "Value judgement uses criteria. It is not a mark, and it is not a ranking."
+            },
+            {
+              "type": "fill",
+              "question": "Value judgement should be written with ＿＿, not with a mark.",
+              "options": [],
+              "answer": "class criteria",
+              "explain": "Criteria can include method, organisation, and care for materials.",
+              "wordBank": [
+                "class criteria",
+                "comparing marks",
+                "Only memorise years and skip everything else",
+                "a prize star"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match each part with what it does",
+              "options": [
+                "value judgement",
+                "appreciation activities in one short paragraph",
+                "what you look at"
+              ],
+              "answer": {
+                "value judgement": "use criteria to say how you see this practice, without a mark",
+                "appreciation activities in one short paragraph": "write one sentence for each of the appreciation activities",
+                "what you look at": "a classroom object or your own sketch"
+              },
+              "explain": "Do not search for an unverified picture."
+            },
+            {
+              "type": "order",
+              "question": "Put today's classroom practice steps in order. This is one classroom plan, not a single required official order.",
+              "options": [
+                "Choose a classroom object or your own sketch",
+                "Look closely",
+                "Write down what you can see",
+                "Then write a feeling or judgement, with a reason",
+                "Put it into your visual diary or research workbook"
+              ],
+              "explain": "This sequence is one way to practise. The guide's appreciation activities are related and may be used flexibly. There is no single required official order.",
+              "answer": [
+                "Choose a classroom object or your own sketch",
+                "Look closely",
+                "Write down what you can see",
+                "Then write a feeling or judgement, with a reason",
+                "Put it into your visual diary or research workbook"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at the same classroom object or your own sketch. Left: write one value judgement using criteria. Right: write one sentence on why you are not giving a mark.",
+              "options": [
+                "Left: value judgement",
+                "Right: why there is no mark"
+              ],
+              "explain": "Use criteria. Do not rank who scored higher."
+            },
+            {
+              "type": "short",
+              "question": "Looking at a classroom object or your own sketch, write one sentence for each of the appreciation activities and join them into a short appreciation. The last sentence should use criteria, not a mark.",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare marks."
+            }
+          ]
+        }
+      ],
+      "draftKind": "issued-f1-content-soft-go-dec1-2611-s3",
+      "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff"
+    },
+    {
+      "id": "F1-U4-WATERCOLOUR",
+      "title": "Watercolour and Poster Colour: Transparent and Covering Tests",
+      "intro": "This unit lets you test watercolour or poster colour. The point is more water, less water, transparency and covering power — not a finished masterpiece landscape.\n\nPlease protect the desk, stand the water pot steadily, and wash brushes as soon as you finish.\n\nThis is school practice and a school reference.",
+      "coverImage": "",
+      "coverCredit": "",
+      "lessons": [
+        {
+          "id": "F1-U4-L1",
+          "title": "More Water and Less Water: One Trial Page",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Today you only make a trial page. Do not rush into a finished landscape.",
+            "Please complete four panels:\n\n- more water: watch how the colour spreads;\n- less water: watch whether the shape stays clear;\n- two colours overlapping: wait until the first layer is slightly dry, or let them meet gently;\n- one area of open space: leave a place unpainted on purpose.",
+            "Write a few words under each panel about what happened. Stand the water pot steadily and protect the desk. Wash the brush when you finish.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What should you do first in today's watercolour lesson?",
+              "options": [
+                "Make a trial page only; do not rush into a full landscape",
+                "Start with a large landscape",
+                "You must open an oil studio",
+                "First copy a masterpiece"
+              ],
+              "answer": "Make a trial page only; do not rush into a full landscape",
+              "explain": "Complete four trial boxes: more water, less water, two colours overlapping, and one reserved white area."
+            },
+            {
+              "type": "fill",
+              "question": "A box where you leave an area unpainted on purpose is called ＿＿.",
+              "options": [],
+              "answer": "reserved white",
+              "explain": "Reserved white is planned empty space, not a missed patch.",
+              "wordBank": [
+                "reserved white",
+                "giving a mark",
+                "Only memorise years and skip everything else",
+                "a prize star"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match each trial box with what you look for",
+              "options": [
+                "more water",
+                "less water",
+                "two colours overlapping",
+                "reserved white"
+              ],
+              "answer": {
+                "more water": "how the paint spreads",
+                "less water": "whether the shape stays clear",
+                "two colours overlapping": "wait until the first layer is a little dry, or let them meet lightly",
+                "reserved white": "leave one area empty on purpose"
+              },
+              "explain": "Write a few words in each box about what happened."
+            },
+            {
+              "type": "order",
+              "question": "Put the trial-page steps in order.",
+              "options": [
+                "Set a stable water pot and put padding on the desk",
+                "Complete the four boxes: more water, less water, overlap, and reserved white",
+                "Write a few words in each box about what happened",
+                "Wash the brushes when you finish"
+              ],
+              "explain": "Set up safely, then try, then wash up.",
+              "answer": [
+                "Set a stable water pot and put padding on the desk",
+                "Complete the four boxes: more water, less water, overlap, and reserved white",
+                "Write a few words in each box about what happened",
+                "Wash the brushes when you finish"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own trial page. Left: what happened in the more-water box? Right: is the shape clear in the less-water box?",
+              "options": [
+                "Left: more water",
+                "Right: less water"
+              ],
+              "explain": "Use your own trial boxes, not an unverified picture."
+            },
+            {
+              "type": "short",
+              "question": "In a few words each, record what happened in the more-water, less-water, overlap, and reserved-white boxes.",
+              "options": [],
+              "explain": "This is school practice and a school reference. Keep the water pot steady and wash brushes after use."
+            }
+          ]
+        },
+        {
+          "id": "F1-U4-L2",
+          "title": "An Accidental Water Mark Becomes a Starting Point",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "A test sometimes runs into a shape you did not plan. Today, do not treat that as a failure at once.",
+            "Please make a gentle water-colour mark and let it travel for a moment. Turn the paper and see what it looks like. Write one sentence: the mark I see reminds me of…",
+            "Then, with a less watery brush, add as few lines as you can along the mark, so that it becomes a shape. It may be a creature, an object, or it may stay abstract. Please leave part of the original mark visible; do not cover it completely.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "If a water mark goes beyond what you planned, how should you see it today?",
+              "options": [
+                "Treat it as a failure and throw the paper away at once",
+                "Treat it as a starting point: turn the paper, see what it suggests, then add as few lines as you can",
+                "It only succeeds if you cover the mark completely",
+                "Change it into a past-paper landscape"
+              ],
+              "answer": "Treat it as a starting point: turn the paper, see what it suggests, then add as few lines as you can",
+              "explain": "An accidental water mark can become a starting point. Leave part of the original mark visible."
+            },
+            {
+              "type": "fill",
+              "question": "When you add lines along the mark, leave part of the original mark visible; do not fully ＿＿ it.",
+              "options": [],
+              "answer": "cover",
+              "explain": "Add as few lines as you can to turn it into a shape, but keep some of the first mark.",
+              "wordBank": [
+                "cover",
+                "put back",
+                "reserve white",
+                "wash brushes"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the water-mark game steps",
+              "options": [
+                "make a mark",
+                "turn the paper",
+                "add as few lines as you can"
+              ],
+              "answer": {
+                "make a mark": "make a light water mark and let it travel a little",
+                "turn the paper": "see what it suggests, then write I am reminded of …",
+                "add as few lines as you can": "use a less-wet brush to turn the mark into a shape"
+              },
+              "explain": "It can become a creature, an object, or stay abstract."
+            },
+            {
+              "type": "order",
+              "question": "Put the water-mark-as-starting-point steps in order.",
+              "options": [
+                "Make a light water mark",
+                "Turn the paper and see what it suggests",
+                "Write one sentence: the mark reminds me of …",
+                "Add as few drier lines as you can, and keep part of the original mark"
+              ],
+              "explain": "Let the mark travel, imagine, then add lines.",
+              "answer": [
+                "Make a light water mark",
+                "Turn the paper and see what it suggests",
+                "Write one sentence: the mark reminds me of …",
+                "Add as few drier lines as you can, and keep part of the original mark"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own water mark. Left: what does it remind you of? Right: which few lines did you add, and which part of the original mark is still visible?",
+              "options": [
+                "Left: it reminds me of …",
+                "Right: added lines and kept marks"
+              ],
+              "explain": "Use your own page. Do not treat the mark as a failure at once."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: the mark I can see reminds me of … Then write one sentence: which part of the original mark did I keep?",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F1-U4-L3",
+          "title": "Transparent or Covering: Finish a Small Piece",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "First choose a strategy and write it in the corner of the paper: mainly transparent, or mainly covering.",
+            "Sketch the big shape with a very light pencil line, then finish a small painting. The theme may be a classroom object, a further development of last lesson’s water mark, or a small weather scene. The area does not need to be large. The point is a clear strategy, finished in class.",
+            "Write two sentences: overall impression; and formal analysis (did you mainly use transparency, or covering?).",
+            "Wash the brush, empty the water, and wipe the desk when you finish.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "Before you finish a small piece, you choose a strategy. Which is correct?",
+              "options": [
+                "Write in the corner: mainly transparent, or mainly covering",
+                "No need to choose; any random painting is fine",
+                "You must use a kiln to cover paint",
+                "The strategy must copy a ready-made work"
+              ],
+              "answer": "Write in the corner: mainly transparent, or mainly covering",
+              "explain": "Choose transparent or covering first, block in lightly in pencil, then finish a small piece."
+            },
+            {
+              "type": "fill",
+              "question": "If the lower layer still shows through, the strategy is closer to ＿＿.",
+              "options": [],
+              "answer": "transparent",
+              "explain": "A transparent approach leaves the lower layer visible; a covering approach hides more of it.",
+              "wordBank": [
+                "transparent",
+                "covering",
+                "a prize star",
+                "Only memorise years and skip everything else"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match each strategy with what you do",
+              "options": [
+                "mainly transparent",
+                "mainly covering",
+                "after you finish"
+              ],
+              "answer": {
+                "mainly transparent": "more water or thinner colour, so the lower layer still shows",
+                "mainly covering": "more solid colour, hiding more of the lower layer",
+                "after you finish": "write a first impression and formal analysis, then wash brushes, pour out water, and wipe the desk"
+              },
+              "explain": "The piece can be small. What matters is a clear strategy that you can finish in class."
+            },
+            {
+              "type": "order",
+              "question": "Put the steps for finishing a small piece in order.",
+              "options": [
+                "Write a transparent or covering strategy in the corner",
+                "Block in the big shape with very light pencil",
+                "Finish one small painting",
+                "Write a first impression and formal analysis, then tidy up"
+              ],
+              "explain": "Name the strategy and block in first, then paint and write.",
+              "answer": [
+                "Write a transparent or covering strategy in the corner",
+                "Block in the big shape with very light pencil",
+                "Finish one small painting",
+                "Write a first impression and formal analysis, then tidy up"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own finished small painting. Left: write one first impression. Right: write one formal-analysis sentence: did you work mainly with transparency or covering?",
+              "options": [
+                "Left: first impression",
+                "Right: formal analysis"
+              ],
+              "explain": "Use your own painting. The subject can be a classroom object or the earlier water mark."
+            },
+            {
+              "type": "short",
+              "question": "Write whether you chose transparent or covering, then add one formal-analysis sentence on how the picture shows that strategy.",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare marks. Wash brushes, pour out water, and wipe the desk."
+            }
+          ]
+        }
+      ],
+      "draftKind": "issued-f1-content-soft-go-dec1-2611-s3",
+      "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff"
+    },
+    {
+      "id": "F1-U5-COLLAGE",
+      "title": "Collage Mini-Stories: Cut, Stick, Recombine",
+      "intro": "This unit uses collage to tell a very short story. The materials are paper and glue sticks that are convenient in an ordinary classroom.\n\nSit down when you use scissors, keep the points turned in, and do not walk with unguarded scissors. Put scraps in the bin in class.\n\nThis is school practice and a school reference.",
+      "coverImage": "",
+      "coverCredit": "",
+      "lessons": [
+        {
+          "id": "F1-U5-L1",
+          "title": "Cut, Tear, Stack: Three Paper Methods",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Today you test methods first; you are not telling a long story yet.",
+            "Please make at least two paper shapes for each method:\n\n- cut: a clearer edge;\n- tear: a softer or more irregular edge;\n- stack: two or three layers, so you can see which layer comes forward.",
+            "Write one sentence: what difference do you see between a cut edge and a torn edge?",
+            "Sit down to use scissors, with the points turned in. A thin layer of glue is enough. Put scraps in the bin.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "Which three paper methods do you try first today?",
+              "options": [
+                "Cut, tear, and stack",
+                "Oil paint, etching, and firing a kiln",
+                "Only cutting the national flag with a knife",
+                "Only copying a whole magazine cover"
+              ],
+              "answer": "Cut, tear, and stack",
+              "explain": "Make at least two paper shapes for each method. Today is a method trial, not a long story."
+            },
+            {
+              "type": "fill",
+              "question": "A cut edge is usually more ＿＿, while a torn edge is usually softer or more irregular.",
+              "options": [],
+              "answer": "clear",
+              "explain": "Write one sentence comparing how a cut edge and a torn edge look.",
+              "wordBank": [
+                "clear",
+                "so blurry it disappears",
+                "always gold",
+                "always fired"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the three paper methods",
+              "options": [
+                "cut",
+                "tear",
+                "stack"
+              ],
+              "answer": {
+                "cut": "the edge is clearer",
+                "tear": "the edge is softer or more irregular",
+                "stack": "two or three layers together; see which layer comes forward"
+              },
+              "explain": "Sit still with scissors, tips inward. Use a thin layer of glue. Put scraps in the bin."
+            },
+            {
+              "type": "order",
+              "question": "Put the method-trial steps in order.",
+              "options": [
+                "Make at least two shapes for each method",
+                "Compare a cut edge and a torn edge",
+                "Try stacking two or three layers",
+                "Write one sentence on how the two edges look, then tidy the scraps"
+              ],
+              "explain": "Finish all three methods, then compare and tidy up.",
+              "answer": [
+                "Make at least two shapes for each method",
+                "Compare a cut edge and a torn edge",
+                "Try stacking two or three layers",
+                "Write one sentence on how the two edges look, then tidy the scraps"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own paper shapes. Left: how does the cut edge look? Right: how does the torn edge look?",
+              "options": [
+                "Left: cut edge",
+                "Right: torn edge"
+              ],
+              "explain": "Use your own trial pieces. The teacher selects papers first, to avoid unsuitable content."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: how does a cut edge look different from a torn edge?",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F1-U5-L2",
+          "title": "Three Paper Shapes Become a Character",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "The rule: use mainly three paper shapes to make a character or an object. Before you glue, move the pieces twice and see which placement is clearer.",
+            "After they are stuck down, you may add two lines or two very small extras, but the three shapes should still be the main body.",
+            "Write one short story sentence: this character wants to… Keep it short. It can be playful, but it does not need to become a long piece of writing.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What is the main rule when you build a character or object?",
+              "options": [
+                "Use mainly three paper shapes, and move them twice before gluing",
+                "It only counts if you use a whole pack of paper",
+                "You must cut the national emblem to make a face",
+                "The character must be a celebrity portrait"
+              ],
+              "answer": "Use mainly three paper shapes, and move them twice before gluing",
+              "explain": "After gluing, you may add two lines or two tiny details, but the three shapes stay the main body."
+            },
+            {
+              "type": "fill",
+              "question": "Before you glue, ＿＿ the pieces twice and see which placement is clearer.",
+              "options": [],
+              "answer": "move",
+              "explain": "Try the placement first, then glue it down.",
+              "wordBank": [
+                "move",
+                "throw the whole set away",
+                "burn",
+                "stick it on the wall"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the character-collage rules",
+              "options": [
+                "main materials",
+                "small additions",
+                "mini-story"
+              ],
+              "answer": {
+                "main materials": "three paper shapes make a character or object",
+                "small additions": "at most two lines or two tiny details",
+                "mini-story": "one short, possibly playful sentence: this character wants …"
+              },
+              "explain": "The story does not need to be long."
+            },
+            {
+              "type": "order",
+              "question": "Put the three-shape character steps in order.",
+              "options": [
+                "Choose three paper shapes",
+                "Move them twice before gluing",
+                "Glue them down, adding only tiny details if needed",
+                "Write one sentence: this character wants …"
+              ],
+              "explain": "Try the placement, glue, then write one story sentence.",
+              "answer": [
+                "Choose three paper shapes",
+                "Move them twice before gluing",
+                "Glue them down, adding only tiny details if needed",
+                "Write one sentence: this character wants …"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own character. Left: what part does each of the three shapes play? Right: write one sentence: this character wants …",
+              "options": [
+                "Left: three paper shapes",
+                "Right: one mini-story sentence"
+              ],
+              "explain": "Use your own collage. Keep the story kind."
+            },
+            {
+              "type": "short",
+              "question": "Write one short sentence: this character wants … It can be playful, but it does not need to be a long story.",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F1-U5-L3",
+          "title": "A One-Page Mini-Story: Start, Change, Result",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Use three panels, or three areas on one page, to tell a very short story: a start, one change, and a result. Every panel must include collage, not words alone.",
+            "You may continue with the same character as last time. The story can be playful — for example, the character cannot find a seat, a paper shape suddenly grows, or two shapes finally overlap. Please keep it kind. Do not use the story to hurt someone on purpose.",
+            "Write one sentence of formal analysis: which panel uses stacking, and which panel leaves more open space?",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "How should the one-page mini-story be arranged?",
+              "options": [
+                "Use three panels, or three areas on one page: start, change, and result; every panel needs collage",
+                "Words only, with no paper shapes at all",
+                "The story must hurt someone to be dramatic",
+                "Hand in a past-paper story"
+              ],
+              "answer": "Use three panels, or three areas on one page: start, change, and result; every panel needs collage",
+              "explain": "Every panel needs collage, not words alone. Keep the story kind."
+            },
+            {
+              "type": "fill",
+              "question": "The middle panel of the three-panel story shows a ＿＿.",
+              "options": [],
+              "answer": "change",
+              "explain": "The order is start, one change, and result.",
+              "wordBank": [
+                "change",
+                "only the title",
+                "only a mark",
+                "a prize star"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match each panel with what it shows",
+              "options": [
+                "start",
+                "change",
+                "result"
+              ],
+              "answer": {
+                "start": "the opening scene, with collage",
+                "change": "one thing that shifts in the middle",
+                "result": "what happens at the end, also with collage"
+              },
+              "explain": "You may continue the earlier character. Formal analysis can ask which panel uses stacking, and which leaves more empty space."
+            },
+            {
+              "type": "order",
+              "question": "Put the one-page story steps in order.",
+              "options": [
+                "Set three panels: start, change, and result",
+                "Build each scene with collage",
+                "Check that no panel is words only",
+                "Write one formal-analysis sentence: which panel uses stacking, and which leaves more empty space"
+              ],
+              "explain": "Plan the story, collage each panel, then write one formal-analysis sentence.",
+              "answer": [
+                "Set three panels: start, change, and result",
+                "Build each scene with collage",
+                "Check that no panel is words only",
+                "Write one formal-analysis sentence: which panel uses stacking, and which leaves more empty space"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own three panels. Left: one sentence about what changed. Right: one formal-analysis sentence on which panel uses stacking and which leaves more empty space.",
+              "options": [
+                "Left: the change",
+                "Right: formal analysis"
+              ],
+              "explain": "Use your own collage story. Keep it kind."
+            },
+            {
+              "type": "short",
+              "question": "Write three sentences for your start, change, and result. Each sentence should mention collage you can see in that panel, not only an abstract plot.",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare marks."
+            }
+          ]
+        }
+      ],
+      "draftKind": "issued-f1-content-soft-go-dec1-2611-s3",
+      "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff"
+    },
+    {
+      "id": "F1-U6-PAPER-SCULPTURE",
+      "title": "Paper Can Stand: Paper Sculpture and Paper Forms",
+      "intro": "This unit takes paper off the flat page. You will fold, cut, slot or roll so that a small paper form can stand.\n\nUse scissors rather than a craft knife. Keep the base steady, and carry the piece with both hands.\n\nThis is school practice and a school reference.",
+      "coverImage": "",
+      "coverCredit": "",
+      "lessons": [
+        {
+          "id": "F1-U6-L1",
+          "title": "Fold, Roll, Slot: Take Paper off the Flat Page",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Paper does not have to stay stuck to a page. Today, make one small sample for each of three methods:\n\n- fold: so the paper has ridges and faces;\n- roll: so it becomes a tube;\n- slot: cut a notch so two pieces lock together.",
+            "Test: which piece can stand by itself for three seconds or more? Write one sentence: which method is steadier, and why?",
+            "Scissors are enough. Keep the base or desk clear. Do not push over someone else’s sample.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "To take paper off the flat page, which three methods do you try first today?",
+              "options": [
+                "Fold, roll, and slot",
+                "Kiln firing, etching, and a darkroom",
+                "Carving the national flag into a sculpture",
+                "Metal welding only"
+              ],
+              "answer": "Fold, roll, and slot",
+              "explain": "Folding makes an edge; rolling makes a tube; a slot lets two pieces lock. Scissors are enough."
+            },
+            {
+              "type": "fill",
+              "question": "When you test a form, which one can stand on its own for ＿＿ or more?",
+              "options": [],
+              "answer": "three seconds",
+              "explain": "Write one sentence on which method is steadier, and why.",
+              "wordBank": [
+                "three seconds",
+                "Only memorise years and skip everything else",
+                "three years",
+                "Copy a full biography and stop there"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the three paper-sculpture methods",
+              "options": [
+                "fold",
+                "roll",
+                "slot"
+              ],
+              "answer": {
+                "fold": "makes an edge and turns the paper's direction",
+                "roll": "makes a tube",
+                "slot": "a cut groove lets two pieces lock"
+              },
+              "explain": "Keep the base or desk clear. Do not knock over someone else's sample."
+            },
+            {
+              "type": "order",
+              "question": "Put today's method-trial steps in order.",
+              "options": [
+                "Try fold, roll, and slot separately",
+                "Place the form on a clear base or desk",
+                "See whether it can stand for three seconds or more",
+                "Write one sentence on which method is steadier, and why"
+              ],
+              "explain": "Try all three methods, then test how steadily they stand.",
+              "answer": [
+                "Try fold, roll, and slot separately",
+                "Place the form on a clear base or desk",
+                "See whether it can stand for three seconds or more",
+                "Write one sentence on which method is steadier, and why"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own trials. Left: name a method that stands more steadily. Right: write why it is steadier.",
+              "options": [
+                "Left: the steadier method",
+                "Right: why"
+              ],
+              "explain": "Use your own forms. Scissors are enough; do not use an unapproved blade."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: which method is steadier, and why?",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F1-U6-L2",
+          "title": "A Small Paper Form That Can Stand",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Combine at least two methods — for example fold plus slot, or roll plus fold — and finish one small form. It should be about the height of a palm to a book, and it should stand or lock onto a base.",
+            "The theme is free: a small house, a headpiece shape, an invented creature, or a pure structure. The point is steadiness and clarity, not the largest possible piece.",
+            "Write one sentence: which two methods did I use?",
+            "Carry it with both hands. Do not use a knife that has not been approved.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What matters most in a small paper form that can stand?",
+              "options": [
+                "Combine at least two methods so it stands or locks; bigger is not automatically better",
+                "It must be taller than a whole school bag",
+                "You must fire the paper in a kiln",
+                "It must be shaped like the national flag"
+              ],
+              "answer": "Combine at least two methods so it stands or locks; bigger is not automatically better",
+              "explain": "For example, fold plus slot, or roll plus fold. About palm-height to book-height is enough."
+            },
+            {
+              "type": "fill",
+              "question": "After you finish, write one sentence: which two ＿＿ did I use?",
+              "options": [],
+              "answer": "methods",
+              "explain": "For example, fold plus slot, or roll plus fold.",
+              "wordBank": [
+                "methods",
+                "Only memorise years and skip everything else",
+                "only the title",
+                "Copy a full biography and stop there"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the requirements for the form",
+              "options": [
+                "combination",
+                "stability",
+                "subject",
+                "moving it"
+              ],
+              "answer": {
+                "combination": "at least two methods",
+                "stability": "it stands on its own or locks onto a base",
+                "subject": "a small house, a headpiece shape, an imagined creature, or pure structure are all fine",
+                "moving it": "carry it with both hands; do not use an unapproved blade"
+              },
+              "explain": "What matters is steadiness and clarity."
+            },
+            {
+              "type": "order",
+              "question": "Put the steps for finishing the small form in order.",
+              "options": [
+                "Choose at least two methods",
+                "Build one small form",
+                "Test it on a base for steadiness",
+                "Write one sentence: which two methods did I use?"
+              ],
+              "explain": "Build, test, then name the methods.",
+              "answer": [
+                "Choose at least two methods",
+                "Build one small form",
+                "Test it on a base for steadiness",
+                "Write one sentence: which two methods did I use?"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own form. Left: which two methods did you use? Right: how does it stand or lock in place?",
+              "options": [
+                "Left: two methods",
+                "Right: how it stays steady"
+              ],
+              "explain": "Use your own form, not an unverified picture."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: which two methods did I use? Then write one sentence on where the form is steady.",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F1-U6-L3",
+          "title": "Sketch from Two Angles to Record a Three-Dimensional Form",
+          "coverImage": "",
+          "coverCredit": "",
+          "cards": [
+            "Looking at your own paper form, draw two angles — for example front and side, or one of those plus a view from above. These two sketches help you remember the structure. They do not need to become detailed illustrations.",
+            "Write one sentence: after you changed angle, what new thing did you see? It might be a fold, a slot, or a face you could not see before.",
+            "Keep the form and the sketches together as a process record. If the school allows a photo, photograph only the work, and do not publish anyone’s face without agreement.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "To record a three-dimensional form today, how many angles should you sketch?",
+              "options": [
+                "Two angles, such as front and side, or one plus a view from above",
+                "Only the most beautiful angle",
+                "You must draw thirty-six sides",
+                "Copy the angles of a ready-made work"
+              ],
+              "answer": "Two angles, such as front and side, or one plus a view from above",
+              "explain": "Two sketches help you remember the structure. They do not need to be detailed illustrations."
+            },
+            {
+              "type": "fill",
+              "question": "After you change angle, write what you newly see: a fold, a slot, or a ＿＿ that was hidden before.",
+              "options": [],
+              "answer": "face",
+              "explain": "What you newly see can be a fold, a slot, or another face.",
+              "wordBank": [
+                "face",
+                "Only memorise years and skip everything else",
+                "only the title",
+                "Copy a full biography and stop there"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match each way of recording the form",
+              "options": [
+                "angles",
+                "purpose of the sketches",
+                "process record",
+                "photograph (if allowed)"
+              ],
+              "answer": {
+                "angles": "front and side, or add a view from above",
+                "purpose of the sketches": "remember the structure; not a detailed illustration",
+                "process record": "keep the form and the sketches together",
+                "photograph (if allowed)": "photograph the work only; do not publish a face without agreement"
+              },
+              "explain": "Draw from your own paper form."
+            },
+            {
+              "type": "order",
+              "question": "Put the two-angle recording steps in order.",
+              "options": [
+                "Set your own paper form steadily",
+                "Sketch it from the first angle",
+                "Change to the second angle and sketch again",
+                "Write what you newly see, and place the form and sketches in your process record"
+              ],
+              "explain": "Sketch both angles, write what is new, then store them together.",
+              "answer": [
+                "Set your own paper form steadily",
+                "Sketch it from the first angle",
+                "Change to the second angle and sketch again",
+                "Write what you newly see, and place the form and sketches in your process record"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own form. Left: what do you see from the front or first angle? Right: what do you newly see from the side or from above?",
+              "options": [
+                "Left: first angle",
+                "Right: second angle"
+              ],
+              "explain": "Use your own form and sketches."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: after you change angle, what do you newly see?",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare marks."
+            }
+          ]
+        }
+      ],
+      "draftKind": "issued-f1-content-soft-go-dec1-2611-s3",
+      "status": "issued-content-soft-go-body-awaiting-coord-typography-rematch-and-explicit-signoff"
+    }
+  ],
+  "sourceDraft": "/workspace/va-nexus-qa/f1-lessons-slides-quizzes-chips-dec1-2611-s2/map-lessons/f1.en.json"
+}
