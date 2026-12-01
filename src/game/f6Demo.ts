@@ -7,7 +7,10 @@ import { contentJson } from '../i18n/content'
 import { perLocale } from '../i18n'
 import { fillAnswersOf, type ContentLesson } from './content'
 import { lessonFromContent } from './curriculum'
+import { issuedSlidesPack } from './f2f6Slides'
 import { artistsFromLesson, coverFromUnit } from './f4Media'
+import { issuedLessons } from './issuedPack'
+import { overlayIssuedUnits } from './issuedYear'
 import type { Unit } from './types'
 
 export const F6_UNIT_IDS = [
@@ -75,5 +78,12 @@ export function unitsFromF6File(raw: YearFile | null | undefined): Unit[] {
   return built
 }
 
-/** F.6 units for the active locale (memoised per locale). */
-export const getF6Units = perLocale<Unit[]>(() => unitsFromF6File(contentJson<YearFile>('f6-demo')))
+const F6_IN_SCOPE_IDS = ['F6-U1-ORIENT'] as const
+
+/** F.6 units for the active locale (memoised per locale). Unit 1 uses the issued pack. */
+export const getF6Units = perLocale<Unit[]>((locale) => {
+  issuedSlidesPack()
+  const live = contentJson<YearFile>('f6-demo', locale)
+  const issued = issuedLessons('f6-u1', locale)
+  return unitsFromF6File({ ...live, units: overlayIssuedUnits(live.units, issued.units, F6_IN_SCOPE_IDS, 'f6-u1') })
+})

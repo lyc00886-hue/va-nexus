@@ -5,6 +5,8 @@ import { useSen } from '../../context/SenContext'
 import { useSenSupport } from '../../context/SenSupportContext'
 import { getUnits } from '../../game/curriculum'
 import { getF1Units } from '../../game/f1Demo'
+import { getF2Units } from '../../game/f2Demo'
+import { getF3Units } from '../../game/f3Demo'
 import { f4ContentPack, getF4Units } from '../../game/f4Demo'
 import { getMediaUnits } from '../../game/mediaIntro'
 import {
@@ -116,7 +118,7 @@ function ReadingBar(props: {
 type AnswerGate = { ready: boolean; check: () => void }
 
 function mapUnitSlice(lessonId: string) {
-  const units = [...getUnits(), ...getF4Units(), ...getF1Units(), ...getMediaUnits()]
+  const units = [...getUnits(), ...getF4Units(), ...getF1Units(), ...getF2Units(), ...getF3Units(), ...getMediaUnits()]
   return unitSliceFor(
     lessonId,
     units.map((unit) => ({ id: unit.id, nodeIds: unit.nodes.map((node) => node.id) })),

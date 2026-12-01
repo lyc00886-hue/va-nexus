@@ -1,0 +1,190 @@
+{
+  "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+  "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued",
+  "locale": "zh-Hans",
+  "note": "Content-fix draft of classroom cards. Awaiting Soft Content rematch; not issued.",
+  "sourceDraft": "/workspace/va-nexus-qa/edb-guide-corrected-copy-dec1-2611/map-lessons/f5-corrected.zh-Hans.json",
+  "sourceSha256": "a1f56cd5532d869c3f4bf597c7e4056bbe48e7f4fe7c184a4d7671c6688d806a",
+  "units": [
+    {
+      "id": "F5-U1-ORIENT",
+      "title": "中五视艺起步：公开试结构与视觉日记",
+      "intro": "这个单元带你开始中五视艺。你会复习三个学习范畴（视觉艺术知识、视觉艺术评赏、视觉艺术创作），认识公开试两卷的结构分别，也会继续每周视觉日记。课堂只讲结构和方法，不会用真实试卷或现成示例去代替你自己练习。",
+      "coverImage": "images/frames/classroom-object-frame.png",
+      "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F5-U1-L1",
+          "title": "中五起步：课程复习与公开试两卷结构",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "中五视艺由复习开始。三个学习范畴仍然是视觉艺术知识、视觉艺术评赏、视觉艺术创作，三方面都要继续练。",
+            "公开试有两卷。你选卷一或卷二。卷一先有平面作品的规定；卷二按题目要求交设计。",
+            "评赏练习：描述你见到的形式，再写作品可能身处的文化情境。创作练习：选一种媒介，试一个小步骤。",
+            "课堂只讲结构与方法。不会用真实试卷，也不放现成示例代替你自己练习。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "公开试有几卷？每卷里面，学生通常怎样选？",
+              "options": [
+                "只有一卷，一定要全部题目都做",
+                "有两卷；每卷通常选一题完成",
+                "有三卷，一定要交只写分数",
+                "卷数每年才临时公布"
+              ],
+              "answer": "有两卷；每卷通常选一题完成",
+              "explain": "公开试有两卷。每卷通常选一题完成。本课不会用真实试卷或只写分数。"
+            },
+            {
+              "type": "fill",
+              "question": "结构练习标示是「＿＿」，课堂不会用真实试卷。",
+              "options": [],
+              "answer": "不会当成考试卷",
+              "explain": "标签写「结构练习（不会当成考试卷）」。今天只学结构。",
+              "wordBank": [
+                "不会当成考试卷",
+                "只写分数",
+                "只背年份，其他不用看",
+                "只抄标题才算完成"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配对两个主要部分",
+              "options": [
+                "公开试",
+                "校本评核"
+              ],
+              "answer": {
+                "公开试": "有两卷；每卷通常选一题完成",
+                "校本评核": "有另一套结构，会在之后单元再学"
+              },
+              "explain": "公开试和校本评核是两套结构，今天只学公开试两卷。"
+            },
+            {
+              "type": "order",
+              "question": "把第一次应试结构练习步骤排好。",
+              "options": [
+                "写公开试有几卷",
+                "写每卷通常怎样选题",
+                "写课室物件或自己草图见到什么",
+                "用描述、分析、诠释、评价各写一句"
+              ],
+              "explain": "先写卷数和选题方法，再用课室物件或自己草图，用描述、分析、诠释、评价各写一句。",
+              "answer": [
+                "写公开试有几卷",
+                "写每卷通常怎样选题",
+                "写课室物件或自己草图见到什么",
+                "用描述、分析、诠释、评价各写一句"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "左边写公开试有几卷，和每卷通常怎样选题。右边写校本评核和公开试是不是同一套结构。各写一句。",
+              "options": [
+                "公开试结构",
+                "校本评核"
+              ],
+              "explain": "课堂只练结构和方法，不会当成考试卷或只写分数。若题目旁有课堂示意图，只当结构练习，不当本课已出示而且课文已写名名作。",
+              "image": "/content/learning-map-illustrations/f5-dualread/F5-U1-L1.png",
+              "imageCredit": "自制 · VA-Nexus"
+            },
+            {
+              "type": "short",
+              "question": "写公开试有几卷，和每卷通常怎样选题。再用课室物件或自己草图，用描述、分析、诠释、评价各写一句。",
+              "options": [],
+              "explain": "这是校内练习和学校参考。课堂只练方法，不会当成考试卷或只写分数。",
+              "answer": "用你自己的稿或课室物件，先写你见到的，再写你接着会怎么做。这句是校内练习参考，不是标准范文。"
+            }
+          ]
+        },
+        {
+          "id": "F5-U1-L2",
+          "title": "每周视觉日记：研究与记录",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "每周视觉日记是研究与记录的习惯。一页可以有速写、一句观察，以及一个未解的问题。",
+            "记录留在课室：用已有照片、物件或教师提供的材料，不必为了记一页而离开课室。",
+            "研究可以是：你见到什么形式、它可能有什么用途、你下周想试什么媒介。",
+            "日记慢慢记就可以。这里不用真实试卷做范例。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "视觉日记和作品集，最合适的关系是？",
+              "options": [
+                "视觉日记可以完全取代作品集",
+                "视觉日记用来记录过程，之后选有用的页放入作品集",
+                "视觉日记只是用来贴只写分数",
+                "视觉日记一定要每日交分数"
+              ],
+              "answer": "视觉日记用来记录过程，之后选有用的页放入作品集",
+              "explain": "视觉日记不会取代作品集，而是用来记录过程。"
+            },
+            {
+              "type": "fill",
+              "question": "视觉日记不会＿＿作品集。",
+              "options": [],
+              "answer": "取代",
+              "explain": "之后再选有用的页放入作品集。",
+              "wordBank": [
+                "取代",
+                "取消",
+                "计分",
+                "只背年份，其他不用看"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配对视觉日记起步做法",
+              "options": [
+                "每页要有",
+                "今天三格",
+                "之后"
+              ],
+              "answer": {
+                "每页要有": "日期、材料、观察、下一步",
+                "今天三格": "观察、试验、下一步",
+                "之后": "选有用的页放入作品集"
+              },
+              "explain": "也可以加草图。本课仍然是结构练习。"
+            },
+            {
+              "type": "order",
+              "question": "把今天视觉日记页步骤排好。",
+              "options": [
+                "写日期和材料",
+                "写观察",
+                "写试验",
+                "写下一步"
+              ],
+              "explain": "日期和材料之后，用观察、试验、下一步三格写。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左边写你今天观察到什么。右边写下一步想试什么。各写一句。",
+              "options": [
+                "观察",
+                "下一步"
+              ],
+              "explain": "课堂只练结构和方法，不会当成考试卷或只写分数。不要交真实试卷或只写分数。",
+              "image": "/content/learning-map-illustrations/f5-dualread/F5-U1-L2.png",
+              "imageCredit": "自制 · VA-Nexus"
+            },
+            {
+              "type": "short",
+              "question": "完成今天视觉日记页：日期、材料、观察、试验、下一步。",
+              "options": [],
+              "explain": "这是校内练习和学校参考。课堂只练方法，不会当成考试卷或只写分数。"
+            }
+          ]
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    }
+  ]
+}

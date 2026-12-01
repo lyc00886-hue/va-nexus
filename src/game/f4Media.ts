@@ -7,13 +7,20 @@
 import type { ComparePlate, ConceptProfile, LessonArtistRef } from './types'
 
 const ASSET_PREFIX = '/content/learning-map-illustrations/'
+const ISSUED_PACK_IMAGE = /^images\/(?:pd|frames)\/[A-Za-z0-9._-]+$/
+const UNMOUNTED_MET = new Set(['met-42440.jpg', 'met-435887.jpg', 'met-45682.jpg', 'met-459214.jpg'])
 
 /** Root-relative pack path, or undefined when the value is not a local illustration. */
 export function learningMapAssetPath(value: unknown): string | undefined {
   if (typeof value !== 'string') return undefined
   const path = value.trim()
-  if (!path.startsWith(ASSET_PREFIX)) return undefined
   if (path.includes('..') || path.includes('\\') || /[\s?#]/.test(path)) return undefined
+  if (ISSUED_PACK_IMAGE.test(path)) {
+    const base = path.slice(path.lastIndexOf('/') + 1)
+    if (UNMOUNTED_MET.has(base)) return undefined
+    return `/${path}`
+  }
+  if (!path.startsWith(ASSET_PREFIX)) return undefined
   if (!/^\/content\/learning-map-illustrations\/[A-Za-z0-9._/-]+$/.test(path)) return undefined
   return path
 }

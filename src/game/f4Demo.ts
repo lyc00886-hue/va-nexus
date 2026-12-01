@@ -10,11 +10,14 @@
  * The map chrome and unit cards do not show a syllabus year.
  */
 import { contentJson } from '../i18n/content'
-import { perLocale, t, type MessageKey } from '../i18n'
+import { getLocale, perLocale, t, type MessageKey } from '../i18n'
 import { applyCommunityLessonCopy } from './communityCases'
 import { fillAnswersOf, type ContentLesson } from './content'
 import { lessonFromContent } from './curriculum'
+import { issuedSlidesPack } from './f2f6Slides'
 import { artistsFromLesson, coverFromUnit } from './f4Media'
+import { issuedLessons } from './issuedPack'
+import { overlayIssuedUnits } from './issuedYear'
 import type { Unit } from './types'
 
 export const F4_UNIT_IDS = [
@@ -26,6 +29,8 @@ export const F4_UNIT_IDS = [
   'F4-U6-THEME-SEEDS',
   'F4-U7-EXAM-STRUCT',
 ] as const
+
+const F4_IN_SCOPE_IDS = ['F4-U1-ORIENT', 'F4-U4-SELF-RESEARCH', 'F4-U5-ART-HIST', 'F4-U6-THEME-SEEDS'] as const
 
 type F4LessonSource = ContentLesson & {
   artistIds?: unknown
@@ -83,9 +88,13 @@ function mergeCommunityHold(raw: F4File, hold: HoldFile): F4File {
   }
 }
 
-/** Issued pack plus the held community-art lessons. Unit 2 stays an empty pause. */
+/** Issued in-scope units plus the held community-art lessons. Unit 2 stays an empty pause. */
 export function f4ContentPack(): F4File {
-  return mergeCommunityHold(contentJson<F4File>('f4-demo'), contentJson<HoldFile>('f4-u3-community-live'))
+  const locale = getLocale()
+  const live = contentJson<F4File>('f4-demo', locale)
+  const issued = issuedLessons('f4-in-scope', locale)
+  const units = overlayIssuedUnits(live.units, issued.units, F4_IN_SCOPE_IDS, 'f4-in-scope')
+  return mergeCommunityHold({ ...live, units }, contentJson<HoldFile>('f4-u3-community-live', locale))
 }
 
 export function unitsFromF4File(raw: F4File | null | undefined): Unit[] {
@@ -119,4 +128,7 @@ export function unitsFromF4File(raw: F4File | null | undefined): Unit[] {
 }
 
 /** F.4 units for the active locale (memoised per locale). */
-export const getF4Units = perLocale<Unit[]>(() => unitsFromF4File(f4ContentPack()))
+export const getF4Units = perLocale<Unit[]>(() => {
+  issuedSlidesPack()
+  return unitsFromF4File(f4ContentPack())
+})
