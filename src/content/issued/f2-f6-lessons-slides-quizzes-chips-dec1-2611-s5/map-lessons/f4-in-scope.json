@@ -1,0 +1,1446 @@
+{
+  "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+  "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued",
+  "locale": "zh-Hant",
+  "note": "呢份係課堂卡面內容修正草稿嘅學生面文案。草稿等 Soft Content 再核，尚未簽發。已改走舊專名，改用三個學習範疇同指引 4.3.2 五項互相關連、次序可以靈活調動嘅評賞活動。已按補正填圖或課室／素描框，課文已對齊畫面。唔 typo-fix 原稿，亦唔覆寫 Gamma 原片。",
+  "sourceDraft": "/workspace/va-nexus-qa/content-artist-replace-dec1-2611-s1/map-lessons/f4-corrected.json",
+  "sourceSha256": "3b26408bc9efd850f899ba7706bc3bdcefb0e70c0cd4949bb69b2e7f2ed41e98",
+  "units": [
+    {
+      "id": "F4-U1-ORIENT",
+      "title": "中四視藝入門：課程同 SBA 作品集",
+      "intro": "呢個單元帶你認識中四視藝。你會見到三個學習範疇：視覺藝術知識、視覺藝術評賞、視覺藝術創作。亦會認識課程重視嘅價值同態度，同埋 SBA 作品集（研究工作簿＋作品／評賞）嘅基本結構。課堂唔會用真實試卷或現成示例去代替你自己練習。",
+      "coverImage": "images/frames/classroom-object-frame.png",
+      "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F4-U1-L1",
+          "title": "三個學習範疇：知識、評賞、創作",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "中四視藝跟官方課程，有三個學習範疇：視覺藝術知識、視覺藝術評賞、視覺藝術創作。評賞同創作都要用到視覺藝術知識。",
+            "評賞：學習睇作品，用整體感受、表象描述、形式分析、意義詮釋、價值判斷去回應。呢五項互相關連，可以按學與教需要靈活調動。",
+            "創作：學習用物料同技巧表達意念，將經驗、情緒同想法變成視覺形式。可以用再現、表情、表現等表現模式。",
+            "過程入面要培養開放、尊重唔同文化同觀點嘅態度。視覺藝術知識——例如視覺元素同組織原理——會用喺評賞同創作。",
+            "三個範疇可以並排寫：左邊記你見到嘅形式同情境，右邊記你想試嘅物料同步驟。呢張卡用文字講清楚做法。",
+            "呢個單元以課程結構同方法為核心。畫面用課室物件框，唔放未對齊嘅名作，亦唔用真實試卷。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "視藝課程三個學習範疇係邊一組？",
+              "options": [
+                "體育同音樂",
+                "視覺藝術知識、視覺藝術評賞、視覺藝術創作",
+                "一定要先讀完評賞，先至准開始創作",
+                "只有公開試兩卷"
+              ],
+              "answer": "視覺藝術知識、視覺藝術評賞、視覺藝術創作",
+              "explain": "三個學習範疇係視覺藝術知識、視覺藝術評賞、視覺藝術創作。評賞同創作都要用到知識。"
+            },
+            {
+              "type": "fill",
+              "question": "評賞可以跟指引列嘅活動。只寫見到嘅、未解釋意思嘅一項叫＿＿。",
+              "options": [],
+              "answer": "表象描述",
+              "explain": "表象描述只寫見到嘅可見事物，未解釋意思。唔用其他評賞框架名稱。",
+              "wordBank": [
+                "表象描述",
+                "意義詮釋",
+                "價值判斷",
+                "打分數"
+              ]
+            },
+            {
+              "type": "mcq",
+              "question": "三個學習範疇應該點理解？",
+              "options": [
+                "一定要先讀完評賞，先至准開始創作",
+                "知識用喺評賞同創作；三個範疇可以同一段學習入面一齊進行",
+                "只做創作就得，評賞可以唔理",
+                "只做評賞就得，創作留待公開試先做"
+              ],
+              "answer": "知識用喺評賞同創作；三個範疇可以同一段學習入面一齊進行",
+              "explain": "三個學習範疇係視覺藝術知識、視覺藝術評賞、視覺藝術創作，可以同一段學習入面一齊用，唔係先讀完先准做。"
+            },
+            {
+              "type": "match",
+              "question": "配對三個學習範疇同做法",
+              "options": [
+                "視覺藝術知識",
+                "視覺藝術評賞",
+                "視覺藝術創作"
+              ],
+              "answer": {
+                "視覺藝術知識": "例如視覺元素同組織原理，用喺評賞同創作",
+                "視覺藝術評賞": "用五項評賞活動寫你見到同你嘅判斷；五項互相關連，次序可以靈活調動",
+                "視覺藝術創作": "觀察、試驗物料、發展主題、做出作品"
+              },
+              "explain": "三個學習範疇係視覺藝術知識、視覺藝術評賞、視覺藝術創作。"
+            },
+            {
+              "type": "order",
+              "question": "將今堂課室練習步驟排好。呢次只係其中一種課堂安排，唔係規定唯一次序。",
+              "options": [
+                "揀一件課室物件或自己嘅草圖",
+                "仔細睇清楚",
+                "寫低你見到嘅",
+                "再寫你嘅感受或判斷，並講理據",
+                "收返研究工作簿"
+              ],
+              "explain": "呢次課堂由觀察寫到記錄，方便練習。指引列嘅評賞活動互相關連，可以按學與教需要靈活調動。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫評賞：你見到咩（可用課室物件或自己草圖）。右邊寫創作：你會試咩。各寫一句。",
+              "options": [
+                "我見到…",
+                "我想試…"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。唔好抄別人現成句子，亦唔好自行搜圖當作名作。",
+              "structure": "practice"
+            },
+            {
+              "type": "short",
+              "question": "用三句寫：一句講評賞，一句講創作，一句講你用咗邊樣視覺藝術知識。若用語音寫，聽完之後要再揀或改，先算交咗。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。唔使同人比分數。"
+            }
+          ]
+        },
+        {
+          "id": "F4-U1-L2",
+          "title": "SBA 作品集：研究工作簿同作品／評賞",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "學校評估（SBA）通常係一個作品集：研究工作簿，加作品／評賞。",
+            "作品／評賞：同一個主題下大約四件作品；其中可以有書寫／評賞部分（跟學校同官方指引）。",
+            "研究工作簿會顯示：主題探索、相關作品研究、媒介實驗、同反思進度。",
+            "評分關注：媒介技巧、視覺表達、情境連結、創意同想像、整體主題表現，以及學習進程。",
+            "本課只講結構同學習重點，唔提供真實試卷，亦唔放現成示例代替你自己練習。",
+            "呢個單元以課程結構同方法為核心。畫面用課室物件框，唔放未對齊嘅名作，亦唔用真實試卷。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "一個 SBA 作品集有邊兩部分？",
+              "options": [
+                "真實試卷答卷，同只寫分數冊",
+                "研究工作簿，同四件（藝術作品／評賞研究）",
+                "只有四件完成作品，唔使研究工作簿",
+                "只有學校行政表格同截止日期表"
+              ],
+              "answer": "研究工作簿，同四件（藝術作品／評賞研究）",
+              "explain": "作品集有兩部分：研究工作簿，同四件（藝術作品／評賞研究）。"
+            },
+            {
+              "type": "fill",
+              "question": "四件入面，最少一件要係＿＿。",
+              "options": [],
+              "answer": "藝術作品",
+              "explain": "四件可以係藝術作品或評賞研究，但最少一件要係藝術作品。",
+              "wordBank": [
+                "藝術作品",
+                "只寫分數",
+                "真實試卷",
+                "行政表格"
+              ]
+            },
+            {
+              "type": "mcq",
+              "question": "叫作品集入面每一件，最合適嘅叫法係邊一項？",
+              "options": [
+                "用「作品集第一件作品」至「作品集第四件作品」",
+                "用自己另起嘅花名，唔統一編號",
+                "只背年份，其他唔使睇",
+                "用自己臨時改嘅花名，唔使統一"
+              ],
+              "answer": "用「作品集第一件作品」至「作品集第四件作品」",
+              "explain": "請用「作品集第一件作品」呢種叫法。"
+            },
+            {
+              "type": "match",
+              "question": "配對六步入面三步同做法",
+              "options": [
+                "主題探索",
+                "參考研究",
+                "媒材試驗"
+              ],
+              "answer": {
+                "主題探索": "揀主題，計劃四件作品",
+                "參考研究": "搵資料，學手法，並寫出處",
+                "媒材試驗": "試物料，記成功同失敗"
+              },
+              "explain": "六步鎖定名稱：主題探索、參考研究、草圖發展、媒材試驗、作品製作、反思評鑑。"
+            },
+            {
+              "type": "order",
+              "question": "將作品集起步步驟排好。",
+              "options": [
+                "寫我嘅主題一句",
+                "計劃四件類型",
+                "確認最少一件係藝術作品",
+                "標示我而家行到六步邊一步"
+              ],
+              "explain": "寫主題一句 → 計劃四件類型 → 確認最少一件係藝術作品 → 標示六步位置"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫「我嘅主題一句」（未有就寫「未有主題」）。右邊寫「我而家行到六步邊一步」。",
+              "options": [
+                "我嘅主題一句",
+                "我而家行到六步邊一步"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。反思只對校內練習同學校參考。",
+              "structure": "practice"
+            },
+            {
+              "type": "short",
+              "question": "喺研究工作簿寫：主題一句（或「未有主題」）；四件暫定類型；我而家行到六步邊一步。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考，唔聲稱官方評核或公開試成績。課堂唔會用真實試卷或只寫分數。"
+            }
+          ]
+        },
+        {
+          "id": "F4-U1-L3",
+          "title": "評賞用語筆記：詞語同寫作",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "評賞用語筆記係課堂整理工具：每個詞寫一句意思、一個你見過嘅例子，同你會點樣用佢寫評賞。呢個係課堂方法，唔係指引專名。",
+            "評賞寫作可以由詞語起步。先做表象描述，再寫形式分析，之後先詮釋意義。五項活動可以按學與教需要調動。",
+            "同一個詞可以有兩個例子。比較邊個例子令意思更清楚，並寫低原因。",
+            "呢課只練結構。用你自己嘅用語卡，唔會用真實試卷或只寫分數。",
+            "呢個單元以課程結構同方法為核心。畫面用課室物件框，唔放未對齊嘅名作，亦唔用真實試卷。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "評賞活動應該點練習？",
+              "options": [
+                "自行上網搜一幅名作圖去貼",
+                "用課室一件可見物件，或你自己一幅草圖，並寫明練習對象",
+                "改用其他人完成作品代替自己觀察",
+                "跳過評賞活動，等有公開試試卷先寫"
+              ],
+              "answer": "用課室一件可見物件，或你自己一幅草圖，並寫明練習對象",
+              "explain": "課室物件同草圖，唔當藝術評賞比較入面嘅名作。"
+            },
+            {
+              "type": "fill",
+              "question": "五項評賞活動入面，只寫見到嘅、未解釋意思嘅一項叫＿＿。",
+              "options": [],
+              "answer": "表象描述",
+              "explain": "表象描述只寫見到嘅，未解釋意思。價值判斷用課堂準則講，唔好打分數。",
+              "wordBank": [
+                "表象描述",
+                "意義詮釋",
+                "打分數",
+                "只背年份，其他唔使睇"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配對評賞活動入面三步",
+              "options": [
+                "整體感受",
+                "表象描述",
+                "形式分析"
+              ],
+              "answer": {
+                "整體感受": "第一眼，你覺得帶嚟咩氣氛",
+                "表象描述": "只寫見到嘅可見事物，未解釋意思",
+                "形式分析": "構圖、線、形、色、空間同物料點樣組織"
+              },
+              "explain": "表象描述同形式分析寫咗，就可以進入意義詮釋同價值判斷。五項活動互相關連，可以靈活調動。"
+            },
+            {
+              "type": "order",
+              "question": "將今堂課室練習步驟排好。呢次只係其中一種課堂安排，唔係規定唯一次序。",
+              "options": [
+                "揀一件課室物件或自己嘅草圖",
+                "仔細睇清楚",
+                "寫低你見到嘅",
+                "再寫你嘅感受或判斷，並講理據",
+                "收返視覺日記或研究工作簿"
+              ],
+              "explain": "呢次課堂由觀察寫到記錄，方便練習。指引列嘅評賞活動互相關連，可以按學與教需要靈活調動，唔規定單一固定次序。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫你揀嘅一個關鍵字同自己嘅解釋。右邊寫你喺課室物件或自己草圖見到嘅形式。各寫一句。",
+              "options": [
+                "關鍵字",
+                "形式"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。唔好抄別人現成句子。",
+              "structure": "practice"
+            },
+            {
+              "type": "short",
+              "question": "寫明練習對象，再就五項評賞活動各寫一句，可以按需要調動。對象可以係課室物件、自己草圖，或本課已出示而且課文已寫名嘅作品全名。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。唔好自行搜圖充當名作。"
+            }
+          ]
+        },
+        {
+          "id": "F4-U1-L4",
+          "title": "藝術時間線：藝術運動同表現模式",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "藝術時間線將藝術運動排成可以比較嘅順序：每個運動寫時期、一個形式特徵、同一種表現模式。",
+            "表現模式可以係再現、表情或表現；媒介可以係壁畫、雕塑、設計圖、書頁或投影。重點係形式點樣同觀眾見面。",
+            "比較兩個運動時，寫一個相同同一個相異，避免只背年份。",
+            "時間線係入門整理，揀重點寫，唔使寫滿所有時期。用你自己嘅卡，唔抄真實試卷。",
+            "呢個單元以課程結構同方法為核心。畫面用課室物件框，唔放未對齊嘅名作，亦唔用真實試卷。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "本課「藝術時間線」主要幫你做咩？",
+              "options": [
+                "由頭背晒全部美術史時期同名家",
+                "變成全年書法課",
+                "用短時間線幫你揀方法，並想表現模式",
+                "交名作圖片取代自己嘅三格"
+              ],
+              "answer": "用短時間線幫你揀方法，並想表現模式",
+              "explain": "呢課只作入門。藝術運動同表現模式，幫你揀方法，唔係要你由頭背晒美術史。"
+            },
+            {
+              "type": "fill",
+              "question": "唔好自行搜圖貼上當作＿＿。",
+              "options": [],
+              "answer": "名作",
+              "explain": "格內寫文字就得，亦可放你自己嘅草圖。",
+              "wordBank": [
+                "名作",
+                "草圖",
+                "文字",
+                "方法"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配對個人短時間線三格",
+              "options": [
+                "第一格",
+                "第二格",
+                "第三格"
+              ],
+              "answer": {
+                "第一格": "我已試過嘅方法",
+                "第二格": "我而家想試嘅方法",
+                "第三格": "我之後可能發展嘅主題方向"
+              },
+              "explain": "至少三格，內容要係你自己嘅方法同方向。"
+            },
+            {
+              "type": "order",
+              "question": "將時間線練習步驟排好。",
+              "options": [
+                "寫我已試過嘅方法",
+                "寫我而家想試嘅方法",
+                "寫我之後可能發展嘅主題方向",
+                "揀兩種表現模式，各寫一句「我想試，因為……」"
+              ],
+              "explain": "三格先寫，再揀兩種表現模式各寫一句。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫：呢條時間線點幫助我評賞。右邊寫：點幫助我創作。各寫一句。可以對照本課已出示嘅課室物件框，或寫你自己嘅觀察。",
+              "options": [
+                "點幫助我評賞",
+                "點幫助我創作"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。更完整嘅古代西方同中國藝術入門，之後會喺藝術史單元再學。",
+              "plate": {
+                "image": "images/frames/classroom-object-frame.png",
+                "title": "課室物件框",
+                "artist": "自制 · VA-Nexus",
+                "year": "課堂框",
+                "source": "VA-Nexus 自制課堂框",
+                "intro": "呢個係課室物件框，用嚟練習時間線點幫助評賞。呢課畫面用課室物件框，唔放未對齊嘅名作。"
+              },
+              "right": {
+                "image": "images/frames/classroom-object-frame.png",
+                "title": "課室物件框",
+                "artist": "自制 · VA-Nexus",
+                "year": "課堂框",
+                "source": "VA-Nexus 自制課堂框",
+                "intro": "呢個係課室物件框，用嚟練習時間線點幫助創作。呢課畫面用課室物件框，唔放未對齊嘅名作。"
+              },
+              "answer": "左邊先寫你見到嘅形式、步驟或結構，右邊寫你跟住會點試或點記。用你自己嘅稿或課室物件。呢句係校內練習參考，唔係標準範文。"
+            },
+            {
+              "type": "short",
+              "question": "完成個人三格時間線，同兩種表現模式各一句「我想試，因為……」。可揀平面繪畫、浮雕或立體、文字同圖像一齊出現、系列圖像或物件組合，亦可以寫其他方法。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。唔需要交名作圖片。"
+            }
+          ],
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    },
+    {
+      "id": "F4-U4-SELF-RESEARCH",
+      "title": "自畫像、藝術家研究同主題發展",
+      "intro": "呢個單元用自畫像探索身份，並用正當方法做藝術家研究（引用出處、比較觀點），開始發展 SBA 主題。你可以由三個主題入手：自我、關係、故事。課堂唔放現成示例代替你自己練習。",
+      "coverImage": "images/frames/student-sketch-frame.png",
+      "coverCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F4-U4-L1",
+          "title": "自畫像同身份：自我、關係、故事",
+          "coverImage": "images/frames/student-sketch-frame.png",
+          "coverCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "自畫像唔止係「似唔似」：可以講身份、身體經驗、角色同社會目光。",
+            "主題可以由三個主題入手：自我（自己嘅好奇收藏）、關係（家庭物件）、故事（衝突或張力）。",
+            "梵谷《Self-Portrait with a Straw Hat》用帽同衣著去講自己當時嘅身份同角色；學習重點係「點樣用可見細節說自己」，唔係抄風格交作業。",
+            "林布蘭《Self-Portrait》（1660，The Met object 437397，Public Domain）以自畫像講身份、角色同目光。以館方 Public Domain 為準，唔標 CC0。",
+            "林布蘭《Self-Portrait》（1660，The Met object 437397）同梵谷《Self-Portrait with a Straw Hat》（1887，The Met object 436532）以館方 Public Domain 為準，唔標 CC0。未核對授權嘅當代作品唔放上評賞格。",
+            "自畫像同身份練習以你自己嘅草圖為核心。另外對照梵谷《Self-Portrait with a Straw Hat》（1887，The Met object 436532，Public Domain），同林布蘭《Self-Portrait》（1660，The Met object 437397，Public Domain），睇帽、衣領同目光點樣講身份。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "本課三個入口係邊一組？",
+              "options": [
+                "只背年份，其他唔使睇",
+                "自我、關係、故事",
+                "抄一段完整生平就算完",
+                "只交行政表格"
+              ],
+              "answer": "自我、關係、故事",
+              "explain": "請用三個入口各寫一句。你有權寫得較闊，亦可以唔寫太私人嘅事。"
+            },
+            {
+              "type": "fill",
+              "question": "自畫像唔一定只畫＿＿；亦可以用物件或空間去講身份。",
+              "options": [],
+              "answer": "面孔",
+              "explain": "兩款草圖：一款較近面孔或手勢；一款用物件或空間去講身份。",
+              "wordBank": [
+                "面孔",
+                "風景",
+                "試卷",
+                "示例"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配對三個入口",
+              "options": [
+                "自我",
+                "關係",
+                "故事"
+              ],
+              "answer": {
+                "自我": "我點睇自己",
+                "關係": "我同另一個人，或一組人",
+                "故事": "一件有張力嘅事，可以係發生過或想像"
+              },
+              "explain": "三句入口係身份研究嘅起步，唔預填藝術家名稱。"
+            },
+            {
+              "type": "mcq",
+              "question": "本課練習應該點做？",
+              "options": [
+                "自行搜圖當作名家自畫像",
+                "用你自己嘅觀察同草圖為核心；若對照本課已出示作品，必須名稱同畫面一致",
+                "隨便填一個藝術家名稱",
+                "交名作圖片取代兩款草圖"
+              ],
+              "answer": "用你自己嘅觀察同草圖為核心；若對照本課已出示作品，必須名稱同畫面一致",
+              "explain": "以你自己嘅觀察同草圖為核心；若對照本課已出示作品，必須名稱同畫面一致。"
+            },
+            {
+              "type": "order",
+              "question": "將本課練習步驟排好。",
+              "options": [
+                "用三個入口各寫一句",
+                "畫兩款草圖",
+                "寫我揀邊一款繼續，因為……",
+                "標示我而家行到六步邊一步"
+              ],
+              "explain": "先寫入口，再畫兩款草圖，再揀一款繼續，並標示六步位置。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫較近面孔或手勢呢一款想講嘅身份。右邊寫用物件或空間呢一款想講嘅身份。各寫一句。",
+              "options": [
+                "面孔或手勢",
+                "物件或空間"
+              ],
+              "explain": "練習結構 · 校內練習。用本課已出示而且課文已寫名嘅作品，或用自己草圖。",
+              "structure": "school"
+            },
+            {
+              "type": "short",
+              "question": "寫一句：我揀邊一款繼續，因為……。再標示你而家行到六步邊一步。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。"
+            }
+          ],
+          "artistIds": [
+            "NL-REMBRANDT-01",
+            "NL-VANGOGH-SELF-01"
+          ],
+          "artistMedia": {
+            "NL-VANGOGH-SELF-01": {
+              "file": "images/pd/met-436532.jpg",
+              "license": "Public Domain",
+              "credit": "Vincent van Gogh — Self-Portrait with a Straw Hat (1887)",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/436532",
+              "licenceNote": "The Met Collection API isPublicDomain=true, independently rematched 2026-12-01 Asia/Hong_Kong. CC0 is not claimed. Object 436532.",
+              "thumb": "images/pd/met-436532.jpg"
+            },
+            "NL-REMBRANDT-01": {
+              "file": "images/pd/met-437397.jpg",
+              "license": "Public Domain",
+              "credit": "Rembrandt — Self-Portrait (1660)",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/437397",
+              "licenceNote": "The Met Collection API isPublicDomain=true, independently rematched 2026-12-01 Asia/Hong_Kong. CC0 is not claimed. Object 437397.",
+              "thumb": "images/pd/met-437397.jpg"
+            }
+          },
+          "artworkNote": "Keep Rembrandt and both Van Gogh works. Do not put Kahlo back without a verified free licence."
+        },
+        {
+          "id": "F4-U4-L2",
+          "title": "點樣做藝術家研究同主題簡報",
+          "coverImage": "images/frames/student-sketch-frame.png",
+          "coverCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "藝術家研究步驟：揀相關藝術家 → 記錄基本資料 → 睇作品形式同情境 → 連結自己主題 → 寫個人觀點（有證據）。",
+            "出處要可靠：博物館、美術館、教科書、老師筆記；分清事實同意見。",
+            "第一次簡報建議結構：探討主題嘅問題 → 自我／關係切入 → 1–2 位藝術家比較 → 下一步媒介實驗。",
+            "研究工作簿要見到進程：草稿、實驗、失敗同改良，而唔係只貼最終靚相。",
+            "提醒：唔提供真實試卷題目全文，亦唔放「只寫分數」學生作品。",
+            "自畫像同身份練習以你自己嘅草圖為核心。另外對照梵谷《Self-Portrait with a Straw Hat》（1887，The Met object 436532，Public Domain），同林布蘭《Self-Portrait》（1660，The Met object 437397，Public Domain），睇帽、衣領同目光點樣講身份。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "藝術家研究最主要係做咩？",
+              "options": [
+                "抄生平，越多越好",
+                "睇手法，再決定自己用咩、唔用咩",
+                "將未核對授權嘅名作圖直接搬入自己作品",
+                "預填一位出名藝術家名稱，先算有研究"
+              ],
+              "answer": "睇手法，再決定自己用咩、唔用咩",
+              "explain": "研究唔係抄生平。唔預填藝術家名稱。"
+            },
+            {
+              "type": "fill",
+              "question": "四欄研究包括手法、我想用、我唔用，同＿＿。",
+              "options": [],
+              "answer": "出處",
+              "explain": "出處可以係書、館藏說明、本課已出示而且課文已寫名嘅圖像，或「我自己嘅草圖」。",
+              "wordBank": [
+                "出處",
+                "分數",
+                "只背年份，其他唔使睇",
+                "只抄標題就算完"
+              ]
+            },
+            {
+              "type": "mcq",
+              "question": "第一次藝術家研究應該點做？",
+              "options": [
+                "自行搜一幅名作圖充當研究對象",
+                "先研究你自己嘅 L1 草圖，並寫出處「我自己嘅草圖」",
+                "隨便填一個藝術家名稱",
+                "跳過研究，等有只寫分數先寫"
+              ],
+              "answer": "先研究你自己嘅 L1 草圖，並寫出處「我自己嘅草圖」",
+              "explain": "本課畫面已對齊課文寫名嘅作品或課堂框。"
+            },
+            {
+              "type": "match",
+              "question": "配對第一次主題簡報三句",
+              "options": [
+                "第一句",
+                "第二句",
+                "第三句"
+              ],
+              "answer": {
+                "第一句": "我嘅主題一句",
+                "第二句": "呢項研究點幫我",
+                "第三句": "下一件草圖想試咩"
+              },
+              "explain": "官方課名「主題簡報」係鎖定課名。產品面叫「投影片」，唔會取代呢個課名。講或寫都得。"
+            },
+            {
+              "type": "order",
+              "question": "將研究同主題簡報步驟排好。",
+              "options": [
+                "用四欄寫手法同取捨",
+                "寫清出處",
+                "用三句做第一次主題簡報",
+                "放入研究工作簿"
+              ],
+              "explain": "先寫四欄同出處，再用三句做主題簡報，最後放入研究工作簿。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫「我想用」邊一樣。右邊寫「我唔用」邊一樣。各寫一句。",
+              "options": [
+                "我想用",
+                "我唔用"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。",
+              "structure": "practice"
+            },
+            {
+              "type": "short",
+              "question": "用三句寫第一次主題簡報：我嘅主題一句；呢項研究點幫我；下一件草圖想試咩。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。"
+            }
+          ]
+        },
+        {
+          "id": "F4-U4-L3",
+          "title": "主題發展同簡報二",
+          "coverImage": "images/frames/student-sketch-frame.png",
+          "coverCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "簡報二睇主題發展：比起簡報一，你改咗咩問題、加咗咩證據、捨棄咗咩做法。",
+            "用研究工作簿顯示進程：舊草稿、新試驗、一句點解改。",
+            "結構可以係：而家探討主題嘅問題 → 新證據 → 藝術家方法點樣被你改用 → 下一步作品。",
+            "只講你自己嘅發展。唔用真實試卷／只寫分數。",
+            "自畫像同身份練習以你自己嘅草圖為核心。另外對照梵谷《Self-Portrait with a Straw Hat》（1887，The Met object 436532，Public Domain），同林布蘭《Self-Portrait》（1660，The Met object 437397，Public Domain），睇帽、衣領同目光點樣講身份。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "官方課名「簡報二」，最合適嘅理解係邊一項？",
+              "options": [
+                "簡報二一定要換一個全新主題",
+                "只背年份，其他唔使睇",
+                "簡報二要用嚟取代課堂投影片呢個產品名稱",
+                "簡報二係同一主題嘅推進，唔係另起一個全新題目"
+              ],
+              "answer": "簡報二係同一主題嘅推進，唔係另起一個全新題目",
+              "explain": "官方課名係「簡報二」。產品面叫「投影片」，唔會取代呢個課名。"
+            },
+            {
+              "type": "fill",
+              "question": "官方課名係「＿＿」，唔好改成「投影片」。",
+              "options": [],
+              "answer": "簡報二",
+              "explain": "產品面先至叫投影片。課名入面嘅「簡報二」係鎖定寫法。",
+              "wordBank": [
+                "簡報二",
+                "投影片",
+                "只背年份，其他唔使睇",
+                "只寫分數"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配對簡報二前三句",
+              "options": [
+                "第一句",
+                "第二句",
+                "第三句"
+              ],
+              "answer": {
+                "第一句": "我原先嘅主題一句",
+                "第二句": "而家改咗咩",
+                "第三句": "我保留咩手法"
+              },
+              "explain": "第四句再寫下一步想試咩。四件計劃入面最少一件要係藝術作品。"
+            },
+            {
+              "type": "order",
+              "question": "將簡報二練習步驟排好。",
+              "options": [
+                "揀一項發展動作並做完",
+                "寫四句簡報二",
+                "檢查四件暫定計劃",
+                "更新我行到六步邊一步"
+              ],
+              "explain": "發展動作三揀一：再畫一款構圖；改一件物件或一種關係；或用一種物料做小試驗，記成功同失敗。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫原先嘅主題一句。右邊寫而家改咗咩。各寫一句。",
+              "options": [
+                "原先主題",
+                "而家改咗咩"
+              ],
+              "explain": "練習結構 · 校內練習。簡報二係同一主題嘅推進。",
+              "structure": "school"
+            },
+            {
+              "type": "short",
+              "question": "寫四句簡報二，並確認四件入面最少一件係藝術作品。更新你行到六步邊一步。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考，唔聲稱官方評核分數，亦唔會用只寫分數或真實試卷。"
+            }
+          ]
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued",
+      "cards": "呢個單元用自畫像探索身份，並用正當方法做藝術家研究（引用出處、比較觀點），開始發展 SBA 主題。你可以由三個主題入手：自我、關係、故事。課堂唔放現成示例代替你自己練習。"
+    },
+    {
+      "id": "F4-U5-ART-HIST",
+      "title": "藝術史入門：古代西方同中國藝術",
+      "intro": "呢個單元用精簡時間線同關鍵字，認識古代洞穴壁畫、埃及、希臘、羅馬，同中國藝術入門。練習睇形式、功能同文化情境，亦會簡介書畫視覺語言（象形、甲骨、帛畫）。呢度只係入門，唔會逐件技法從頭練。課堂唔會用真實試卷。\n\n單元封面用學生素描框；各課畫面跟該課已出示而且課文已寫名嘅作品或課堂框。",
+      "coverImage": "images/frames/student-sketch-frame.png",
+      "coverCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F4-U5-L1",
+          "title": "古代西方：洞穴、埃及、希臘、羅馬",
+          "coverImage": "images/frames/student-sketch-frame.png",
+          "coverCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "藝術史入門先建立時間感：唔同時代嘅人用圖像解決咩問題——記錄、信仰、權力、美學定紀念。",
+            "史前洞穴圖像：常見動物同手印；重點係空間、重複同儀式感，而唔係「似唔似照片」。今次未有已核證、可以免費使用而且主題相符嘅洞穴壁畫圖，所以用學生素描框練習手印同動物大形，唔假裝已有洞窟原圖。",
+            "埃及藝術常強調秩序、比例規則同死後信仰／神權象徵；側寫人物同層級比例係常見視覺語言。今次對照 Cleveland 一件第十九王朝石灰石浮雕《Tomb Relief of the Chief Physician Amenhotep and Family》（約公元前 1279–1257，accession 1963.100，CC0）。",
+            "希臘藝術重視人體比例、平衡同理想美。今次希臘用 The Met 一尊大理石青年立像 kouros（約公元前 590–580，object 253370，Public Domain）。",
+            "羅馬藝術常強調寫實肖像、公共建築同帝國敘事。今次羅馬用 The Met 一件男性大理石胸像（公元三世紀中期，object 248118，Public Domain）。",
+            "練習：為四個時期各寫一個「關鍵字＋一句功能」。洞穴用你自己嘅素描框；埃及、希臘、羅馬對照上面已標出處嘅圖。用文字整理形式、功能同情境。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "「古代西方：洞穴、埃及、希臘、羅馬」呢課，最主要教你學咩？",
+              "options": [
+                "背完整西方美術史年表",
+                "用四站入門，學點樣問形式、功能同情境",
+                "自行搜名作圖，補齊所有代表作",
+                "用真實試卷比較四站分數"
+              ],
+              "answer": "用四站入門，學點樣問形式、功能同情境",
+              "explain": "呢課只作精簡入門。呢唔係完整西方美術史。"
+            },
+            {
+              "type": "fill",
+              "question": "請揀一站，寫三句：我見到咩形式？可能有咩功能？佢出現喺咩＿＿？",
+              "options": [],
+              "answer": "情境",
+              "explain": "形式、功能同情境一齊問。可以對照本課已出示而且課文已寫名嘅作品，或寫你自己觀察到嘅方法。",
+              "wordBank": [
+                "情境",
+                "分數",
+                "只背年份，其他唔使睇",
+                "只抄標題就算完"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配對三站同入門睇法",
+              "options": [
+                "洞穴",
+                "埃及",
+                "羅馬"
+              ],
+              "answer": {
+                "洞穴": "牆上面嘅動物同人，點記錄所見或活動",
+                "埃及": "墓室或神廟入面，身體同規則比例點排列",
+                "羅馬": "肖像同公共紀念點講一件事"
+              },
+              "explain": "希臘一站可以問人體同建築比例點組織。可以對照本課已出示而且課文已寫名嘅作品，或只寫你自己觀察到嘅方法。"
+            },
+            {
+              "type": "mcq",
+              "question": "本課練習應該點做？",
+              "options": [
+                "隨便下載一幅圖，當本課已出示作品",
+                "用其他時期藝術家嘅圖頂替",
+                "用本課已出示而且課文已寫名嘅作品，或你自己嘅觀察同草圖；唔好自行搜圖貼上當作名作",
+                "跳過形式、功能同情境三句"
+              ],
+              "answer": "用本課已出示而且課文已寫名嘅作品，或你自己嘅觀察同草圖；唔好自行搜圖貼上當作名作",
+              "explain": "本課畫面已對齊課文寫名嘅作品或課堂框。若對照本課已出示作品，先核對名稱同畫面一致。"
+            },
+            {
+              "type": "order",
+              "question": "將一站入門筆記步驟排好。",
+              "options": [
+                "揀一站",
+                "寫我見到咩形式",
+                "寫可能有咩功能",
+                "寫佢出現喺咩情境"
+              ],
+              "explain": "揀一站之後，用形式、功能、情境三句寫。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫你見到咩形式。右邊寫可能有咩功能。各寫一句。可以對照本課已出示而且課文已寫名嘅作品，或只寫你自己觀察到嘅方法，唔使對住名作圖去寫。",
+              "options": [
+                "形式",
+                "功能"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。",
+              "structure": "practice"
+            },
+            {
+              "type": "short",
+              "question": "將課堂三句抄入研究工作簿，並加一句：呢站嘅表現模式，對我之後創作有咩提示。可以對照本課已出示而且課文已寫名嘅作品，或以你自己嘅草圖交練習。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。課堂唔會用真實試卷。"
+            }
+          ],
+          "artistMedia": {
+            "EGYPT-AMENHOTEP": {
+              "file": "images/pd/cma-1963.100.jpg",
+              "license": "CC0",
+              "credit": "Tomb Relief of the Chief Physician Amenhotep and Family, c. 1279–1257 BCE, Egypt, Dynasty 19",
+              "sourceUrl": "https://clevelandart.org/art/1963.100",
+              "licenceNote": "Cleveland Open Access API share_license_status=CC0, independently rematched 2026-12-01 Asia/Hong_Kong. Accession 1963.100.",
+              "thumb": "images/pd/cma-1963.100.jpg"
+            },
+            "GR-KOUROS": {
+              "file": "images/pd/met-253370.jpg",
+              "license": "Public Domain",
+              "credit": "Marble statue of a kouros (youth), ca. 590–580 BCE, Greek, Attic",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/253370",
+              "licenceNote": "The Met Collection API isPublicDomain=true, independently rematched 2026-12-01 Asia/Hong_Kong. CC0 is not claimed. Object 253370.",
+              "thumb": "images/pd/met-253370.jpg"
+            },
+            "ROMAN-BUST": {
+              "file": "images/pd/met-248118.jpg",
+              "license": "Public Domain",
+              "credit": "Marble portrait bust of a man, mid-3rd century CE, Roman",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/248118",
+              "licenceNote": "The Met Collection API isPublicDomain=true, independently rematched 2026-12-01 Asia/Hong_Kong. CC0 is not claimed. Object 248118.",
+              "thumb": "images/pd/met-248118.jpg"
+            },
+            "CAVE-SKETCH": {
+              "file": "images/frames/student-sketch-frame.png",
+              "license": "自制 · VA-Nexus",
+              "credit": "學生素描框 · VA-Nexus 自制課堂框",
+              "sourceUrl": "",
+              "licenceNote": "Original VA-Nexus classroom frame made 2026-12-01 Asia/Hong_Kong for this content-fix draft. Cream #FFF9E9, teal #0D9488. Not a third-party artwork.",
+              "thumb": "images/frames/student-sketch-frame.png"
+            }
+          }
+        },
+        {
+          "id": "F4-U5-L2",
+          "title": "中國藝術入門同書畫視覺語言",
+          "coverImage": "images/pd/met-42026.jpg",
+          "coverCredit": "Oracle bone fragment, 13th–11th century BCE, China · Public Domain · https://www.metmuseum.org/art/collection/search/42026",
+          "cards": [
+            "中國藝術入門可由「文字同圖像一齊講故事」開始：象形、甲骨文同青銅器紋飾，都係視覺溝通。",
+            "戰國帛畫等早期圖像，常連生死、儀式同人物身份——睇線條、符號同空間佈局。",
+            "書法同繪畫往往互通：筆勢、留白、節奏唔單止係「寫字」，亦係畫面結構。",
+            "入門目標：認得幾種視覺語言（線、符號、留白），並用短句描述一件作品嘅形式同可能情境。",
+            "練習：揀一個象形字或器物紋飾，畫一次，寫兩句「我見到嘅線」同「可能表達嘅意思」。用你自己嘅線稿。",
+            "今次象形同文字入門，對照 The Met 一件商代甲骨殘片（object 42026，Public Domain）。",
+            "青銅器紋飾同甲骨一樣係視覺溝通。今次對照 The Met 一件商至西周青銅尊（object 61323，Public Domain）。",
+            "戰國帛畫今次未有已核證免費圖，請用你自己嘅線稿練習線同符號，唔假裝已有原帛。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "書畫入門常見嘅睇法，包括以下邊一組？",
+              "options": [
+                "只背年份，其他唔使睇",
+                "線點行、邊度留白、文字同圖像可唔可以一齊出現、物料係咩",
+                "官方評核分數同截止日期",
+                "只寫分數入面嘅標準答案句式"
+              ],
+              "answer": "線點行、邊度留白、文字同圖像可唔可以一齊出現、物料係咩",
+              "explain": "呢課只作入門，唔會變成全年書法課。"
+            },
+            {
+              "type": "fill",
+              "question": "今日先學類型同睇法嘅四類對象，包括象形、甲骨、商周銅器、戰國＿＿。",
+              "options": [],
+              "answer": "帛畫",
+              "explain": "先記類型同睇法。可以對照本課已出示而且課文已寫名嘅作品，或只寫類型同方法。",
+              "wordBank": [
+                "帛畫",
+                "只背年份，其他唔使睇",
+                "抄一段完整生平就算完",
+                "只抄標題就算完"
+              ]
+            },
+            {
+              "type": "mcq",
+              "question": "本課練習應該點做？",
+              "options": [
+                "自行搜圖當作真跡",
+                "只寫類型同方法，或以本課已出示而且課文已寫名嘅作品為對照",
+                "用其他時期作品圖頂替",
+                "跳過物料同線嘅觀察"
+              ],
+              "answer": "只寫類型同方法，或以本課已出示而且課文已寫名嘅作品為對照",
+              "explain": "唔好自行搜圖當作真跡。若對照本課已出示作品，名稱必須同畫面一致。"
+            },
+            {
+              "type": "match",
+              "question": "配對三類對象同入門睇法",
+              "options": [
+                "象形",
+                "甲骨",
+                "商周銅器"
+              ],
+              "answer": {
+                "象形": "用可以認得出嘅形去記事物",
+                "甲骨": "刻喺骨或甲上面嘅文字，留意刀刻線同排字",
+                "商周銅器": "禮器嘅形同紋，紋樣點圍繞器身"
+              },
+              "explain": "戰國帛畫可以問絹帛上面人物同符號點排列。"
+            },
+            {
+              "type": "order",
+              "question": "將一類入門筆記步驟排好。",
+              "options": [
+                "揀一類",
+                "寫物料係咩",
+                "寫線或紋點樣走",
+                "寫可能有咩功能"
+              ],
+              "explain": "揀一類之後，用物料、線或紋、功能三句寫。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫物料同線或紋點樣走。右邊寫可能有咩功能。各寫一句。可以對照本課已出示而且課文已寫名嘅作品，或寫類型同方法。",
+              "options": [
+                "物料同線",
+                "可能功能"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。題目唔依賴某一幅未核對授權嘅圖像先至答得。",
+              "plate": {
+                "image": "images/pd/met-42026.jpg",
+                "title": "商代甲骨殘片",
+                "artist": "未署名工匠",
+                "year": "13th–11th century BCE",
+                "source": "Metropolitan Museum of Art, New York, NY",
+                "intro": "今次象形同文字入門，對照 The Met 一件商代甲骨殘片（object 42026，Public Domain）。"
+              },
+              "right": {
+                "image": "images/pd/met-61323.jpg",
+                "title": "商至西周青銅尊",
+                "artist": "未署名工匠",
+                "year": "13th–10th century BCE",
+                "source": "Metropolitan Museum of Art, New York, NY",
+                "intro": "青銅器紋飾同甲骨一樣係視覺溝通。今次對照 The Met 一件商至西周青銅尊（object 61323，Public Domain）。"
+              },
+              "answer": "左邊先寫你見到嘅形式、步驟或結構，右邊寫你跟住會點試或點記。用你自己嘅稿或課室物件。呢句係校內練習參考，唔係標準範文。"
+            },
+            {
+              "type": "short",
+              "question": "完成一類三句，並加一句：呢種視覺語言，我想喺自己草圖試咩線或留白。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。"
+            }
+          ],
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch.",
+          "artistMedia": {
+            "ORACLE-42026": {
+              "file": "images/pd/met-42026.jpg",
+              "license": "Public Domain",
+              "credit": "Oracle bone fragment, 13th–11th century BCE, China",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/42026",
+              "licenceNote": "The Met Collection API isPublicDomain=true, independently rematched 2026-12-01 Asia/Hong_Kong. CC0 is not claimed. Object 42026.",
+              "thumb": "images/pd/met-42026.jpg"
+            },
+            "ZUN-61323": {
+              "file": "images/pd/met-61323.jpg",
+              "license": "Public Domain",
+              "credit": "Wine vessel (Zun), 13th–10th century BCE, China, bronze",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/61323",
+              "licenceNote": "The Met Collection API isPublicDomain=true, independently rematched 2026-12-01 Asia/Hong_Kong. CC0 is not claimed. Object 61323.",
+              "thumb": "images/pd/met-61323.jpg"
+            }
+          }
+        },
+        {
+          "id": "F4-U5-L3",
+          "title": "中國書畫史入門：秦漢至魏晉",
+          "coverImage": "images/pd/met-39899.jpg",
+          "coverCredit": "Wang Xizhi, On the Seventeenth Day — 13th-century rubbing of a series of 4th-century texts · Public Domain · https://www.metmuseum.org/art/collection/search/39899",
+          "cards": [
+            "呢課只係精簡入門。秦漢可以先用文字同你自己嘅線稿，練習壁畫敘事場面，同隸書線條由圓轉方嘅視覺變化。今次未有已核證、可以免費使用嘅秦漢壁畫原圖，所以唔假裝已有原壁。",
+            "魏晉入門仍然記三個觀察起點，並且對齊而家真正放入嘅畫面：敦煌早期洞窟壁畫今次未有已核證免費圖，請用學生素描框練習故事場面；顧愷之仍然留作線描人物嘅觀察起點，今次未有已核證、可以免費使用而且確定係佢或可信摹本嘅作品圖，請用學生素描框練線，唔默默換人；王羲之用 The Met 一件十三世紀拓本《十七日帖》相關書跡（object 39899，Public Domain）睇行筆節奏，並且寫明呢份係後世拓本，唔係親筆真跡。",
+            "練習係描述形式：線、疏密、人物點樣被放喺空間。呢度只係入門。",
+            "顧愷之同早期敦煌用你自己嘅線稿；王羲之對照上述拓本。唔抄名畫交作業。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "呢課對秦漢至魏晉嘅目標係？",
+              "options": [
+                "背完整年表同全部年號",
+                "用兩格短時間線做精簡入門：秦漢；魏晉",
+                "將所有技法逐一從頭練完",
+                "抄一套未核對授權嘅碑帖當本課已出示作品"
+              ],
+              "answer": "用兩格短時間線做精簡入門：秦漢；魏晉",
+              "explain": "呢課只作精簡入門。唔需要背完整年表。"
+            },
+            {
+              "type": "fill",
+              "question": "秦漢入門先記兩種形式：壁畫，同＿＿。",
+              "options": [],
+              "answer": "隸書",
+              "explain": "隸書今日只學點睇結構，唔會變成全年書法課。",
+              "wordBank": [
+                "隸書",
+                "只背年份，其他唔使睇",
+                "抄一段完整生平就算完",
+                "只交行政表格"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配對名稱同今日正確做法",
+              "options": [
+                "敦煌",
+                "顧愷之",
+                "王羲之"
+              ],
+              "answer": {
+                "敦煌": "只記名稱同時期；早期洞窟用學生素描框，唔假裝已有原壁",
+                "顧愷之": "只記名稱同時期，唔用其他藝術家嘅圖頂替",
+                "王羲之": "只記名稱同時期，唔當原本真跡已經出示"
+              },
+              "explain": "今日未有合適免費原圖嘅項，用學生素描框並只記名稱同時期，唔睇未核對授權嘅圖，亦唔會用其他藝術家嘅圖去頂替頂替。王羲之主要靠後世摹本流傳，唔好假裝課堂已經出示原本。"
+            },
+            {
+              "type": "order",
+              "question": "將本課筆記步驟排好。",
+              "options": [
+                "寫秦漢常見形式同一句提問",
+                "寫魏晉常見形式同一句提問",
+                "寫壁畫同畫喺紙或絹上面可能有咩分別",
+                "未核對授權嘅圖一律唔貼"
+              ],
+              "explain": "兩格時間線先寫，再寫表現模式分別，未核對授權嘅圖唔好自行補上。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫呢段常見形式係咩。右邊寫我想問嘅功能或情境問題。各寫一句。可以對照本課已出示而且課文已寫名嘅作品，或只記名稱同時期，並用課堂框。",
+              "options": [
+                "常見形式",
+                "功能或情境提問"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。",
+              "structure": "practice"
+            },
+            {
+              "type": "short",
+              "question": "完成兩格時間線同三條短句。唔需要交從網絡下載嘅名作圖。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。"
+            }
+          ],
+          "artistMedia": {
+            "WANG-RUBBING-39899": {
+              "file": "images/pd/met-39899.jpg",
+              "license": "Public Domain",
+              "credit": "Wang Xizhi, On the Seventeenth Day — 13th-century rubbing of a series of 4th-century texts",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/39899",
+              "licenceNote": "The Met Collection API isPublicDomain=true, independently rematched 2026-12-01 Asia/Hong_Kong. CC0 is not claimed. Object 39899. Recorded as a later rubbing, not an autograph original.",
+              "thumb": "images/pd/met-39899.jpg"
+            },
+            "GU-KAIZHI-SKETCH": {
+              "file": "images/frames/student-sketch-frame.png",
+              "license": "自制 · VA-Nexus",
+              "credit": "學生素描框 · VA-Nexus 自制課堂框",
+              "sourceUrl": "",
+              "licenceNote": "No shelf-ready free Gu Kaizhi work or reliable free copy was independently rematched. Name kept; student-sketch frame used. Not a silent artist swap.",
+              "thumb": "images/frames/student-sketch-frame.png"
+            }
+          }
+        },
+        {
+          "id": "F4-U5-L4",
+          "title": "中國書畫史同技法入門：唐至五代",
+          "coverImage": "images/pd/met-73823.jpg",
+          "coverCredit": "Banner with Bodhisattva, possibly Mahamayuri, 9th–10th century, China (Dunhuang area, Gansu Province) · Public Domain · https://www.metmuseum.org/art/collection/search/73823",
+          "cards": [
+            "唐朝至五代入門可以睇人物、山水或書跡入面嘅開闊、法度同遠近。今次放入 The Met 一件九至十世紀敦煌地區絹幡《Banner with Bodhisattva, possibly Mahamayuri》（object 73823，Public Domain）。呢件係晚唐至五代左右嘅敦煌地區絹畫，唔冒充初唐中原山水原作。",
+            "五代山水皴法同墨色層次，今次未有已核證、可以免費使用而且確定屬五代山水嘅作品圖，請用你自己嘅小稿練習近景、中景、遠景點樣分開，唔默默換入其他時期名家。",
+            "技法詞只取幾個：線、墨、留白、遠近。用嚟描述你見到嘅形式，包括上述絹幡同你自己嘅小稿。",
+            "用文字同你自己嘅小稿。唔抄名畫交作業。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "唐至五代技法入門先問嘅四句，關乎邊四項？",
+              "options": [
+                "只背年份，其他唔使睇",
+                "筆、墨、構圖、主體",
+                "抄一段完整生平就算完",
+                "學校行政程序、學年日程、班名、只抄標題就算完"
+              ],
+              "answer": "筆、墨、構圖、主體",
+              "explain": "兩部分都只係起步，唔會變成全年書法課，亦唔會講完所有名家。"
+            },
+            {
+              "type": "fill",
+              "question": "四格小試驗係你自己嘅試驗，唔係要你臨摹某件＿＿。",
+              "options": [],
+              "answer": "名作",
+              "explain": "四格係：一條濃線、一條淡線、一塊留白構圖、一個主體位置。",
+              "wordBank": [
+                "名作",
+                "草圖",
+                "濃線",
+                "留白"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配對技法入門三問",
+              "options": [
+                "筆",
+                "墨",
+                "構圖"
+              ],
+              "answer": {
+                "筆": "線行得快定慢，中鋒定側鋒",
+                "墨": "濃、淡、乾、濕有咩分別",
+                "構圖": "邊度留白"
+              },
+              "explain": "主體一問可以再寫：人物或山水放喺畫面邊度。"
+            },
+            {
+              "type": "order",
+              "question": "將四格技法試驗排好。",
+              "options": [
+                "做一條濃線",
+                "做一條淡線",
+                "做一塊留白構圖",
+                "寫一個主體位置"
+              ],
+              "explain": "四格做完，再寫試咗邊兩項，以及用去自己主題可能出現咩效果。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫我今日試咗邊兩項技法。右邊寫若用去自己嘅主題，可能出現咩效果。各寫一句。",
+              "options": [
+                "試咗邊兩項",
+                "可能效果"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。唔好自行搜圖貼上。",
+              "structure": "practice"
+            },
+            {
+              "type": "short",
+              "question": "整理四格技法試驗，寫兩句效果估計，同一句關於唐或五代嘅提問，可以對照本課已出示而且課文已寫名嘅作品，或用你自己嘅試驗稿去寫。",
+              "options": [],
+              "explain": "可喺研究工作簿「參考研究」或「媒材試驗」欄記入。呢係校內練習同學校參考。"
+            }
+          ],
+          "artistMedia": {
+            "DUNHUANG-73823": {
+              "file": "images/pd/met-73823.jpg",
+              "license": "Public Domain",
+              "credit": "Banner with Bodhisattva, possibly Mahamayuri, 9th–10th century, China (Dunhuang area, Gansu Province)",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/73823",
+              "licenceNote": "The Met Collection API isPublicDomain=true, independently rematched 2026-12-01 Asia/Hong_Kong. CC0 is not claimed. Object 73823. Dated 9th–10th century, not an early Wei-Jin cave mural.",
+              "thumb": "images/pd/met-73823.jpg"
+            }
+          }
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    },
+    {
+      "id": "F4-U6-THEME-SEEDS",
+      "title": "主題：自我、關係、故事",
+      "intro": "呢個單元由日常物件同經驗，練習抽出可以繼續探討主題嘅課題。三個主題係：自我（好奇收藏）、關係（家庭物件）、故事（衝突或張力）。以上練習可以配合視覺日記，亦可以為之後嘅自畫像研究做準備。課堂只練習結構同方法，亦唔用真實試卷。",
+      "coverImage": "images/pd/cma-1980.37.jpg",
+      "coverCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+      "lessons": [
+        {
+          "id": "F4-U6-L1",
+          "title": "三個課題：收藏、家庭物件、衝突",
+          "coverImage": "images/pd/cma-1980.37.jpg",
+          "coverCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "cards": [
+            "課題要細同真實：由你真正放喺心上嘅物件或經驗起步，而唔係空泛大題。",
+            "自我：整理一小盒「好奇收藏」（票根、石頭、包裝、舊物），問：點解留低佢？佢講咗我邊一面？",
+            "關係：揀一件家庭物件，記錄誰用、何時用、有冇規則或回憶——物件可以講關係。",
+            "故事：用一個「小人物視角」觀察環境入面嘅衝突或張力（擁擠、等待、規則、誤解），速寫場景同情緒。",
+            "三個主題可以自己畫工作紙：收藏、家庭物件、衝突。每欄寫物件、一句問題、下一步。呢張卡用文字列出欄位。",
+            "主題種子以你自己由物件入題嘅稿為核心。另外可對照夏爾丹廚房靜物（Cleveland accession 1980.37，CC0）睇點樣由日常物件寫成畫面。L3 超現實或抽象只當操作方法，唔默默換入其他名家。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "呢個單元官方名稱入面，三個入口係邊一組？",
+              "options": [
+                "只背年份，其他唔使睇",
+                "自我、關係、故事",
+                "抄一段完整生平就算完",
+                "超現實、抽象、拼裝"
+              ],
+              "answer": "自我、關係、故事",
+              "explain": "單元官方名稱保留 Self、Relationship、Story 三個入口。超現實同抽象係方法，唔默默換入其他名家作品做核心。"
+            },
+            {
+              "type": "fill",
+              "question": "三個入口各自寫一句，必須寫成一個＿＿。",
+              "options": [],
+              "answer": "問題",
+              "explain": "例如：若身份由物件去講，會變成咩畫面？你有權寫得較闊，亦可以唔寫太私人嘅事。",
+              "wordBank": [
+                "問題",
+                "分數",
+                "只背年份，其他唔使睇",
+                "只抄標題就算完"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配對三個入口",
+              "options": [
+                "自我",
+                "關係",
+                "故事"
+              ],
+              "answer": {
+                "自我": "我點睇自己",
+                "關係": "我同另一個人，或一組人",
+                "故事": "一件有張力嘅事，可以係發生過或想像"
+              },
+              "explain": "三個入口係鎖定官方名稱，唔預填藝術家名稱。"
+            },
+            {
+              "type": "mcq",
+              "question": "三個入口點用先至最合適？",
+              "options": [
+                "三句一齊用嚟寫成主題問題，之後再揀一個繼續",
+                "只可以揀其中一個，另外兩個要刪走",
+                "一定要填入一位出名藝術家名稱先算有效",
+                "即刻開始臨摹一幅未核對授權嘅名作"
+              ],
+              "answer": "三句一齊用嚟寫成主題問題，之後再揀一個繼續",
+              "explain": "三句一齊寫成主題問題，之後先揀一個繼續。"
+            },
+            {
+              "type": "order",
+              "question": "將本課起步步驟排好。",
+              "options": [
+                "用三個入口各寫一句問題",
+                "揀一個入口繼續",
+                "畫兩張最簡單嘅草圖",
+                "寫我揀邊一張繼續，因為……"
+              ],
+              "explain": "先寫三個入口問題，揀一個繼續，再畫兩張草圖並揀一張。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫你揀咗邊一個入口繼續。右邊寫因為咩。各寫一句。唔好預填藝術家名稱。",
+              "options": [
+                "揀咗邊一個入口",
+                "因為……"
+              ],
+              "explain": "練習結構 · 校內練習。",
+              "structure": "school"
+            },
+            {
+              "type": "short",
+              "question": "寫三個入口問題，並寫一句：我揀邊一張草圖繼續，因為……。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。未核對授權嘅圖唔好自行補上。"
+            }
+          ]
+        },
+        {
+          "id": "F4-U6-L2",
+          "title": "由課題寫成探討主題嘅問題",
+          "coverImage": "images/pd/cma-1980.37.jpg",
+          "coverCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "cards": [
+            "將課題寫成一條探討主題嘅問題：例如「呢件家物點樣定義『關懷』？」「等待時身體同空間有咩張力？」",
+            "好問題可以帶出研究同創作：你可以觀察、訪問、實驗媒介，而唔係一句答完。",
+            "下一步可以連：繼續寫視覺日記、做藝術家比較同自畫像實驗、做物料試作。",
+            "簡報雛形：我嘅課題 → 探討主題嘅問題 → 我已收集嘅材料 → 下一步想試嘅媒介。",
+            "提醒：呢課只教結構同方法；唔提供真實試卷，亦唔放現成示例代替你自己練習。",
+            "主題種子以你自己由物件入題嘅稿為核心。另外可對照夏爾丹廚房靜物（Cleveland accession 1980.37，CC0）睇點樣由日常物件寫成畫面。L3 超現實或抽象只當操作方法，唔默默換入其他名家。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "種子變成主題問題，最主要係做咩？",
+              "options": [
+                "只背年份，其他唔使睇",
+                "將種子寫成一條可以畫或做出嚟嘅問題",
+                "預填一位藝術家名稱，先算有主題",
+                "抄只寫分數入面嘅題目句式"
+              ],
+              "answer": "將種子寫成一條可以畫或做出嚟嘅問題",
+              "explain": "由種子變成主題問題。官方課名用「種子」。"
+            },
+            {
+              "type": "fill",
+              "question": "主題問題要寫到可以＿＿或做出嚟。",
+              "options": [],
+              "answer": "畫",
+              "explain": "唔好只寫一個抽象口號。",
+              "wordBank": [
+                "畫",
+                "計分",
+                "只背年份，其他唔使睇",
+                "抄一段完整生平就算完"
+              ]
+            },
+            {
+              "type": "mcq",
+              "question": "主題問題「夠窄」嘅意思係？",
+              "options": [
+                "題目短到得一個字就得",
+                "範圍收窄到可以開始畫或做",
+                "一定要寫私人秘密",
+                "一定要對齊某一幅未核對授權嘅名作"
+              ],
+              "answer": "範圍收窄到可以開始畫或做",
+              "explain": "主題問題要夠窄，並且可以畫或做出嚟。"
+            },
+            {
+              "type": "match",
+              "question": "配對主題問題檢查三項",
+              "options": [
+                "夠窄",
+                "可以畫或做",
+                "下一步"
+              ],
+              "answer": {
+                "夠窄": "範圍收窄到可以開始畫或做",
+                "可以畫或做": "唔係只寫一個抽象口號",
+                "下一步": "下一個試驗想先試構圖、物料定表現模式"
+              },
+              "explain": "三項齊，先至算主題問題寫好。"
+            },
+            {
+              "type": "order",
+              "question": "將主題問題練習步驟排好。",
+              "options": [
+                "將種子寫成一條主題問題",
+                "檢查題目夠唔夠窄",
+                "檢查可唔可以畫或做",
+                "寫下一步試驗先試咩"
+              ],
+              "explain": "寫成問題之後，再檢查夠窄同可以畫或做，最後寫下一步試驗。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫你嘅主題問題一句。右邊寫下一步試驗想先試構圖、物料定表現模式。",
+              "options": [
+                "主題問題",
+                "下一步試驗"
+              ],
+              "explain": "課堂只練結構同方法，唔會當考試卷或只寫分數。唔預填藝術家名稱。",
+              "structure": "practice"
+            },
+            {
+              "type": "short",
+              "question": "寫你嘅主題問題一句，並寫下一步試驗想先試咩。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考。"
+            }
+          ]
+        },
+        {
+          "id": "F4-U6-L3",
+          "title": "延伸、願望同拼湊",
+          "coverImage": "images/pd/cma-1980.37.jpg",
+          "coverCredit": "Jean Siméon Chardin — Kitchen Utensils with Leeks, Fish, and Eggs · CC0 · https://clevelandart.org/art/1980.37",
+          "cards": [
+            "延伸：由一個課題伸出去，試超現實或抽象嘅畫面，但仍然答到你探討主題嘅問題。",
+            "願望同想像：寫一個「如果」句子，再決定邊個視覺元素負責呢個願望。",
+            "拼湊自畫像：用現成碎料、紙同你自己嘅圖像拼合，記錄每件物料點解喺度。",
+            "三條路可以揀一條深入。唔用只寫分數當唯一步驟。",
+            "主題種子以你自己由物件入題嘅稿為核心。另外可對照夏爾丹廚房靜物（Cleveland accession 1980.37，CC0）睇點樣由日常物件寫成畫面。L3 超現實或抽象只當操作方法，唔默默換入其他名家。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "官方課名入面，「衍生、願望同拼裝」最合適嘅理解係？",
+              "options": [
+                "衍生係另起一個全新主題",
+                "衍生係同一主題入面再長出相關方向",
+                "拼裝一定要用未核對授權嘅名作做材料",
+                "願望等於公開試分數目標"
+              ],
+              "answer": "衍生係同一主題入面再長出相關方向",
+              "explain": "官方課名用「衍生」同「拼裝」。衍生仍然要連回原本主題。"
+            },
+            {
+              "type": "fill",
+              "question": "四格拼裝試驗要由你自己嘅草圖、文字或物件去做，唔好用未核對授權嘅＿＿圖。",
+              "options": [],
+              "answer": "名作",
+              "explain": "四格可以包括：一個組合、一件物件再加入畫面、一句短語、一種物料或表現模式。",
+              "wordBank": [
+                "名作",
+                "草圖",
+                "組合",
+                "短語"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配對課名三個做法",
+              "options": [
+                "衍生",
+                "願望",
+                "拼裝"
+              ],
+              "answer": {
+                "衍生": "由同一主題再長出相關方向",
+                "願望": "我想試、但未做過嘅一件事",
+                "拼裝": "將圖像、物件、文字或物料放埋一齊"
+              },
+              "explain": "超現實同抽象可以當方法去試，但唔好默默換入其他名家作品做核心。"
+            },
+            {
+              "type": "order",
+              "question": "將本課練習步驟排好。",
+              "options": [
+                "寫一個衍生方向",
+                "寫一個願望",
+                "做四格拼裝試驗",
+                "寫一句「呢組試驗令主題變成……」"
+              ],
+              "explain": "衍生同願望先寫，再做四格拼裝，最後用一句收束。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左邊寫一個衍生方向。右邊寫一個願望。各寫一句。唔好預填藝術家名稱。",
+              "options": [
+                "衍生方向",
+                "願望"
+              ],
+              "explain": "練習結構 · 校內練習。",
+              "structure": "school"
+            },
+            {
+              "type": "short",
+              "question": "完成四格拼裝，並寫一句：呢組試驗令主題變成……。更新你行到六步邊一步。",
+              "options": [],
+              "explain": "呢係校內練習同學校參考，唔聲稱官方評核分數。"
+            }
+          ]
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    }
+  ]
+}

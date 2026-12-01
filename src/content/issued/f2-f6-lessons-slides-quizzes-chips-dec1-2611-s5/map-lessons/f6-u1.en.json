@@ -1,0 +1,185 @@
+{
+  "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+  "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued",
+  "locale": "en",
+  "note": "Content-fix draft of classroom cards. Awaiting Soft Content rematch; not issued.",
+  "sourceDraft": "/workspace/va-nexus-qa/edb-guide-corrected-copy-dec1-2611/map-lessons/f6-corrected.en.json",
+  "sourceSha256": "f3b7e9fd491ddbd369db827c24ec3399c08c5e23db3bd05815bdca36c91853ee",
+  "units": [
+    {
+      "id": "F6-U1-ORIENT",
+      "title": "Form 6 VA start: visual diary and portfolio organisation",
+      "intro": "This unit starts Form 6 visual arts. You will continue a weekly visual diary and use a clear structure to check and organise your portfolio. Lessons teach method only and leave out school admin steps and year calendars.",
+      "coverImage": "images/frames/classroom-object-frame.png",
+      "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F6-U1-L1",
+          "title": "Form 6 start: visual diary and study habits",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Form 6 starts by keeping the weekly visual diary, and by making the habit concrete: when you note, how much you note, and what you will ask next week.",
+            "A page can still hold a sketch, one observation, and one open question. The habit is repeating these three, not writing a long piece once.",
+            "Keep the record in class, with materials you already have.",
+            "Lessons teach method only. Note the diary gently."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "In this Form 6 lesson, what is the visual diary mainly for?",
+              "options": [
+                "Only memorise years and skip everything else",
+                "Organising trials and decisions already made, so useful pages can later go into the portfolio",
+                "Handing in real exam papers and mark-only sheets",
+                "Replacing the whole portfolio"
+              ],
+              "answer": "Organising trials and decisions already made, so useful pages can later go into the portfolio",
+              "explain": "The visual diary is for organising trials and decisions already made. This lesson remains school practice and a school reference."
+            },
+            {
+              "type": "fill",
+              "question": "At the end of a visual-diary page, write the next step, and the＿＿.",
+              "options": [],
+              "answer": "reason",
+              "explain": "The reason says how you decided the next step. Do not write only “keep drawing”.",
+              "wordBank": [
+                "reason",
+                "marks",
+                "Only memorise years and skip everything else",
+                "only the title"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match three items on an organising page",
+              "options": [
+                "done",
+                "not yet done",
+                "gaps"
+              ],
+              "answer": {
+                "done": "what has already been made and already decided",
+                "not yet done": "what is still unfinished or still undecided",
+                "gaps": "where evidence, a trial, or a source is still missing"
+              },
+              "explain": "Today you organise on one page. You do not have to redo the whole year at once."
+            },
+            {
+              "type": "order",
+              "question": "Put the Form 6 visual-diary organising steps in order.",
+              "options": [
+                "List what is done",
+                "List what is not yet done",
+                "List the gaps",
+                "Write the next step and the reason"
+              ],
+              "explain": "Write the three columns first, then the next step and the reason."
+            },
+            {
+              "type": "dualRead",
+              "question": "On the left, write one gap. On the right, write the next step and the reason. One sentence each.",
+              "options": [
+                "gap",
+                "next step and reason"
+              ],
+              "explain": "Practice structure · not a real exam paper. The page footer already reads “school practice · school reference”.",
+              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L1.png",
+              "imageCredit": "Self-made · VA-Nexus"
+            },
+            {
+              "type": "short",
+              "question": "Complete one organising page: done, not yet done, gaps, and the next step plus the reason.",
+              "options": [],
+              "explain": "This is school practice and a school reference. 0 real exam papers, 0 mark-only sheets."
+            }
+          ]
+        },
+        {
+          "id": "F6-U1-L2",
+          "title": "Checking and organising the portfolio",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Checking the portfolio means a list of what you have and what is missing: theme sentence, research evidence, a medium test, and an artwork or critical-study page.",
+            "Organising means grouping material you already have. It is not an admin form, and it is not copying a year calendar.",
+            "For one missing item, write one way to fill it, and keep that way possible in class.",
+            "Lessons teach method only and leave out school admin steps."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What is a portfolio gap check mainly for?",
+              "options": [
+                "Comparing marks and ranks with classmates",
+                "Checking the portfolio’s two parts and six steps, and finding missing evidence or steps",
+                "Handing in a real exam paper in place of the gap sheet",
+                "Filling every empty slot with a a mark-only sheet"
+              ],
+              "answer": "Checking the portfolio’s two parts and six steps, and finding missing evidence or steps",
+              "explain": "A gap check is structure practice, not official assessment."
+            },
+            {
+              "type": "fill",
+              "question": "The two parts of a portfolio are the research workbook and four pieces (artworks / critical studies); of the four pieces, at least one must be an＿＿.",
+              "options": [],
+              "answer": "artwork",
+              "explain": "When you check, confirm that at least one piece is an artwork.",
+              "wordBank": [
+                "artwork",
+                "a mark-only sheet",
+                "real exam paper",
+                "admin form"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match three portfolio-check items",
+              "options": [
+                "two parts",
+                "six steps",
+                "next step"
+              ],
+              "answer": {
+                "two parts": "the research workbook, and four pieces (artworks / critical studies)",
+                "six steps": "theme exploration, reference research, sketch development, media trials, making the work, and reflection and evaluation",
+                "next step": "the one item that can be filled soonest, and the reason"
+              },
+              "explain": "Do not change the six locked step names. Choose the one item that can be filled soonest, and write the reason."
+            },
+            {
+              "type": "order",
+              "question": "Put the portfolio gap-check steps in order.",
+              "options": [
+                "Check whether the two parts are in place",
+                "Check that at least one piece is an artwork",
+                "Mark each of the six steps as done, in progress, or a gap",
+                "Write the one item that can be filled soonest, and the reason"
+              ],
+              "explain": "Check the structure first, then go through the six steps, and finally write the one item that can be filled soonest, plus the reason."
+            },
+            {
+              "type": "dualRead",
+              "question": "On the left, write which item you chose as the one that can be filled soonest. On the right, write the reason. One sentence each.",
+              "options": [
+                "the item that can be filled soonest",
+                "reason"
+              ],
+              "explain": "Practice structure · not a real exam paper. This lesson remains school practice and a school reference.",
+              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L2.png",
+              "imageCredit": "Self-made · VA-Nexus"
+            },
+            {
+              "type": "short",
+              "question": "Complete the gap-check sheet, and write one sentence: the item that can be filled soonest, and the reason.",
+              "options": [],
+              "explain": "This is school practice and a school reference. 0 real exam papers, 0 mark-only sheets. Do not hand in a real exam paper or a a mark-only sheet."
+            }
+          ]
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    }
+  ]
+}

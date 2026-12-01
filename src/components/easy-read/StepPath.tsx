@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react'
 import { useGame } from '../../context/GameContext'
 import { getUnits } from '../../game/curriculum'
 import { getF1Units } from '../../game/f1Demo'
+import { getF2Units } from '../../game/f2Demo'
+import { getF3Units } from '../../game/f3Demo'
 import { getF4Units } from '../../game/f4Demo'
 import { isSequentialUnlocked } from '../../game/mediaCatalog'
 import { getMediaUnits } from '../../game/mediaIntro'
@@ -13,6 +15,8 @@ import { useQuestForm } from '../../lib/useQuestForm'
 import { FeldmanWriter } from '../FeldmanWriter'
 import { ResearchToolPair } from '../game/ResearchToolPair'
 import { F1QuestChip } from '../game/F1QuestChip'
+import { F2QuestChip } from '../game/F2QuestChip'
+import { F3QuestChip } from '../game/F3QuestChip'
 import { MapOneLesson } from '../game/MapOneLesson'
 import { EasyReadBar } from './EasyReadBar'
 import { EasyReadEmpty } from './EasyReadEmpty'
@@ -48,9 +52,11 @@ export function StepMap() {
 
   const history = getUnits()
   const f1 = getF1Units()
+  const f2 = getF2Units()
+  const f3 = getF3Units()
   const f4 = getF4Units()
   const media = getMediaUnits().filter((unit) => !unit.pending)
-  const units: Unit[] = form === 's1' ? f1 : track === 'f4' ? f4 : track === 'media' ? media : history
+  const units: Unit[] = form === 's1' ? f1 : form === 's2' ? f2 : form === 's3' ? f3 : track === 'f4' ? f4 : track === 'media' ? media : history
   const rows = units.flatMap((unit) => {
     const ids = unit.nodes.map((node) => node.id)
     return unit.nodes.map((node) => ({
@@ -95,15 +101,17 @@ export function StepMap() {
         </p>
       ) : null}
       <F1QuestChip form={form} onChoose={chooseForm} />
+      <F2QuestChip form={form} onChoose={chooseForm} />
+      <F3QuestChip form={form} onChoose={chooseForm} />
       <div className="inline-flex max-w-full flex-wrap rounded-full bg-slate-100 p-1 ring-1 ring-slate-200" role="tablist" aria-label={t('map.track.aria')}>
         {(['history', 'media', 'f4'] as const).map((id) => (
           <button
             key={id}
             type="button"
             role="tab"
-            aria-selected={form === 's1' ? false : track === id}
+            aria-selected={form === 's1' || form === 's2' || form === 's3' ? false : track === id}
             onClick={() => {
-              if (form === 's1') chooseForm('s4')
+              if (form === 's1' || form === 's2' || form === 's3') chooseForm('s4')
               setTrack(id)
             }}
             className={

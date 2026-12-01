@@ -1,0 +1,2869 @@
+{
+  "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+  "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued",
+  "locale": "en",
+  "note": "Content-fix draft of in-scope map lesson questions. Awaiting Soft Content rematch; not issued.",
+  "sourceDraft": "/workspace/va-nexus-qa/f1-f3-foundation-curriculum-dec1-2611/map-questions/quizzes.en.json",
+  "sourceSha256": "1652c283e4cf6c08bb153fc191989041f04d843faf59846ff779fbd8499f2930",
+  "scope": "F2, F3, F4-U1, F4-U4, F4-U5, F4-U6, F5-U1, F6-U1 only. F4-U2 stays paused. F4-U3 is not in this pack.",
+  "lessons": {
+    "F2-U1-L1": {
+      "id": "F2-U1-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "Fineliner ink is hard to erase. What should you do before inking?",
+          "options": [
+            "Lightly block in the big shape in pencil, then ink slowly along the contour",
+            "Press hard across the whole page at once",
+            "Throw the paper away as soon as a line wobbles",
+            "You must start with oil paint"
+          ],
+          "answer": "Lightly block in the big shape in pencil, then ink slowly along the contour",
+          "explain": "Start with a light pencil draft, then add a steady fine line. Do not press the nib hard."
+        },
+        {
+          "type": "fill",
+          "question": "If a line wobbles or goes outside the edge, do not throw the paper away. You may treat it as a second structure line, or note beside it that this stretch is more ＿＿.",
+          "options": [],
+          "answer": "shaky",
+          "explain": "A line that goes out of place can still stay on the page as structure or a note.",
+          "wordBank": [
+            "shaky",
+            "a failure you must burn",
+            "a past paper",
+            "a prize star"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match each fineliner step with the care it needs",
+          "options": [
+            "light pencil draft",
+            "inking",
+            "pen cap"
+          ],
+          "answer": {
+            "light pencil draft": "block in the big shape lightly",
+            "inking": "move slowly along the contour; do not press the nib hard",
+            "pen cap": "put the cap back on after use"
+          },
+          "explain": "Write one sentence: which stretch of line is steadiest, and were you drawing more slowly or more quickly then?"
+        },
+        {
+          "type": "order",
+          "question": "Put the pencil-then-ink steps in order.",
+          "options": [
+            "Lightly block in the big shape in pencil",
+            "Ink slowly along the contour with a fineliner",
+            "If a line is shaky or out of place, note it or treat it as structure",
+            "Write which stretch is steadiest, and what speed you used then"
+          ],
+          "explain": "Draft first, ink second, then look back and write.",
+          "answer": [
+            "Lightly block in the big shape in pencil",
+            "Ink slowly along the contour with a fineliner",
+            "If a line is shaky or out of place, note it or treat it as structure",
+            "Write which stretch is steadiest, and what speed you used then"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own line drawing. Left: point to a steadier stretch of line. Right: were you drawing more slowly or more quickly then?",
+          "options": [
+            "Left: a steadier line",
+            "Right: the speed then"
+          ],
+          "explain": "Use your own page. A line that goes out of place does not mean you must throw the paper away.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: which stretch of line is steadiest, and were you drawing more slowly or more quickly then?",
+          "options": [],
+          "explain": "This is school practice and a school reference. Put the cap back on.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U1-L2": {
+      "id": "F2-U1-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "To record texture today, which three marks do you mainly try?",
+          "options": [
+            "Dots, short strokes, and hatching",
+            "Kiln firing, etching, and thick oil paint",
+            "Only a solid black fill",
+            "You must print the national-emblem pattern"
+          ],
+          "answer": "Dots, short strokes, and hatching",
+          "explain": "Use dots, short strokes, and hatching to record a texture you can see."
+        },
+        {
+          "type": "fill",
+          "question": "A set of close short lines used to show light, dark, or texture is called ＿＿.",
+          "options": [],
+          "answer": "hatching",
+          "explain": "Hatching uses repeated short lines to record a surface.",
+          "wordBank": [
+            "hatching",
+            "a prize star",
+            "a past paper",
+            "a streak"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the three kinds of mark",
+          "options": [
+            "dots",
+            "short strokes",
+            "hatching"
+          ],
+          "answer": {
+            "dots": "useful for a finer or more scattered surface",
+            "short strokes": "useful for short directions or broken traces",
+            "hatching": "a close set of lines for light, dark, or texture"
+          },
+          "explain": "Try them on a classroom object or on your previous page."
+        },
+        {
+          "type": "order",
+          "question": "Put the texture-recording steps in order.",
+          "options": [
+            "Choose a surface you can see",
+            "Try dots, short strokes, and hatching separately",
+            "Compare which mark is closer to the texture you see",
+            "Write one formal-analysis sentence: which mark helps you remember the surface most"
+          ],
+          "explain": "Try all three marks, then compare and write.",
+          "answer": [
+            "Choose a surface you can see",
+            "Try dots, short strokes, and hatching separately",
+            "Compare which mark is closer to the texture you see",
+            "Write one formal-analysis sentence: which mark helps you remember the surface most"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own texture trials. Left: name a mark that is closer to the surface. Right: write one formal-analysis sentence on how it helps you remember the texture.",
+          "options": [
+            "Left: a better-fitting mark",
+            "Right: formal analysis"
+          ],
+          "explain": "Use your own trials or a classroom object.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one formal-analysis sentence: which mark helps you remember this texture most, and why?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U1-L3": {
+      "id": "F2-U1-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What is the scope of the clear-line challenge?",
+          "options": [
+            "One object, one picture; the line should be clear, and you need not fill the page",
+            "It must be the largest landscape in the class",
+            "You must add a past-paper scene",
+            "You must compare whose drawing is more complete"
+          ],
+          "answer": "One object, one picture; the line should be clear, and you need not fill the page",
+          "explain": "Choose one classroom object and finish one clear line drawing."
+        },
+        {
+          "type": "fill",
+          "question": "After you finish, write two sentences: one ＿＿, and one formal analysis (which line or mark is clearest).",
+          "options": [],
+          "answer": "first impression",
+          "explain": "Write a first impression and a formal analysis of your own line drawing.",
+          "wordBank": [
+            "first impression",
+            "a prize star",
+            "only the title",
+            "a a mark-only sheet"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the clear-line requirements",
+          "options": [
+            "subject",
+            "method",
+            "appreciation"
+          ],
+          "answer": {
+            "subject": "one visible object, one picture",
+            "method": "light draft, then a clear line; no need to fill the page",
+            "appreciation": "one first impression and one formal-analysis sentence"
+          },
+          "explain": "This is school practice. You do not need to compare completeness."
+        },
+        {
+          "type": "order",
+          "question": "Put the clear-line challenge in order.",
+          "options": [
+            "Choose one classroom object",
+            "Block in the big shape in pencil first",
+            "Then add a clear fineliner line",
+            "Write one first impression and one formal-analysis sentence"
+          ],
+          "explain": "Choose and draft first, then ink and write.",
+          "answer": [
+            "Choose one classroom object",
+            "Block in the big shape in pencil first",
+            "Then add a clear fineliner line",
+            "Write one first impression and one formal-analysis sentence"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own line drawing. Left: write one first impression. Right: write one formal-analysis sentence on which line or mark is clearest.",
+          "options": [
+            "Left: first impression",
+            "Right: formal analysis"
+          ],
+          "explain": "Use your own picture.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one first impression and one formal-analysis sentence about your own clear line drawing.",
+          "options": [],
+          "explain": "This is school practice and a school reference. You do not need to compare marks.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U2-L1": {
+      "id": "F2-U2-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What do you do first in today's foam-plate lesson?",
+          "options": [
+            "Make the plate first: press lines in slowly so they sit down, without breaking through; print next lesson",
+            "Print ten copies at once before thinking of a design",
+            "Cut out the national flag or emblem as a motif",
+            "You must use an etching press"
+          ],
+          "answer": "Make the plate first: press lines in slowly so they sit down, without breaking through; print next lesson",
+          "explain": "Make the plate today and invent your own design. Do not cut, paint over, or decorate with the national flag, emblem, or other national symbols."
+        },
+        {
+          "type": "fill",
+          "question": "When you press lines into the foam, the line should sit down, but you should not ＿＿ the plate.",
+          "options": [],
+          "answer": "break through",
+          "explain": "Press slowly and keep the plate in one piece so it can print later.",
+          "wordBank": [
+            "break through",
+            "stick it on the wall",
+            "fire it in a kiln",
+            "hand in a past paper"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the plate-making rules",
+          "options": [
+            "tools",
+            "design",
+            "what not to do"
+          ],
+          "answer": {
+            "tools": "press lines in slowly with a pencil or the end of a pen",
+            "design": "invent your own letter-shape, classroom object, or playful symbol",
+            "what not to do": "do not cut, paint over, or decorate with the national flag, emblem, or other national symbols"
+          },
+          "explain": "Write one sentence: how do you expect a deeper pressed line to print?"
+        },
+        {
+          "type": "order",
+          "question": "Put the plate-making steps in order.",
+          "options": [
+            "Invent a design of your own",
+            "Press the lines in slowly with a pencil or the end of a pen",
+            "Check that the plate is not broken through, and that national symbols were not used as material",
+            "Write one sentence: how should a deeper line print?"
+          ],
+          "explain": "Design, press, check, then write. Printing comes next lesson.",
+          "answer": [
+            "Invent a design of your own",
+            "Press the lines in slowly with a pencil or the end of a pen",
+            "Check that the plate is not broken through, and that national symbols were not used as material",
+            "Write one sentence: how should a deeper line print?"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own foam plate. Left: what is your own design? Right: how do you expect a deeper line to print?",
+          "options": [
+            "Left: your design",
+            "Right: a deeper line"
+          ],
+          "explain": "Use your own plate. Do not use the national flag or emblem as material.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: how do you expect your deeper pressed line to print?",
+          "options": [],
+          "explain": "This is school practice and a school reference. Make the plate today; print next lesson.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U2-L2": {
+      "id": "F2-U2-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What is the main difference between a test print and a more careful print?",
+          "options": [
+            "Use the test print to check pressure and paint, then make the more careful print",
+            "The first print must be perfect, so a test print is useless",
+            "It only counts on a professional etching press",
+            "You must stamp the national flag on afterwards"
+          ],
+          "answer": "Use the test print to check pressure and paint, then make the more careful print",
+          "explain": "A test print helps you adjust pressure and paint; the careful print comes after."
+        },
+        {
+          "type": "fill",
+          "question": "A test print is mainly for checking ＿＿ and whether the paint is enough and even.",
+          "options": [],
+          "answer": "pressure",
+          "explain": "Too much or too little pressure will change the print.",
+          "wordBank": [
+            "pressure",
+            "a streak",
+            "only the title",
+            "a a mark-only sheet"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the two kinds of print",
+          "options": [
+            "test print",
+            "more careful print"
+          ],
+          "answer": {
+            "test print": "check pressure and paint first; you may adjust",
+            "more careful print": "print after the adjustment, with a steadier process"
+          },
+          "explain": "Keep both prints as a process record."
+        },
+        {
+          "type": "order",
+          "question": "Put the test-print-to-careful-print steps in order.",
+          "options": [
+            "Ink or paint the foam plate",
+            "Make one test print first",
+            "Adjust pressure or paint",
+            "Make one more careful print and compare the two"
+          ],
+          "explain": "Test, adjust, then make the more careful print.",
+          "answer": [
+            "Ink or paint the foam plate",
+            "Make one test print first",
+            "Adjust pressure or paint",
+            "Make one more careful print and compare the two"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own two prints. Left: what pressure or paint problem do you see on the test print? Right: what changed after you adjusted?",
+          "options": [
+            "Left: test print",
+            "Right: after the adjustment"
+          ],
+          "explain": "Use your own prints, not an unverified picture.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Compare the test print and the more careful print. Write one sentence: did you adjust pressure or paint, and what changed?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U2-L3": {
+      "id": "F2-U2-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What is the main difference between a monoprint and a stamp you can press again?",
+          "options": [
+            "A monoprint usually has one clearer impression; a stamp can be pressed again",
+            "Both can be repeated endlessly in exactly the same way",
+            "A monoprint must use an etching press",
+            "A monoprint must print the national flag"
+          ],
+          "answer": "A monoprint usually has one clearer impression; a stamp can be pressed again",
+          "explain": "A monoprint is a one-off mark; a repeatable print can be pressed again."
+        },
+        {
+          "type": "fill",
+          "question": "After you paint thinly on a pad or bag and lay paper on it, lift the paper slowly from ＿＿.",
+          "options": [],
+          "answer": "one corner",
+          "explain": "Lifting from one corner slowly helps you see how the mark transfers.",
+          "wordBank": [
+            "one corner",
+            "ripping the centre hard",
+            "baking it in a fire",
+            "sticking it on the wall"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the monoprint method",
+          "options": [
+            "monoprint",
+            "repeatable print",
+            "after the mark"
+          ],
+          "answer": {
+            "monoprint": "usually one clearer impression",
+            "repeatable print": "the same plate or stamp can be pressed again",
+            "after the mark": "leave it abstract, or add a few lines to turn it into a shape"
+          },
+          "explain": "Write one sentence comparing the monoprint with last lesson's repeatable print."
+        },
+        {
+          "type": "order",
+          "question": "Put the monoprint steps in order.",
+          "options": [
+            "Paint thinly on a pad or bag",
+            "Lay paper on top",
+            "Lift slowly from one corner",
+            "Decide to leave it abstract or add a few lines, then write one comparison sentence"
+          ],
+          "explain": "Print first, then decide whether to add lines, then compare the two kinds of print.",
+          "answer": [
+            "Paint thinly on a pad or bag",
+            "Lay paper on top",
+            "Lift slowly from one corner",
+            "Decide to leave it abstract or add a few lines, then write one comparison sentence"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: describe the mark you can see on this monoprint. Right: how is it different from last lesson's repeatable print?",
+          "options": [
+            "Left: this monoprint",
+            "Right: difference from a repeatable print"
+          ],
+          "explain": "Use your own prints.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: how is a monoprint different from last lesson's repeatable print?",
+          "options": [],
+          "explain": "This is school practice and a school reference. You do not need to compare marks.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U3-L1": {
+      "id": "F2-U3-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What do you learn first in today's classroom ink lesson?",
+          "options": [
+            "Meet the tools, mix darker and paler ink, then try a centred stroke and one side stroke; this is not a year-long calligraphy course",
+            "Treat it at once as a year-long calligraphy course",
+            "Search for an image and copy it as if it were an authentic work",
+            "You must fire the ink in a kiln"
+          ],
+          "answer": "Meet the tools, mix darker and paler ink, then try a centred stroke and one side stroke; this is not a year-long calligraphy course",
+          "explain": "Classroom ink is a long-standing traditional medium. Meet the tools first. If no verified artwork is available, write about method only and leave picture slots empty."
+        },
+        {
+          "type": "fill",
+          "question": "A stroke with the brush tip travelling in the centre, giving a rounder, steadier line, is called a ＿＿.",
+          "options": [],
+          "answer": "centred stroke",
+          "explain": "Complete two dark-and-pale boxes, one centred stroke, and one side stroke.",
+          "wordBank": [
+            "centred stroke",
+            "side stroke",
+            "a prize star",
+            "a past paper"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the ink introduction points",
+          "options": [
+            "dark and pale",
+            "centred stroke",
+            "side stroke",
+            "unverified pictures"
+          ],
+          "answer": {
+            "dark and pale": "mix ink and water so the tone can be darker or paler",
+            "centred stroke": "the tip stays in the centre; the line is steadier",
+            "side stroke": "use the side of the brush; the mark changes",
+            "unverified pictures": "write about method only, leave slots empty, and do not search for an image as if it were authentic"
+          },
+          "explain": "This is not a national-security specialist lesson, but traditional media should be learnt with respect for method."
+        },
+        {
+          "type": "order",
+          "question": "Put the meet-the-tools steps in order.",
+          "options": [
+            "Mix one darker box and one paler box",
+            "Try one centred stroke",
+            "Try one side stroke",
+            "Write a few words in each box about what happened, and leave unverified picture slots empty"
+          ],
+          "explain": "Mix tones, try both stroke types, then record. Wash the brush and clear the padding after use.",
+          "answer": [
+            "Mix one darker box and one paler box",
+            "Try one centred stroke",
+            "Try one side stroke",
+            "Write a few words in each box about what happened, and leave unverified picture slots empty"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own trial boxes. Left: how do dark and pale ink differ? Right: how do a centred stroke and a side stroke differ?",
+          "options": [
+            "Left: dark and pale",
+            "Right: centred and side strokes"
+          ],
+          "explain": "Use your own trials. Leave unverified picture slots empty.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "In a few words each, record what happened with darker ink, paler ink, a centred stroke, and a side stroke.",
+          "options": [],
+          "explain": "This is school practice and a school reference. Wash the brush and clear the padding after use.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U3-L2": {
+      "id": "F2-U3-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "Which sentence correctly explains reserved white, or open space?",
+          "options": [
+            "It is empty space you planned, not a missed patch",
+            "It means you accidentally missed a patch",
+            "The work only counts if every area is filled",
+            "You must fill the space with the national flag"
+          ],
+          "answer": "It is empty space you planned, not a missed patch",
+          "explain": "Lightly circle the area you want to leave open, then start inking."
+        },
+        {
+          "type": "fill",
+          "question": "Besides reserved white, you also try one ＿＿ stroke and one drier stroke.",
+          "options": [],
+          "answer": "wetter",
+          "explain": "Wet and dry strokes look different and can let the picture breathe.",
+          "wordBank": [
+            "wetter",
+            "burnt",
+            "a past paper",
+            "a prize star"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the ways of letting a picture breathe",
+          "options": [
+            "reserved white",
+            "a wetter stroke",
+            "a drier stroke"
+          ],
+          "answer": {
+            "reserved white": "circle the empty area first, then ink",
+            "a wetter stroke": "more water; the mark spreads or looks moister",
+            "a drier stroke": "less water; the mark looks drier and may show the brush hair"
+          },
+          "explain": "Write one formal-analysis sentence: how does the reserved white make the picture look? Keep to method only."
+        },
+        {
+          "type": "order",
+          "question": "Put the reserved-white and wet-dry trial in order.",
+          "options": [
+            "Lightly circle the area to leave open",
+            "Start inking, keeping off the reserved white",
+            "Try one wetter stroke and one drier stroke",
+            "Write one formal-analysis sentence on how the reserved white makes the picture look"
+          ],
+          "explain": "Plan the open space first, then ink and compare wet and dry marks.",
+          "answer": [
+            "Lightly circle the area to leave open",
+            "Start inking, keeping off the reserved white",
+            "Try one wetter stroke and one drier stroke",
+            "Write one formal-analysis sentence on how the reserved white makes the picture look"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own trial. Left: point to the reserved white you planned. Right: write one formal-analysis sentence on how it makes the picture look.",
+          "options": [
+            "Left: where the reserved white is",
+            "Right: formal analysis"
+          ],
+          "explain": "Use your own trial. Do not fill unverified picture slots yourself.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one formal-analysis sentence: how does the reserved white make the picture look?",
+          "options": [],
+          "explain": "This is school practice and a school reference. Keep to method only.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U3-L3": {
+      "id": "F2-U3-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What is the right way to finish a small trial painting after one brush?",
+          "options": [
+            "Start from one stroke, then finish a small piece; keep to method, and leave unverified slots empty",
+            "It only counts if you copy an unverified authentic work",
+            "It must become a year-long calligraphy contest",
+            "The national flag must sit at the centre"
+          ],
+          "answer": "Start from one stroke, then finish a small piece; keep to method, and leave unverified slots empty",
+          "explain": "One stroke can be a starting point for a small trial painting. Do not search for an image as if it were authentic."
+        },
+        {
+          "type": "fill",
+          "question": "After you finish, write two sentences: one first impression, and one ＿＿ (how you used dark and pale ink, reserved white, or one stroke).",
+          "options": [],
+          "answer": "formal analysis",
+          "explain": "Both sentences should be about your own small trial painting.",
+          "wordBank": [
+            "formal analysis",
+            "a prize star",
+            "only the title",
+            "a a mark-only sheet"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the focus of the small trial painting",
+          "options": [
+            "starting point",
+            "method",
+            "respect for a traditional medium"
+          ],
+          "answer": {
+            "starting point": "begin from one stroke",
+            "method": "finish a small painting with dark and pale ink, reserved white, or wet and dry marks",
+            "respect for a traditional medium": "learn the method and try it yourself; leave unverified picture slots empty"
+          },
+          "explain": "This is not a national-security specialist lesson, and not a year-long calligraphy course."
+        },
+        {
+          "type": "order",
+          "question": "Put the after-one-brush steps in order.",
+          "options": [
+            "Make the starting stroke",
+            "Develop a small painting with dark and pale ink, reserved white, or wet and dry marks",
+            "Write one first impression and one formal-analysis sentence",
+            "Tidy up: wash the brush and clear the padding"
+          ],
+          "explain": "Start with one stroke, finish and write, then tidy up.",
+          "answer": [
+            "Make the starting stroke",
+            "Develop a small painting with dark and pale ink, reserved white, or wet and dry marks",
+            "Write one first impression and one formal-analysis sentence",
+            "Tidy up: wash the brush and clear the padding"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own small trial painting. Left: write one first impression. Right: write one formal-analysis sentence on how you used dark and pale ink, reserved white, or one stroke.",
+          "options": [
+            "Left: first impression",
+            "Right: formal analysis"
+          ],
+          "explain": "Use your own painting. Picture slots stay empty if unverified.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write two sentences about your own small trial painting: a first impression, and a formal analysis.",
+          "options": [],
+          "explain": "This is school practice and a school reference. You do not need to compare marks.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U4-L1": {
+      "id": "F2-U4-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "Which three hand moves do you try first today?",
+          "options": [
+            "Pinch, press, and join",
+            "Kiln firing, a potter's wheel, and metal welding",
+            "It only counts as sculpture after firing in a kiln",
+            "Stamp the national emblem into the clay"
+          ],
+          "answer": "Pinch, press, and join",
+          "explain": "Air-dry clay or plasticine are both fine. Use what the class has. A kiln is not required."
+        },
+        {
+          "type": "fill",
+          "question": "The hand move that joins two pieces of clay is called ＿＿.",
+          "options": [],
+          "answer": "join",
+          "explain": "Pinch a form, press a face or texture, then join.",
+          "wordBank": [
+            "join",
+            "fire",
+            "a prize star",
+            "a past paper"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the three hand moves",
+          "options": [
+            "pinch",
+            "press",
+            "join"
+          ],
+          "answer": {
+            "pinch": "use the fingers to pull a form out or make it narrower",
+            "press": "push the surface to make a plane or a texture",
+            "join": "connect two pieces so they stay together"
+          },
+          "explain": "Write one sentence: which move helps you control the form most?"
+        },
+        {
+          "type": "order",
+          "question": "Put the three-move trial in order.",
+          "options": [
+            "Try pinch, press, and join separately",
+            "Compare which move makes the form easier to control",
+            "Write one sentence on which move helps you most",
+            "Seal any unfinished clay and clear the board"
+          ],
+          "explain": "Try, compare, then tidy up. Air-dry clay can be kept slightly damp and should be sealed if unfinished.",
+          "answer": [
+            "Try pinch, press, and join separately",
+            "Compare which move makes the form easier to control",
+            "Write one sentence on which move helps you most",
+            "Seal any unfinished clay and clear the board"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: name a hand move that felt more natural. Right: how did it help you control the form? Use your own small piece of clay.",
+          "options": [
+            "Left: the hand move",
+            "Right: how it controls the form"
+          ],
+          "explain": "Use your own trial. A kiln is not required.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: which hand move helps you control the form most, and why?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U4-L2": {
+      "id": "F2-U4-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What matters most in a small form that stands or rests steadily?",
+          "options": [
+            "The form should stand or rest steadily; taller is not automatically better, and a kiln is not required",
+            "It only counts after firing until hard",
+            "It must be taller than the whole desk",
+            "It must be shaped like the national flag"
+          ],
+          "answer": "The form should stand or rest steadily; taller is not automatically better, and a kiln is not required",
+          "explain": "Use the hand moves you have learnt to finish one small form, then test whether it stands or rests steadily."
+        },
+        {
+          "type": "fill",
+          "question": "If the work is not finished, air-dry clay should be ＿＿ so it does not dry and crack too soon.",
+          "options": [],
+          "answer": "sealed",
+          "explain": "Seal unfinished clay in a bag.",
+          "wordBank": [
+            "sealed",
+            "thrown into the walkway",
+            "stuck on the wall",
+            "sent into a kiln"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the requirements for the small form",
+          "options": [
+            "stability",
+            "hand moves",
+            "a kiln"
+          ],
+          "answer": {
+            "stability": "it can stand or rest steadily",
+            "hand moves": "finish it with pinch, press, and join",
+            "a kiln": "not needed in this lesson; classroom clay can already hold a form"
+          },
+          "explain": "Write one sentence on how you made it steady."
+        },
+        {
+          "type": "order",
+          "question": "Put the steps for finishing the small form in order.",
+          "options": [
+            "Shape it with at least two hand moves",
+            "Test whether it stands or rests steadily",
+            "Join or add a sense of a base if needed",
+            "Write one sentence on how you made it steady, and seal it if unfinished"
+          ],
+          "explain": "Shape, test, then write and tidy up.",
+          "answer": [
+            "Shape it with at least two hand moves",
+            "Test whether it stands or rests steadily",
+            "Join or add a sense of a base if needed",
+            "Write one sentence on how you made it steady, and seal it if unfinished"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own small form. Left: does it stand or rest? Right: which hand move helped it stay steady?",
+          "options": [
+            "Left: stand or rest",
+            "Right: the move that steadies it"
+          ],
+          "explain": "Use your own work. A kiln is not required.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: how did you make this small form stand or rest steadily?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U4-L3": {
+      "id": "F2-U4-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "To record a shape you can pinch, how many angles should you sketch today?",
+          "options": [
+            "Two angles, such as front and side, or one plus a view from above",
+            "Only the most beautiful face",
+            "It must be a detailed illustration",
+            "Copy the angles in a a mark-only sheet"
+          ],
+          "answer": "Two angles, such as front and side, or one plus a view from above",
+          "explain": "Two sketches remember the form. They do not need to be detailed illustrations."
+        },
+        {
+          "type": "fill",
+          "question": "After you change angle, write what you newly see, such as another face, a join, or a more ＿＿ base.",
+          "options": [],
+          "answer": "steady",
+          "explain": "Newly seen details help you remember the form.",
+          "wordBank": [
+            "steady",
+            "a past paper",
+            "a streak",
+            "a prize star"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match each way of recording the clay form",
+          "options": [
+            "angles",
+            "purpose of the sketches",
+            "storage"
+          ],
+          "answer": {
+            "angles": "draw from two angles",
+            "purpose of the sketches": "remember a shape you can pinch; not a detailed illustration",
+            "storage": "keep sketches and the form together as a process record; seal it if unfinished"
+          },
+          "explain": "Draw from your own clay form."
+        },
+        {
+          "type": "order",
+          "question": "Put the two-angle recording steps in order.",
+          "options": [
+            "Set your own small form steadily",
+            "Sketch from the first angle",
+            "Change to the second angle and sketch again",
+            "Write what you newly see, and place the sketches and form in your process record"
+          ],
+          "explain": "Sketch both angles, then write and store.",
+          "answer": [
+            "Set your own small form steadily",
+            "Sketch from the first angle",
+            "Change to the second angle and sketch again",
+            "Write what you newly see, and place the sketches and form in your process record"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own clay form. Left: what do you see from the first angle? Right: what do you newly see from the second angle?",
+          "options": [
+            "Left: first angle",
+            "Right: second angle"
+          ],
+          "explain": "Use your own form and sketches.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: after you change angle, what do you newly see?",
+          "options": [],
+          "explain": "This is school practice and a school reference. You do not need to compare marks.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U5-L1": {
+      "id": "F2-U5-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What makes a useful theme question?",
+          "options": [
+            "It should be narrow enough to draw or make, and you should be able to picture a scene; it is not a vague slogan",
+            "The vaguer the better; just write growth",
+            "It must copy a past-paper title",
+            "It only counts if it is a slogan"
+          ],
+          "answer": "It should be narrow enough to draw or make, and you should be able to picture a scene; it is not a vague slogan",
+          "explain": "Write three draft questions, then choose the narrowest one you can actually make."
+        },
+        {
+          "type": "fill",
+          "question": "A theme question should not be only a vague word; narrow it until you can ＿＿ or make it.",
+          "options": [],
+          "answer": "draw",
+          "explain": "Asking what traces an object might show after a night on a windowsill is narrower than only writing growth.",
+          "wordBank": [
+            "draw",
+            "chase a prize star",
+            "hand in a past paper",
+            "stick on a national flag"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the theme-question method",
+          "options": [
+            "starting point",
+            "drafts",
+            "how you choose",
+            "medium"
+          ],
+          "answer": {
+            "starting point": "choose one visible object",
+            "drafts": "write three theme questions first",
+            "how you choose": "the narrowest one you can draw or make, and can picture as a scene",
+            "medium": "write down a classroom medium you have already learnt"
+          },
+          "explain": "If you cannot picture a scene, narrow the question again."
+        },
+        {
+          "type": "order",
+          "question": "Put the object-to-theme-question steps in order.",
+          "options": [
+            "Choose one visible object",
+            "Write three draft theme questions",
+            "Choose the narrowest one you can actually make",
+            "Write down the medium you will use"
+          ],
+          "explain": "Start from the object and drafts, then choose the question and the medium.",
+          "answer": [
+            "Choose one visible object",
+            "Write three draft theme questions",
+            "Choose the narrowest one you can actually make",
+            "Write down the medium you will use"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: name the visible object you chose. Right: write the final theme question (narrow, not a slogan).",
+          "options": [
+            "Left: the object",
+            "Right: the theme question"
+          ],
+          "explain": "Use a classroom object or a visible object you brought.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write your final theme question, then one sentence: after hearing it, what scene can you picture?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U5-L2": {
+      "id": "F2-U5-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "How can you turn a theme question into a picture today?",
+          "options": [
+            "Make one picture, or a three-panel mini-story, in a classroom medium you have already learnt",
+            "You must open an oil studio",
+            "You must hand in a past-paper script",
+            "Compare whose picture is larger"
+          ],
+          "answer": "Make one picture, or a three-panel mini-story, in a classroom medium you have already learnt",
+          "explain": "The teacher sets the classroom media you may choose from; pick one you have already learnt."
+        },
+        {
+          "type": "fill",
+          "question": "A three-panel mini-story still follows start, ＿＿, and result.",
+          "options": [],
+          "answer": "change",
+          "explain": "If you choose three panels, the middle one needs one change.",
+          "wordBank": [
+            "change",
+            "a prize star",
+            "only the title",
+            "a a mark-only sheet"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the ways of finishing",
+          "options": [
+            "one picture",
+            "three-panel mini-story",
+            "medium"
+          ],
+          "answer": {
+            "one picture": "one picture answers the theme question",
+            "three-panel mini-story": "start, change, and result",
+            "medium": "choose one classroom medium you have already learnt"
+          },
+          "explain": "The picture should let people see the theme question, not only vague decoration."
+        },
+        {
+          "type": "order",
+          "question": "Put the theme-to-picture steps in order.",
+          "options": [
+            "Read your chosen theme question again",
+            "Choose a learnt medium and a way of finishing",
+            "Finish one picture or a three-panel mini-story",
+            "Check whether the picture lets people see the question"
+          ],
+          "explain": "Keep the question in view while you work, then check the link.",
+          "answer": [
+            "Read your chosen theme question again",
+            "Choose a learnt medium and a way of finishing",
+            "Finish one picture or a three-panel mini-story",
+            "Check whether the picture lets people see the question"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: write your theme question. Right: which part of the picture lets people see that question? Use your own work.",
+          "options": [
+            "Left: theme question",
+            "Right: where the picture links to the question"
+          ],
+          "explain": "Use your own picture or three panels.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: where in your picture can a viewer see the theme question?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U5-L3": {
+      "id": "F2-U5-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "Looking at your own work, which three appreciation activities should you write at least today?",
+          "options": [
+            "First impression, formal analysis, and value judgement (using criteria, not a mark)",
+            "Only giving a mark is enough",
+            "Replace them with steps you invent yourself",
+            "You must hand in a a mark-only sheet"
+          ],
+          "answer": "First impression, formal analysis, and value judgement (using criteria, not a mark)",
+          "explain": "If you have time, you may add surface description and interpretation so the five activities are more complete. This is not an exam script."
+        },
+        {
+          "type": "fill",
+          "question": "Value judgement uses class criteria, such as whether the method is clear and whether the theme question can be seen in the picture; do not ＿＿.",
+          "options": [],
+          "answer": "give a mark",
+          "explain": "Write with criteria. Do not rank who scored higher.",
+          "wordBank": [
+            "give a mark",
+            "reserve white",
+            "put things back",
+            "wash brushes"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match three of the appreciation activities",
+          "options": [
+            "first impression",
+            "formal analysis",
+            "value judgement"
+          ],
+          "answer": {
+            "first impression": "the mood at first glance",
+            "formal analysis": "how elements or panels are organised",
+            "value judgement": "written with criteria, not a mark"
+          },
+          "explain": "Write about your own finished picture. Keep the theme question, picture, appreciation, and next step together in the process record."
+        },
+        {
+          "type": "order",
+          "question": "Put these three appreciation activities in one possible classroom order. The five activities are interrelated, and the order can be flexible.",
+          "options": [
+            "Write a first impression",
+            "Write a formal analysis",
+            "Write a value judgement with criteria, not a mark",
+            "Place the theme question, picture, appreciation, and next step in your process record"
+          ],
+          "explain": "Write these three appreciation activities, then store them together. If you have time, you may add the other two of the five interrelated appreciation activities.",
+          "answer": [
+            "Write a first impression",
+            "Write a formal analysis",
+            "Write a value judgement with criteria, not a mark",
+            "Place the theme question, picture, appreciation, and next step in your process record"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own work. Left: write one first impression. Right: write one value judgement using criteria, such as whether the theme question can be seen in the picture.",
+          "options": [
+            "Left: first impression",
+            "Right: value judgement"
+          ],
+          "explain": "Use your own picture. Do not give a mark.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Looking at your own work, write three sentences: first impression, formal analysis, and value judgement. The value judgement should use criteria, not a mark.",
+          "options": [],
+          "explain": "This is school practice and a school reference. You do not need to compare marks. This is not an exam script.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U6-L1": {
+      "id": "F2-U6-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "When you look at a shared corner in a set area, what should you record first?",
+          "options": [
+            "A simple location plan: walkways, places you may pause briefly, and the spot you will record",
+            "Only a vague slogan, with no plan",
+            "The national flag must sit at the centre of the map",
+            "Hand in a a mark-only sheet map"
+          ],
+          "answer": "A simple location plan: walkways, places you may pause briefly, and the spot you will record",
+          "explain": "Then write two concrete rules you will follow. This is a place people share."
+        },
+        {
+          "type": "fill",
+          "question": "Keep quiet while looking, and write a concrete rule, for example: do not ＿＿ in the middle of the walkway.",
+          "options": [],
+          "answer": "stand still",
+          "explain": "You could also write: do not touch plants or displays without approval.",
+          "wordBank": [
+            "stand still",
+            "stick on a national flag",
+            "take shared property away",
+            "hand in a past paper"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match looking at a shared place",
+          "options": [
+            "location plan",
+            "concrete rules",
+            "manner"
+          ],
+          "answer": {
+            "location plan": "mark walkways, brief pause spots, and the place you will record",
+            "concrete rules": "for example, do not block the path or touch unapproved items",
+            "manner": "stay quiet and do not disturb other lessons; this is not a national-security specialist lesson"
+          },
+          "explain": "Keep the actions concrete, not vague slogans."
+        },
+        {
+          "type": "order",
+          "question": "Put the set-area looking steps in order.",
+          "options": [
+            "Look in the area the teacher sets",
+            "Draw a simple location plan",
+            "Write two concrete rules you will follow",
+            "Check that you are not blocking the path or disturbing other lessons"
+          ],
+          "explain": "Look and plan first, then write rules and check yourself.",
+          "answer": [
+            "Look in the area the teacher sets",
+            "Draw a simple location plan",
+            "Write two concrete rules you will follow",
+            "Check that you are not blocking the path or disturbing other lessons"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: draw or write the walkway and the spot you will record. Right: write one concrete rule you will follow.",
+          "options": [
+            "Left: location",
+            "Right: one rule"
+          ],
+          "explain": "Stay in the set area. Do not rely on an unverified famous map.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write two concrete rules you will follow, including where and how you will do them.",
+          "options": [],
+          "explain": "This is school practice and a school reference. These are not vague slogans.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U6-L2": {
+      "id": "F2-U6-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "How may you record a shared corner?",
+          "options": [
+            "One sketch; if the school allows it, the teacher may also arrange one photograph; otherwise use a viewfinder and a sketch",
+            "You must publish a face without agreement",
+            "You must use a professional darkroom",
+            "You must add the national flag as decoration"
+          ],
+          "answer": "One sketch; if the school allows it, the teacher may also arrange one photograph; otherwise use a viewfinder and a sketch",
+          "explain": "Keep the recording method classroom-friendly. Focus on the place and objects."
+        },
+        {
+          "type": "fill",
+          "question": "Record objects or the place; do not ＿＿ a face without agreement.",
+          "options": [],
+          "answer": "publish",
+          "explain": "If you photograph, record the place and objects only, and follow the school arrangement.",
+          "wordBank": [
+            "publish",
+            "put back",
+            "reserve white",
+            "wash brushes"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the ways of recording a corner",
+          "options": [
+            "sketch",
+            "photograph (if allowed)",
+            "fallback"
+          ],
+          "answer": {
+            "sketch": "record the lines, shapes, and light you see, in pencil or fineliner",
+            "photograph (if allowed)": "arranged by the teacher, focused on the place",
+            "fallback": "a cardboard viewfinder plus a sketch"
+          },
+          "explain": "Write one surface description of the lines, shapes, or light you can see."
+        },
+        {
+          "type": "order",
+          "question": "Put the corner-recording steps in order.",
+          "options": [
+            "Go to the approved place you chose",
+            "Finish one sketch or one approved photograph",
+            "Write one surface description",
+            "Place the record in your process page and keep the walkway clear"
+          ],
+          "explain": "Record, write, and care for the place as you work.",
+          "answer": [
+            "Go to the approved place you chose",
+            "Finish one sketch or one approved photograph",
+            "Write one surface description",
+            "Place the record in your process page and keep the walkway clear"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own sketch or photograph. Left: write one surface description. Right: write how you kept the walkway clear or respected the place.",
+          "options": [
+            "Left: what you can see",
+            "Right: respect for the place"
+          ],
+          "explain": "Use your own record. Keep the action concrete.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one surface-description sentence about the lines, shapes, or light you recorded.",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F2-U6-L3": {
+      "id": "F2-U6-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "To show respect for a shared place today, what should you propose?",
+          "options": [
+            "One concrete action you can actually do without damaging the place",
+            "A vague slogan is enough",
+            "Covering the wall with tape counts as respect",
+            "Using the national flag as a decorative sticker"
+          ],
+          "answer": "One concrete action you can actually do without damaging the place",
+          "explain": "For example, display work on a movable board instead of taping it straight onto the wall. This is not a slogan exercise, and it is not taught as a national-security specialist lesson."
+        },
+        {
+          "type": "fill",
+          "question": "Write one ＿＿ on how this action makes the shared place safer, clearer, or less easy to damage; do not give a mark.",
+          "options": [],
+          "answer": "value judgement",
+          "explain": "Value judgement uses criteria such as safety, clear movement, and whether the place is harder to damage.",
+          "wordBank": [
+            "value judgement",
+            "a prize star",
+            "a past paper",
+            "a streak"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match each way of respecting the place",
+          "options": [
+            "displaying work",
+            "bags",
+            "value judgement"
+          ],
+          "answer": {
+            "displaying work": "use a movable board; do not tape straight onto the wall",
+            "bags": "put them in a set place, not in the walkway",
+            "value judgement": "talk about safety, clear movement, or less damage, without a mark"
+          },
+          "explain": "Use a small sketch to explain your action."
+        },
+        {
+          "type": "order",
+          "question": "Put the steps for proposing a concrete action in order.",
+          "options": [
+            "Look back at the corner you recorded",
+            "Think of one action you can do without damaging the place",
+            "Explain it with a small sketch",
+            "Write one value judgement about safety, clear movement, or protecting the place"
+          ],
+          "explain": "Start from the real corner, then sketch and write.",
+          "answer": [
+            "Look back at the corner you recorded",
+            "Think of one action you can do without damaging the place",
+            "Explain it with a small sketch",
+            "Write one value judgement about safety, clear movement, or protecting the place"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: explain your concrete action in one sentence or a small sketch. Right: write one value judgement on how it makes the place safer, clearer, or less easy to damage.",
+          "options": [
+            "Left: the concrete action",
+            "Right: value judgement"
+          ],
+          "explain": "The action should be doable. It should not become a slogan.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one respectful action you can actually do, then one value judgement on how it helps the shared place.",
+          "options": [],
+          "explain": "This is school practice and a school reference. You do not need to compare marks. This is not a national-security specialist lesson.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U1-L1": {
+      "id": "F3-U1-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What do you do first in today's mixed-media lesson?",
+          "options": [
+            "Choose two classroom media you have already learnt, and make at least three join-test boxes",
+            "Use every material at once; more is always better",
+            "You must open an oil studio and a fashion workshop",
+            "You must copy an unverified masterpiece joining method"
+          ],
+          "answer": "Choose two classroom media you have already learnt, and make at least three join-test boxes",
+          "explain": "Examples: line then colour, colour then line, or a collage edge meeting watercolour or coloured pencil. Small trial boxes are enough."
+        },
+        {
+          "type": "fill",
+          "question": "In each join-test box, record the ＿＿ of the two materials.",
+          "options": [],
+          "answer": "order",
+          "explain": "Write one sentence: which join is clearest, and why?",
+          "wordBank": [
+            "order",
+            "a prize star",
+            "a past paper",
+            "only the title"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the join-test examples",
+          "options": [
+            "line then colour",
+            "colour then line",
+            "a collage edge meeting watercolour or coloured pencil"
+          ],
+          "answer": {
+            "line then colour": "the line goes down first, then the colour",
+            "colour then line": "the colour goes down first, then the line",
+            "a collage edge meeting watercolour or coloured pencil": "the paper edge meets another medium at the join"
+          },
+          "explain": "You do not need to use every material at once. Tidy up after use."
+        },
+        {
+          "type": "order",
+          "question": "Put the join-test steps in order.",
+          "options": [
+            "Choose two media you have already learnt",
+            "Make at least three boxes with different orders or joins",
+            "Compare which join is clearest",
+            "Write one sentence on why, then tidy the materials"
+          ],
+          "explain": "Test first, then compare and write.",
+          "answer": [
+            "Choose two media you have already learnt",
+            "Make at least three boxes with different orders or joins",
+            "Compare which join is clearest",
+            "Write one sentence on why, then tidy the materials"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own three boxes. Left: which order did the clearest join use? Right: why is it clearer?",
+          "options": [
+            "Left: the clearest join",
+            "Right: why"
+          ],
+          "explain": "Use your own trial boxes.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: which join is clearest, and why? Include the order of the two materials.",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U1-L2": {
+      "id": "F3-U1-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What is the right way to finish one small work in two media?",
+          "options": [
+            "Keep the clearer join from your trials and finish one small work",
+            "Suddenly switch to tools the class does not have",
+            "It must be bigger than everyone else's",
+            "Copy a a mark-only sheet exactly"
+          ],
+          "answer": "Keep the clearer join from your trials and finish one small work",
+          "explain": "Small is enough. What matters is that the two media still meet clearly."
+        },
+        {
+          "type": "fill",
+          "question": "When you finish, people should still see the two media clearly at the ＿＿.",
+          "options": [],
+          "answer": "join",
+          "explain": "The meeting place should still let both media be read clearly.",
+          "wordBank": [
+            "join",
+            "a streak",
+            "only the title",
+            "a past paper"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the focus of the small two-media work",
+          "options": [
+            "media",
+            "join",
+            "size"
+          ],
+          "answer": {
+            "media": "two classroom media you have already learnt",
+            "join": "keep the clearer join from your trials",
+            "size": "a small work is enough; bigger is not automatically better"
+          },
+          "explain": "Keep the trial boxes and the finished work together in the process record."
+        },
+        {
+          "type": "order",
+          "question": "Put the steps for finishing the small two-media work in order.",
+          "options": [
+            "Look back at the three join-test boxes",
+            "Choose the clearer join",
+            "Finish one small work",
+            "Place the trial boxes and the work in your process record"
+          ],
+          "explain": "Choose the join, finish the work, then store it.",
+          "answer": [
+            "Look back at the three join-test boxes",
+            "Choose the clearer join",
+            "Finish one small work",
+            "Place the trial boxes and the work in your process record"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own small work. Left: name the two media. Right: how is the join still clear?",
+          "options": [
+            "Left: the two media",
+            "Right: the join"
+          ],
+          "explain": "Use your own work.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: where do the two media meet, and how is that join still clear?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U1-L3": {
+      "id": "F3-U1-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "When you write a short appreciation of the combined work, if time is short, which three appreciation activities should you write at least today?",
+          "options": [
+            "First impression, formal analysis, and value judgement (using criteria, not a mark)",
+            "Only giving a mark",
+            "Replace them with steps you invent yourself",
+            "You must hand in a a mark-only sheet"
+          ],
+          "answer": "First impression, formal analysis, and value judgement (using criteria, not a mark)",
+          "explain": "Formal analysis should talk about how the two media meet. Look at your own combined work. The five appreciation activities are interrelated, and the order can be flexible."
+        },
+        {
+          "type": "fill",
+          "question": "Formal analysis should especially talk about how the two media ＿＿.",
+          "options": [],
+          "answer": "meet",
+          "explain": "For example, the order, and whether the join is clear.",
+          "wordBank": [
+            "meet",
+            "chase a prize star",
+            "hand in a past paper",
+            "stick on a national flag"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match three of the appreciation activities",
+          "options": [
+            "first impression",
+            "formal analysis",
+            "value judgement"
+          ],
+          "answer": {
+            "first impression": "the mood at first glance",
+            "formal analysis": "how the two media are organised and how they meet",
+            "value judgement": "use criteria such as whether the join is clear; do not give a mark"
+          },
+          "explain": "Write about your own combined work. The five appreciation activities are interrelated, and the order can be flexible."
+        },
+        {
+          "type": "order",
+          "question": "Put these three appreciation activities in one possible classroom order. The five activities are interrelated, and the order can be flexible.",
+          "options": [
+            "Look at your own combined work",
+            "Write a first impression",
+            "Write a formal analysis of how the media meet",
+            "Write a value judgement with criteria, not a mark"
+          ],
+          "explain": "Write the three steps in this order. The five appreciation activities are interrelated, and the order can be flexible.",
+          "answer": [
+            "Look at your own combined work",
+            "Write a first impression",
+            "Write a formal analysis of how the media meet",
+            "Write a value judgement with criteria, not a mark"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own combined work. Left: one formal-analysis sentence on how the two media meet. Right: one value judgement using criteria, not a mark.",
+          "options": [
+            "Left: formal analysis",
+            "Right: value judgement"
+          ],
+          "explain": "Use your own work.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Looking at the combined work, write three sentences: first impression, formal analysis, and value judgement.",
+          "options": [],
+          "explain": "This is school practice and a school reference. You do not need to compare marks.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U2-L1": {
+      "id": "F3-U2-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What methods do traditional patterns often use to organise a design?",
+          "options": [
+            "Repeat, symmetry, and rhythm; today you learn the methods only, and do not display unverified heritage pictures",
+            "You must copy an unverified mural",
+            "Use the national flag or emblem as the unit",
+            "Analyse relics with steps you invent yourself"
+          ],
+          "answer": "Repeat, symmetry, and rhythm; today you learn the methods only, and do not display unverified heritage pictures",
+          "explain": "If Dunhuang or another heritage name is mentioned, record the name and period method only, and leave picture slots empty. Cloud pattern is a type of traditional motif, often with curling, continuous forms."
+        },
+        {
+          "type": "fill",
+          "question": "When the same small unit appears at least three times in a row, the method is called ＿＿.",
+          "options": [],
+          "answer": "repeat",
+          "explain": "Symmetry is when the two sides correspond. The two methods are different.",
+          "wordBank": [
+            "repeat",
+            "a prize star",
+            "a past paper",
+            "a streak"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the pattern methods",
+          "options": [
+            "repeat",
+            "symmetry",
+            "cloud pattern",
+            "unverified pictures"
+          ],
+          "answer": {
+            "repeat": "a small unit you invent appears at least three times",
+            "symmetry": "the two sides correspond",
+            "cloud pattern": "a type of traditional motif, often curling and continuous",
+            "unverified pictures": "record the name and method only, leave slots empty, and do not search for an image as if it were an authentic mural"
+          },
+          "explain": "You can also find a repeat or a symmetry in the classroom."
+        },
+        {
+          "type": "order",
+          "question": "Put the meet-the-methods steps in order.",
+          "options": [
+            "Find a repeat or a symmetry in the classroom",
+            "Draw one box: invent a small unit and repeat it at least three times",
+            "Draw one box: make a left-right symmetry",
+            "Write one sentence on how repeat and symmetry differ; leave heritage picture slots empty"
+          ],
+          "explain": "Look first, try it yourself, then compare the two methods.",
+          "answer": [
+            "Find a repeat or a symmetry in the classroom",
+            "Draw one box: invent a small unit and repeat it at least three times",
+            "Draw one box: make a left-right symmetry",
+            "Write one sentence on how repeat and symmetry differ; leave heritage picture slots empty"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: what invented small unit did you use in the repeat box? Right: how do the two sides correspond in the symmetry box?",
+          "options": [
+            "Left: repeat",
+            "Right: symmetry"
+          ],
+          "explain": "Use your own trial boxes. Do not display unverified heritage pictures.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: how is repeat different from symmetry?",
+          "options": [],
+          "explain": "This is school practice and a school reference. Today you learn method only.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U2-L2": {
+      "id": "F3-U2-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "When you try a pattern of your own, which classroom methods may you use?",
+          "options": [
+            "Print, draw, or stick, using classroom ink, foam prints, simple stamps, or repeated coloured paper",
+            "You must photocopy an unverified mural and stick it down",
+            "Use the national flag or emblem as the unit",
+            "You may only try after visiting a museum"
+          ],
+          "answer": "Print, draw, or stick, using classroom ink, foam prints, simple stamps, or repeated coloured paper",
+          "explain": "The pattern strip should show repeat or symmetry. The unit should be your own design."
+        },
+        {
+          "type": "fill",
+          "question": "The small unit on the pattern strip should be ＿＿ design.",
+          "options": [],
+          "answer": "your own",
+          "explain": "Do not cut, paint over, or casually decorate with the national flag or emblem.",
+          "wordBank": [
+            "your own",
+            "the national flag",
+            "the national emblem",
+            "an unverified mural"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match trying a pattern of your own",
+          "options": [
+            "method",
+            "unit",
+            "organisation you should see",
+            "what not to do"
+          ],
+          "answer": {
+            "method": "print, draw, or stick",
+            "unit": "your own design",
+            "organisation you should see": "repeat or symmetry",
+            "what not to do": "do not use the flag or emblem as material, and do not treat an unverified picture as your work"
+          },
+          "explain": "Finish one pattern strip with classroom-friendly materials."
+        },
+        {
+          "type": "order",
+          "question": "Put the try-your-own-pattern steps in order.",
+          "options": [
+            "Design a small unit",
+            "Print, draw, or stick it into a strip",
+            "Check for repeat or symmetry, and check that national symbols were not used as material",
+            "Write one sentence on which method you used"
+          ],
+          "explain": "Design the unit, make the strip, then check and write.",
+          "answer": [
+            "Design a small unit",
+            "Print, draw, or stick it into a strip",
+            "Check for repeat or symmetry, and check that national symbols were not used as material",
+            "Write one sentence on which method you used"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own pattern strip. Left: how is the small unit your own design? Right: do you see repeat or symmetry on the strip?",
+          "options": [
+            "Left: your unit",
+            "Right: repeat or symmetry"
+          ],
+          "explain": "Use your own pattern strip. Do not fill empty slots with unverified pictures.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: did you print, draw, or stick, and how does the small unit show it is your own design?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U2-L3": {
+      "id": "F3-U2-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "Which sentence is the right way to respect cultural heritage today?",
+          "options": [
+            "Learn the method and try it yourself; if there is no verified picture, use your own sketch or the work already shown in this lesson, and do not pretend you have seen an authentic work",
+            "Treat a screenshot as your own work",
+            "Use the national flag or emblem as a pattern unit",
+            "Treat this lesson as a national-security slogan class"
+          ],
+          "answer": "Learn the method and try it yourself; if there is no verified picture, use your own sketch or the work already shown in this lesson, and do not pretend you have seen an authentic work",
+          "explain": "This is about serious learning and respect, not a slogan. If the teacher shows an official cultural-institution site, it is optional looking only."
+        },
+        {
+          "type": "fill",
+          "question": "Looking at your own pattern strip, value judgement should use criteria, such as whether the unit is your own design and whether the repeat is clear; do not ＿＿.",
+          "options": [],
+          "answer": "give a mark",
+          "explain": "Also write a first impression and a formal analysis.",
+          "wordBank": [
+            "give a mark",
+            "reserve white",
+            "put things back",
+            "wash brushes"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match ways of respecting cultural heritage",
+          "options": [
+            "learn the method",
+            "try it yourself",
+            "empty slots",
+            "official sites (optional)"
+          ],
+          "answer": {
+            "learn the method": "recognise organising methods such as repeat and symmetry",
+            "try it yourself": "make your own pattern in a classroom medium",
+            "empty slots": "leave unverified pictures empty; do not pretend you have seen an authentic work",
+            "official sites (optional)": "look only to learn about cultural care; do not treat a screenshot as your work"
+          },
+          "explain": "This is not a national-security specialist lesson, and not a slogan exercise."
+        },
+        {
+          "type": "order",
+          "question": "Put the heritage-respect closing steps in order.",
+          "options": [
+            "Look at your own pattern strip",
+            "Write a first impression and a formal analysis",
+            "Write a value judgement with criteria, not a mark",
+            "Write one concrete action: learn the method, try it yourself, and leave unverified slots empty"
+          ],
+          "explain": "Appreciate your own trial first, then write one concrete respectful action.",
+          "answer": [
+            "Look at your own pattern strip",
+            "Write a first impression and a formal analysis",
+            "Write a value judgement with criteria, not a mark",
+            "Write one concrete action: learn the method, try it yourself, and leave unverified slots empty"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: write one formal-analysis sentence about your own pattern strip. Right: write one concrete respectful action (learn the method, try it yourself, leave unverified slots empty).",
+          "options": [
+            "Left: formal analysis",
+            "Right: a concrete respectful action"
+          ],
+          "explain": "Keep the action concrete, not a slogan.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write three sentences about your own pattern strip: first impression, formal analysis, and value judgement. Add one more sentence: if there is no verified picture, I use your own sketch or the work already shown in this lesson.",
+          "options": [],
+          "explain": "This is school practice and a school reference. You do not need to compare marks. This is not a national-security specialist lesson.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U3-L1": {
+      "id": "F3-U3-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What do you do first in today's assemblage lesson?",
+          "options": [
+            "Choose at least three teacher-approved pieces and test two kinds of join",
+            "Use sharp, unclean, or unapproved objects",
+            "Finish a huge work at once",
+            "Students may use a glue gun freely"
+          ],
+          "answer": "Choose at least three teacher-approved pieces and test two kinds of join",
+          "explain": "Pieces can include cardboard, thick paper, a paper tube, or cloth scraps. Joins can be glue or tape, a slot, or string. A glue gun is for the teacher only."
+        },
+        {
+          "type": "fill",
+          "question": "A glue gun may be used only by the ＿＿.",
+          "options": [],
+          "answer": "teacher",
+          "explain": "Students test joins with glue, tape, a slot, or string.",
+          "wordBank": [
+            "teacher",
+            "any student freely",
+            "anyone",
+            "no one"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match choosing pieces and testing joins",
+          "options": [
+            "pieces you may choose",
+            "join tests",
+            "what not to use"
+          ],
+          "answer": {
+            "pieces you may choose": "teacher-approved cardboard, thick paper, or safe found objects",
+            "join tests": "glue or tape, a slot, or string",
+            "what not to use": "sharp, unclean, or unapproved objects"
+          },
+          "explain": "Write one sentence: which join is steadier, and why? Put scraps in the set box."
+        },
+        {
+          "type": "order",
+          "question": "Put the choose-and-test-join steps in order.",
+          "options": [
+            "Choose at least three approved pieces",
+            "Test at least two kinds of join",
+            "Compare which join is steadier",
+            "Write one sentence on why, and put scraps in the set box"
+          ],
+          "explain": "You do not need to finish a large work today.",
+          "answer": [
+            "Choose at least three approved pieces",
+            "Test at least two kinds of join",
+            "Compare which join is steadier",
+            "Write one sentence on why, and put scraps in the set box"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: which two joins did you try? Right: which is steadier, and why?",
+          "options": [
+            "Left: two joins",
+            "Right: the steadier one"
+          ],
+          "explain": "Use your own tests.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: which join is steadier, and why?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U3-L2": {
+      "id": "F3-U3-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What matters most when you assemble a small form that can stand?",
+          "options": [
+            "Use the steadier join you already tested so the work can stand by itself; bigger is not automatically better",
+            "It must be larger than a person",
+            "Students should use a glue gun continuously",
+            "It must be shaped like the national flag"
+          ],
+          "answer": "Use the steadier join you already tested so the work can stand by itself; bigger is not automatically better",
+          "explain": "Keep the steadier join from last lesson."
+        },
+        {
+          "type": "fill",
+          "question": "After you finish, test whether the work can ＿＿ by itself.",
+          "options": [],
+          "answer": "stand steadily",
+          "explain": "If it is not steady, adjust the join or the base.",
+          "wordBank": [
+            "stand steadily",
+            "fly up",
+            "go into a kiln",
+            "stick to the wall"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the assemblage requirements",
+          "options": [
+            "join",
+            "stability",
+            "size",
+            "safety"
+          ],
+          "answer": {
+            "join": "use the steadier one you already tested",
+            "stability": "it can stand by itself",
+            "size": "a small form is enough",
+            "safety": "the glue gun is for the teacher only; scraps go in the box"
+          },
+          "explain": "Write one sentence on how you made it stand."
+        },
+        {
+          "type": "order",
+          "question": "Put the assemble-and-stand steps in order.",
+          "options": [
+            "Choose the steadier join you already tested",
+            "Assemble one small form",
+            "Test whether it can stand by itself",
+            "Adjust if needed, and write one sentence on how you made it steady"
+          ],
+          "explain": "Assemble, test, then adjust and write.",
+          "answer": [
+            "Choose the steadier join you already tested",
+            "Assemble one small form",
+            "Test whether it can stand by itself",
+            "Adjust if needed, and write one sentence on how you made it steady"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own assemblage. Left: which join did you use? Right: how does it stand steadily?",
+          "options": [
+            "Left: the join",
+            "Right: how it stands"
+          ],
+          "explain": "Use your own work.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: how did you make this small form stand steadily?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U3-L3": {
+      "id": "F3-U3-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "How many angles should you use to record the assemblage?",
+          "options": [
+            "Two angles, such as front and side, or one plus a view from above",
+            "Only the most beautiful face",
+            "It must be a detailed illustration",
+            "Copy the angles in a a mark-only sheet"
+          ],
+          "answer": "Two angles, such as front and side, or one plus a view from above",
+          "explain": "Two records help you remember structure and joins. They do not need to be detailed illustrations."
+        },
+        {
+          "type": "fill",
+          "question": "After you change angle, write what you newly see, such as a ＿＿, a face that was hidden, or how the base takes the weight.",
+          "options": [],
+          "answer": "join",
+          "explain": "Newly seen details help you remember the assemblage.",
+          "wordBank": [
+            "join",
+            "a past paper",
+            "a streak",
+            "a prize star"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match ways of recording the assemblage",
+          "options": [
+            "angles",
+            "purpose of the record",
+            "storage"
+          ],
+          "answer": {
+            "angles": "two angles",
+            "purpose of the record": "remember structure and joins; not a detailed illustration",
+            "storage": "place the assemblage and both records in the process page"
+          },
+          "explain": "Draw or write from your own assemblage."
+        },
+        {
+          "type": "order",
+          "question": "Put the two-angle recording steps in order.",
+          "options": [
+            "Set your own assemblage steadily",
+            "Record it from the first angle",
+            "Change to the second angle and record again",
+            "Write what you newly see, and place the work and records in the process page"
+          ],
+          "explain": "Record both angles, then write and store.",
+          "answer": [
+            "Set your own assemblage steadily",
+            "Record it from the first angle",
+            "Change to the second angle and record again",
+            "Write what you newly see, and place the work and records in the process page"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own assemblage. Left: what structure do you see from the first angle? Right: what join or base do you newly see from the second angle?",
+          "options": [
+            "Left: first angle",
+            "Right: second angle"
+          ],
+          "explain": "Use your own work and records.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: after you change angle, what join or structure do you newly see?",
+          "options": [],
+          "explain": "This is school practice and a school reference. You do not need to compare marks.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U4-L1": {
+      "id": "F3-U4-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "When you use a viewfinder, what is the right order?",
+          "options": [
+            "Choose the frame first, then record: try closer, farther, and a horizontal or vertical frame",
+            "Shoot a pile of pictures first, and look later",
+            "You must photograph faces in secret",
+            "You must use a professional darkroom"
+          ],
+          "answer": "Choose the frame first, then record: try closer, farther, and a horizontal or vertical frame",
+          "explain": "Record each choice once: one photograph if the school allows it, otherwise a sketch. Focus on objects or the place."
+        },
+        {
+          "type": "fill",
+          "question": "A viewfinder helps you ＿＿, then record, instead of shooting everything you see.",
+          "options": [],
+          "answer": "choose first",
+          "explain": "Write one sentence: which frame makes the subject clearest, and why?",
+          "wordBank": [
+            "choose first",
+            "photograph in secret",
+            "hand in a past paper",
+            "stick on a national flag"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the viewfinder trials",
+          "options": [
+            "closer",
+            "farther",
+            "horizontal or vertical",
+            "subject"
+          ],
+          "answer": {
+            "closer": "the main subject fills more of the frame",
+            "farther": "you see more of the surroundings",
+            "horizontal or vertical": "the direction of the picture changes",
+            "subject": "focus on objects or the place; do not photograph faces in secret"
+          },
+          "explain": "Everyone prepares a cardboard viewfinder and a sketch as a fallback."
+        },
+        {
+          "type": "order",
+          "question": "Put the viewfinder steps in order.",
+          "options": [
+            "Look at the same object or corner through a cardboard viewfinder",
+            "Try closer, farther, and a horizontal or vertical frame",
+            "Record each choice once, as a photograph or a sketch",
+            "Write one sentence on which frame makes the subject clearest, and why"
+          ],
+          "explain": "Try frames, record them, then compare.",
+          "answer": [
+            "Look at the same object or corner through a cardboard viewfinder",
+            "Try closer, farther, and a horizontal or vertical frame",
+            "Record each choice once, as a photograph or a sketch",
+            "Write one sentence on which frame makes the subject clearest, and why"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: point to the frame that makes the subject clearest. Right: write why. Use your own record.",
+          "options": [
+            "Left: the clearest frame",
+            "Right: why"
+          ],
+          "explain": "Use your own photograph or sketch. Do not photograph faces in secret.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: which frame makes the subject clearest, and why?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U4-L2": {
+      "id": "F3-U4-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What is the right way to try three kinds of light?",
+          "options": [
+            "Record three kinds of light on the same set corner, for example nearer a window, backlight, and the room's usual light",
+            "Take lamps apart and stare at harsh sunlight",
+            "Change to a completely different place for each light",
+            "You must use professional studio lights"
+          ],
+          "answer": "Record three kinds of light on the same set corner, for example nearer a window, backlight, and the room's usual light",
+          "explain": "Do not take lamps apart, and do not stare at harsh sunlight. Record each light once."
+        },
+        {
+          "type": "fill",
+          "question": "Write one ＿＿: where is light and dark clearer, and how does the subject's outline change?",
+          "options": [],
+          "answer": "surface description",
+          "explain": "Write only the visible change in light, dark, and outline, not a big story.",
+          "wordBank": [
+            "surface description",
+            "a prize star",
+            "a past paper",
+            "a streak"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the light trial",
+          "options": [
+            "the same corner",
+            "examples of three lights",
+            "safety"
+          ],
+          "answer": {
+            "the same corner": "all three records look at the same set place",
+            "examples of three lights": "nearer a window, backlight, and the room's usual light",
+            "safety": "do not take lamps apart, and do not stare at harsh sunlight"
+          },
+          "explain": "Record each light once, as a photograph or a sketch."
+        },
+        {
+          "type": "order",
+          "question": "Put the three-kinds-of-light steps in order.",
+          "options": [
+            "Choose the same corner",
+            "Record three kinds of light separately",
+            "Compare changes in light, dark, and outline",
+            "Write one surface description"
+          ],
+          "explain": "Only the same place lets you compare the lights fairly.",
+          "answer": [
+            "Choose the same corner",
+            "Record three kinds of light separately",
+            "Compare changes in light, dark, and outline",
+            "Write one surface description"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own three records. Left: under one light, where is light and dark clearer? Right: under another light, how does the outline change?",
+          "options": [
+            "Left: one light",
+            "Right: another light"
+          ],
+          "explain": "Use your own records. Stay with the same corner.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one surface description: how do light, dark, or outline change under the three lights?",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U4-L3": {
+      "id": "F3-U4-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "How should a set of three frames share a small theme?",
+          "options": [
+            "The three frames should link together and talk about one narrow small theme",
+            "Three unrelated pictures are enough if the number is three",
+            "You must use a past-paper title",
+            "You must publish a face without agreement"
+          ],
+          "answer": "The three frames should link together and talk about one narrow small theme",
+          "explain": "You can organise that small theme through framing or light."
+        },
+        {
+          "type": "fill",
+          "question": "After you finish, write one formal-analysis sentence: did you mainly use ＿＿ or light to organise this small theme?",
+          "options": [],
+          "answer": "framing",
+          "explain": "Both framing and light can organise the set.",
+          "wordBank": [
+            "framing",
+            "a streak",
+            "only the title",
+            "a prize star"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the set of three frames",
+          "options": [
+            "number",
+            "link",
+            "organisation"
+          ],
+          "answer": {
+            "number": "three frames",
+            "link": "they share one narrow small theme",
+            "organisation": "use framing or light so the three help each other"
+          },
+          "explain": "Focus on objects or the place."
+        },
+        {
+          "type": "order",
+          "question": "Put the set-of-three-frames steps in order.",
+          "options": [
+            "Write one narrow small theme",
+            "Choose three frames using framing or light",
+            "Check that the three can link together",
+            "Write one formal-analysis sentence: did you mainly use framing or light?"
+          ],
+          "explain": "Name the theme, choose the frames, then write the analysis.",
+          "answer": [
+            "Write one narrow small theme",
+            "Choose three frames using framing or light",
+            "Check that the three can link together",
+            "Write one formal-analysis sentence: did you mainly use framing or light?"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: write the small theme of this set of three. Right: did you mainly organise it with framing or with light? Use your own set.",
+          "options": [
+            "Left: the small theme",
+            "Right: framing or light"
+          ],
+          "explain": "Use your own three records. Do not publish a face without agreement.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence naming the small theme of the three frames, then one formal-analysis sentence on how framing or light links them.",
+          "options": [],
+          "explain": "This is school practice and a school reference. You do not need to compare marks.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U5-L1": {
+      "id": "F3-U5-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What should you do first in today's map lesson?",
+          "options": [
+            "Write three theme questions about a shared place on campus or in the classroom, then choose the narrowest one",
+            "Draw a formal survey plan at once",
+            "Search and paste a famous artist's map yourself",
+            "Use the national flag or emblem as decorative stickers"
+          ],
+          "answer": "Write three theme questions about a shared place on campus or in the classroom, then choose the narrowest one",
+          "explain": "Use a teacher-drawn classroom shell as a guide. Leave unverified map artworks blank."
+        },
+        {
+          "type": "fill",
+          "question": "The three kinds of map language are a legend, a route, and a ＿＿.",
+          "options": [],
+          "answer": "highlight mark",
+          "explain": "Try a very simple plan sketch once. It does not need to look like a formal survey plan.",
+          "wordBank": [
+            "highlight mark",
+            "a prize-star list",
+            "a past-paper number",
+            "a school-name sticker"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the three kinds of map language",
+          "options": [
+            "legend",
+            "route",
+            "highlight mark"
+          ],
+          "answer": {
+            "legend": "symbols that show what each thing stands for",
+            "route": "how a person walks to a place",
+            "highlight mark": "one special place to notice"
+          },
+          "explain": "Try this on the teacher-drawn classroom shell. You do not need formal measurements."
+        },
+        {
+          "type": "order",
+          "question": "Put the theme-question and map-language steps in order.",
+          "options": [
+            "Write three theme questions about a shared place",
+            "Choose the narrowest one",
+            "Make a very simple plan sketch with a legend, a route, and a highlight mark",
+            "Check it against the teacher-drawn classroom shell, and leave unverified artworks blank"
+          ],
+          "explain": "Narrow the question first, then try the map language.",
+          "answer": [
+            "Write three theme questions about a shared place",
+            "Choose the narrowest one",
+            "Make a very simple plan sketch with a legend, a route, and a highlight mark",
+            "Check it against the teacher-drawn classroom shell, and leave unverified artworks blank"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: write the narrowest theme question you chose. Right: point to one legend item, one route, or one highlight mark on your sketch. Use your own simple plan.",
+          "options": [
+            "Left: the narrowest question",
+            "Right: one map-language item"
+          ],
+          "explain": "Use your own sketch. Use the teacher-drawn classroom shell as a guide, and do not paste unverified artworks.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write the one narrow theme question you chose, then one sentence on how a legend, a route, or a highlight mark helps you try it.",
+          "options": [],
+          "explain": "This is school practice and a school reference.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U5-L2": {
+      "id": "F3-U5-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "What must a finished campus or classroom mini-map include?",
+          "options": [
+            "At least two media you have already learned, plus a legend, at least one route, one highlight mark, and one arrangement that respects the site",
+            "Only national-flag or emblem stickers as decoration",
+            "Beauty alone is enough; the rest is optional",
+            "You must copy an unverified famous map"
+          ],
+          "answer": "At least two media you have already learned, plus a legend, at least one route, one highlight mark, and one arrangement that respects the site",
+          "explain": "Respecting the site can mean placing a display board where it can be moved, so it does not block a path. Keep the tone friendly."
+        },
+        {
+          "type": "fill",
+          "question": "An arrangement that respects the site can place a display board where it is ＿＿, so it does not block a path.",
+          "options": [],
+          "answer": "movable",
+          "explain": "A map can be interesting, for example 'how to walk to the quietest reading corner', but keep it friendly.",
+          "wordBank": [
+            "movable",
+            "a permanent road block",
+            "a national-flag sticker",
+            "a sealed window"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the parts a mini-map needs",
+          "options": [
+            "legend",
+            "route",
+            "highlight mark",
+            "respect the site"
+          ],
+          "answer": {
+            "legend": "show what each symbol stands for",
+            "route": "at least one line for how a person walks to a place",
+            "highlight mark": "mark one special place",
+            "respect the site": "for example a movable display board that does not block a path"
+          },
+          "explain": "Do not use the national flag or emblem as decorative stickers."
+        },
+        {
+          "type": "order",
+          "question": "Put the mini-map making steps in order.",
+          "options": [
+            "Choose at least two media you have already learned",
+            "Add a legend, one route, and one highlight mark",
+            "Add one arrangement that respects the site and does not block a path",
+            "Check that the national flag or emblem is not used as a sticker"
+          ],
+          "explain": "Put the map language in first, then check respect for the site and the prohibition.",
+          "answer": [
+            "Choose at least two media you have already learned",
+            "Add a legend, one route, and one highlight mark",
+            "Add one arrangement that respects the site and does not block a path",
+            "Check that the national flag or emblem is not used as a sticker"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own mini-map. Left: point to the legend, the route, or the highlight mark. Right: write how you respect the site and do not block a path.",
+          "options": [
+            "Left: one map-language item",
+            "Right: respect the site"
+          ],
+          "explain": "Use your own map. Do not use the national flag or emblem as decorative stickers.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write one sentence: how does your mini-map use a legend, a route, or a highlight mark so that people and the place meet in a friendly way, while you still respect the site?",
+          "options": [],
+          "explain": "This is school practice and a school reference. Keep it friendly.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U5-L3": {
+      "id": "F3-U5-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "When you talk about your own mini-map, what is the right approach?",
+          "options": [
+            "Write three sentences of overall impression, formal analysis, and value judgement, then one concrete hope linked to your design",
+            "Turn it into a vague slogan",
+            "Compare classmates' maps with marks",
+            "Treat this lesson as a national-security specialist subject"
+          ],
+          "answer": "Write three sentences of overall impression, formal analysis, and value judgement, then one concrete hope linked to your design",
+          "explain": "Judge by whether it is clear, whether paths are free, and whether the site is respected; do not give marks. This is not a national-security specialist subject."
+        },
+        {
+          "type": "fill",
+          "question": "The hope sentence should be concrete and linked to your design, not a vague ＿＿.",
+          "options": [],
+          "answer": "slogan",
+          "explain": "For example, you might hope a route helps people avoid bumping into each other when lessons change.",
+          "wordBank": [
+            "slogan",
+            "legend",
+            "route",
+            "highlight mark"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match three of the appreciation activities about your design",
+          "options": [
+            "overall impression",
+            "formal analysis",
+            "value judgement"
+          ],
+          "answer": {
+            "overall impression": "how the map feels at first look",
+            "formal analysis": "how the legend, route, and highlights are organised",
+            "value judgement": "is it clear, are paths free, is the site respected; do not give marks"
+          },
+          "explain": "After these three appreciation activities, write one concrete hope. The five appreciation activities are interrelated, and the order can be flexible. This is not an exam script. This is not a national-security specialist subject."
+        },
+        {
+          "type": "order",
+          "question": "Put the steps for talking about your own mini-map in order.",
+          "options": [
+            "Write an overall impression",
+            "Write a formal analysis: how the legend, route, and highlights are organised",
+            "Write a value judgement: clarity, free paths, and respect for the site",
+            "Then write one concrete hope linked to the design, and place it in the process record"
+          ],
+          "explain": "Write these three appreciation activities first, then the hope. The five appreciation activities are interrelated, and the order can be flexible. This is not an exam script. Do not give marks.",
+          "answer": [
+            "Write an overall impression",
+            "Write a formal analysis: how the legend, route, and highlights are organised",
+            "Write a value judgement: clarity, free paths, and respect for the site",
+            "Then write one concrete hope linked to the design, and place it in the process record"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Look at your own mini-map. Left: one formal-analysis sentence on how the legend, route, or highlights are organised. Right: one concrete hope linked to this design.",
+          "options": [
+            "Left: formal analysis",
+            "Right: a concrete hope"
+          ],
+          "explain": "Use your own map. Do not turn the hope into a vague slogan. This is not a national-security specialist subject.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Looking at your own mini-map, write one sentence each for three appreciation activities (overall impression, formal analysis, and value judgement), then one concrete hope that links back to the design and is not a slogan.",
+          "options": [],
+          "explain": "Do not give marks in the value judgement. This is school practice and a school reference. This is not a national-security specialist subject.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U6-L1": {
+      "id": "F3-U6-L1",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "When you look back at your visual diary or process pages, what is the right approach?",
+          "options": [
+            "List at least six records and sort them into done, not yet done, and gaps; write gaps in a concrete way",
+            "Only write 'not good enough', with no example",
+            "Compare page counts and marks with others",
+            "Treat this lesson as a senior portfolio review or SBA already"
+          ],
+          "answer": "List at least six records and sort them into done, not yet done, and gaps; write gaps in a concrete way",
+          "explain": "A gap might be 'the paper form still has no side sketch'. This is a way to organise, not a mark. This is not a senior portfolio review."
+        },
+        {
+          "type": "fill",
+          "question": "Write gaps in a concrete way, for example 'the paper form still has no side sketch'. Do not only write '＿＿'.",
+          "options": [],
+          "answer": "not good enough",
+          "explain": "Only a concrete gap shows what to mend next.",
+          "wordBank": [
+            "not good enough",
+            "already done",
+            "a process page",
+            "a visual diary"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the three look-back columns",
+          "options": [
+            "done",
+            "not yet done",
+            "gaps"
+          ],
+          "answer": {
+            "done": "records you have already finished",
+            "not yet done": "started, but not finished",
+            "gaps": "what is specifically missing, for example no side sketch yet"
+          },
+          "explain": "List at least six records. Do not compare page counts with others."
+        },
+        {
+          "type": "order",
+          "question": "Put the look-back steps in order.",
+          "options": [
+            "Open your visual diary or process pages",
+            "List at least six records",
+            "Sort them into done, not yet done, and gaps",
+            "Write each gap in a concrete way, for example which angle is missing"
+          ],
+          "explain": "List the records first, then sort them, then write concrete gaps.",
+          "answer": [
+            "Open your visual diary or process pages",
+            "List at least six records",
+            "Sort them into done, not yet done, and gaps",
+            "Write each gap in a concrete way, for example which angle is missing"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: point to one finished record in your own diary. Right: write one concrete gap (do not only write 'not good enough').",
+          "options": [
+            "Left: done",
+            "Right: a concrete gap"
+          ],
+          "explain": "Use your own process records. This is not a senior portfolio review.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "From your own visual diary, list at least six records, and give one example each of done, not yet done, and a concrete gap.",
+          "options": [],
+          "explain": "Gaps must be concrete. This is a way to organise, not a mark. This is school practice and a school reference. This is not a senior portfolio review.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U6-L2": {
+      "id": "F3-U6-L2",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "When you write the next step, what is the right approach?",
+          "options": [
+            "From the gap column, choose only the one item you can mend soonest; write the next step and the reason, and link the reason to a record you can see",
+            "Turn every gap into one huge plan at once",
+            "Only write 'keep drawing', with no reason",
+            "Start SBA at once"
+          ],
+          "answer": "From the gap column, choose only the one item you can mend soonest; write the next step and the reason, and link the reason to a record you can see",
+          "explain": "For example: 'The side sketch is missing, so I will add one angle first, and only then talk about whether the assemblage is steady.'"
+        },
+        {
+          "type": "fill",
+          "question": "From the gap column, ＿＿ you can mend soonest, then write the next step.",
+          "options": [],
+          "answer": "choose only one item",
+          "explain": "Do not try to mend every gap at once.",
+          "wordBank": [
+            "choose only one item",
+            "do all of them at once",
+            "hand in someone else's finished work",
+            "start SBA"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the next step and the reason",
+          "options": [
+            "next step",
+            "reason",
+            "what to avoid"
+          ],
+          "answer": {
+            "next step": "what I will do next",
+            "reason": "why this item first, linked to a record you can see",
+            "what to avoid": "only writing 'keep drawing', or trying to mend every gap at once"
+          },
+          "explain": "If there is time, you may start that small step and date it."
+        },
+        {
+          "type": "order",
+          "question": "Put the next-step-and-reason steps in order.",
+          "options": [
+            "Look back at the gap column",
+            "Choose only the one item you can mend soonest",
+            "Write the next step and a reason linked to a record",
+            "If there is time, start that small step and date it"
+          ],
+          "explain": "Choose one item first, then write clearly why.",
+          "answer": [
+            "Look back at the gap column",
+            "Choose only the one item you can mend soonest",
+            "Write the next step and a reason linked to a record",
+            "If there is time, start that small step and date it"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: write the one gap you chose. Right: write the next step and a reason linked to that record. Use your own look-back table.",
+          "options": [
+            "Left: one gap",
+            "Right: next step and reason"
+          ],
+          "explain": "Use your own records. Do not only write 'keep drawing'.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "From the gap column, choose only one item. Write the next step and a reason linked to a record you can see.",
+          "options": [],
+          "explain": "Do not only write 'keep drawing'. This is school practice and a school reference. Do not start SBA today.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    },
+    "F3-U6-L3": {
+      "id": "F3-U6-L3",
+      "quiz": [
+        {
+          "type": "mcq",
+          "question": "As you look towards senior visual arts, what should you take with you today?",
+          "options": [
+            "Methods and process records, such as the five appreciation activities, the four diary boxes, and trial-then-finish; do not start SBA today",
+            "Start an SBA portfolio at once",
+            "Compare marks with someone else's finished work or a mark-only sheet",
+            "Finish learning how a portfolio is built today"
+          ],
+          "answer": "Methods and process records, such as the five appreciation activities, the four diary boxes, and trial-then-finish; do not start SBA today",
+          "explain": "Senior visual arts still has three learning areas: visual arts knowledge, visual arts appreciation, and visual arts making. How a portfolio is built can be learned later."
+        },
+        {
+          "type": "fill",
+          "question": "The four visual-diary boxes are date, materials, observation, and ＿＿.",
+          "options": [],
+          "answer": "next step",
+          "explain": "What you take with you is a method, not an early start on formal assessment.",
+          "wordBank": [
+            "next step",
+            "someone else's finished work",
+            "a a mark-only sheet",
+            "SBA assessment"
+          ]
+        },
+        {
+          "type": "match",
+          "question": "Match the methods you can take with you",
+          "options": [
+            "five appreciation activities",
+            "four diary boxes",
+            "trial then finish"
+          ],
+          "answer": {
+            "five appreciation activities": "overall impression, surface description, formal analysis, interpretation of meaning, and value judgement",
+            "four diary boxes": "date, materials, observation, and next step",
+            "trial then finish": "try the medium and the method first, then make the finished piece"
+          },
+          "explain": "Do not start SBA today, and do not use real exam papers or mark-only sheets."
+        },
+        {
+          "type": "order",
+          "question": "Put today's closing steps in order.",
+          "options": [
+            "Write a short close: your steadiest classroom medium, and one theme direction you most want to develop",
+            "List three methods you will take with you",
+            "Copy the short close and the methods into the diary cover or first page",
+            "Remember clearly: do not start SBA today, and do not use real exam papers or mark-only sheets"
+          ],
+          "explain": "Take methods and process records with you. Formal assessment does not start early.",
+          "answer": [
+            "Write a short close: your steadiest classroom medium, and one theme direction you most want to develop",
+            "List three methods you will take with you",
+            "Copy the short close and the methods into the diary cover or first page",
+            "Remember clearly: do not start SBA today, and do not use real exam papers or mark-only sheets"
+          ]
+        },
+        {
+          "type": "dualRead",
+          "question": "Left: write your steadiest classroom medium. Right: list one method you will take with you (the five appreciation activities, the four diary boxes, or trial-then-finish).",
+          "options": [
+            "Left: the steadiest medium",
+            "Right: one method"
+          ],
+          "explain": "Use your own experience. Do not start SBA today.",
+          "answer": "On the left, write the form, step or structure you can see. On the right, write what you will try or record next. Use your own work or a classroom object. This is a school-practice reference, not a model essay."
+        },
+        {
+          "type": "short",
+          "question": "Write a short close: your steadiest classroom medium, and one theme direction you most want to develop. Then list three methods you will take with you.",
+          "options": [],
+          "explain": "Methods can include the five appreciation activities, the four diary boxes, and trial-then-finish. Do not start SBA today, and do not use real exam papers or mark-only sheets. This is school practice and a school reference. You do not need to compare marks.",
+          "answer": "Using your own work or a classroom object, first write what you can see, then write what you will do next. This is a school-practice reference, not a model essay."
+        }
+      ]
+    }
+  }
+}

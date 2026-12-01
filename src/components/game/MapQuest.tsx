@@ -6,6 +6,9 @@ import { useSen } from '../../context/SenContext'
 import { OTTER_CHEST_XP } from '../../game/otterMascot'
 import { isCommunityCaseLesson } from '../../game/communityCases'
 import { getF1Units } from '../../game/f1Demo'
+import { getF2Units } from '../../game/f2Demo'
+import { getF3Units } from '../../game/f3Demo'
+import { F2_SLIDE_IDS, F3_SLIDE_IDS, F4_IN_SCOPE_SLIDE_IDS, F5_SLIDE_IDS, F6_SLIDE_IDS } from '../../game/f2f6Slides'
 import { getF4Units } from '../../game/f4Demo'
 import { getF5Units } from '../../game/f5Demo'
 import { getF6Units } from '../../game/f6Demo'
@@ -52,6 +55,9 @@ import {
 import { InspectMapEntry } from '../InspectMapEntry'
 import { BiKey, BiSpan } from './BilingualText'
 import { F1QuestChip } from './F1QuestChip'
+import { F2QuestChip } from './F2QuestChip'
+import { F3QuestChip } from './F3QuestChip'
+import { InScopeSlidesEntry } from './InScopeSlidesEntry'
 import { F1SlidesEntry } from './F1SlidesEntry'
 import { F4SlidesEntry } from './F4SlidesEntry'
 import { LessonPlayer } from './LessonPlayer'
@@ -275,7 +281,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
     setChestPhase('offer')
   }
   const chrome = QUEST_CHROME[locale]
-  const yearUnits = form === 's1' ? getF1Units() : form === 's5' ? getF5Units() : form === 's6' ? getF6Units() : getF4Units()
+  const yearUnits = form === 's1' ? getF1Units() : form === 's2' ? getF2Units() : form === 's3' ? getF3Units() : form === 's5' ? getF5Units() : form === 's6' ? getF6Units() : getF4Units()
   const openYear = yearUnits.find((unit) => unit.id === openUnitId)
   const openLesson = openYear?.nodes.find((node) => node.id === lessonId) ?? null
   const spacing = questPathSpacing(pathWidth, bilingual)
@@ -363,6 +369,8 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         <div data-quest-grade-plate className="rounded-2xl border-2 border-[#0D9488] bg-[#FFF9E9] px-3 py-2.5">
           <QuestSectionSwitch form={form} onChoose={chooseForm} />
           <F1QuestChip form={form} onChoose={chooseForm} />
+          <F2QuestChip form={form} onChoose={chooseForm} />
+          <F3QuestChip form={form} onChoose={chooseForm} />
         </div>
         <div
           data-quest-chrome={folded ? 'folded' : 'open'}
@@ -418,13 +426,34 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         <HomeworkMapBody />
         <HomeworkMapInvite />
         {form === 's4' && !openYear ? (
-          <div className="mt-3">
+          <div className="mt-3 space-y-3">
             <F4SlidesEntry />
+            <InScopeSlidesEntry unitIds={F4_IN_SCOPE_SLIDE_IDS} />
           </div>
         ) : null}
         {form === 's1' && !openYear ? (
           <div className="mt-3">
             <F1SlidesEntry />
+          </div>
+        ) : null}
+        {form === 's2' && !openYear ? (
+          <div className="mt-3">
+            <InScopeSlidesEntry unitIds={F2_SLIDE_IDS} />
+          </div>
+        ) : null}
+        {form === 's3' && !openYear ? (
+          <div className="mt-3">
+            <InScopeSlidesEntry unitIds={F3_SLIDE_IDS} />
+          </div>
+        ) : null}
+        {form === 's5' && !openYear ? (
+          <div className="mt-3">
+            <InScopeSlidesEntry unitIds={F5_SLIDE_IDS} />
+          </div>
+        ) : null}
+        {form === 's6' && !openYear ? (
+          <div className="mt-3">
+            <InScopeSlidesEntry unitIds={F6_SLIDE_IDS} />
           </div>
         ) : null}
         {openYear ? (
@@ -526,7 +555,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         </>
         )}
         <div data-quest-follow className="mt-4 space-y-3">
-          {form === 's1' ? null : <InspectMapEntry grade={form === 's5' ? 'f5' : form === 's6' ? 'f6' : 'f4'} />}
+          {form === 's1' || form === 's2' || form === 's3' ? null : <InspectMapEntry grade={form === 's5' ? 'f5' : form === 's6' ? 'f6' : 'f4'} />}
         </div>
         <CommitmentFooter dataLine={t(isSupabaseConfigured ? 'app.footer.live' : 'app.footer.mock')} />
         </div>

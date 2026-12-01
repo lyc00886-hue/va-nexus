@@ -1,0 +1,64 @@
+{
+  "draftKind": "issued-f2-f3-content-soft-go-chip-copy-dec1-2611-s5",
+  "status": "issued-content-soft-go-awaiting-doc-qa",
+  "scope": "Form 2 and Form 3 chips only. Do not add Form 2 or Form 3 to the grade picker. No fold-interface or grade-picker interaction copy. Login control stays PREP. Form 1 chip copy is not changed here.",
+  "copy": {
+    "map.grade.f2": {
+      "zh-Hant": "中二",
+      "zh-Hans": "中二",
+      "en": "Form 2"
+    },
+    "map.chip.f2": {
+      "zh-Hant": "中二",
+      "zh-Hans": "中二",
+      "en": "Form 2"
+    },
+    "map.grade.f3": {
+      "zh-Hant": "中三",
+      "zh-Hans": "中三",
+      "en": "Form 3"
+    },
+    "map.chip.f3": {
+      "zh-Hant": "中三",
+      "zh-Hans": "中三",
+      "en": "Form 3"
+    },
+    "questFormS2": {
+      "id": "s2",
+      "chip": "S2",
+      "short": {
+        "zh-Hant": "中二",
+        "zh-Hans": "中二",
+        "en": "Form 2"
+      },
+      "name": {
+        "zh-Hant": "中二基礎",
+        "zh-Hans": "中二基础",
+        "en": "Form 2 foundations"
+      },
+      "nameNote": "Long name uses 基礎 / foundations, same pattern as issued Form 1, so it does not reuse the Form 4 tag 築基. Wiring of id s2 is later; this file is copy only. Do not add s2 to the grade picker."
+    },
+    "questFormS3": {
+      "id": "s3",
+      "chip": "S3",
+      "short": {
+        "zh-Hant": "中三",
+        "zh-Hans": "中三",
+        "en": "Form 3"
+      },
+      "name": {
+        "zh-Hant": "中三基礎",
+        "zh-Hans": "中三基础",
+        "en": "Form 3 foundations"
+      },
+      "nameNote": "Long name uses 基礎 / foundations, same pattern as issued Form 1, so it does not reuse the Form 4 tag 築基. Wiring of id s3 is later; this file is copy only. Do not add s3 to the grade picker."
+    }
+  },
+  "notInThisPack": [
+    "adding Form 2 or Form 3 to the grade picker",
+    "fold interface or grade-picker interaction",
+    "login control copy; login stays PREP",
+    "changes to the issued Form 1 chip copy",
+    "quest unit trees, node titles, or chest lines"
+  ]
+}

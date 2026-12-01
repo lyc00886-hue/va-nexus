@@ -1,0 +1,185 @@
+{
+  "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+  "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued",
+  "locale": "zh-Hans",
+  "note": "Content-fix draft of classroom cards. Awaiting Soft Content rematch; not issued.",
+  "sourceDraft": "/workspace/va-nexus-qa/edb-guide-corrected-copy-dec1-2611/map-lessons/f6-corrected.zh-Hans.json",
+  "sourceSha256": "47f350894c4065f0bcc895267624d83bcd9bf1a437a7bb4d23dafffe62c61c2e",
+  "units": [
+    {
+      "id": "F6-U1-ORIENT",
+      "title": "中六视艺起步：视觉日记与作品集整理",
+      "intro": "这个单元带你开始中六视艺。你会继续每周视觉日记，并用结构去检查与整理作品集。课堂只讲方法，不会放入学校行政程序或学年日程。",
+      "coverImage": "images/frames/classroom-object-frame.png",
+      "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F6-U1-L1",
+          "title": "中六起步：视觉日记与学习习惯",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "中六起步是把每周视觉日记继续下去，并把学习习惯写得具体：什么时候记、记多少、下周问什么。",
+            "一页仍然可以有速写、一句观察，以及一个未解问题。习惯是重复这三样，不是一次写很长。",
+            "记录留在课室，用已有材料就可以。",
+            "课堂只讲方法。日记慢慢记就可以。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "中六这一课视觉日记最主要的用途是？",
+              "options": [
+                "只背年份，其他不用看",
+                "整理已经做过的试验和决定，方便之后选页放入作品集",
+                "用来交真实试卷和只写分数",
+                "取代整份作品集"
+              ],
+              "answer": "整理已经做过的试验和决定，方便之后选页放入作品集",
+              "explain": "视觉日记用来整理已经做过的试验和决定。本课仍然是校内练习和学校参考。"
+            },
+            {
+              "type": "fill",
+              "question": "视觉日记页尾要写：下一步，和＿＿。",
+              "options": [],
+              "answer": "依据",
+              "explain": "依据讲你怎样决定下一步。不要只写「继续画」。",
+              "wordBank": [
+                "依据",
+                "分数",
+                "只背年份，其他不用看",
+                "只抄标题才算完成"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配对整理页三项",
+              "options": [
+                "已完成",
+                "未完成",
+                "缺口"
+              ],
+              "answer": {
+                "已完成": "已经做过和已经决定了的",
+                "未完成": "还没做完或还没决定",
+                "缺口": "还欠证据、试验或出处的位置"
+              },
+              "explain": "今天用一页整理，不必一次过重做全年。"
+            },
+            {
+              "type": "order",
+              "question": "把中六视觉日记整理步骤排好。",
+              "options": [
+                "列已完成",
+                "列未完成",
+                "列缺口",
+                "写下一步和依据"
+              ],
+              "explain": "三栏先写，再写下一步和依据。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左边写一个缺口。右边写下一步和依据。各写一句。",
+              "options": [
+                "缺口",
+                "下一步和依据"
+              ],
+              "explain": "课堂只练结构和方法，不会当成考试卷或只写分数。页尾注「校内练习 · 学校参考」。",
+              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L1.png",
+              "imageCredit": "自制 · VA-Nexus"
+            },
+            {
+              "type": "short",
+              "question": "完成一页整理：已完成、未完成、缺口，和下一步加依据。",
+              "options": [],
+              "explain": "这是校内练习和学校参考。课堂只练方法，不会当成考试卷或只写分数。"
+            }
+          ]
+        },
+        {
+          "id": "F6-U1-L2",
+          "title": "作品集检查与整理",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "作品集检查是用一份清单看自己有什么、缺什么：主题句、研究证据、媒介试验、作品／评赏页。",
+            "整理是把已有材料分组，不是填一份行政表格，也不是抄学年日程。",
+            "缺的一项只写一个补法，而且是课室做得到的。",
+            "课堂只讲方法，不会放入学校行政程序。"
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "作品集缺口检查，最主要是做什么？",
+              "options": [
+                "和同学比分数和名次",
+                "对着作品集两部分和六步，找出还欠的证据或步骤",
+                "交真实试卷取代缺口表",
+                "用只写分数填满所有空位"
+              ],
+              "answer": "对着作品集两部分和六步，找出还欠的证据或步骤",
+              "explain": "缺口检查是结构练习，不是官方评核。"
+            },
+            {
+              "type": "fill",
+              "question": "作品集两部分是研究工作簿，和四件（艺术作品／评赏研究）；四件里面至少一件要是＿＿。",
+              "options": [],
+              "answer": "艺术作品",
+              "explain": "检查时要确认至少一件是艺术作品。",
+              "wordBank": [
+                "艺术作品",
+                "只写分数",
+                "真实试卷",
+                "行政表格"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "配对作品集检查三项",
+              "options": [
+                "两部分",
+                "六步",
+                "下一步"
+              ],
+              "answer": {
+                "两部分": "研究工作簿，和四件（艺术作品／评赏研究）",
+                "六步": "主题探索、参考研究、草图发展、媒材试验、作品制作、反思评鉴",
+                "下一步": "最快可补的一项，和依据"
+              },
+              "explain": "六步锁定名称不要改。选一项最快可补，写依据。"
+            },
+            {
+              "type": "order",
+              "question": "把作品集缺口检查步骤排好。",
+              "options": [
+                "核对两部分齐不齐",
+                "核对至少一件是艺术作品",
+                "沿六步逐项标示完成、进行中或缺口",
+                "写最快可补的一项和依据"
+              ],
+              "explain": "先核对结构，再沿六步检查，最后写最快可补的一项和依据。"
+            },
+            {
+              "type": "dualRead",
+              "question": "左边写你选了哪一项最快可补。右边写依据。各写一句。",
+              "options": [
+                "最快可补的一项",
+                "依据"
+              ],
+              "explain": "课堂只练结构和方法，不会当成考试卷或只写分数。本课仍然是校内练习和学校参考。",
+              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L2.png",
+              "imageCredit": "自制 · VA-Nexus"
+            },
+            {
+              "type": "short",
+              "question": "完成缺口检查表，并写一句：最快可补的一项，和依据。",
+              "options": [],
+              "explain": "这是校内练习和学校参考。课堂只练方法，不会当成考试卷或只写分数。不要交真实试卷或只写分数。"
+            }
+          ]
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    }
+  ]
+}

@@ -1,0 +1,1528 @@
+{
+  "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+  "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued",
+  "locale": "en",
+  "note": "Content-fix draft of classroom cards. Awaiting Soft Content rematch; not issued.",
+  "sourceDraft": "/workspace/va-nexus-qa/edb-guide-corrected-copy-dec1-2611/map-lessons/f3-corrected.en.json",
+  "sourceSha256": "cde4730fae1bcdde59b859887fb4e2d2c8353710b46939abc67dcdecfa3c42c7",
+  "units": [
+    {
+      "id": "F3-U1-MIXED-MEDIA",
+      "title": "Combining Media: Trying Two Materials Together",
+      "intro": "This unit asks you to choose two classroom media you have already tried, first test how they can meet, then finish one small work.\n\nYou do not need every material at once. Two is enough. This is not public-exam training.\n\nThis is school practice and a school reference.",
+      "coverImage": "images/frames/classroom-object-frame.png",
+      "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F3-U1-L1",
+          "title": "A Join Test: How Two Materials Meet",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Choose two classroom media you have already tried. Make at least three join-test panels, for example: line then colour, colour then line, or a collage edge meeting watercolour or colour pencil.",
+            "Write one sentence: which join is clearest, and why? Record which material went first.",
+            "You do not need every material at once. Small trial panels are enough. Tidy up when you finish.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What do you do first in today's mixed-media lesson?",
+              "options": [
+                "Choose two classroom media you have already learnt, and make at least three join-test boxes",
+                "Use every material at once; more is always better",
+                "You must open an oil studio and a fashion workshop",
+                "You must copy an unverified masterpiece joining method"
+              ],
+              "answer": "Choose two classroom media you have already learnt, and make at least three join-test boxes",
+              "explain": "Examples: line then colour, colour then line, or a collage edge meeting watercolour or coloured pencil. Small trial boxes are enough."
+            },
+            {
+              "type": "fill",
+              "question": "In each join-test box, record the ＿＿ of the two materials.",
+              "options": [],
+              "answer": "order",
+              "explain": "Write one sentence: which join is clearest, and why?",
+              "wordBank": [
+                "order",
+                "a prize star",
+                "Only memorise years and skip everything else",
+                "only the title"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the join-test examples",
+              "options": [
+                "line then colour",
+                "colour then line",
+                "a collage edge meeting watercolour or coloured pencil"
+              ],
+              "answer": {
+                "line then colour": "the line goes down first, then the colour",
+                "colour then line": "the colour goes down first, then the line",
+                "a collage edge meeting watercolour or coloured pencil": "the paper edge meets another medium at the join"
+              },
+              "explain": "You do not need to use every material at once. Tidy up after use."
+            },
+            {
+              "type": "order",
+              "question": "Put the join-test steps in order.",
+              "options": [
+                "Choose two media you have already learnt",
+                "Make at least three boxes with different orders or joins",
+                "Compare which join is clearest",
+                "Write one sentence on why, then tidy the materials"
+              ],
+              "explain": "Test first, then compare and write."
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own three boxes. Left: which order did the clearest join use? Right: why is it clearer?",
+              "options": [
+                "Left: the clearest join",
+                "Right: why"
+              ],
+              "explain": "Use your own trial boxes."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: which join is clearest, and why? Include the order of the two materials.",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F3-U1-L2",
+          "title": "Finish One Small Work in Two Media",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Using the join method you chose, finish one small work. Keep the theme narrow: a classroom object, a small character, or a simple weather scene. The area does not need to be large.",
+            "If you need to change something, make one small adjustment only, and write down what you changed.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What is the right way to finish one small work in two media?",
+              "options": [
+                "Keep the clearer join from your trials and finish one small work",
+                "Suddenly switch to tools the class does not have",
+                "It must be bigger than everyone else's",
+                "Copy a a mark-only sheet exactly"
+              ],
+              "answer": "Keep the clearer join from your trials and finish one small work",
+              "explain": "Small is enough. What matters is that the two media still meet clearly."
+            },
+            {
+              "type": "fill",
+              "question": "When you finish, people should still see the two media clearly at the ＿＿.",
+              "options": [],
+              "answer": "join",
+              "explain": "The meeting place should still let both media be read clearly.",
+              "wordBank": [
+                "join",
+                "Only memorise years and skip everything else",
+                "only the title",
+                "Copy a full biography and stop there"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the focus of the small two-media work",
+              "options": [
+                "media",
+                "join",
+                "size"
+              ],
+              "answer": {
+                "media": "two classroom media you have already learnt",
+                "join": "keep the clearer join from your trials",
+                "size": "a small work is enough; bigger is not automatically better"
+              },
+              "explain": "Keep the trial boxes and the finished work together in the process record."
+            },
+            {
+              "type": "order",
+              "question": "Put the steps for finishing the small two-media work in order.",
+              "options": [
+                "Look back at the three join-test boxes",
+                "Choose the clearer join",
+                "Finish one small work",
+                "Place the trial boxes and the work in your process record"
+              ],
+              "explain": "Choose the join, finish the work, then store it."
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own small work. Left: name the two media. Right: how is the join still clear?",
+              "options": [
+                "Left: the two media",
+                "Right: the join"
+              ],
+              "explain": "Use your own work."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: where do the two media meet, and how is that join still clear?",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F3-U1-L3",
+          "title": "Write a Short Appreciation of the Combined Work",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Looking at your own small work, try to write one sentence for each of the five appreciation activities: overall impression, description of appearances, formal analysis, interpretation of meaning, and value judgement. You may move among them as needed. If time is short, write at least overall impression, formal analysis and value judgement. Formal analysis should mention how the two media meet.",
+            "Value judgement uses class criteria, for example whether the join is clear and whether the theme is narrow enough. Do not give a mark.",
+            "Place the trial panels, the work and the appreciation in your process record. This is not a public-exam script.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "When you write a short appreciation of the combined work, if time is short, which three appreciation activities should you write at least today?",
+              "options": [
+                "First impression, formal analysis, and value judgement (using criteria, not a mark)",
+                "Only giving a mark",
+                "Replace them with steps you invent yourself",
+                "You must hand in a a mark-only sheet"
+              ],
+              "answer": "First impression, formal analysis, and value judgement (using criteria, not a mark)",
+              "explain": "Formal analysis should talk about how the two media meet. Look at your own combined work. The five appreciation activities are interrelated, and the order can be flexible."
+            },
+            {
+              "type": "fill",
+              "question": "Formal analysis should especially talk about how the two media ＿＿.",
+              "options": [],
+              "answer": "meet",
+              "explain": "For example, the order, and whether the join is clear.",
+              "wordBank": [
+                "meet",
+                "chase a prize star",
+                "Only memorise years and skip everything else",
+                "stick on a national flag"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match three of the appreciation activities",
+              "options": [
+                "first impression",
+                "formal analysis",
+                "value judgement"
+              ],
+              "answer": {
+                "first impression": "the mood at first glance",
+                "formal analysis": "how the two media are organised and how they meet",
+                "value judgement": "use criteria such as whether the join is clear; do not give a mark"
+              },
+              "explain": "Write about your own combined work. The five appreciation activities are interrelated, and the order can be flexible."
+            },
+            {
+              "type": "order",
+              "question": "Put these three appreciation activities in one possible classroom order. The five activities are interrelated, and the order can be flexible.",
+              "options": [
+                "Look at your own combined work",
+                "Write a first impression",
+                "Write a formal analysis of how the media meet",
+                "Write a value judgement with criteria, not a mark"
+              ],
+              "explain": "Write the three steps in this order. The five appreciation activities are interrelated, and the order can be flexible."
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own combined work. Left: one formal-analysis sentence on how the two media meet. Right: one value judgement using criteria, not a mark.",
+              "options": [
+                "Left: formal analysis",
+                "Right: value judgement"
+              ],
+              "explain": "Use your own work."
+            },
+            {
+              "type": "short",
+              "question": "Looking at the combined work, write three sentences: first impression, formal analysis, and value judgement.",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare marks."
+            }
+          ]
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    },
+    {
+      "id": "F3-U2-HERITAGE-PATTERN",
+      "title": "Traditional Media and Patterns: Know, Respect, and Try Your Own",
+      "intro": "This unit helps you learn about traditional media and how patterns are organised, then try a repeat or symmetrical pattern of your own.\n\nIf a heritage name such as Dunhuang is mentioned, today you only record the name and the methods, for example repeat, symmetry and rhythm. If there is no verified artwork image, use your own sketch or the work already shown in this lesson; do not search for a picture and treat it as an authentic mural. Do not cut, colour over, or casually decorate the national flag or emblem as craft material.\n\nThis is school practice and a school reference. This is not a specialist national-security course.",
+      "coverImage": "images/pd/cma-1960.288.jpg",
+      "coverCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+      "lessons": [
+        {
+          "id": "F3-U2-L1",
+          "title": "Repeat and Symmetry: Meet the Methods First",
+          "coverImage": "images/pd/cma-1960.288.jpg",
+          "coverCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "cards": [
+            "Traditional patterns are often organised with repeat, symmetry and rhythm. “Cloud pattern,” for example, is a type of traditional motif that often uses curling, continuous shapes. Today you learn method only; no unverified heritage image is shown.",
+            "If a heritage name such as Dunhuang is mentioned, we record only the name and the method of the period, and leave empty slots empty. Do not search for a picture and treat it as an authentic mural.",
+            "Please find one repeat or a symmetry in the classroom, then draw two panels: one in which a small unit you invent is repeated at least three times, and one left-right symmetry.",
+            "Write one sentence: how is repeat different from symmetry?",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What methods do traditional patterns often use to organise a design?",
+              "options": [
+                "Repeat, symmetry, and rhythm; today you learn the methods only, and do not display unverified heritage pictures",
+                "You must copy an unverified mural",
+                "Use the national flag or emblem as the unit",
+                "Analyse relics with steps you invent yourself"
+              ],
+              "answer": "Repeat, symmetry, and rhythm; today you learn the methods only, and do not display unverified heritage pictures",
+              "explain": "If Dunhuang or another heritage name is mentioned, record the name and period method only, and leave picture slots empty. Cloud pattern is a type of traditional motif, often with curling, continuous forms."
+            },
+            {
+              "type": "fill",
+              "question": "When the same small unit appears at least three times in a row, the method is called ＿＿.",
+              "options": [],
+              "answer": "repeat",
+              "explain": "Symmetry is when the two sides correspond. The two methods are different.",
+              "wordBank": [
+                "repeat",
+                "a prize star",
+                "Only memorise years and skip everything else",
+                "Copy a full biography and stop there"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the pattern methods",
+              "options": [
+                "repeat",
+                "symmetry",
+                "cloud pattern",
+                "unverified pictures"
+              ],
+              "answer": {
+                "repeat": "a small unit you invent appears at least three times",
+                "symmetry": "the two sides correspond",
+                "cloud pattern": "a type of traditional motif, often curling and continuous",
+                "unverified pictures": "record the name and method only, leave slots empty, and do not search for an image as if it were an authentic mural"
+              },
+              "explain": "You can also find a repeat or a symmetry in the classroom."
+            },
+            {
+              "type": "order",
+              "question": "Put the meet-the-methods steps in order.",
+              "options": [
+                "Find a repeat or a symmetry in the classroom",
+                "Draw one box: invent a small unit and repeat it at least three times",
+                "Draw one box: make a left-right symmetry",
+                "Write one sentence on how repeat and symmetry differ; leave heritage picture slots empty"
+              ],
+              "explain": "Look first, try it yourself, then compare the two methods."
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: what invented small unit did you use in the repeat box? Right: how do the two sides correspond in the symmetry box?",
+              "options": [
+                "Left: repeat",
+                "Right: symmetry"
+              ],
+              "explain": "Use your own trial boxes. Do not display unverified heritage pictures."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: how is repeat different from symmetry?",
+              "options": [],
+              "explain": "This is school practice and a school reference. Today you learn method only."
+            }
+          ]
+        },
+        {
+          "id": "F3-U2-L2",
+          "title": "Try a Pattern of Your Own: Print, Draw, or Stick",
+          "coverImage": "images/pd/cma-1960.288.jpg",
+          "coverCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "cards": [
+            "With a stamp, a foam plate, ink, or coloured paper, turn a small unit you invented into a pattern band, or a surface that could continue. You may take inspiration from repeat, symmetry and rhythm, but please draw or cut it yourself. Do not copy an unverified image, and do not use the national flag or emblem as the unit.",
+            "Write one sentence of formal analysis: how does the unit repeat, how much space is left between, and is there symmetry?",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "When you try a pattern of your own, which classroom methods may you use?",
+              "options": [
+                "Print, draw, or stick, using classroom ink, foam prints, simple stamps, or repeated coloured paper",
+                "You must photocopy an unverified mural and stick it down",
+                "Use the national flag or emblem as the unit",
+                "You may only try after visiting a museum"
+              ],
+              "answer": "Print, draw, or stick, using classroom ink, foam prints, simple stamps, or repeated coloured paper",
+              "explain": "The pattern strip should show repeat or symmetry. The unit should be your own design."
+            },
+            {
+              "type": "fill",
+              "question": "The small unit on the pattern strip should be ＿＿ design.",
+              "options": [],
+              "answer": "your own",
+              "explain": "Do not cut, paint over, or casually decorate with the national flag or emblem.",
+              "wordBank": [
+                "your own",
+                "the national flag",
+                "the national emblem",
+                "an unverified mural"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match trying a pattern of your own",
+              "options": [
+                "method",
+                "unit",
+                "organisation you should see",
+                "what not to do"
+              ],
+              "answer": {
+                "method": "print, draw, or stick",
+                "unit": "your own design",
+                "organisation you should see": "repeat or symmetry",
+                "what not to do": "do not use the flag or emblem as material, and do not treat an unverified picture as your work"
+              },
+              "explain": "Finish one pattern strip with classroom-friendly materials."
+            },
+            {
+              "type": "order",
+              "question": "Put the try-your-own-pattern steps in order.",
+              "options": [
+                "Design a small unit",
+                "Print, draw, or stick it into a strip",
+                "Check for repeat or symmetry, and check that national symbols were not used as material",
+                "Write one sentence on which method you used"
+              ],
+              "explain": "Design the unit, make the strip, then check and write."
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own pattern strip. Left: how is the small unit your own design? Right: do you see repeat or symmetry on the strip?",
+              "options": [
+                "Left: your unit",
+                "Right: repeat or symmetry"
+              ],
+              "explain": "Use your own pattern strip. Do not fill empty slots with unverified pictures."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: did you print, draw, or stick, and how does the small unit show it is your own design?",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F3-U2-L3",
+          "title": "Respect Cultural Heritage: Method, Your Own Trial, Empty Slots Left Empty",
+          "coverImage": "images/pd/cma-1960.288.jpg",
+          "coverCredit": "Tripod Cauldron (Ding), 1200–1100 BCE, China, Shang dynasty, bronze · CC0 · https://clevelandart.org/art/1960.288",
+          "cards": [
+            "Looking at your own pattern band, write three sentences: overall impression, formal analysis, and value judgement (use criteria, for example whether the unit is your own design and whether the repeat is clear; do not give a mark).",
+            "Then write one concrete action: I learn the method and try it myself; if there is no verified image, I use your own sketch or the work already shown in this lesson and do not pretend I have seen an original.",
+            "This is careful learning and respect, not a slogan. This lesson is also not a specialist national-security course.",
+            "If the teacher shows an official cultural-institution website, treat it only as optional looking that helps you understand cultural conservation. Do not capture the screen and use it as your own work.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "Which sentence is the right way to respect cultural heritage today?",
+              "options": [
+                "Learn the method and try it yourself; if there is no verified picture, use your own sketch or the work already shown in this lesson, and do not pretend you have seen an authentic work",
+                "Treat a screenshot as your own work",
+                "Use the national flag or emblem as a pattern unit",
+                "Treat this lesson as a national-security slogan class"
+              ],
+              "answer": "Learn the method and try it yourself; if there is no verified picture, use your own sketch or the work already shown in this lesson, and do not pretend you have seen an authentic work",
+              "explain": "This is about serious learning and respect, not a slogan. If the teacher shows an official cultural-institution site, it is optional looking only."
+            },
+            {
+              "type": "fill",
+              "question": "Looking at your own pattern strip, value judgement should use criteria, such as whether the unit is your own design and whether the repeat is clear; do not ＿＿.",
+              "options": [],
+              "answer": "give a mark",
+              "explain": "Also write a first impression and a formal analysis.",
+              "wordBank": [
+                "give a mark",
+                "reserve white",
+                "put things back",
+                "wash brushes"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match ways of respecting cultural heritage",
+              "options": [
+                "learn the method",
+                "try it yourself",
+                "empty slots",
+                "official sites (optional)"
+              ],
+              "answer": {
+                "learn the method": "recognise organising methods such as repeat and symmetry",
+                "try it yourself": "make your own pattern in a classroom medium",
+                "empty slots": "leave unverified pictures empty; do not pretend you have seen an authentic work",
+                "official sites (optional)": "look only to learn about cultural care; do not treat a screenshot as your work"
+              },
+              "explain": "This is not a national-security specialist lesson, and not a slogan exercise."
+            },
+            {
+              "type": "order",
+              "question": "Put the heritage-respect closing steps in order.",
+              "options": [
+                "Look at your own pattern strip",
+                "Write a first impression and a formal analysis",
+                "Write a value judgement with criteria, not a mark",
+                "Write one concrete action: learn the method, try it yourself, and leave unverified slots empty"
+              ],
+              "explain": "Appreciate your own trial first, then write one concrete respectful action."
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: write one formal-analysis sentence about your own pattern strip. Right: write one concrete respectful action (learn the method, try it yourself, leave unverified slots empty).",
+              "options": [
+                "Left: formal analysis",
+                "Right: a concrete respectful action"
+              ],
+              "explain": "Keep the action concrete, not a slogan."
+            },
+            {
+              "type": "short",
+              "question": "Write three sentences about your own pattern strip: first impression, formal analysis, and value judgement. Add one more sentence: if there is no verified picture, I use your own sketch or the work already shown in this lesson.",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare marks. This is not a national-security specialist lesson."
+            }
+          ]
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    },
+    {
+      "id": "F3-U3-ASSEMBLAGE",
+      "title": "Assemblage: Cardboard, Paper, and Found Objects",
+      "intro": "This unit uses cardboard, paper and safe found objects for assemblage. Objects must be clean, free of sharp edges, and approved by the teacher.\n\nIf a glue gun is needed, only the teacher uses it. Keep the work small enough to finish in class.\n\nThis is school practice and a school reference.",
+      "coverImage": "images/frames/classroom-object-frame.png",
+      "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F3-U3-L1",
+          "title": "Choose Pieces and Test Joins",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Choose at least three teacher-approved materials, such as cardboard, thick paper, a paper tube or a cloth scrap. First test two joins: glue or tape, a slot, or a tied string.",
+            "Write one sentence: which join is steadier, and why? You do not need to finish a large work today.",
+            "Do not use anything sharp, unclean, or not yet approved. Put scraps in the set box.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What do you do first in today's assemblage lesson?",
+              "options": [
+                "Choose at least three teacher-approved pieces and test two kinds of join",
+                "Use sharp, unclean, or unapproved objects",
+                "Finish a huge work at once",
+                "Students may use a glue gun freely"
+              ],
+              "answer": "Choose at least three teacher-approved pieces and test two kinds of join",
+              "explain": "Pieces can include cardboard, thick paper, a paper tube, or cloth scraps. Joins can be glue or tape, a slot, or string. A glue gun is for the teacher only."
+            },
+            {
+              "type": "fill",
+              "question": "A glue gun may be used only by the ＿＿.",
+              "options": [],
+              "answer": "teacher",
+              "explain": "Students test joins with glue, tape, a slot, or string.",
+              "wordBank": [
+                "teacher",
+                "any student freely",
+                "anyone",
+                "no one"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match choosing pieces and testing joins",
+              "options": [
+                "pieces you may choose",
+                "join tests",
+                "what not to use"
+              ],
+              "answer": {
+                "pieces you may choose": "teacher-approved cardboard, thick paper, or safe found objects",
+                "join tests": "glue or tape, a slot, or string",
+                "what not to use": "sharp, unclean, or unapproved objects"
+              },
+              "explain": "Write one sentence: which join is steadier, and why? Put scraps in the set box."
+            },
+            {
+              "type": "order",
+              "question": "Put the choose-and-test-join steps in order.",
+              "options": [
+                "Choose at least three approved pieces",
+                "Test at least two kinds of join",
+                "Compare which join is steadier",
+                "Write one sentence on why, and put scraps in the set box"
+              ],
+              "explain": "You do not need to finish a large work today."
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: which two joins did you try? Right: which is steadier, and why?",
+              "options": [
+                "Left: two joins",
+                "Right: the steadier one"
+              ],
+              "explain": "Use your own tests."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: which join is steadier, and why?",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F3-U3-L2",
+          "title": "Assemble One Small Form That Can Stand",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Using at least three materials, finish one assemblage about palm-to-book size. A base first often helps. The theme may be a small house, a creature, an invented machine, or a pure structure.",
+            "Test gently whether it can stand. Carry it with both hands. If a glue gun is needed, ask the teacher to help; do not use it yourself.",
+            "Write one sentence: how do the three materials support each other?",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What matters most when you assemble a small form that can stand?",
+              "options": [
+                "Use the steadier join you already tested so the work can stand by itself; bigger is not automatically better",
+                "It must be larger than a person",
+                "Students should use a glue gun continuously",
+                "It must be shaped like the national flag"
+              ],
+              "answer": "Use the steadier join you already tested so the work can stand by itself; bigger is not automatically better",
+              "explain": "Keep the steadier join from last lesson."
+            },
+            {
+              "type": "fill",
+              "question": "After you finish, test whether the work can ＿＿ by itself.",
+              "options": [],
+              "answer": "stand steadily",
+              "explain": "If it is not steady, adjust the join or the base.",
+              "wordBank": [
+                "stand steadily",
+                "fly up",
+                "go into a kiln",
+                "stick to the wall"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the assemblage requirements",
+              "options": [
+                "join",
+                "stability",
+                "size",
+                "safety"
+              ],
+              "answer": {
+                "join": "use the steadier one you already tested",
+                "stability": "it can stand by itself",
+                "size": "a small form is enough",
+                "safety": "the glue gun is for the teacher only; scraps go in the box"
+              },
+              "explain": "Write one sentence on how you made it stand."
+            },
+            {
+              "type": "order",
+              "question": "Put the assemble-and-stand steps in order.",
+              "options": [
+                "Choose the steadier join you already tested",
+                "Assemble one small form",
+                "Test whether it can stand by itself",
+                "Adjust if needed, and write one sentence on how you made it steady"
+              ],
+              "explain": "Assemble, test, then adjust and write."
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own assemblage. Left: which join did you use? Right: how does it stand steadily?",
+              "options": [
+                "Left: the join",
+                "Right: how it stands"
+              ],
+              "explain": "Use your own work."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: how did you make this small form stand steadily?",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F3-U3-L3",
+          "title": "Record the Assemblage from Two Angles",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Looking at your assemblage, draw two angles. If the school allows photos, you may use two photographs of the work instead, and avoid faces without agreement. Write one sentence of formal analysis: how do the materials support each other, and where is space left open?",
+            "List the materials, and place the list with the sketches or photos in your process record.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "How many angles should you use to record the assemblage?",
+              "options": [
+                "Two angles, such as front and side, or one plus a view from above",
+                "Only the most beautiful face",
+                "It must be a detailed illustration",
+                "Copy the angles in a a mark-only sheet"
+              ],
+              "answer": "Two angles, such as front and side, or one plus a view from above",
+              "explain": "Two records help you remember structure and joins. They do not need to be detailed illustrations."
+            },
+            {
+              "type": "fill",
+              "question": "After you change angle, write what you newly see, such as a ＿＿, a face that was hidden, or how the base takes the weight.",
+              "options": [],
+              "answer": "join",
+              "explain": "Newly seen details help you remember the assemblage.",
+              "wordBank": [
+                "join",
+                "Only memorise years and skip everything else",
+                "Copy a full biography and stop there",
+                "a prize star"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match ways of recording the assemblage",
+              "options": [
+                "angles",
+                "purpose of the record",
+                "storage"
+              ],
+              "answer": {
+                "angles": "two angles",
+                "purpose of the record": "remember structure and joins; not a detailed illustration",
+                "storage": "place the assemblage and both records in the process page"
+              },
+              "explain": "Draw or write from your own assemblage."
+            },
+            {
+              "type": "order",
+              "question": "Put the two-angle recording steps in order.",
+              "options": [
+                "Set your own assemblage steadily",
+                "Record it from the first angle",
+                "Change to the second angle and record again",
+                "Write what you newly see, and place the work and records in the process page"
+              ],
+              "explain": "Record both angles, then write and store."
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own assemblage. Left: what structure do you see from the first angle? Right: what join or base do you newly see from the second angle?",
+              "options": [
+                "Left: first angle",
+                "Right: second angle"
+              ],
+              "explain": "Use your own work and records."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: after you change angle, what join or structure do you newly see?",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare marks."
+            }
+          ]
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    },
+    {
+      "id": "F3-U4-PHOTO",
+      "title": "Classroom Photography: Frame, Light, and a Small Set of Photos",
+      "intro": "This unit is about frame and light. If the school allows photography, the teacher will arrange the equipment. If not, a cardboard viewfinder plus sketches is equally valid.\n\nKeep places or objects as the main subject, and avoid clear faces without agreement. Do not publish unapproved photographs.\n\nThis is school practice and a school reference.",
+      "coverImage": "images/pd/cma-1984.166.jpg",
+      "coverCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+      "lessons": [
+        {
+          "id": "F3-U4-L1",
+          "title": "The Viewfinder: Choose, Then Record",
+          "coverImage": "images/pd/cma-1984.166.jpg",
+          "coverCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "cards": [
+            "With a cardboard viewfinder, look at the same object or corner in three frames: closer, farther, and either a horizontal or a vertical frame. Record each one: one photograph if the school allows it, or a sketch if not.",
+            "Write one sentence: which frame makes the main subject clearest, and why?",
+            "Keep objects or places as the main subject. Do not take secret photos of faces.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "When you use a viewfinder, what is the right order?",
+              "options": [
+                "Choose the frame first, then record: try closer, farther, and a horizontal or vertical frame",
+                "Shoot a pile of pictures first, and look later",
+                "You must photograph faces in secret",
+                "You must use a professional darkroom"
+              ],
+              "answer": "Choose the frame first, then record: try closer, farther, and a horizontal or vertical frame",
+              "explain": "Record each choice once: one photograph if the school allows it, otherwise a sketch. Focus on objects or the place."
+            },
+            {
+              "type": "fill",
+              "question": "A viewfinder helps you ＿＿, then record, instead of shooting everything you see.",
+              "options": [],
+              "answer": "choose first",
+              "explain": "Write one sentence: which frame makes the subject clearest, and why?",
+              "wordBank": [
+                "choose first",
+                "photograph in secret",
+                "Only memorise years and skip everything else",
+                "stick on a national flag"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the viewfinder trials",
+              "options": [
+                "closer",
+                "farther",
+                "horizontal or vertical",
+                "subject"
+              ],
+              "answer": {
+                "closer": "the main subject fills more of the frame",
+                "farther": "you see more of the surroundings",
+                "horizontal or vertical": "the direction of the picture changes",
+                "subject": "focus on objects or the place; do not photograph faces in secret"
+              },
+              "explain": "Everyone prepares a cardboard viewfinder and a sketch as a fallback."
+            },
+            {
+              "type": "order",
+              "question": "Put the viewfinder steps in order.",
+              "options": [
+                "Look at the same object or corner through a cardboard viewfinder",
+                "Try closer, farther, and a horizontal or vertical frame",
+                "Record each choice once, as a photograph or a sketch",
+                "Write one sentence on which frame makes the subject clearest, and why"
+              ],
+              "explain": "Try frames, record them, then compare."
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: point to the frame that makes the subject clearest. Right: write why. Use your own record.",
+              "options": [
+                "Left: the clearest frame",
+                "Right: why"
+              ],
+              "explain": "Use your own photograph or sketch. Do not photograph faces in secret."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: which frame makes the subject clearest, and why?",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F3-U4-L2",
+          "title": "Three Kinds of Light: The Same Corner",
+          "coverImage": "images/pd/cma-1984.166.jpg",
+          "coverCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "cards": [
+            "At the same set corner, record three kinds of light, for example nearer the window, backlit, and the classroom’s ordinary lamps. Do not take lamps apart, and do not stare at strong sun.",
+            "Record each kind of light once (a photo or a sketch). Write one sentence of description of appearances: where is light and dark clearer, and how does the outline of the main subject change?",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What is the right way to try three kinds of light?",
+              "options": [
+                "Record three kinds of light on the same set corner, for example nearer a window, backlight, and the room's usual light",
+                "Take lamps apart and stare at harsh sunlight",
+                "Change to a completely different place for each light",
+                "You must use professional studio lights"
+              ],
+              "answer": "Record three kinds of light on the same set corner, for example nearer a window, backlight, and the room's usual light",
+              "explain": "Do not take lamps apart, and do not stare at harsh sunlight. Record each light once."
+            },
+            {
+              "type": "fill",
+              "question": "Write one ＿＿: where is light and dark clearer, and how does the subject's outline change?",
+              "options": [],
+              "answer": "surface description",
+              "explain": "Write only the visible change in light, dark, and outline, not a big story.",
+              "wordBank": [
+                "surface description",
+                "a prize star",
+                "Only memorise years and skip everything else",
+                "Copy a full biography and stop there"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the light trial",
+              "options": [
+                "the same corner",
+                "examples of three lights",
+                "safety"
+              ],
+              "answer": {
+                "the same corner": "all three records look at the same set place",
+                "examples of three lights": "nearer a window, backlight, and the room's usual light",
+                "safety": "do not take lamps apart, and do not stare at harsh sunlight"
+              },
+              "explain": "Record each light once, as a photograph or a sketch."
+            },
+            {
+              "type": "order",
+              "question": "Put the three-kinds-of-light steps in order.",
+              "options": [
+                "Choose the same corner",
+                "Record three kinds of light separately",
+                "Compare changes in light, dark, and outline",
+                "Write one surface description"
+              ],
+              "explain": "Only the same place lets you compare the lights fairly."
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own three records. Left: under one light, where is light and dark clearer? Right: under another light, how does the outline change?",
+              "options": [
+                "Left: one light",
+                "Right: another light"
+              ],
+              "explain": "Use your own records. Stay with the same corner."
+            },
+            {
+              "type": "short",
+              "question": "Write one surface description: how do light, dark, or outline change under the three lights?",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F3-U4-L3",
+          "title": "A Set of Three Frames on One Small Theme",
+          "coverImage": "images/pd/cma-1984.166.jpg",
+          "coverCredit": "Julia Margaret Cameron — Queen of the May (1875), albumen print · CC0 · https://clevelandart.org/art/1984.166",
+          "cards": [
+            "From your records of frame and light, choose three pictures to make one set. Write a narrow theme question, for example: “At this windowsill, how do the edges of objects change in different light?” Put the three pictures in an order that makes sense.",
+            "Write one sentence of formal analysis: how do frame or light help you speak about this question?",
+            "Keep places or objects as the main subject. Do not publish unapproved photographs.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "How should a set of three frames share a small theme?",
+              "options": [
+                "The three frames should link together and talk about one narrow small theme",
+                "Three unrelated pictures are enough if the number is three",
+                "You must use a past-paper title",
+                "You must publish a face without agreement"
+              ],
+              "answer": "The three frames should link together and talk about one narrow small theme",
+              "explain": "You can organise that small theme through framing or light."
+            },
+            {
+              "type": "fill",
+              "question": "After you finish, write one formal-analysis sentence: did you mainly use ＿＿ or light to organise this small theme?",
+              "options": [],
+              "answer": "framing",
+              "explain": "Both framing and light can organise the set.",
+              "wordBank": [
+                "framing",
+                "Only memorise years and skip everything else",
+                "only the title",
+                "a prize star"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the set of three frames",
+              "options": [
+                "number",
+                "link",
+                "organisation"
+              ],
+              "answer": {
+                "number": "three frames",
+                "link": "they share one narrow small theme",
+                "organisation": "use framing or light so the three help each other"
+              },
+              "explain": "Focus on objects or the place."
+            },
+            {
+              "type": "order",
+              "question": "Put the set-of-three-frames steps in order.",
+              "options": [
+                "Write one narrow small theme",
+                "Choose three frames using framing or light",
+                "Check that the three can link together",
+                "Write one formal-analysis sentence: did you mainly use framing or light?"
+              ],
+              "explain": "Name the theme, choose the frames, then write the analysis."
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: write the small theme of this set of three. Right: did you mainly organise it with framing or with light? Use your own set.",
+              "options": [
+                "Left: the small theme",
+                "Right: framing or light"
+              ],
+              "explain": "Use your own three records. Do not publish a face without agreement."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence naming the small theme of the three frames, then one formal-analysis sentence on how framing or light links them.",
+              "options": [],
+              "explain": "This is school practice and a school reference. You do not need to compare marks."
+            }
+          ]
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    },
+    {
+      "id": "F3-U5-THEME-DESIGN",
+      "title": "Theme, Story, and a Small Campus Design",
+      "intro": "This unit asks you to make a small design for a campus or classroom area: a small map with a key and routes, about how people and places meet.\n\nThe design should keep walkways clear and treat the place with respect. This is not a slogan poster, and it is not a specialist national-security course.\n\nThis is school practice and a school reference.",
+      "coverImage": "images/frames/classroom-object-frame.png",
+      "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F3-U5-L1",
+          "title": "A Theme Question and Map Language",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Write three theme questions about a shared campus or classroom place, then choose the narrowest one. For example: “For a student first finding the visual arts room, which route blocks people least and is easiest to remember?”",
+            "Meet three kinds of map language: a key, a route, and a highlight mark. Try them on a very simple plan. It does not need to look like a measured survey.",
+            "The teacher may draw a classroom shell as a diagram. If there is no verified map artwork, use your own sketch or the work already shown in this lesson; do not search for a famous map and paste it.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What should you do first in today's map lesson?",
+              "options": [
+                "Write three theme questions about a shared place on campus or in the classroom, then choose the narrowest one",
+                "Draw a formal survey plan at once",
+                "Search and paste a famous artist's map yourself",
+                "Use the national flag or emblem as decorative stickers"
+              ],
+              "answer": "Write three theme questions about a shared place on campus or in the classroom, then choose the narrowest one",
+              "explain": "Use a teacher-drawn classroom shell as a guide. Leave unverified map artworks blank."
+            },
+            {
+              "type": "fill",
+              "question": "The three kinds of map language are a legend, a route, and a ＿＿.",
+              "options": [],
+              "answer": "highlight mark",
+              "explain": "Try a very simple plan sketch once. It does not need to look like a formal survey plan.",
+              "wordBank": [
+                "highlight mark",
+                "a prize-star list",
+                "a past-paper number",
+                "a school-name sticker"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the three kinds of map language",
+              "options": [
+                "legend",
+                "route",
+                "highlight mark"
+              ],
+              "answer": {
+                "legend": "symbols that show what each thing stands for",
+                "route": "how a person walks to a place",
+                "highlight mark": "one special place to notice"
+              },
+              "explain": "Try this on the teacher-drawn classroom shell. You do not need formal measurements."
+            },
+            {
+              "type": "order",
+              "question": "Put the theme-question and map-language steps in order.",
+              "options": [
+                "Write three theme questions about a shared place",
+                "Choose the narrowest one",
+                "Make a very simple plan sketch with a legend, a route, and a highlight mark",
+                "Check it against the teacher-drawn classroom shell, and leave unverified artworks blank"
+              ],
+              "explain": "Narrow the question first, then try the map language."
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: write the narrowest theme question you chose. Right: point to one legend item, one route, or one highlight mark on your sketch. Use your own simple plan.",
+              "options": [
+                "Left: the narrowest question",
+                "Right: one map-language item"
+              ],
+              "explain": "Use your own sketch. Use the teacher-drawn classroom shell as a guide, and do not paste unverified artworks."
+            },
+            {
+              "type": "short",
+              "question": "Write the one narrow theme question you chose, then one sentence on how a legend, a route, or a highlight mark helps you try it.",
+              "options": [],
+              "explain": "This is school practice and a school reference."
+            }
+          ]
+        },
+        {
+          "id": "F3-U5-L2",
+          "title": "Finish a Small Campus Map in Mixed Media",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Using at least two media you have already tried, finish one small campus or classroom map. It should include a key, at least one route, one highlight, and one respectful arrangement, for example a movable display that does not block the walkway.",
+            "The map is about how people and places meet. It can be playful, for example “how to reach the quietest reading corner.” Please keep it kind, and do not use the national flag or emblem as a decorative sticker.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What must a finished campus or classroom mini-map include?",
+              "options": [
+                "At least two media you have already learned, plus a legend, at least one route, one highlight mark, and one arrangement that respects the site",
+                "Only national-flag or emblem stickers as decoration",
+                "Beauty alone is enough; the rest is optional",
+                "You must copy an unverified famous map"
+              ],
+              "answer": "At least two media you have already learned, plus a legend, at least one route, one highlight mark, and one arrangement that respects the site",
+              "explain": "Respecting the site can mean placing a display board where it can be moved, so it does not block a path. Keep the tone friendly."
+            },
+            {
+              "type": "fill",
+              "question": "An arrangement that respects the site can place a display board where it is ＿＿, so it does not block a path.",
+              "options": [],
+              "answer": "movable",
+              "explain": "A map can be interesting, for example 'how to walk to the quietest reading corner', but keep it friendly.",
+              "wordBank": [
+                "movable",
+                "a permanent road block",
+                "a national-flag sticker",
+                "a sealed window"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the parts a mini-map needs",
+              "options": [
+                "legend",
+                "route",
+                "highlight mark",
+                "respect the site"
+              ],
+              "answer": {
+                "legend": "show what each symbol stands for",
+                "route": "at least one line for how a person walks to a place",
+                "highlight mark": "mark one special place",
+                "respect the site": "for example a movable display board that does not block a path"
+              },
+              "explain": "Do not use the national flag or emblem as decorative stickers."
+            },
+            {
+              "type": "order",
+              "question": "Put the mini-map making steps in order.",
+              "options": [
+                "Choose at least two media you have already learned",
+                "Add a legend, one route, and one highlight mark",
+                "Add one arrangement that respects the site and does not block a path",
+                "Check that the national flag or emblem is not used as a sticker"
+              ],
+              "explain": "Put the map language in first, then check respect for the site and the prohibition."
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own mini-map. Left: point to the legend, the route, or the highlight mark. Right: write how you respect the site and do not block a path.",
+              "options": [
+                "Left: one map-language item",
+                "Right: respect the site"
+              ],
+              "explain": "Use your own map. Do not use the national flag or emblem as decorative stickers."
+            },
+            {
+              "type": "short",
+              "question": "Write one sentence: how does your mini-map use a legend, a route, or a highlight mark so that people and the place meet in a friendly way, while you still respect the site?",
+              "options": [],
+              "explain": "This is school practice and a school reference. Keep it friendly."
+            }
+          ]
+        },
+        {
+          "id": "F3-U5-L3",
+          "title": "Talk About Your Design: A Short Appreciation and One Hope",
+          "coverImage": "images/frames/classroom-object-frame.png",
+          "coverCredit": "課室物件框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Looking at your own small map, write three sentences: overall impression; formal analysis (how the key, route and highlight are organised); and value judgement (use criteria: is it clear, is it easy to move through, and does it respect the place; do not give a mark).",
+            "Then write one concrete hope for campus life that connects back to your design, for example hoping a route lets classes change rooms without colliding. Keep it concrete. Do not turn it into a vague slogan.",
+            "Place the question, the map, the appreciation and the hope in your process record.",
+            "This is school practice and a school reference. You do not need to compare marks with others. This is not a specialist national-security course."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "When you talk about your own mini-map, what is the right approach?",
+              "options": [
+                "Write three sentences of overall impression, formal analysis, and value judgement, then one concrete hope linked to your design",
+                "Turn it into a vague slogan",
+                "Compare classmates' maps with marks",
+                "Treat this lesson as a national-security specialist subject"
+              ],
+              "answer": "Write three sentences of overall impression, formal analysis, and value judgement, then one concrete hope linked to your design",
+              "explain": "Judge by whether it is clear, whether paths are free, and whether the site is respected; do not give marks. This is not a national-security specialist subject."
+            },
+            {
+              "type": "fill",
+              "question": "The hope sentence should be concrete and linked to your design, not a vague ＿＿.",
+              "options": [],
+              "answer": "slogan",
+              "explain": "For example, you might hope a route helps people avoid bumping into each other when lessons change.",
+              "wordBank": [
+                "slogan",
+                "legend",
+                "route",
+                "highlight mark"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match three of the appreciation activities about your design",
+              "options": [
+                "overall impression",
+                "formal analysis",
+                "value judgement"
+              ],
+              "answer": {
+                "overall impression": "how the map feels at first look",
+                "formal analysis": "how the legend, route, and highlights are organised",
+                "value judgement": "is it clear, are paths free, is the site respected; do not give marks"
+              },
+              "explain": "After these three appreciation activities, write one concrete hope. The five appreciation activities are interrelated, and the order can be flexible. This is not an exam script. This is not a national-security specialist subject."
+            },
+            {
+              "type": "order",
+              "question": "Put the steps for talking about your own mini-map in order.",
+              "options": [
+                "Write an overall impression",
+                "Write a formal analysis: how the legend, route, and highlights are organised",
+                "Write a value judgement: clarity, free paths, and respect for the site",
+                "Then write one concrete hope linked to the design, and place it in the process record"
+              ],
+              "explain": "Write these three appreciation activities first, then the hope. The five appreciation activities are interrelated, and the order can be flexible. This is not an exam script. Do not give marks.",
+              "answer": [
+                "Write an overall impression",
+                "Write a formal analysis: how the legend, route, and highlights are organised",
+                "Write a value judgement: clarity, free paths, and respect for the site",
+                "Then write one concrete hope linked to the design, and place it in the process record"
+              ]
+            },
+            {
+              "type": "dualRead",
+              "question": "Look at your own mini-map. Left: one formal-analysis sentence on how the legend, route, or highlights are organised. Right: one concrete hope linked to this design.",
+              "options": [
+                "Left: formal analysis",
+                "Right: a concrete hope"
+              ],
+              "explain": "Use your own map. Do not turn the hope into a vague slogan. This is not a national-security specialist subject."
+            },
+            {
+              "type": "short",
+              "question": "Looking at your own mini-map, write one sentence each for three appreciation activities (overall impression, formal analysis, and value judgement), then one concrete hope that links back to the design and is not a slogan.",
+              "options": [],
+              "explain": "Do not give marks in the value judgement. This is school practice and a school reference. This is not a national-security specialist subject."
+            }
+          ]
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    },
+    {
+      "id": "F3-U6-PROCESS",
+      "title": "Organising Process: An Upgraded Visual Diary (Not SBA)",
+      "intro": "This unit helps you upgrade your junior process record: see what you have already done, what is still missing, and what to do next.\n\nThis remains school practice and a school reference. It does not become a senior portfolio assessment, and it will not use real exam papers or mark-only sheets.\n\nThis is school practice and a school reference.",
+      "coverImage": "images/frames/student-sketch-frame.png",
+      "coverCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+      "lessons": [
+        {
+          "id": "F3-U6-L1",
+          "title": "Look Back: Done, Not Yet Done, and Gaps",
+          "coverImage": "images/frames/student-sketch-frame.png",
+          "coverCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Look through your visual diary or process pages and list at least six records. Sort them into three columns: done, not yet done, and gaps. Keep gaps concrete, for example “the paper form has no side-view sketch,” not only “not good enough.”",
+            "This is a method for organising. It is not a mark, and it is not a contest over how many pages anyone has. This is not a senior portfolio assessment.",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "When you look back at your visual diary or process pages, what is the right approach?",
+              "options": [
+                "List at least six records and sort them into done, not yet done, and gaps; write gaps in a concrete way",
+                "Only write 'not good enough', with no example",
+                "Compare page counts and marks with others",
+                "Treat this lesson as a senior portfolio review or SBA already"
+              ],
+              "answer": "List at least six records and sort them into done, not yet done, and gaps; write gaps in a concrete way",
+              "explain": "A gap might be 'the paper form still has no side sketch'. This is a way to organise, not a mark. This is not a senior portfolio review."
+            },
+            {
+              "type": "fill",
+              "question": "Write gaps in a concrete way, for example 'the paper form still has no side sketch'. Do not only write '＿＿'.",
+              "options": [],
+              "answer": "not good enough",
+              "explain": "Only a concrete gap shows what to mend next.",
+              "wordBank": [
+                "not good enough",
+                "already done",
+                "a process page",
+                "a visual diary"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the three look-back columns",
+              "options": [
+                "done",
+                "not yet done",
+                "gaps"
+              ],
+              "answer": {
+                "done": "records you have already finished",
+                "not yet done": "started, but not finished",
+                "gaps": "what is specifically missing, for example no side sketch yet"
+              },
+              "explain": "List at least six records. Do not compare page counts with others."
+            },
+            {
+              "type": "order",
+              "question": "Put the look-back steps in order.",
+              "options": [
+                "Open your visual diary or process pages",
+                "List at least six records",
+                "Sort them into done, not yet done, and gaps",
+                "Write each gap in a concrete way, for example which angle is missing"
+              ],
+              "explain": "List the records first, then sort them, then write concrete gaps."
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: point to one finished record in your own diary. Right: write one concrete gap (do not only write 'not good enough').",
+              "options": [
+                "Left: done",
+                "Right: a concrete gap"
+              ],
+              "explain": "Use your own process records. This is not a senior portfolio review."
+            },
+            {
+              "type": "short",
+              "question": "From your own visual diary, list at least six records, and give one example each of done, not yet done, and a concrete gap.",
+              "options": [],
+              "explain": "Gaps must be concrete. This is a way to organise, not a mark. This is school practice and a school reference. This is not a senior portfolio review."
+            }
+          ]
+        },
+        {
+          "id": "F3-U6-L2",
+          "title": "Next Step and the Reason",
+          "coverImage": "images/frames/student-sketch-frame.png",
+          "coverCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "From the gap column, choose the one item that can be filled soonest. Choose one item only.",
+            "Write what you will do next, and the reason. The reason should connect back to a record you can see, for example: “The side-view sketch is missing, so I will add one angle before I talk about whether the assemblage is steady.” Do not write only “keep drawing.”",
+            "This is school practice and a school reference."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "When you write the next step, what is the right approach?",
+              "options": [
+                "From the gap column, choose only the one item you can mend soonest; write the next step and the reason, and link the reason to a record you can see",
+                "Turn every gap into one huge plan at once",
+                "Only write 'keep drawing', with no reason",
+                "Start SBA at once"
+              ],
+              "answer": "From the gap column, choose only the one item you can mend soonest; write the next step and the reason, and link the reason to a record you can see",
+              "explain": "For example: 'The side sketch is missing, so I will add one angle first, and only then talk about whether the assemblage is steady.'"
+            },
+            {
+              "type": "fill",
+              "question": "From the gap column, ＿＿ you can mend soonest, then write the next step.",
+              "options": [],
+              "answer": "choose only one item",
+              "explain": "Do not try to mend every gap at once.",
+              "wordBank": [
+                "choose only one item",
+                "do all of them at once",
+                "Only memorise years and skip everything else",
+                "start SBA"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the next step and the reason",
+              "options": [
+                "next step",
+                "reason",
+                "what to avoid"
+              ],
+              "answer": {
+                "next step": "what I will do next",
+                "reason": "why this item first, linked to a record you can see",
+                "what to avoid": "only writing 'keep drawing', or trying to mend every gap at once"
+              },
+              "explain": "If there is time, you may start that small step and date it."
+            },
+            {
+              "type": "order",
+              "question": "Put the next-step-and-reason steps in order.",
+              "options": [
+                "Look back at the gap column",
+                "Choose only the one item you can mend soonest",
+                "Write the next step and a reason linked to a record",
+                "If there is time, start that small step and date it"
+              ],
+              "explain": "Choose one item first, then write clearly why."
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: write the one gap you chose. Right: write the next step and a reason linked to that record. Use your own look-back table.",
+              "options": [
+                "Left: one gap",
+                "Right: next step and reason"
+              ],
+              "explain": "Use your own records. Do not only write 'keep drawing'."
+            },
+            {
+              "type": "short",
+              "question": "From the gap column, choose only one item. Write the next step and a reason linked to a record you can see.",
+              "options": [],
+              "explain": "Do not only write 'keep drawing'. This is school practice and a school reference. Do not start SBA today."
+            }
+          ]
+        },
+        {
+          "id": "F3-U6-L3",
+          "title": "Towards Senior Visual Arts: Take the Method, Do Not Bring Assessment Forward",
+          "coverImage": "images/frames/student-sketch-frame.png",
+          "coverCredit": "學生素描框 · VA-Nexus 自制課堂框 · 自制 · VA-Nexus",
+          "cards": [
+            "Write a short close: the classroom medium you feel most sure about, and one theme direction you would like to develop further. Then list three methods you will take with you, for example: the five appreciation activities, the four visual-diary boxes (date, materials, observation, next step), and testing before finishing.",
+            "Senior visual arts still has three learning areas: visual arts knowledge, visual arts appreciation, and visual arts making. How a portfolio is built can be learned later. Today you do not start SBA, and you will not use real exam papers or mark-only sheets. What you take with you now is method and a process record.",
+            "This is school practice and a school reference. You do not need to compare marks with others."
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "As you look towards senior visual arts, what should you take with you today?",
+              "options": [
+                "Methods and process records, such as the five appreciation activities, the four diary boxes, and trial-then-finish; do not start SBA today",
+                "Start an SBA portfolio at once",
+                "Only memorise years and skip everything else",
+                "Finish learning how a portfolio is built today"
+              ],
+              "answer": "Methods and process records, such as the five appreciation activities, the four diary boxes, and trial-then-finish; do not start SBA today",
+              "explain": "Senior visual arts still has three learning areas: visual arts knowledge, visual arts appreciation, and visual arts making. How a portfolio is built can be learned later."
+            },
+            {
+              "type": "fill",
+              "question": "The four visual-diary boxes are date, materials, observation, and ＿＿.",
+              "options": [],
+              "answer": "next step",
+              "explain": "What you take with you is a method, not an early start on formal assessment.",
+              "wordBank": [
+                "next step",
+                "Only memorise years and skip everything else",
+                "a a mark-only sheet",
+                "SBA assessment"
+              ]
+            },
+            {
+              "type": "match",
+              "question": "Match the methods you can take with you",
+              "options": [
+                "five appreciation activities",
+                "four diary boxes",
+                "trial then finish"
+              ],
+              "answer": {
+                "five appreciation activities": "overall impression, surface description, formal analysis, interpretation of meaning, and value judgement",
+                "four diary boxes": "date, materials, observation, and next step",
+                "trial then finish": "try the medium and the method first, then make the finished piece"
+              },
+              "explain": "Do not start SBA today, and do not use formal exam paper or a mark-only sheets."
+            },
+            {
+              "type": "order",
+              "question": "Put today's closing steps in order.",
+              "options": [
+                "Write a short close: your steadiest classroom medium, and one theme direction you most want to develop",
+                "List three methods you will take with you",
+                "Copy the short close and the methods into the diary cover or first page",
+                "Only memorise years and skip everything else"
+              ],
+              "explain": "Take methods and process records with you. Formal assessment does not start early."
+            },
+            {
+              "type": "dualRead",
+              "question": "Left: write your steadiest classroom medium. Right: list one method you will take with you (the five appreciation activities, the four diary boxes, or trial-then-finish).",
+              "options": [
+                "Left: the steadiest medium",
+                "Right: one method"
+              ],
+              "explain": "Use your own experience. Do not start SBA today."
+            },
+            {
+              "type": "short",
+              "question": "Write a short close: your steadiest classroom medium, and one theme direction you most want to develop. Then list three methods you will take with you.",
+              "options": [],
+              "explain": "Methods can include the five appreciation activities, the four diary boxes, and trial-then-finish. Do not start SBA today, and do not use formal exam paper or a mark-only sheets. This is school practice and a school reference. You do not need to compare marks."
+            }
+          ]
+        }
+      ],
+      "draftKind": "f2-f6-content-fix-dec1-2611-draft",
+      "status": "content-fix-draft-awaiting-soft-content-rematch-not-issued"
+    }
+  ]
+}
