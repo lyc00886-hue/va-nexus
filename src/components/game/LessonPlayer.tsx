@@ -4,7 +4,7 @@ import { useGame, type FinishOutcome } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
 import { useSenSupport } from '../../context/SenSupportContext'
 import { getUnits } from '../../game/curriculum'
-import { getF4Units } from '../../game/f4Demo'
+import { f4ContentPack, getF4Units } from '../../game/f4Demo'
 import { getMediaUnits } from '../../game/mediaIntro'
 import {
   HILL_BROCHURE_URL,
@@ -481,7 +481,7 @@ export function LessonPlayer({
     ? critiqueSentenceFor(
         lesson.id,
         (key) => t(key),
-        verifiedAppreciationList(contentJson<AppreciationPack>('f4-demo'), contentJson<AppreciationPack>('f5-demo')),
+        verifiedAppreciationList(f4ContentPack() as AppreciationPack, contentJson<AppreciationPack>('f5-demo')),
       )
     : ''
   const critiqueOpen = Boolean(feedback) && critiqueLine.length > 0 && question?.type === 'dualRead' && !licenceFace

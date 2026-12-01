@@ -1,17 +1,22 @@
 {
+  "draftKind": "corrected-in-map-lessons-cards-and-quizzes",
+  "status": "content-draft-only-s2-not-issued",
+  "liveBaseSha": "6ec340464971c06e2beca6b472aa18bec3e7ea67",
+  "locale": "zh-Hans",
+  "note": "s2 content-correction copy of F6. Homemade VA-Nexus covers and self-made dual-read images left empty (licence not independently verified). F6-U3-L4 Wu Bin remains name-only with no artwork image (TO VERIFY not lifted). No Soft GO, typography PASS, branch, PR, or deploy.",
   "units": [
     {
       "id": "F6-U1-ORIENT",
       "title": "中六视艺起步：视觉日记与作品集整理",
       "intro": "这个单元带你开始中六视艺。你会继续每周视觉日记，并用结构去检查与整理作品集。课堂只讲方法，不会放入学校行政程序或学年日程。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U1-ORIENT.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U1-L1",
           "title": "中六起步：视觉日记与学习习惯",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U1-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "中六起步是把每周视觉日记继续下去，并把学习习惯写得具体：什么时候记、记多少、下周问什么。",
             "一页仍然可以有速写、一句观察，以及一个未解问题。习惯是重复这三样，不是一次写很长。",
@@ -21,79 +26,79 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "中六视觉日记的习惯是什么？",
+              "question": "中六这一课视觉日记最主要的用途是？",
               "options": [
-                "一次写很长",
-                "重复速写、观察与问题",
-                "只贴分数",
-                "收集真实试卷"
+                "只背年份，其他不用看",
+                "整理已经做过的试验和决定，方便之后选页放入作品集",
+                "用来交真实试卷和高分示例",
+                "取代整份作品集"
               ],
-              "answer": "重复速写、观察与问题",
-              "explain": "习惯是每周重复三样小记录。"
+              "answer": "整理已经做过的试验和决定，方便之后选页放入作品集",
+              "explain": "视觉日记用来整理已经做过的试验和决定。本课仍然是校内练习和学校参考。"
             },
             {
               "type": "fill",
-              "question": "学习习惯要写到＿＿：什么时候记、记多少、下周问什么。",
+              "question": "视觉日记页尾要写：下一步，和＿＿。",
               "options": [],
-              "answer": "具体",
-              "explain": "具体才算是习惯，不是口号。",
+              "answer": "依据",
+              "explain": "依据讲你怎样决定下一步。不要只写「继续画」。",
               "wordBank": [
-                "具体",
-                "秘密",
-                "随机",
-                "空白"
+                "依据",
+                "分数",
+                "只背年份，其他不用看",
+                "校名"
               ]
             },
             {
               "type": "match",
-              "question": "配对起步习惯",
+              "question": "配对整理页三项",
               "options": [
-                "速写",
-                "观察",
-                "问题"
+                "已完成",
+                "未完成",
+                "缺口"
               ],
               "answer": {
-                "速写": "记下形式",
-                "观察": "一句你留意到的事",
-                "问题": "留给下周"
+                "已完成": "已经做过和已经决定了的",
+                "未完成": "还没做完或还没决定",
+                "缺口": "还欠证据、试验或出处的位置"
               },
-              "explain": "三样一起才是每周习惯。"
+              "explain": "今天用一页整理，不必一次过重做全年。"
             },
             {
               "type": "order",
-              "question": "将一次中六日记排好。",
+              "question": "把中六视觉日记整理步骤排好。",
               "options": [
-                "定一个课室记录时间",
-                "速写并写一句观察",
-                "留一个问题",
-                "下周先答这个问题"
+                "列已完成",
+                "列未完成",
+                "列缺口",
+                "写下一步和依据"
               ],
-              "explain": "由时间到记录，再到问题与下周。"
+              "explain": "三栏先写，再写下一步和依据。"
             },
             {
               "type": "dualRead",
-              "question": "艺术评赏比较：左边写这周速写，右边写下周问题。各一句。",
+              "question": "左边写一个缺口。右边写下一步和依据。各写一句。",
               "options": [
-                "这周速写",
-                "下周问题"
+                "缺口",
+                "下一步和依据"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
-              "explain": "练习结构 · 不用真实试卷"
+              "explain": "课堂只练结构和方法，不会当成考试卷或高分示例。页尾注「校内练习 · 学校参考」。",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "用「时间＋记录＋下周问题」写下你的中六学习习惯。提示：三项都是课室做得到的，而且慢慢记。",
+              "question": "完成一页整理：已完成、未完成、缺口，和下一步加依据。",
               "options": [],
-              "explain": "练习结构 · 不用真实试卷"
+              "explain": "这是校内练习和学校参考。课堂只练方法，不会当成考试卷或高分示例。"
             }
           ]
         },
         {
           "id": "F6-U1-L2",
           "title": "作品集检查与整理",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U1-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "作品集检查是用一份清单看自己有什么、缺什么：主题句、研究证据、媒介试验、作品／评赏页。",
             "整理是把已有材料分组，不是填一份行政表格，也不是抄学年日程。",
@@ -103,88 +108,90 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "作品集检查主要看什么？",
+              "question": "作品集缺口检查，最主要是做什么？",
               "options": [
-                "行政表格填完没有",
-                "自己有什么、缺什么",
-                "学年日程",
-                "高分示例"
+                "和同学比分数和名次",
+                "对着作品集两部分和六步，找出还欠的证据或步骤",
+                "交真实试卷取代缺口表",
+                "用高分示例填满所有空位"
               ],
-              "answer": "自己有什么、缺什么",
-              "explain": "检查是清单，不是行政程序。"
+              "answer": "对着作品集两部分和六步，找出还欠的证据或步骤",
+              "explain": "缺口检查是结构练习，不是官方评核。"
             },
             {
               "type": "fill",
-              "question": "整理是把已有材料＿＿，不是抄日程。",
+              "question": "作品集两部分是研究工作簿，和四件（艺术作品／评赏研究）；四件里面至少一件要是＿＿。",
               "options": [],
-              "answer": "分组",
-              "explain": "分组才看到缺什么。",
+              "answer": "艺术作品",
+              "explain": "检查时要确认至少一件是艺术作品。",
               "wordBank": [
-                "分组",
-                "丢掉",
-                "隐藏",
-                "评分"
+                "艺术作品",
+                "高分示例",
+                "真实试卷",
+                "行政表格"
               ]
             },
             {
               "type": "match",
-              "question": "配对检查清单",
+              "question": "配对作品集检查三项",
               "options": [
-                "主题句",
-                "媒介试验",
-                "缺项"
+                "两部分",
+                "六步",
+                "下一步"
               ],
               "answer": {
-                "主题句": "你探索着什么",
-                "媒介试验": "一次效果记录",
-                "缺项": "一个课室补法"
+                "两部分": "研究工作簿，和四件（艺术作品／评赏研究）",
+                "六步": "主题探索、参考研究、草图发展、媒材试验、作品制作、反思评鉴",
+                "下一步": "最快可补的一项，和依据"
               },
-              "explain": "有与缺都要写到。"
+              "explain": "六步锁定名称不要改。选一项最快可补，写依据。"
             },
             {
               "type": "order",
-              "question": "将检查与整理排好。",
+              "question": "把作品集缺口检查步骤排好。",
               "options": [
-                "列出已有材料",
-                "分组",
-                "圈出缺的一项",
-                "写一个课室补法"
+                "核对两部分齐不齐",
+                "核对至少一件是艺术作品",
+                "沿六步逐项标示完成、进行中或缺口",
+                "写最快可补的一项和依据"
               ],
-              "explain": "由清单到分组，再到缺项与补法。"
+              "explain": "先核对结构，再沿六步检查，最后写最快可补的一项和依据。"
             },
             {
               "type": "dualRead",
-              "question": "艺术评赏比较：左边写你已有的一项，右边写你缺的一项与补法。各一句。",
+              "question": "左边写你选了哪一项最快可补。右边写依据。各写一句。",
               "options": [
-                "已有",
-                "缺少与补法"
+                "最快可补的一项",
+                "依据"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
-              "explain": "练习结构 · 不用真实试卷"
+              "explain": "课堂只练结构和方法，不会当成考试卷或高分示例。本课仍然是校内练习和学校参考。",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "用「已有两项＋缺少一项＋一个补法」检查作品集。提示：补法是课室做得到的，不写行政程序。",
+              "question": "完成缺口检查表，并写一句：最快可补的一项，和依据。",
               "options": [],
-              "explain": "练习结构 · 不用真实试卷"
+              "explain": "这是校内练习和学校参考。课堂只练方法，不会当成考试卷或高分示例。不要交真实试卷或高分示例。"
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U2-MINGQING",
       "title": "明清美学与当代评赏比较",
       "intro": "这个单元用精简时间线认识明清美学，并比较英国青年艺术家（YBA）与相关当代做法。你会入门沈周与文征明。这里只是入门，不会把所有名画逐幅临摹。课堂不会用真实试卷。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-MINGQING.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U2-L1",
           "title": "明清美学与艺术史入门",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "明清美学入门用精简时间线：先知道大致先后，再选一件作品看形式与可能的生活用途。",
             "美学可以问：笔墨偏疏还是偏密、留白多还是少、作品更像自娱还是更像应酬。",
@@ -250,8 +257,8 @@
                 "笔墨疏密",
                 "可能用途"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U2-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -265,8 +272,8 @@
         {
           "id": "F6-U2-L2",
           "title": "英国青年艺术家（YBA）与当代评赏比较",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "英国青年艺术家（YBA）在这课是当代评赏比较的一方：你看他们怎样用物料、标题与场面去讲身份或日常。",
             "比较的另一边是你已经开始的明清观察。你比较方法，例如怎样把一件物件放大，或者怎样把日常变成题目。",
@@ -332,8 +339,8 @@
                 "青年艺术家方法",
                 "明清形式"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U2-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -342,13 +349,15 @@
               "options": [],
               "explain": "练习结构 · 不用真实试卷"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F6-U2-L3",
           "title": "沈周与文征明",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "沈周与文征明是明清入门里两位你会遇见的艺术家。这课只要求你各写一个形式观察。",
             "观察可以是：山石点写、树木疏密、题字与画面怎样一起出现。你讲你见到的，不背完整传记。",
@@ -414,8 +423,8 @@
                 "沈周",
                 "文征明"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U2-L3.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -426,20 +435,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U3-DAILY",
       "title": "传统怎样影响日常生活",
       "intro": "这个单元由「传统怎样影响日常生活」出发，认识徐渭、陈淳、唐寅，再看八大山人的符号与身份，以及陈洪绶、吴彬等人物画入门。你会用水墨与混合媒介发展作品集第一件作品。访问与收集都是课室做法。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-DAILY.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U3-L1",
           "title": "传统怎样影响日常生活",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "传统怎样影响日常生活：由一件你常用的物件、一种节庆颜色，或者屋里的摆设开始。",
             "写三样：形式、它在一日里面出现的位置，以及你觉得哪个传统习惯还在。",
@@ -505,8 +516,8 @@
                 "日常形式",
                 "仍然在的习惯"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -520,8 +531,8 @@
         {
           "id": "F6-U3-L2",
           "title": "徐渭、陈淳、唐寅",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "徐渭、陈淳、唐寅是你在这课会遇见的三位艺术家。每人只写一个形式观察。",
             "观察可以是用笔快慢、花叶疏密，或者题句与画面哪个较抢眼。",
@@ -587,8 +598,8 @@
                 "用笔",
                 "花叶或题句"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -602,8 +613,8 @@
         {
           "id": "F6-U3-L3",
           "title": "八大山人：符号与身份",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "八大山人这课看符号与身份：一只鸟、一块石、一个签名，怎样令你觉得画者是哪种人。",
             "符号要写成「可能」。你描述形式，再估计它怎样交代身份。",
@@ -669,8 +680,8 @@
                 "形式",
                 "可能的身份"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L3.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -679,13 +690,15 @@
               "options": [],
               "explain": "练习结构 · 不用真实试卷"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F6-U3-L4",
           "title": "人物画、水墨与作品集第一件作品",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L4.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "人物画入门可以看陈洪绶、吴彬：人物的比例、衣纹线条，以及表情怎样被夸张。",
             "水墨试验仍然一次只改一个条件。你把效果写下，再决定它可不可用在人物。",
@@ -751,8 +764,8 @@
                 "人物形式",
                 "水墨效果"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L4.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -761,22 +774,25 @@
               "options": [],
               "explain": "练习结构 · 不用真实试卷"
             }
-          ]
+          ],
+          "artworkStatus": "Wu Bin (and Chen Hongshou) remain TO VERIFY / later; name only, no artwork image (alignment reference for F5-U3-L2). Homemade VA-Nexus cover left empty."
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U4-LITERATI",
       "title": "文人画与传统符号",
       "intro": "这个单元延伸传统符号观察，并入门文人画（包括四僧与相关画派）。练习描述形式、笔墨与可能的象征。全部在课室完成，也不抄公开试题。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U4-LITERATI.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U4-L1",
           "title": "传统符号：色、纹与画",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U4-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "传统符号可以出现在色、纹与画。你先描述形式，再写一个可能的意思。",
             "后现代的方法入门只是问：意义可不可以由观众完成、物件可不可以离开原本用途。你不抄题。",
@@ -842,8 +858,8 @@
                 "形式",
                 "可能意思"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U4-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -857,8 +873,8 @@
         {
           "id": "F6-U4-L2",
           "title": "文人画：四僧与相关画派",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U4-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "文人画入门包括四僧与相关画派。你不必改写成另一个固定名单，只要讲一个形式与一个可能象征。",
             "形式可以是笔墨干湿、构图留白，或者题句与画面的关系。",
@@ -924,8 +940,8 @@
                 "笔墨或留白",
                 "可能象征"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U4-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -936,24 +952,26 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U5-ROLE",
-      "title": "角色代入：在中国语境再呈现",
-      "intro": "这个单元练习角色代入与身份再现：怎样在中国语境再呈现一个人。你可比较 Cindy Sherman 等艺术家用扮演去讨论身份的方法（只讲方法，不抄题）。也会认识扬州八怪、徐悲鸿与齐白石，并用干湿媒介发展作品集第二件作品。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-ROLE.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "title": "在中国艺术情境里面再现",
+      "intro": "这个单元练习角色代入与身份再现：怎样在中国情境再呈现一个人。你可比较 Cindy Sherman 等艺术家用扮演去讨论身份的方法（只讲方法，不抄题）。也会认识扬州八怪、徐悲鸿与齐白石，并用干湿媒介发展作品集第二件作品。",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U5-L1",
-          "title": "角色代入与身份再现",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "title": "身份与再现：在中国艺术情境里面再表达",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "角色代入与身份再现：你决定一个人怎样再被呈现，包括衣着、姿态、场面与观看角度。",
             "Cindy Sherman 等艺术家用扮演去讨论身份。这课只讲方法：哪个细节令身份被看成另一种人。不抄题。",
-            "在中国语境再呈现，可以借用一个传统姿态或符号，但要写你改了什么。",
+            "在中国情境再呈现，可以借用一个传统姿态或符号，但要写你改了什么。",
             "课堂不放高分示例。"
           ],
           "quiz": [
@@ -987,12 +1005,12 @@
               "question": "配对身份再现",
               "options": [
                 "扮演",
-                "中国语境",
+                "中国情境",
                 "改动"
               ],
               "answer": {
                 "扮演": "用细节令身份被看成另一种人",
-                "中国语境": "一个传统姿态或符号",
+                "中国情境": "一个传统姿态或符号",
                 "改动": "你自己改了的地方"
               },
               "explain": "三项都是方法。"
@@ -1010,28 +1028,30 @@
             },
             {
               "type": "dualRead",
-              "question": "艺术评赏比较：左边写一个扮演细节，右边写你在中国语境改了什么。各一句，只讲方法。",
+              "question": "艺术评赏比较：左边写一个扮演细节，右边写你在中国情境改了什么。各一句，只讲方法。",
               "options": [
                 "扮演细节",
                 "你的改动"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U5-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
               "type": "short",
-              "question": "用两句讲角色代入与身份再现。提示：第一句讲一个扮演方法，第二句讲中国语境里面你改了什么。不抄题。",
+              "question": "用两句讲角色代入与身份再现。提示：第一句讲一个扮演方法，第二句讲中国情境里面你改了什么。不抄题。",
               "options": [],
               "explain": "练习结构 · 不用真实试卷"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F6-U5-L2",
           "title": "扬州八怪、徐悲鸿、齐白石",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "扬州八怪、徐悲鸿、齐白石是你会遇见的几组名字。每人或每组只写一个形式观察。",
             "观察可以是题材（花鸟、人物、动物）、用笔干湿，或者留白多少。",
@@ -1097,8 +1117,8 @@
                 "扬州八怪",
                 "徐悲鸿或齐白石"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U5-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1112,8 +1132,8 @@
         {
           "id": "F6-U5-L3",
           "title": "干湿媒介与作品集第二件作品",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "干媒介较易留边，湿媒介较易渗开。你用这个分别去发展作品集第二件作品。",
             "第二件作品结构：主题一句、一个身份细节、一次干或湿试验、下一步。",
@@ -1179,8 +1199,8 @@
                 "媒介效果",
                 "身份细节"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U5-L3.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1191,20 +1211,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U6-PORTFOLIO",
       "title": "作品集自评与回顾",
       "intro": "这个单元练习回顾中六作品集：分析自己的强项与下一步，并写一段总览。不用真实试卷或高分示例。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U6-PORTFOLIO.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U6-L1",
           "title": "怎样回顾作品集与下一步",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U6-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "回顾中六作品集：哪一页研究清楚，哪一件作品还没讲到主题。",
             "强项要附一件自己的证据。下一步只写一个课室做得到的行动。",
@@ -1270,8 +1292,8 @@
                 "强项与证据",
                 "下一步"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U6-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1285,8 +1307,8 @@
         {
           "id": "F6-U6-L2",
           "title": "作品集总览写作结构",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U6-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "作品集总览用四句：主题一句、研究工作簿做过什么、作品／评赏呈现什么、下一步是什么。",
             "两部分要互相支持。总览讲得出工作簿哪一页对应作品哪一个决定。",
@@ -1352,8 +1374,8 @@
                 "工作簿一页",
                 "作品决定"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U6-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1364,7 +1386,9 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     }
   ]
 }

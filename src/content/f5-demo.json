@@ -1,99 +1,102 @@
 {
+  "draftKind": "corrected-in-map-lessons-cards-and-quizzes",
+  "status": "content-draft-only-s3-not-issued",
+  "liveBaseSha": "6ec340464971c06e2beca6b472aa18bec3e7ea67",
+  "locale": "zh-Hant",
+  "note": "呢份課堂稿係 typography 清潔稿 s3，保留 s2 已做嘅授權同空位修正。 F4-U2 remains in the source free-licence folder and is PAUSED / not for production. Homemade VA-Nexus covers stay empty. No Soft GO, typography PASS, branch, PR, or deploy.",
   "units": [
     {
       "id": "F5-U1-ORIENT",
       "title": "中五視藝起步：公開試結構同視覺日記",
-      "intro": "呢個單元帶你開始中五視藝。你會複習兩條學習線（評賞同創作），認識公開試兩卷嘅結構分別，亦會繼續每週視覺日記。課堂只講結構同方法，唔會用真實考評局試卷或高分學生示例。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U1-ORIENT.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "intro": "呢個單元帶你開始中五視藝。你會複習三個學習範疇（視覺藝術知識、視覺藝術評賞、視覺藝術創作），認識公開試兩卷嘅結構分別，亦會繼續每週視覺日記。課堂只講結構同方法，唔會用真實試卷或高分學生示例。",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U1-L1",
           "title": "中五起步：課程複習同公開試兩卷結構",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U1-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
-            "中五視藝由複習開始。兩條學習線仍然係評賞同創作，兩邊都要繼續練。",
+            "中五視藝由複習開始。三個學習範疇仍然係評賞同創作，兩邊都要繼續練。",
             "公開試有兩卷。你選卷一或卷二。卷一先有平面作品嘅規定；卷二按題目要求交設計。",
             "評賞練習：描述你見到嘅形式，再寫作品可能處身嘅文化情境。創作練習：揀一種媒介，試一個細步驟。",
-            "課堂只講結構同方法。唔會用真實考評局試卷，亦唔放高分學生示例。"
+            "課堂只講結構同方法。唔會用真實試卷，亦唔放高分學生示例。"
           ],
           "quiz": [
             {
               "type": "mcq",
-              "question": "公開試兩卷，學生要點處理？",
+              "question": "公開試有幾卷？每卷入面，學生通常點揀？",
               "options": [
-                "兩卷都一定要同場交",
-                "選卷一或卷二",
-                "只可以交一份口試",
-                "不用知道兩卷分別"
+                "只有一卷，一定要全部題目都做",
+                "有兩卷；每卷通常揀一題完成",
+                "有三卷，一定要交高分示例",
+                "卷數每年先臨時公布"
               ],
-              "answer": "選卷一或卷二",
-              "explain": "結構係二選一，唔係兩卷齊交。"
+              "answer": "有兩卷；每卷通常揀一題完成",
+              "explain": "公開試有兩卷。每卷通常揀一題完成。呢課唔會用真實試卷或高分示例。"
             },
             {
               "type": "fill",
-              "question": "卷一先有＿＿作品嘅規定。",
+              "question": "呢課課堂練習最啱點理解？填：＿＿。",
               "options": [],
-              "answer": "平面",
-              "explain": "卷一先規定平面呈現。",
+              "answer": "只練結構同方法",
+              "explain": "課堂只講兩卷結構同揀題方法，唔會當考試卷用。今日只學結構。",
               "wordBank": [
-                "平面",
-                "聲音",
-                "隨機",
-                "空白"
+                "只練結構同方法",
+                "只背年份，其他唔使睇",
+                "高分示例",
+                "抄一段完整生平就算完"
               ]
             },
             {
               "type": "match",
-              "question": "配對學習線同做法",
+              "question": "配對兩個主要部分",
               "options": [
-                "評賞",
-                "創作",
-                "兩卷結構"
+                "公開試",
+                "校本評核"
               ],
               "answer": {
-                "評賞": "描述形式同情境",
-                "創作": "用媒介試一個步驟",
-                "兩卷結構": "選卷一或卷二"
+                "公開試": "有兩卷；每卷通常揀一題完成",
+                "校本評核": "有另一套結構，會喺之後單元再學"
               },
-              "explain": "兩條線同兩卷結構一齊複習。"
+              "explain": "公開試同校本評核係兩套結構，今日只學公開試兩卷先。"
             },
             {
               "type": "order",
-              "question": "將中五起步步驟排好。",
+              "question": "將第一次應試結構練習步驟排好。",
               "options": [
-                "複習評賞同創作",
-                "分清卷一同卷二",
-                "寫低自己會點選",
-                "繼續每週視覺日記"
+                "寫公開試有幾卷",
+                "寫每卷通常點揀題",
+                "寫課室物件或自己草圖見到咩",
+                "就五項評賞活動各寫一句，可以按需要調動"
               ],
-              "explain": "先複習，再分卷，再寫選擇，再記日記。"
+              "explain": "先寫卷數同揀題方法，再用課室物件或自己草圖練習評賞活動。"
             },
             {
               "type": "dualRead",
-              "question": "藝術評賞比較：左邊寫評賞所見，右邊寫一個創作步驟。各一句。",
+              "question": "左邊寫公開試有幾卷，同每卷通常點揀題。右邊寫校本評核同公開試係咪同一套結構。各寫一句。",
               "options": [
-                "評賞所見",
-                "創作步驟"
+                "公開試結構",
+                "校本評核"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U1-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
-              "explain": "練習結構 · 唔用真實試卷"
+              "explain": "課堂只練結構同方法，唔會當考試卷或高分示例。若題目旁有課堂示意圖，只當結構練習，唔當已核證名作。",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "用兩句寫低你點樣同時複習評賞同創作，並分辨卷一、卷二。提示：第一句寫兩條學習線，第二句寫兩卷結構分別。",
+              "question": "寫公開試有幾卷，同每卷通常點揀題。再用課室物件或自己草圖，就五項評賞活動各寫一句，可以按需要調動。",
               "options": [],
-              "explain": "練習結構 · 唔用真實試卷"
+              "explain": "呢係校內練習同學校參考。課堂只練方法，唔會當考試卷或高分示例。"
             }
           ]
         },
         {
           "id": "F5-U1-L2",
           "title": "每週視覺日記：研究同記錄",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U1-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "每週視覺日記係研究同記錄嘅習慣。一頁可以有速寫、一句觀察、同一個未解嘅問題。",
             "記錄留喺課室：用已有相片、物件或教師提供嘅材料，唔使為咗記一頁而離開課室。",
@@ -103,91 +106,93 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "每週視覺日記最主要係做咩？",
+              "question": "視覺日記同作品集，最合適嘅關係係？",
               "options": [
-                "抄一篇完整文章",
-                "研究同記錄",
-                "只貼分數表",
-                "收集真實試卷"
+                "視覺日記可以完全取代作品集",
+                "視覺日記用嚟記錄過程，之後揀有用嘅頁放入作品集",
+                "視覺日記只係用嚟貼高分示例",
+                "視覺日記一定要每日交分數"
               ],
-              "answer": "研究同記錄",
-              "explain": "日記服務研究同記錄。"
+              "answer": "視覺日記用嚟記錄過程，之後揀有用嘅頁放入作品集",
+              "explain": "視覺日記唔會取代作品集，而係用嚟記錄過程。"
             },
             {
               "type": "fill",
-              "question": "一頁日記可以有速寫、觀察，同埋一個＿＿。",
+              "question": "視覺日記唔會＿＿作品集。",
               "options": [],
-              "answer": "問題",
-              "explain": "未解問題幫你下週繼續。",
+              "answer": "取代",
+              "explain": "之後先揀有用嘅頁放入作品集。",
               "wordBank": [
-                "問題",
-                "分數",
-                "校徽",
-                "口號"
+                "取代",
+                "取消",
+                "計分",
+                "只背年份，其他唔使睇"
               ]
             },
             {
               "type": "match",
-              "question": "配對日記內容",
+              "question": "配對視覺日記起步做法",
               "options": [
-                "速寫",
-                "觀察句",
-                "材料"
+                "每頁要有",
+                "今日三格",
+                "之後"
               ],
               "answer": {
-                "速寫": "記下見到嘅形式",
-                "觀察句": "用一句講你留意到咩",
-                "材料": "用課室已有嘅物件或相片"
+                "每頁要有": "日期、材料、觀察、下一步",
+                "今日三格": "觀察、試驗、下一步",
+                "之後": "揀有用嘅頁放入作品集"
               },
-              "explain": "三種記錄都喺課室完成。"
+              "explain": "亦可以加草圖。呢課仍然係結構練習。"
             },
             {
               "type": "order",
-              "question": "將一次視覺日記記錄排好。",
+              "question": "將今日視覺日記頁步驟排好。",
               "options": [
-                "揀課室入面一件材料",
-                "速寫你見到嘅形式",
-                "寫一句觀察",
-                "留一個下週問題"
+                "寫日期同材料",
+                "寫觀察",
+                "寫試驗",
+                "寫下一步"
               ],
-              "explain": "由材料到速寫，再到觀察同問題。"
+              "explain": "日期同材料之後，用觀察、試驗、下一步三格寫。"
             },
             {
               "type": "dualRead",
-              "question": "藝術評賞比較：左邊係一頁速寫，右邊係一句研究問題。各寫你會記低咩。",
+              "question": "左邊寫你今日觀察到咩。右邊寫下一步想試咩。各寫一句。",
               "options": [
-                "速寫記錄",
-                "研究問題"
+                "觀察",
+                "下一步"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U1-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
-              "explain": "練習結構 · 唔用真實試卷"
+              "explain": "課堂只練結構同方法，唔會當考試卷或高分示例。唔好交真實試卷或高分示例。",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "用「材料＋觀察＋下週問題」寫低你呢週嘅視覺日記會點記。提示：三項都要係課室做得到嘅。",
+              "question": "完成今日視覺日記頁：日期、材料、觀察、試驗、下一步。",
               "options": [],
-              "explain": "練習結構 · 唔用真實試卷"
+              "explain": "呢係校內練習同學校參考。課堂只練方法，唔會當考試卷或高分示例。"
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U2-AESTHETIC",
       "title": "咩係美感：中西美學同宋元藝術入門",
-      "intro": "呢個單元問「美」喺中國同西方社會可以點理解，再用精簡時間線入門宋元藝術。練習睇形式、功能同文化語境。呢度只係入門，唔會由頭教晒每種技法。課堂唔會用真實試卷。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U2-AESTHETIC.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "intro": "呢個單元問「美」喺中國同西方社會可以點理解，再用精簡時間線入門宋元藝術。練習睇形式、功能同文化情境。呢度只係入門，唔會由頭教晒每種技法。課堂唔會用真實試卷。",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U2-L1",
           "title": "咩係美感：中西社會點樣睇美",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U2-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "「美」喺中國同西方社會可以有唔同理解。有時重視和諧同品德，有時重視個人感受或形式實驗。",
-            "練習時分開三樣：形式（你見到咩）、功能（佢做咩用）、文化語境（佢喺邊種生活出現）。",
+            "練習時分開三樣：形式（你見到咩）、功能（佢做咩用）、文化情境（佢喺邊種生活出現）。",
             "呢課唔會話邊種社會先至「正確」。你要講得出自己用緊邊個角度。",
             "呢度只係入門，唔會由頭教晒每種技法。課堂唔會用真實試卷。"
           ],
@@ -197,19 +202,19 @@
               "question": "呢課要你點樣睇「美」？",
               "options": [
                 "只背一個標準答案",
-                "分開形式、功能同文化語境",
+                "分開形式、功能同文化情境",
                 "只比較邊幅畫比較貴",
                 "抄一幅名畫交差"
               ],
-              "answer": "分開形式、功能同文化語境",
+              "answer": "分開形式、功能同文化情境",
               "explain": "三個角度幫你講清楚自己點理解美。"
             },
             {
               "type": "fill",
-              "question": "文化語境係指作品出現喺邊種＿＿。",
+              "question": "文化情境係指作品出現喺邊種＿＿。",
               "options": [],
               "answer": "生活",
-              "explain": "語境係生活同文化，唔係價錢。",
+              "explain": "情境係生活同文化，唔係價錢。",
               "wordBank": [
                 "生活",
                 "價錢",
@@ -223,12 +228,12 @@
               "options": [
                 "形式",
                 "功能",
-                "文化語境"
+                "文化情境"
               ],
               "answer": {
                 "形式": "你見到嘅形狀同色彩",
                 "功能": "物件做咩用",
-                "文化語境": "佢處身嘅生活"
+                "文化情境": "佢處身嘅生活"
               },
               "explain": "三個角度一齊用，先算睇得完整。"
             },
@@ -238,25 +243,25 @@
               "options": [
                 "描述形式",
                 "估計功能",
-                "提出一種文化語境",
+                "提出一種文化情境",
                 "寫低你用緊邊個角度"
               ],
-              "explain": "由見到嘅，到用途，再到語境同角度。"
+              "explain": "由見到嘅，到用途，再到情境同角度。"
             },
             {
               "type": "dualRead",
-              "question": "藝術評賞比較：左邊用「形式」寫一句，右邊用「文化語境」寫一句。唔好話邊邊先正確。",
+              "question": "藝術評賞比較：左邊用「形式」寫一句，右邊用「文化情境」寫一句。唔好話邊邊先正確。",
               "options": [
                 "形式一句",
-                "語境一句"
+                "情境一句"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U2-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
               "type": "short",
-              "question": "用三句講一件課室物件點樣同時有形式、功能同文化語境。提示：每句只講一個角度。",
+              "question": "用三句講一件課室物件點樣同時有形式、功能同文化情境。提示：每句只講一個角度。",
               "options": [],
               "explain": "練習結構 · 唔用真實試卷"
             }
@@ -265,12 +270,12 @@
         {
           "id": "F5-U2-L2",
           "title": "宋元藝術入門",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U2-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "宋元藝術入門用一條精簡時間線：先知道大概先後，再揀一件作品睇形式。",
             "宋同元可以並排比較：宮廷、文人、民間嘅視覺選擇可以唔同，你要講得出你比較緊邊一點。",
-            "時間線唔等於背晒每個年份。入門只要你能把一件作品放返大致位置，並描述形式同功能。",
+            "時間線唔等於背晒每個年份。入門只要你能將一件作品放返大致位置，並描述形式同功能。",
             "呢度只係入門，唔會由頭教晒每種技法。課堂唔會用真實試卷。"
           ],
           "quiz": [
@@ -279,11 +284,11 @@
               "question": "宋元入門嘅時間線主要幫你做咩？",
               "options": [
                 "背晒所有年份",
-                "把作品放喺大致先後",
+                "將作品放喺大致先後",
                 "抄一幅完整名畫",
                 "判斷邊幅最貴"
               ],
-              "answer": "把作品放喺大致先後",
+              "answer": "將作品放喺大致先後",
               "explain": "精簡時間線係大致位置，唔係全集年份。"
             },
             {
@@ -332,32 +337,34 @@
                 "宋 · 形式",
                 "元 · 形式"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U2-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
               "type": "short",
-              "question": "用兩句把一件宋或元嘅作品放上精簡時間線。提示：第一句講大致位置，第二句講一個形式同一個功能。",
+              "question": "用兩句將一件宋或元嘅作品放上精簡時間線。提示：第一句講大致位置，第二句講一個形式同一個功能。",
               "options": [],
               "explain": "練習結構 · 唔用真實試卷"
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U3-HERITAGE",
       "title": "自我、傳統同社會",
       "intro": "呢個單元由「傳統同社會點影響日常生活」出發，練習用視覺日記搜集材料、發展主題，並用水墨同混合媒介試作。你會比較奇石圖像同超現實／立體主義嘅方法，而唔係抄畫面。訪問、觀察同收集都係課室做法。課堂唔放高分示例。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-HERITAGE.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U3-L1",
           "title": "傳統同社會點影響日常生活",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "日常影響",
@@ -513,24 +520,26 @@
               "imageSource": "Metropolitan Museum of Art, New York, NY",
               "imageLicense": "Public Domain · The Met Open Access"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F5-U3-L2",
-          "title": "奇石比較：吳彬同 Bada Shanren（Zhu Da）",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "title": "奇石比較：吳彬同八大山人（朱耷）",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "用方法比較",
               "body": "奇石比較用方法，唔係抄畫面。你可以睇吳彬點樣畫石畫得奇，再睇 Bada Shanren（Zhu Da）點樣用簡筆同留白寫石同魚。",
-              "image": "/content/learning-map-illustrations/met-open/35990.jpg",
-              "imageTitle": "Azure Cliff with Red Maples",
-              "imageArtist": "Wu Bin",
-              "imageYear": "dated 1603",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "吳彬用濃淡墨同紅楓，將崖石寫得陡峭而奇特，石勢仍然認得。呢幅用嚟睇佢點樣將石畫得奇。呢幅係扇面山水，唔係《十面靈璧圖卷》評賞格嗰個局部。"
+              "image": "",
+              "imageTitle": "",
+              "imageArtist": "",
+              "imageYear": "",
+              "imageSource": "",
+              "imageLicense": "",
+              "imageIntro": ""
             },
             {
               "title": "問誇張同留白",
@@ -556,7 +565,7 @@
             },
             {
               "title": "真實作品圖",
-              "body": "評賞格用已核實免費授權嘅真實作品圖。課堂唔放高分示例。",
+              "body": "吳彬嘅作品圖位仍待核證，本課留空。八大山人（朱耷）作品圖以館方 Public Domain 為準，唔標 CC0。課堂唔放高分示例。",
               "image": "/content/learning-map-illustrations/met-open/49145-dp160560.jpg",
               "imageTitle": "Landscape album（其中一頁：山石）",
               "imageArtist": "Bada Shanren (Zhu Da)",
@@ -618,13 +627,13 @@
                 "Bada Shanren（Zhu Da）": "用簡筆同留白寫石同魚"
               },
               "explain": "兩個都係方法，唔係要你抄畫面。",
-              "image": "/content/learning-map-illustrations/met-open/35990.jpg",
-              "imageTitle": "Azure Cliff with Red Maples",
-              "imageArtist": "Wu Bin",
-              "imageYear": "dated 1603",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "吳彬用濃淡墨同紅楓，將崖石寫得陡峭而奇特，石勢仍然認得。呢幅用嚟睇佢點樣將石畫得奇。呢幅係扇面山水，唔係《十面靈璧圖卷》評賞格嗰個局部。"
+              "image": "",
+              "imageTitle": "",
+              "imageArtist": "",
+              "imageYear": "",
+              "imageSource": "",
+              "imageLicense": "",
+              "imageIntro": ""
             },
             {
               "type": "order",
@@ -642,22 +651,23 @@
               "imageYear": "約1644–1705（館藏未標精確年份）",
               "imageSource": "Metropolitan Museum of Art, New York, NY",
               "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "呢頁係山水：右邊見到山、樹同屋舍，墨色層層疊起；左邊係對頁書法。用嚟由所見寫形式，再講方法。呢頁唔係評賞格原檔，亦唔係雜畫冊入面「山石同樹」嗰一頁。"
+              "imageIntro": "呢頁係山水：右邊見到山、樹同屋舍，墨色層層疊起；左邊係對頁書法。用嚟由所見寫形式，再講方法。呢頁唔係評賞格原檔，亦唔係雜畫冊入面題為「山石同樹」嘅一頁。"
             },
             {
               "type": "dualRead",
-              "question": "藝術評賞比較：左邊對住吳彬奇石寫一種方法，右邊對住 Bada Shanren（Zhu Da）寫一種方法。對住圖寫，唔好抄畫面。",
+              "question": "藝術評賞比較：左邊寫吳彬奇石一種方法（吳彬嘅作品圖位仍待核證，本課留空）；右邊對住 Bada Shanren（Zhu Da）作品圖寫一種方法。唔好抄畫面。",
               "options": [
                 "奇石方法",
                 "簡筆方法"
               ],
               "plate": {
-                "image": "/content/learning-map-illustrations/f5-pd/wubin-ten-views-lingbi-front-detail.jpg",
-                "title": "十面靈璧圖卷（前正面局部，唔係全卷）",
+                "image": "",
+                "title": "吳彬奇石（作品圖位仍待核證，本課留空）",
                 "artist": "吳彬（1573–1620）",
                 "year": "約1610",
-                "source": "私人收藏（館藏未標示）· Wikimedia Commons",
-                "intro": "畫面見到一塊靈璧石佔滿手卷前正面局部，石面凹凸同孔洞用濃淡墨層層寫出。石勢彎扭，但又仍然認得係石。作品用仔細觀察同誇張形態，將奇石畫得奇。"
+                "source": "",
+                "intro": "吳彬嘅作品圖位仍待核證，本課留空。請用課文方法寫奇石，唔好自行搜圖。",
+                "status": "TO VERIFY"
               },
               "right": {
                 "image": "/content/learning-map-illustrations/f5-pd/met-41491-bada-shanren-fish-and-rocks.jpg",
@@ -674,21 +684,23 @@
               "question": "用兩句比較吳彬同 Bada Shanren（Zhu Da）。提示：第一句講石嘅形式，第二句講一種方法，而且寫明你唔係抄畫面。",
               "options": [],
               "explain": "練習結構 · 唔用真實試卷",
-              "image": "/content/learning-map-illustrations/met-open/35990.jpg",
-              "imageTitle": "Azure Cliff with Red Maples",
-              "imageArtist": "Wu Bin",
-              "imageYear": "dated 1603",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "吳彬用濃淡墨同紅楓，將崖石寫得陡峭而奇特，石勢仍然認得。呢幅用嚟睇佢點樣將石畫得奇。呢幅係扇面山水，唔係《十面靈璧圖卷》評賞格嗰個局部。"
+              "image": "",
+              "imageTitle": "",
+              "imageArtist": "",
+              "imageYear": "",
+              "imageSource": "",
+              "imageLicense": "",
+              "imageIntro": ""
             }
-          ]
+          ],
+          "artworkStatus": "Wu Bin remains TO VERIFY / later (student-facing image slots left empty; Met 35990 isPublicDomain=true recorded as draft-internal evidence only, not a lift). Bada Shanren (Zhu Da) Met 51803, 49145, 41491 Public Domain (API isPublicDomain=true, checked 2026-11-30). Homemade VA-Nexus cover left empty (licence not independently verified).",
+          "artworkNote": "Draft-internal evidence only, not a lift of TO VERIFY: The Met Collection API for object 35990 Azure Cliff with Red Maples, dated 1603, artist Wu Bin, returned isPublicDomain=true (HTTP 200, checked 2026-11-30 Asia/Hong_Kong, metadataDate 2026-10-02T04:59:41.64Z). The word list still lists Wu Bin as TO VERIFY / later. Student-facing Wu Bin image slots stay empty, aligned with F6-U3-L4 (name only, no artwork image)."
         },
         {
           "id": "F5-U3-L3",
           "title": "視覺日記：點樣搜集同發展主題",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "先搜集再收窄",
@@ -754,7 +766,7 @@
             },
             {
               "type": "fill",
-              "question": "主題句來自材料入面重複出現嘅＿＿。",
+              "question": "主題句由材料入面重複出現嘅＿＿。",
               "options": [],
               "answer": "興趣",
               "explain": "重複出現嘅興趣先值得收成主題。",
@@ -782,7 +794,7 @@
               "answer": {
                 "速寫": "課室入面見到嘅形式",
                 "訪問筆記": "一段課室對話",
-                "主題句": "把重複興趣收成一句"
+                "主題句": "將重複興趣收成一句"
               },
               "explain": "搜集同主題都喺課室發生。",
               "image": "/content/learning-map-illustrations/met-open/36432.jpg",
@@ -846,13 +858,15 @@
               "imageSource": "Metropolitan Museum of Art, New York, NY",
               "imageLicense": "Public Domain · The Met Open Access"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F5-U3-L4",
           "title": "水墨試驗同作品集第一件作品",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L4.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "試水墨效果",
@@ -1008,22 +1022,26 @@
               "imageSource": "Metropolitan Museum of Art, New York, NY",
               "imageLicense": "Public Domain · The Met Open Access"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U4-SYMBOL",
       "title": "傳統符號、色彩同紋樣",
       "intro": "呢個單元認識傳統色彩、紋樣同繪畫入面嘅符號，再延伸宋元藝術觀察。練習描述你見到嘅形式同可能嘅象徵意思。全部喺課室完成。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U4-SYMBOL.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U4-L1",
           "title": "傳統色、紋同畫入面嘅符號",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U4-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "傳統色、紋同畫可以帶符號。同一種顏色，喺唔同生活入面可以有唔同意思。",
             "練習時分開：你見到嘅形式，同你估計嘅象徵意思。估計要寫成「可能」，唔好寫成唯一答案。",
@@ -1089,8 +1107,8 @@
                 "見到嘅形式",
                 "可能嘅意思"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U4-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1104,12 +1122,12 @@
         {
           "id": "F5-U4-L2",
           "title": "宋元藝術延伸",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U4-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "宋元藝術延伸係喺入門之後，再揀一件作品睇多一個形式細節。",
             "你可以比較兩件作品嘅一個相同點同一個相異點，例如留白、線條疏密，或者人物同景物嘅比例。",
-            "延伸仍然係觀察，唔係把所有技法由頭練起，亦唔係臨摹整幅名畫。",
+            "延伸仍然係觀察，唔係將所有技法由頭練起，亦唔係臨摹整幅名畫。",
             "全部喺課室完成。課堂唔會用真實試卷。"
           ],
           "quiz": [
@@ -1171,8 +1189,8 @@
                 "相同形式",
                 "相異形式"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U4-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1183,23 +1201,25 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U5-ROLE",
-      "title": "角色代入：喺中國語境再呈現一個人",
-      "intro": "呢個單元練習角色代入：點樣喺中國語境再呈現一個人。你會試乾濕媒介，並用研究同創作結構去發展作品集嘅第二件作品。課堂唔放高分學生示例。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-ROLE.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "title": "喺中國藝術情境入面，點樣再現一個人",
+      "intro": "呢個單元練習喺中國藝術情境入面，點樣再現一個人。你會試乾濕媒介，並用研究同創作結構去發展作品集嘅下一件作品。",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U5-L1",
-          "title": "角色同身份：點樣再呈現一個人",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "title": "角色同身份：喺中國藝術情境再現一個人",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "角色代入係思考一個人點樣再被呈現：身份、衣著、姿態、同埋觀看嘅人會點理解。",
-            "喺中國語境再呈現，可以借用傳統姿態、符號或場面，但你要講得出你借用咗咩，同埋你改咗咩。",
+            "喺中國情境再呈現，可以借用傳統姿態、符號或場面，但你要講得出你借用咗咩，同埋你改咗咩。",
             "角色唔等於影到似某人。你要寫呢個人喺畫面入面做緊咩，同埋邊個細節交代身份。",
             "課堂唔放高分學生示例。練習只用方法同你自己嘅句子。"
           ],
@@ -1211,7 +1231,7 @@
                 "畫得似邊張相片",
                 "身份點樣被呈現",
                 "邊個分數最高",
-                "要抄哪一幅名畫"
+                "要抄邊一幅名畫"
               ],
               "answer": "身份點樣被呈現",
               "explain": "角色練習講身份點樣被睇到。"
@@ -1250,7 +1270,7 @@
               "options": [
                 "揀一個你想呈現嘅人",
                 "寫身份同姿態",
-                "揀一個中國語境嘅細節",
+                "揀一個中國情境嘅細節",
                 "寫你改咗咩"
               ],
               "explain": "由人到身份，再到細節同改動。"
@@ -1262,13 +1282,13 @@
                 "借用",
                 "改動"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U5-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
               "type": "short",
-              "question": "用兩句講你點樣喺中國語境再呈現一個人。提示：第一句寫身份同姿態，第二句寫一個細節同你改咗咩。",
+              "question": "用兩句講你點樣喺中國情境再呈現一個人。提示：第一句寫身份同姿態，第二句寫一個細節同你改咗咩。",
               "options": [],
               "explain": "練習結構 · 唔用真實試卷"
             }
@@ -1277,8 +1297,8 @@
         {
           "id": "F5-U5-L2",
           "title": "乾濕媒介試驗",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "乾媒介例如鉛筆、粉彩、炭筆，筆觸較容易留低清楚邊緣。濕媒介例如墨、水彩，顏色會滲開。",
             "試驗時每次只改一個條件：乾或濕、用力輕重，或者紙嘅乾濕。",
@@ -1344,8 +1364,8 @@
                 "乾媒介效果",
                 "濕媒介效果"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U5-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1359,10 +1379,10 @@
         {
           "id": "F5-U5-L3",
           "title": "宋元藝術同作品集第二件作品",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
-            "呢課把宋元觀察收進作品集第二件作品：你仍然描述一個形式細節，再用佢發展角色或畫面。",
+            "呢課將宋元觀察收進作品集第二件作品：你仍然描述一個形式細節，再用佢發展角色或畫面。",
             "第二件作品用研究同創作結構：主題一句、一件研究證據、一次乾或濕媒介試驗、同下一步。",
             "宋元細節可以係留白、線條或人物比例。你借用方法，唔抄整幅畫面。",
             "課堂唔放高分學生示例，亦唔用真實試卷。"
@@ -1426,8 +1446,8 @@
                 "宋元細節",
                 "第二件作品"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U5-L3.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1438,22 +1458,24 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U6-CONTEMP",
       "title": "當代中國同創新傳承",
-      "intro": "呢個單元認識徐冰同當代中國書法潮流，以及全球當代藝術嘅入門比較，再做創新傳承練習：立體拼貼同裝置。全部喺課室完成。亦會收束宋元藝術觀察。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-CONTEMP.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "intro": "呢個單元認識徐冰同當代中國書法潮流，以及全球當代藝術嘅入門比較，再做立體拼貼同裝置練習。全部喺課室完成。亦會收束宋元藝術觀察。作品圖若仍待核，就先用課室物件或自己草圖。",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U6-L1",
           "title": "徐冰同當代中國書法潮流",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
-            "徐冰同當代中國書法潮流喺呢課係課堂認識：你了解佢點樣把文字變成視覺形式。",
+            "徐冰同當代中國書法潮流喺呢課係課堂認識：你了解佢點樣將文字變成視覺形式。",
             "可以問：文字仲認唔認得出、筆畫點樣被重複或重組、觀眾要點樣睇。",
             "呢課留喺課室完成。用課室文字、示意圖同你自己嘅句子就得。",
             "你認識方法，唔抄某一件作品嘅畫面。課堂唔用真實試卷。"
@@ -1517,8 +1539,8 @@
                 "可唔可以認",
                 "筆畫重組"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1527,13 +1549,15 @@
               "options": [],
               "explain": "練習結構 · 唔用真實試卷"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F5-U6-L2",
           "title": "全球當代藝術入門",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "全球當代藝術入門係一次比較：你揀一件課室示意，問佢用咩形式同觀眾對話。",
             "比較可以睇：物料係咪日常物件、作品係咪要觀眾行近先睇得完整、標題有冇改你嘅理解。",
@@ -1599,8 +1623,8 @@
                 "形式",
                 "觀看方法"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1613,11 +1637,11 @@
         },
         {
           "id": "F5-U6-L3",
-          "title": "創新傳承：立體拼貼同裝置",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "title": "立體拼貼同裝置：將符號或文字方法做成課堂作品",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
-            "創新傳承係用立體拼貼同裝置，把你認識過嘅符號或文字方法，變成一件可以行近睇嘅課室作品。",
+            "創新傳承係用立體拼貼同裝置，將你認識過嘅符號或文字方法，變成一件可以行近睇嘅課室作品。",
             "徐冰嘅文字方法可以做概念參考：文字可唔可以認、部件可唔可以重組。你唔抄某一件作品。",
             "立體拼貼每次只加一種物料，並寫低佢改變咗邊個觀看角度。",
             "全部喺課室完成。課堂唔用真實試卷。"
@@ -1681,8 +1705,8 @@
                 "文字方法",
                 "一種物料"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L3.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1691,16 +1715,18 @@
               "options": [],
               "explain": "練習結構 · 唔用真實試卷"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F5-U6-L4",
           "title": "宋元藝術收束",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L4.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "宋元藝術收束係回看呢年觀察過嘅一個形式：留白、線條、比例，或者宮廷、文人、民間嘅一個分別。",
-            "收束唔係再背時間線。你把一個細節寫進自己嘅研究工作簿，並講佢點樣幫到創作。",
+            "收束唔係再背時間線。你將一個細節寫進自己嘅研究工作簿，並講佢點樣幫到創作。",
             "研究工作簿貫穿學習：主題、證據、試驗、反思可以放喺同一頁。",
             "全部喺課室完成。課堂唔用真實試卷。"
           ],
@@ -1710,12 +1736,12 @@
               "question": "宋元收束主要做咩？",
               "options": [
                 "再背一整條年份表",
-                "把一個形式細節寫進研究工作簿",
+                "將一個形式細節寫進研究工作簿",
                 "臨摹所有名畫",
                 "交一份真實試卷"
               ],
-              "answer": "把一個形式細節寫進研究工作簿",
-              "explain": "收束係把觀察收進工作簿。"
+              "answer": "將一個形式細節寫進研究工作簿",
+              "explain": "收束係將觀察收進工作簿。"
             },
             {
               "type": "fill",
@@ -1743,7 +1769,7 @@
                 "工作簿": "放低主題同證據",
                 "創作": "呢個細節點樣幫到你"
               },
-              "explain": "三項把宋元觀察收束到自己嘅學習。"
+              "explain": "三項將宋元觀察收束到自己嘅學習。"
             },
             {
               "type": "order",
@@ -1763,8 +1789,8 @@
                 "宋元細節",
                 "工作簿用途"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L4.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1775,20 +1801,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U7-PORTFOLIO",
       "title": "作品集自評同全年回顧",
       "intro": "呢個單元練習回顧自己一年嘅學習：邊度做得好、邊度仲可以改進，同點樣寫一段作品集總覽。唔用真實試卷或高分示例。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U7-PORTFOLIO.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U7-L1",
           "title": "點樣回顧自己嘅強項同下一步",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U7-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "回顧係睇自己一年：邊個練習做得穩，邊個步驟仍然亂。",
             "強項要附一件證據，例如一頁日記、一次水墨試驗，或者一句你寫得清楚嘅主題。",
@@ -1854,8 +1882,8 @@
                 "強項同證據",
                 "下一步"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U7-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1869,12 +1897,12 @@
         {
           "id": "F5-U7-L2",
           "title": "作品集總覽寫作結構",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U7-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "作品集總覽用四句結構：主題一句、研究工作簿做過咩、作品／評賞呈現咩、下一步係咩。",
             "研究工作簿同作品／評賞係作品集嘅兩部分。總覽要講佢哋點樣互相支持。",
-            "呢課唔鎖字數。你只要四句都在，而且每句只做一件事。",
+            "呢課唔鎖字數。你只要四句都喺度，而且每句只做一件事。",
             "唔用真實試卷或高分示例。總覽寫你自己嘅結構。"
           ],
           "quiz": [
@@ -1936,8 +1964,8 @@
                 "工作簿",
                 "作品／評賞"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U7-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1948,7 +1976,9 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     }
   ]
 }

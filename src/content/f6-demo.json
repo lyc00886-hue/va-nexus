@@ -1,19 +1,24 @@
 {
+  "draftKind": "corrected-in-map-lessons-cards-and-quizzes",
+  "status": "content-draft-only-s3-not-issued",
+  "liveBaseSha": "6ec340464971c06e2beca6b472aa18bec3e7ea67",
+  "locale": "zh-Hant",
+  "note": "呢份課堂稿係 typography 清潔稿 s3，保留 s2 已做嘅授權同空位修正。 F4-U2 remains in the source free-licence folder and is PAUSED / not for production. Homemade VA-Nexus covers stay empty. No Soft GO, typography PASS, branch, PR, or deploy.",
   "units": [
     {
       "id": "F6-U1-ORIENT",
       "title": "中六視藝起步：視覺日記同作品集整理",
       "intro": "呢個單元帶你開始中六視藝。你會繼續每週視覺日記，並用結構去檢查同整理作品集。課堂只講方法，唔會放入學校行政程序或學年日程。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U1-ORIENT.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U1-L1",
           "title": "中六起步：視覺日記同學習習慣",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U1-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
-            "中六起步係把每週視覺日記繼續落去，並把學習習慣寫得具體：幾時記、記幾多、下週問咩。",
+            "中六起步係將每週視覺日記繼續落去，並將學習習慣寫得具體：幾時記、記幾多、下週問咩。",
             "一頁仍然可以有速寫、一句觀察、同一個未解問題。習慣係重複呢三樣，唔係一次寫很長。",
             "記錄留喺課室，用已有材料就得。",
             "課堂只講方法。日記慢慢記就得。"
@@ -21,174 +26,176 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "中六視覺日記嘅習慣係咩？",
+              "question": "中六呢課視覺日記最主要嘅用途係？",
               "options": [
-                "一次過寫很長",
-                "重複速寫、觀察同問題",
-                "只貼分數",
-                "收集真實試卷"
+                "只背年份，其他唔使睇",
+                "整理已經做過嘅試驗同決定，方便之後揀頁放入作品集",
+                "用嚟交真實試卷同高分示例",
+                "取代整份作品集"
               ],
-              "answer": "重複速寫、觀察同問題",
-              "explain": "習慣係每週重複三樣細記錄。"
+              "answer": "整理已經做過嘅試驗同決定，方便之後揀頁放入作品集",
+              "explain": "視覺日記用嚟整理已經做過嘅試驗同決定。呢課仍然係校內練習同學校參考。"
             },
             {
               "type": "fill",
-              "question": "學習習慣要寫到＿＿：幾時記、記幾多、下週問咩。",
+              "question": "視覺日記頁尾要寫：下一步，同＿＿。",
               "options": [],
-              "answer": "具體",
-              "explain": "具體先算係習慣，唔係口號。",
+              "answer": "依據",
+              "explain": "依據講你點樣決定下一步。唔好只寫「繼續畫」。",
               "wordBank": [
-                "具體",
-                "秘密",
-                "隨機",
-                "空白"
+                "依據",
+                "分數",
+                "只背年份，其他唔使睇",
+                "校名"
               ]
             },
             {
               "type": "match",
-              "question": "配對起步習慣",
+              "question": "配對整理頁三項",
               "options": [
-                "速寫",
-                "觀察",
-                "問題"
+                "已完成",
+                "未完成",
+                "缺口"
               ],
               "answer": {
-                "速寫": "記下形式",
-                "觀察": "一句你留意到嘅事",
-                "問題": "留畀下週"
+                "已完成": "已經做過同已經決定咗嘅",
+                "未完成": "仲未做完或仲未決定",
+                "缺口": "仲欠證據、試驗或出處嘅位置"
               },
-              "explain": "三樣一齊先係每週習慣。"
+              "explain": "今日用一頁整理，唔使一次過重做全年。"
             },
             {
               "type": "order",
-              "question": "將一次中六日記排好。",
+              "question": "將中六視覺日記整理步驟排好。",
               "options": [
-                "定一個課室記錄時間",
-                "速寫同寫一句觀察",
-                "留一個問題",
-                "下週先答呢個問題"
+                "列已完成",
+                "列未完成",
+                "列缺口",
+                "寫下一步同依據"
               ],
-              "explain": "由時間到記錄，再到問題同下週。"
+              "explain": "三欄先寫，再寫下一步同依據。"
             },
             {
               "type": "dualRead",
-              "question": "藝術評賞比較：左邊寫呢週速寫，右邊寫下週問題。各一句。",
+              "question": "左邊寫一個缺口。右邊寫下一步同依據。各寫一句。",
               "options": [
-                "呢週速寫",
-                "下週問題"
+                "缺口",
+                "下一步同依據"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
-              "explain": "練習結構 · 唔用真實試卷"
+              "explain": "課堂只練結構同方法，唔會當考試卷或高分示例。頁尾註「校內練習 · 學校參考」。",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "用「時間＋記錄＋下週問題」寫低你嘅中六學習習慣。提示：三項都係課室做得到嘅，而且慢慢記。",
+              "question": "完成一頁整理：已完成、未完成、缺口，同下一步加依據。",
               "options": [],
-              "explain": "練習結構 · 唔用真實試卷"
+              "explain": "呢係校內練習同學校參考。課堂只練方法，唔會當考試卷或高分示例。"
             }
           ]
         },
         {
           "id": "F6-U1-L2",
           "title": "作品集檢查同整理",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U1-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "作品集檢查係用一份清單睇自己有咩、缺咩：主題句、研究證據、媒介試驗、作品／評賞頁。",
-            "整理係把已有材料分組，唔係填一份行政表格，亦唔係抄學年日程。",
+            "整理係將已有材料分組，唔係填一份行政表格，亦唔係抄學年日程。",
             "缺嘅一項只寫一個補法，而且係課室做得到嘅。",
             "課堂只講方法，唔會放入學校行政程序。"
           ],
           "quiz": [
             {
               "type": "mcq",
-              "question": "作品集檢查主要睇咩？",
+              "question": "作品集缺口檢查，最主要係做咩？",
               "options": [
-                "行政表格填完未",
-                "自己有咩、缺咩",
-                "學年日程",
-                "高分示例"
+                "同同學比分數同名次",
+                "對住作品集兩部分同六步，找出仲欠嘅證據或步驟",
+                "交真實試卷取代缺口表",
+                "用高分示例填滿所有空位"
               ],
-              "answer": "自己有咩、缺咩",
-              "explain": "檢查係清單，唔係行政程序。"
+              "answer": "對住作品集兩部分同六步，找出仲欠嘅證據或步驟",
+              "explain": "缺口檢查係結構練習，唔係官方評核。"
             },
             {
               "type": "fill",
-              "question": "整理係把已有材料＿＿，唔係抄日程。",
+              "question": "作品集兩部分係研究工作簿，同四件（藝術作品／評賞研究）；四件入面最少一件要係＿＿。",
               "options": [],
-              "answer": "分組",
-              "explain": "分組先睇到缺咩。",
+              "answer": "藝術作品",
+              "explain": "檢查時要確認最少一件係藝術作品。",
               "wordBank": [
-                "分組",
-                "丟掉",
-                "隱藏",
-                "評分"
+                "藝術作品",
+                "高分示例",
+                "真實試卷",
+                "行政表格"
               ]
             },
             {
               "type": "match",
-              "question": "配對檢查清單",
+              "question": "配對作品集檢查三項",
               "options": [
-                "主題句",
-                "媒介試驗",
-                "缺項"
+                "兩部分",
+                "六步",
+                "下一步"
               ],
               "answer": {
-                "主題句": "你探索緊咩",
-                "媒介試驗": "一次效果記錄",
-                "缺項": "一個課室補法"
+                "兩部分": "研究工作簿，同四件（藝術作品／評賞研究）",
+                "六步": "主題探索、參考研究、草圖發展、媒材試驗、作品製作、反思評鑑",
+                "下一步": "最快可補嘅一項，同依據"
               },
-              "explain": "有同缺都要寫到。"
+              "explain": "六步鎖定名稱唔好改。揀一項最快可補，寫依據。"
             },
             {
               "type": "order",
-              "question": "將檢查同整理排好。",
+              "question": "將作品集缺口檢查步驟排好。",
               "options": [
-                "列出已有材料",
-                "分組",
-                "圈出缺嘅一項",
-                "寫一個課室補法"
+                "核對兩部分齊唔齊",
+                "核對最少一件係藝術作品",
+                "沿六步逐項標示完成、進行中或缺口",
+                "寫最快可補嘅一項同依據"
               ],
-              "explain": "由清單到分組，再到缺項同補法。"
+              "explain": "先核對結構，再沿六步檢查，最後寫最快可補嘅一項同依據。"
             },
             {
               "type": "dualRead",
-              "question": "藝術評賞比較：左邊寫你已有嘅一項，右邊寫你缺嘅一項同補法。各一句。",
+              "question": "左邊寫你揀咗邊一項最快可補。右邊寫依據。各寫一句。",
               "options": [
-                "已有",
-                "缺少同補法"
+                "最快可補嘅一項",
+                "依據"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
-              "explain": "練習結構 · 唔用真實試卷"
+              "explain": "課堂只練結構同方法，唔會當考試卷或高分示例。呢課仍然係校內練習同學校參考。",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "用「已有兩項＋缺少一項＋一個補法」檢查作品集。提示：補法係課室做得到嘅，唔寫行政程序。",
+              "question": "完成缺口檢查表，並寫一句：最快可補嘅一項，同依據。",
               "options": [],
-              "explain": "練習結構 · 唔用真實試卷"
+              "explain": "呢係校內練習同學校參考。課堂只練方法，唔會當考試卷或高分示例。"
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U2-MINGQING",
       "title": "明清美學同當代評賞比較",
-      "intro": "呢個單元用精簡時間線認識明清美學，並比較英國青年藝術家（YBA）同相關當代做法。你會入門沈周同文徵明。呢度只係入門，唔會把所有名畫逐幅臨摹。課堂唔會用真實試卷。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-MINGQING.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "intro": "呢個單元用精簡時間線認識明清美學，並比較英國青年藝術家（YBA）同相關當代做法。你會入門沈周同文徵明。呢度只係入門，唔會將所有名畫逐幅臨摹。課堂唔會用真實試卷。",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U2-L1",
           "title": "明清美學同藝術史入門",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "明清美學入門用精簡時間線：先知道大致先後，再揀一件作品睇形式同可能嘅生活用途。",
             "美學可以問：筆墨偏疏定偏密、留白多定少、作品更似自娛定更似應酬。",
-            "呢度只係入門，唔會把所有名畫逐幅臨摹。",
+            "呢度只係入門，唔會將所有名畫逐幅臨摹。",
             "課堂唔會用真實試卷。"
           ],
           "quiz": [
@@ -197,11 +204,11 @@
               "question": "明清入門嘅時間線幫你做咩？",
               "options": [
                 "逐幅臨摹名畫",
-                "把一件作品放喺大致先後",
+                "將一件作品放喺大致先後",
                 "背晒所有年份",
                 "交一份真實試卷"
               ],
-              "answer": "把一件作品放喺大致先後",
+              "answer": "將一件作品放喺大致先後",
               "explain": "精簡時間線係大致位置。"
             },
             {
@@ -250,8 +257,8 @@
                 "筆墨疏密",
                 "可能用途"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U2-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -265,11 +272,11 @@
         {
           "id": "F6-U2-L2",
           "title": "英國青年藝術家（YBA）同當代評賞比較",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "英國青年藝術家（YBA）喺呢課係當代評賞比較嘅一方：你睇佢哋點樣用物料、標題同場面去講身份或日常。",
-            "比較嘅另一邊係你已經開始嘅明清觀察。你比較方法，例如點樣把一件物件放大，或者點樣把日常變成題目。",
+            "比較嘅另一邊係你已經開始嘅明清觀察。你比較方法，例如點樣將一件物件放大，或者點樣將日常變成題目。",
             "要寫全稱「英國青年藝術家（YBA）」。唔好只用三個字母當標題。",
             "課堂唔會用真實試卷，亦唔抄題。"
           ],
@@ -310,7 +317,7 @@
               "answer": {
                 "英國青年藝術家（YBA）": "物料、標題同場面",
                 "明清觀察": "筆墨、留白或用途",
-                "方法": "放大物件或把日常變成題目"
+                "方法": "放大物件或將日常變成題目"
               },
               "explain": "兩邊用方法比較。"
             },
@@ -332,8 +339,8 @@
                 "青年藝術家方法",
                 "明清形式"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U2-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -342,18 +349,20 @@
               "options": [],
               "explain": "練習結構 · 唔用真實試卷"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F6-U2-L3",
           "title": "沈周同文徵明",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "沈周同文徵明係明清入門裡兩位你會遇見嘅藝術家。呢課只要求你各寫一個形式觀察。",
             "觀察可以係：山石點寫、樹木疏密、題字同畫面點樣一齊出現。你講你見到嘅，唔背完整傳記。",
             "兩位可以比較一個相同點同一個相異點。呢度只係入門。",
-            "課堂唔會用真實試卷，亦唔把名畫逐幅臨摹。"
+            "課堂唔會用真實試卷，亦唔將名畫逐幅臨摹。"
           ],
           "quiz": [
             {
@@ -414,8 +423,8 @@
                 "沈周",
                 "文徵明"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U2-L3.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -426,25 +435,27 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U3-DAILY",
       "title": "傳統點影響日常生活",
       "intro": "呢個單元由「傳統點影響日常生活」出發，認識徐渭、陳淳、唐寅，再睇八大山人嘅符號同身份，以及陳洪綬、吳彬等人物畫入門。你會用水墨同混合媒介發展作品集第一件作品。訪問同收集都係課室做法。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-DAILY.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U3-L1",
           "title": "傳統點影響日常生活",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "傳統點影響日常生活：由一件你用開嘅物件、一種節慶顏色，或者屋入面嘅擺設開始。",
-            "寫三樣：形式、佢喺一日入面出現嘅位置、同埋你覺得邊個傳統習慣仲在。",
+            "寫三樣：形式、佢喺一日入面出現嘅位置、同埋你覺得邊個傳統習慣仲喺度。",
             "訪問同收集都係課室做法。用對話、已有相片或課室物件。",
-            "呢課唔把生活寫成要離開課室先睇到。"
+            "呢課唔將生活寫成要離開課室先睇到。"
           ],
           "quiz": [
             {
@@ -483,7 +494,7 @@
               "answer": {
                 "形式": "物件或顏色點樣出現",
                 "位置": "佢喺一日入面邊度出現",
-                "習慣": "邊個傳統你覺得仲在"
+                "習慣": "邊個傳統你覺得仲喺度"
               },
               "explain": "三項一齊先講到影響。"
             },
@@ -494,19 +505,19 @@
                 "揀物件或顏色",
                 "描述形式",
                 "寫佢喺一日入面嘅位置",
-                "寫一個仍然在嘅習慣"
+                "寫一個仍然喺度嘅習慣"
               ],
               "explain": "由物件到形式、位置、習慣。"
             },
             {
               "type": "dualRead",
-              "question": "藝術評賞比較：左邊寫形式，右邊寫一個仍然在嘅傳統習慣。各一句。",
+              "question": "藝術評賞比較：左邊寫形式，右邊寫一個仍然喺度嘅傳統習慣。各一句。",
               "options": [
                 "日常形式",
-                "仍然在嘅習慣"
+                "仍然喺度嘅習慣"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -520,8 +531,8 @@
         {
           "id": "F6-U3-L2",
           "title": "徐渭、陳淳、唐寅",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "徐渭、陳淳、唐寅係你喺呢課會遇見嘅三位藝術家。每人只寫一個形式觀察。",
             "觀察可以係用筆快慢、花葉疏密，或者題句同畫面邊個較搶眼。",
@@ -587,8 +598,8 @@
                 "用筆",
                 "花葉或題句"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -602,8 +613,8 @@
         {
           "id": "F6-U3-L3",
           "title": "八大山人：符號同身份",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "八大山人呢課睇符號同身份：一隻鳥、一塊石、一個簽名，點樣令你覺得畫者係邊種人。",
             "符號要寫成「可能」。你描述形式，再估計佢點樣交代身份。",
@@ -669,8 +680,8 @@
                 "形式",
                 "可能嘅身份"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L3.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -679,16 +690,18 @@
               "options": [],
               "explain": "練習結構 · 唔用真實試卷"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F6-U3-L4",
           "title": "人物畫、水墨同作品集第一件作品",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L4.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "人物畫入門可以睇陳洪綬、吳彬：人物嘅比例、衣紋線條、同埋表情點樣被誇張。",
-            "水墨試驗仍然一次只改一個條件。你把效果寫低，再決定佢可唔可以用喺人物。",
+            "水墨試驗仍然一次只改一個條件。你將效果寫低，再決定佢可唔可以用喺人物。",
             "作品集第一件作品用結構：主題一句、一個人物畫形式、一次水墨或混合媒介試驗、下一步。",
             "訪問同收集都係課室做法。課堂唔放高分示例。"
           ],
@@ -751,8 +764,8 @@
                 "人物形式",
                 "水墨效果"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L4.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -761,22 +774,26 @@
               "options": [],
               "explain": "練習結構 · 唔用真實試卷"
             }
-          ]
+          ],
+          "artworkStatus": "Wu Bin (and Chen Hongshou) remain TO VERIFY / later; name only, no artwork image (alignment reference for F5-U3-L2). Homemade VA-Nexus cover left empty.",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U4-LITERATI",
       "title": "文人畫同傳統符號",
       "intro": "呢個單元延伸傳統符號觀察，並入門文人畫（包括四僧同相關畫派）。練習描述形式、筆墨同可能嘅象徵。全部喺課室完成，亦唔抄公開試題。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U4-LITERATI.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U4-L1",
           "title": "傳統符號：色、紋同畫",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U4-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "傳統符號可以出現喺色、紋同畫。你先描述形式，再寫一個可能嘅意思。",
             "後現代嘅方法入門只係問：意義可唔可以由觀眾完成、物件可唔可以離開原本用途。你唔抄題。",
@@ -842,8 +859,8 @@
                 "形式",
                 "可能意思"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U4-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -857,8 +874,8 @@
         {
           "id": "F6-U4-L2",
           "title": "文人畫：四僧同相關畫派",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U4-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "文人畫入門包括四僧同相關畫派。你唔使改寫成另一個固定名單，只要講一個形式同一個可能象徵。",
             "形式可以係筆墨乾濕、構圖留白，或者題句同畫面嘅關係。",
@@ -924,8 +941,8 @@
                 "筆墨或留白",
                 "可能象徵"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U4-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -936,24 +953,26 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U5-ROLE",
-      "title": "角色代入：喺中國語境再呈現",
-      "intro": "呢個單元練習角色代入同身份再現：點樣喺中國語境再呈現一個人。你可比較 Cindy Sherman 等藝術家用扮演去討論身份嘅方法（只講方法，唔抄題）。亦會認識揚州八怪、徐悲鴻同齊白石，並用乾濕媒介發展作品集第二件作品。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-ROLE.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "title": "喺中國藝術情境入面再現",
+      "intro": "呢個單元練習喺中國藝術情境入面再現一個人。你會試乾濕媒介，並整理作品集下一件作品。",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U5-L1",
-          "title": "角色代入同身份再現",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "title": "身份同再現：喺中國藝術情境入面再表達",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "角色代入同身份再現：你決定一個人點樣再被呈現，包括衣著、姿態、場面同觀看角度。",
             "Cindy Sherman 等藝術家用扮演去討論身份。呢課只講方法：邊個細節令身份被睇成另一種人。唔抄題。",
-            "喺中國語境再呈現，可以借用一個傳統姿態或符號，但要寫你改咗咩。",
+            "喺中國情境再呈現，可以借用一個傳統姿態或符號，但要寫你改咗咩。",
             "課堂唔放高分示例。"
           ],
           "quiz": [
@@ -987,12 +1006,12 @@
               "question": "配對身份再現",
               "options": [
                 "扮演",
-                "中國語境",
+                "中國情境",
                 "改動"
               ],
               "answer": {
                 "扮演": "用細節令身份被睇成另一種人",
-                "中國語境": "一個傳統姿態或符號",
+                "中國情境": "一個傳統姿態或符號",
                 "改動": "你自己改咗嘅地方"
               },
               "explain": "三項都係方法。"
@@ -1010,28 +1029,30 @@
             },
             {
               "type": "dualRead",
-              "question": "藝術評賞比較：左邊寫一個扮演細節，右邊寫你喺中國語境改咗咩。各一句，只講方法。",
+              "question": "藝術評賞比較：左邊寫一個扮演細節，右邊寫你喺中國情境改咗咩。各一句，只講方法。",
               "options": [
                 "扮演細節",
                 "你嘅改動"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U5-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
               "type": "short",
-              "question": "用兩句講角色代入同身份再現。提示：第一句講一個扮演方法，第二句講中國語境入面你改咗咩。唔抄題。",
+              "question": "用兩句講角色代入同身份再現。提示：第一句講一個扮演方法，第二句講中國情境入面你改咗咩。唔抄題。",
               "options": [],
               "explain": "練習結構 · 唔用真實試卷"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F6-U5-L2",
           "title": "揚州八怪、徐悲鴻、齊白石",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "揚州八怪、徐悲鴻、齊白石係你會遇見嘅幾組名字。每人或每組只寫一個形式觀察。",
             "觀察可以係題材（花鳥、人物、動物）、用筆乾濕，或者留白多少。",
@@ -1097,8 +1118,8 @@
                 "揚州八怪",
                 "徐悲鴻或齊白石"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U5-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1107,13 +1128,15 @@
               "options": [],
               "explain": "練習結構 · 唔用真實試卷"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F6-U5-L3",
           "title": "乾濕媒介同作品集第二件作品",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "乾媒介較易留邊，濕媒介較易滲開。你用呢個分別去發展作品集第二件作品。",
             "第二件作品結構：主題一句、一個身份細節、一次乾或濕試驗、下一步。",
@@ -1159,7 +1182,7 @@
                 "濕媒介": "顏色較易滲開",
                 "身份細節": "試驗要服務再呈現嘅人"
               },
-              "explain": "媒介同身份要寫在一起。"
+              "explain": "媒介同身份要寫喺一齊。"
             },
             {
               "type": "order",
@@ -1179,8 +1202,8 @@
                 "媒介效果",
                 "身份細節"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U5-L3.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1191,24 +1214,26 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U6-PORTFOLIO",
       "title": "作品集自評同回顧",
       "intro": "呢個單元練習回顧中六作品集：分析自己嘅強項同下一步，並寫一段總覽。唔用真實試卷或高分示例。",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U6-PORTFOLIO.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U6-L1",
           "title": "點樣回顧作品集同下一步",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U6-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "回顧中六作品集：邊一頁研究清楚，邊一件作品仲未講到主題。",
             "強項要附一件自己嘅證據。下一步只寫一個課室做得到嘅行動。",
-            "唔把回顧寫成行政交件程序，亦唔寫學年日程。",
+            "唔將回顧寫成行政交件程序，亦唔寫學年日程。",
             "唔用真實試卷或高分示例。"
           ],
           "quiz": [
@@ -1222,7 +1247,7 @@
                 "行政表格"
               ],
               "answer": "一件自己嘅證據",
-              "explain": "證據來自你自己嘅作品集。"
+              "explain": "證據由你自己嘅作品集而出。"
             },
             {
               "type": "fill",
@@ -1270,8 +1295,8 @@
                 "強項同證據",
                 "下一步"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U6-L1.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1285,8 +1310,8 @@
         {
           "id": "F6-U6-L2",
           "title": "作品集總覽寫作結構",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U6-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "作品集總覽用四句：主題一句、研究工作簿做過咩、作品／評賞呈現咩、下一步係咩。",
             "兩部分要互相支持。總覽講得出工作簿邊一頁對應作品邊一個決定。",
@@ -1352,8 +1377,8 @@
                 "工作簿一頁",
                 "作品決定"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U6-L2.png",
-              "imageCredit": "自製 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "練習結構 · 唔用真實試卷"
             },
             {
@@ -1364,7 +1389,9 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     }
   ]
 }

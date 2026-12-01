@@ -1,99 +1,102 @@
 {
+  "draftKind": "corrected-in-map-lessons-cards-and-quizzes",
+  "status": "content-draft-only-s2-not-issued",
+  "liveBaseSha": "6ec340464971c06e2beca6b472aa18bec3e7ea67",
+  "locale": "zh-Hans",
+  "note": "s2 content-correction copy of F5. Homemade VA-Nexus covers and self-made dual-read images left empty (licence not independently verified). F5-U3-L2: student-facing 'verified' claim removed; Wu Bin remains TO VERIFY (images left empty); Bada Shanren Met works labelled Public Domain only, not CC0. No Soft GO, typography PASS, branch, PR, or deploy.",
   "units": [
     {
       "id": "F5-U1-ORIENT",
       "title": "中五视艺起步：公开试结构与视觉日记",
-      "intro": "这个单元带你开始中五视艺。你会复习两条学习线（评赏与创作），认识公开试两卷的结构分别，也会继续每周视觉日记。课堂只讲结构与方法，不会用真实考评局试卷或高分学生示例。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U1-ORIENT.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "intro": "这个单元带你开始中五视艺。你会复习三个学习范畴（视觉艺术知识、视觉艺术评赏、视觉艺术创作），认识公开试两卷的结构分别，也会继续每周视觉日记。课堂只讲结构和方法，不会用真实试卷或高分学生示例。",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U1-L1",
           "title": "中五起步：课程复习与公开试两卷结构",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U1-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
-            "中五视艺由复习开始。两条学习线仍然是评赏与创作，两边都要继续练。",
+            "中五视艺由复习开始。三个学习范畴仍然是评赏与创作，两边都要继续练。",
             "公开试有两卷。你选卷一或卷二。卷一先有平面作品的规定；卷二按题目要求交设计。",
             "评赏练习：描述你见到的形式，再写作品可能身处的文化情境。创作练习：选一种媒介，试一个小步骤。",
-            "课堂只讲结构与方法。不会用真实考评局试卷，也不放高分学生示例。"
+            "课堂只讲结构与方法。不会用真实试卷，也不放高分学生示例。"
           ],
           "quiz": [
             {
               "type": "mcq",
-              "question": "公开试两卷，学生要怎样处理？",
+              "question": "公开试有几卷？每卷里面，学生通常怎样选？",
               "options": [
-                "两卷都一定要同时交",
-                "选卷一或卷二",
-                "只可以交一份口试",
-                "不用知道两卷分别"
+                "只有一卷，一定要全部题目都做",
+                "有两卷；每卷通常选一题完成",
+                "有三卷，一定要交高分示例",
+                "卷数每年才临时公布"
               ],
-              "answer": "选卷一或卷二",
-              "explain": "结构是二选一，不是两卷一起交。"
+              "answer": "有两卷；每卷通常选一题完成",
+              "explain": "公开试有两卷。每卷通常选一题完成。本课不会用真实试卷或高分示例。"
             },
             {
               "type": "fill",
-              "question": "卷一先有＿＿作品的规定。",
+              "question": "结构练习标示是「＿＿」，课堂不会用真实试卷。",
               "options": [],
-              "answer": "平面",
-              "explain": "卷一先规定平面呈现。",
+              "answer": "不会当成考试卷",
+              "explain": "标签写「结构练习（不会当成考试卷）」。今天只学结构。",
               "wordBank": [
-                "平面",
-                "声音",
-                "随机",
-                "空白"
+                "不会当成考试卷",
+                "高分示例",
+                "只背年份，其他不用看",
+                "校名"
               ]
             },
             {
               "type": "match",
-              "question": "配对学习线与做法",
+              "question": "配对两个主要部分",
               "options": [
-                "评赏",
-                "创作",
-                "两卷结构"
+                "公开试",
+                "校本评核"
               ],
               "answer": {
-                "评赏": "描述形式与情境",
-                "创作": "用媒介试一个步骤",
-                "两卷结构": "选卷一或卷二"
+                "公开试": "有两卷；每卷通常选一题完成",
+                "校本评核": "有另一套结构，会在之后单元再学"
               },
-              "explain": "两条线与两卷结构一起复习。"
+              "explain": "公开试和校本评核是两套结构，今天只学公开试两卷。"
             },
             {
               "type": "order",
-              "question": "将中五起步步骤排好。",
+              "question": "把第一次应试结构练习步骤排好。",
               "options": [
-                "复习评赏与创作",
-                "分清卷一与卷二",
-                "写下自己会怎样选",
-                "继续每周视觉日记"
+                "写公开试有几卷",
+                "写每卷通常怎样选题",
+                "写课室物件或自己草图见到什么",
+                "就五项评赏活动各写一句，可以按需要调动"
               ],
-              "explain": "先复习，再分卷，再写选择，再记日记。"
+              "explain": "先写卷数和选题方法，再用课室物件或自己草图练习评赏活动。"
             },
             {
               "type": "dualRead",
-              "question": "艺术评赏比较：左边写评赏所见，右边写一个创作步骤。各一句。",
+              "question": "左边写公开试有几卷，和每卷通常怎样选题。右边写校本评核和公开试是不是同一套结构。各写一句。",
               "options": [
-                "评赏所见",
-                "创作步骤"
+                "公开试结构",
+                "校本评核"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U1-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
-              "explain": "练习结构 · 不用真实试卷"
+              "explain": "课堂只练结构和方法，不会当成考试卷或高分示例。若题目旁有课堂示意图，只当结构练习，不当已核证名作。",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "用两句写下你怎样同时复习评赏与创作，并分辨卷一、卷二。提示：第一句写两条学习线，第二句写两卷结构分别。",
+              "question": "写公开试有几卷，和每卷通常怎样选题。再用课室物件或自己草图，就五项评赏活动各写一句，可以按需要调动。",
               "options": [],
-              "explain": "练习结构 · 不用真实试卷"
+              "explain": "这是校内练习和学校参考。课堂只练方法，不会当成考试卷或高分示例。"
             }
           ]
         },
         {
           "id": "F5-U1-L2",
           "title": "每周视觉日记：研究与记录",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U1-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "每周视觉日记是研究与记录的习惯。一页可以有速写、一句观察，以及一个未解的问题。",
             "记录留在课室：用已有照片、物件或教师提供的材料，不必为了记一页而离开课室。",
@@ -103,91 +106,93 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "每周视觉日记最主要是做什么？",
+              "question": "视觉日记和作品集，最合适的关系是？",
               "options": [
-                "抄一篇完整文章",
-                "研究与记录",
-                "只贴分数表",
-                "收集真实试卷"
+                "视觉日记可以完全取代作品集",
+                "视觉日记用来记录过程，之后选有用的页放入作品集",
+                "视觉日记只是用来贴高分示例",
+                "视觉日记一定要每日交分数"
               ],
-              "answer": "研究与记录",
-              "explain": "日记服务研究与记录。"
+              "answer": "视觉日记用来记录过程，之后选有用的页放入作品集",
+              "explain": "视觉日记不会取代作品集，而是用来记录过程。"
             },
             {
               "type": "fill",
-              "question": "一页日记可以有速写、观察，以及一个＿＿。",
+              "question": "视觉日记不会＿＿作品集。",
               "options": [],
-              "answer": "问题",
-              "explain": "未解问题帮你下周继续。",
+              "answer": "取代",
+              "explain": "之后再选有用的页放入作品集。",
               "wordBank": [
-                "问题",
-                "分数",
-                "校徽",
-                "口号"
+                "取代",
+                "取消",
+                "计分",
+                "只背年份，其他不用看"
               ]
             },
             {
               "type": "match",
-              "question": "配对日记内容",
+              "question": "配对视觉日记起步做法",
               "options": [
-                "速写",
-                "观察句",
-                "材料"
+                "每页要有",
+                "今天三格",
+                "之后"
               ],
               "answer": {
-                "速写": "记下见到的形式",
-                "观察句": "用一句讲你留意到什么",
-                "材料": "用课室已有的物件或照片"
+                "每页要有": "日期、材料、观察、下一步",
+                "今天三格": "观察、试验、下一步",
+                "之后": "选有用的页放入作品集"
               },
-              "explain": "三种记录都在课室完成。"
+              "explain": "也可以加草图。本课仍然是结构练习。"
             },
             {
               "type": "order",
-              "question": "将一次视觉日记记录排好。",
+              "question": "把今天视觉日记页步骤排好。",
               "options": [
-                "选课室里面一件材料",
-                "速写你见到的形式",
-                "写一句观察",
-                "留一个下周问题"
+                "写日期和材料",
+                "写观察",
+                "写试验",
+                "写下一步"
               ],
-              "explain": "由材料到速写，再到观察与问题。"
+              "explain": "日期和材料之后，用观察、试验、下一步三格写。"
             },
             {
               "type": "dualRead",
-              "question": "艺术评赏比较：左边是一页速写，右边是一句研究问题。各写你会记下什么。",
+              "question": "左边写你今天观察到什么。右边写下一步想试什么。各写一句。",
               "options": [
-                "速写记录",
-                "研究问题"
+                "观察",
+                "下一步"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U1-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
-              "explain": "练习结构 · 不用真实试卷"
+              "explain": "课堂只练结构和方法，不会当成考试卷或高分示例。不要交真实试卷或高分示例。",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "用「材料＋观察＋下周问题」写下你这周的视觉日记会怎样记。提示：三项都要是课室做得到的。",
+              "question": "完成今天视觉日记页：日期、材料、观察、试验、下一步。",
               "options": [],
-              "explain": "练习结构 · 不用真实试卷"
+              "explain": "这是校内练习和学校参考。课堂只练方法，不会当成考试卷或高分示例。"
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U2-AESTHETIC",
       "title": "什么是美感：中西美学与宋元艺术入门",
-      "intro": "这个单元问「美」在中国与西方社会可以怎样理解，再用精简时间线入门宋元艺术。练习看形式、功能与文化语境。这里只是入门，不会把每项技法从头练起。课堂不会用真实试卷。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U2-AESTHETIC.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "intro": "这个单元问「美」在中国与西方社会可以怎样理解，再用精简时间线入门宋元艺术。练习看形式、功能与文化情境。这里只是入门，不会把每项技法从头练起。课堂不会用真实试卷。",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U2-L1",
           "title": "什么是美感：中西社会怎样看美",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U2-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "「美」在中国与西方社会可以有不同理解。有时重视和谐与品德，有时重视个人感受或形式实验。",
-            "练习时分开三样：形式（你见到什么）、功能（它做什么用）、文化语境（它在哪种生活出现）。",
+            "练习时分开三样：形式（你见到什么）、功能（它做什么用）、文化情境（它在哪种生活出现）。",
             "这课不会说哪种社会才「正确」。你要讲得出自己用着哪个角度。",
             "这里只是入门，不会把每项技法从头练起。课堂不会用真实试卷。"
           ],
@@ -197,19 +202,19 @@
               "question": "这课要你怎样看「美」？",
               "options": [
                 "只背一个标准答案",
-                "分开形式、功能与文化语境",
+                "分开形式、功能与文化情境",
                 "只比较哪幅画比较贵",
                 "抄一幅名画交差"
               ],
-              "answer": "分开形式、功能与文化语境",
+              "answer": "分开形式、功能与文化情境",
               "explain": "三个角度帮你讲清楚自己怎样理解美。"
             },
             {
               "type": "fill",
-              "question": "文化语境是指作品出现在哪种＿＿。",
+              "question": "文化情境是指作品出现在哪种＿＿。",
               "options": [],
               "answer": "生活",
-              "explain": "语境是生活与文化，不是价钱。",
+              "explain": "情境是生活与文化，不是价钱。",
               "wordBank": [
                 "生活",
                 "价钱",
@@ -223,12 +228,12 @@
               "options": [
                 "形式",
                 "功能",
-                "文化语境"
+                "文化情境"
               ],
               "answer": {
                 "形式": "你见到的形状与色彩",
                 "功能": "物件做什么用",
-                "文化语境": "它身处的生活"
+                "文化情境": "它身处的生活"
               },
               "explain": "三个角度一起用，才算看得完整。"
             },
@@ -238,25 +243,25 @@
               "options": [
                 "描述形式",
                 "估计功能",
-                "提出一种文化语境",
+                "提出一种文化情境",
                 "写下你用着哪个角度"
               ],
-              "explain": "由见到的，到用途，再到语境与角度。"
+              "explain": "由见到的，到用途，再到情境与角度。"
             },
             {
               "type": "dualRead",
-              "question": "艺术评赏比较：左边用「形式」写一句，右边用「文化语境」写一句。不要说哪边才正确。",
+              "question": "艺术评赏比较：左边用「形式」写一句，右边用「文化情境」写一句。不要说哪边才正确。",
               "options": [
                 "形式一句",
-                "语境一句"
+                "情境一句"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U2-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
               "type": "short",
-              "question": "用三句讲一件课室物件怎样同时有形式、功能与文化语境。提示：每句只讲一个角度。",
+              "question": "用三句讲一件课室物件怎样同时有形式、功能与文化情境。提示：每句只讲一个角度。",
               "options": [],
               "explain": "练习结构 · 不用真实试卷"
             }
@@ -265,8 +270,8 @@
         {
           "id": "F5-U2-L2",
           "title": "宋元艺术入门",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U2-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "宋元艺术入门用一条精简时间线：先知道大概先后，再选一件作品看形式。",
             "宋与元可以并排比较：宫廷、文人、民间的视觉选择可以不同，你要讲得出你比较着哪一点。",
@@ -332,8 +337,8 @@
                 "宋 · 形式",
                 "元 · 形式"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U2-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -344,20 +349,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U3-HERITAGE",
       "title": "自我、传统与社会",
       "intro": "这个单元由「传统与社会怎样影响日常生活」出发，练习用视觉日记搜集材料、发展主题，并用水墨与混合媒介试作。你会比较奇石图像与超现实／立体主义的方法，而不是抄画面。访问、观察与收集都是课室做法。课堂不放高分示例。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-HERITAGE.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U3-L1",
           "title": "传统与社会怎样影响日常生活",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "日常影响",
@@ -513,24 +520,26 @@
               "imageSource": "Metropolitan Museum of Art, New York, NY",
               "imageLicense": "Public Domain · The Met Open Access"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F5-U3-L2",
-          "title": "奇石比较：吴彬与 Bada Shanren（Zhu Da）",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "title": "奇石比较：吴彬与八大山人（朱耷）",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "用方法比较",
               "body": "奇石比较用方法，不是抄画面。你可以看吴彬怎样画石画得奇，再看 Bada Shanren（Zhu Da）怎样用简笔与留白写石与鱼。",
-              "image": "/content/learning-map-illustrations/met-open/35990.jpg",
-              "imageTitle": "Azure Cliff with Red Maples",
-              "imageArtist": "Wu Bin",
-              "imageYear": "dated 1603",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "吴彬用浓淡墨与红枫，将崖石写得陡峭而奇特，石势仍可认出。用以察看他怎样将石画得奇。此幅是扇面山水，不是评赏格《十面灵璧图卷》那个局部。"
+              "image": "",
+              "imageTitle": "",
+              "imageArtist": "",
+              "imageYear": "",
+              "imageSource": "",
+              "imageLicense": "",
+              "imageIntro": ""
             },
             {
               "title": "问夸张与留白",
@@ -556,7 +565,7 @@
             },
             {
               "title": "真实作品图",
-              "body": "评赏格用已核实免费授权之真实作品图。课堂不放高分示例。",
+              "body": "吴彬的作品图位仍待核证，本课留空。八大山人（朱耷）作品图以馆方 Public Domain 为准，不标 CC0。课堂不放高分示例。",
               "image": "/content/learning-map-illustrations/met-open/49145-dp160560.jpg",
               "imageTitle": "Landscape album（其中一頁：山石）",
               "imageArtist": "Bada Shanren (Zhu Da)",
@@ -618,13 +627,13 @@
                 "Bada Shanren（Zhu Da）": "用简笔与留白写石与鱼"
               },
               "explain": "两个都是方法，不是要你抄画面。",
-              "image": "/content/learning-map-illustrations/met-open/35990.jpg",
-              "imageTitle": "Azure Cliff with Red Maples",
-              "imageArtist": "Wu Bin",
-              "imageYear": "dated 1603",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "吴彬用浓淡墨与红枫，将崖石写得陡峭而奇特，石势仍可认出。用以察看他怎样将石画得奇。此幅是扇面山水，不是评赏格《十面灵璧图卷》那个局部。"
+              "image": "",
+              "imageTitle": "",
+              "imageArtist": "",
+              "imageYear": "",
+              "imageSource": "",
+              "imageLicense": "",
+              "imageIntro": ""
             },
             {
               "type": "order",
@@ -646,18 +655,19 @@
             },
             {
               "type": "dualRead",
-              "question": "艺术评赏比较：左边对着吴彬奇石写一种方法，右边对着 Bada Shanren（Zhu Da）写一种方法。对着图写，不要抄画面。",
+              "question": "艺术评赏比较：左边写吴彬奇石一种方法（吴彬的作品图位仍待核证，本课留空）；右边对着 Bada Shanren（Zhu Da）作品图写一种方法。不要抄画面。",
               "options": [
                 "奇石方法",
                 "简笔方法"
               ],
               "plate": {
-                "image": "/content/learning-map-illustrations/f5-pd/wubin-ten-views-lingbi-front-detail.jpg",
-                "title": "十面灵璧图卷（前正面局部，不是全卷）",
+                "image": "",
+                "title": "吴彬奇石（作品图位仍待核证，本课留空）",
                 "artist": "吴彬（1573–1620）",
                 "year": "约1610",
-                "source": "私人收藏（馆藏未标示）· Wikimedia Commons",
-                "intro": "画面见到一块灵璧石占满手卷前正面局部，石面凹凸与孔洞用浓淡墨层层写出。石势弯扭，但又仍然认得是石。作品用仔细观察与夸张形态，将奇石画得奇。"
+                "source": "",
+                "intro": "吴彬的作品图位仍待核证，本课留空。请用课文方法写奇石，不要自行搜图。",
+                "status": "TO VERIFY"
               },
               "right": {
                 "image": "/content/learning-map-illustrations/f5-pd/met-41491-bada-shanren-fish-and-rocks.jpg",
@@ -674,21 +684,23 @@
               "question": "用两句比较吴彬与 Bada Shanren（Zhu Da）。提示：第一句讲石之形式，第二句讲一种方法，而且写明你不是抄画面。",
               "options": [],
               "explain": "练习结构 · 不用真实试卷",
-              "image": "/content/learning-map-illustrations/met-open/35990.jpg",
-              "imageTitle": "Azure Cliff with Red Maples",
-              "imageArtist": "Wu Bin",
-              "imageYear": "dated 1603",
-              "imageSource": "Metropolitan Museum of Art, New York, NY",
-              "imageLicense": "Public Domain · The Met Open Access",
-              "imageIntro": "吴彬用浓淡墨与红枫，将崖石写得陡峭而奇特，石势仍可认出。用以察看他怎样将石画得奇。此幅是扇面山水，不是评赏格《十面灵璧图卷》那个局部。"
+              "image": "",
+              "imageTitle": "",
+              "imageArtist": "",
+              "imageYear": "",
+              "imageSource": "",
+              "imageLicense": "",
+              "imageIntro": ""
             }
-          ]
+          ],
+          "artworkStatus": "Wu Bin remains TO VERIFY / later (student-facing image slots left empty; Met 35990 isPublicDomain=true recorded as draft-internal evidence only, not a lift). Bada Shanren (Zhu Da) Met 51803, 49145, 41491 Public Domain (API isPublicDomain=true, checked 2026-11-30). Homemade VA-Nexus cover left empty (licence not independently verified).",
+          "artworkNote": "Draft-internal evidence only, not a lift of TO VERIFY: The Met Collection API for object 35990 Azure Cliff with Red Maples, dated 1603, artist Wu Bin, returned isPublicDomain=true (HTTP 200, checked 2026-11-30 Asia/Hong_Kong, metadataDate 2026-10-02T04:59:41.64Z). The word list still lists Wu Bin as TO VERIFY / later. Student-facing Wu Bin image slots stay empty, aligned with F6-U3-L4 (name only, no artwork image)."
         },
         {
           "id": "F5-U3-L3",
           "title": "视觉日记：怎样搜集与发展主题",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "先搜集再收窄",
@@ -846,13 +858,15 @@
               "imageSource": "Metropolitan Museum of Art, New York, NY",
               "imageLicense": "Public Domain · The Met Open Access"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F5-U3-L4",
           "title": "水墨试验与作品集第一件作品",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U3-L4.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             {
               "title": "试水墨效果",
@@ -1008,22 +1022,26 @@
               "imageSource": "Metropolitan Museum of Art, New York, NY",
               "imageLicense": "Public Domain · The Met Open Access"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U4-SYMBOL",
       "title": "传统符号、色彩与纹样",
       "intro": "这个单元认识传统色彩、纹样与绘画里面的符号，再延伸宋元艺术观察。练习描述你见到的形式与可能的象征意思。全部在课室完成。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U4-SYMBOL.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U4-L1",
           "title": "传统色、纹与画里面的符号",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U4-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "传统色、纹与画可以带符号。同一种颜色，在不同生活里面可以有不同意思。",
             "练习时分开：你见到的形式，与你估计的象征意思。估计要写成「可能」，不要写成唯一答案。",
@@ -1089,8 +1107,8 @@
                 "见到的形式",
                 "可能的意思"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U4-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1104,8 +1122,8 @@
         {
           "id": "F5-U4-L2",
           "title": "宋元艺术延伸",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U4-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "宋元艺术延伸是在入门之后，再选一件作品看多一个形式细节。",
             "你可以比较两件作品的一个相同点与一个相异点，例如留白、线条疏密，或者人物与景物的比例。",
@@ -1171,8 +1189,8 @@
                 "相同形式",
                 "相异形式"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U4-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1183,23 +1201,25 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U5-ROLE",
-      "title": "角色代入：在中国语境再呈现一个人",
-      "intro": "这个单元练习角色代入：怎样在中国语境再呈现一个人。你会试干湿媒介，并用研究与创作结构去发展作品集的第二件作品。课堂不放高分学生示例。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-ROLE.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "title": "在中国艺术情境里面，怎样再现一个人",
+      "intro": "这个单元练习角色代入：怎样在中国情境再呈现一个人。你会试干湿媒介，并用研究与创作结构去发展作品集的第二件作品。课堂不放高分学生示例。",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U5-L1",
-          "title": "角色与身份：怎样再呈现一个人",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "title": "角色与身份：在中国艺术情境再现一个人",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "角色代入是思考一个人怎样再被呈现：身份、衣着、姿态，以及观看的人会怎样理解。",
-            "在中国语境再呈现，可以借用传统姿态、符号或场面，但你要讲得出你借用了什么，以及你改了什么。",
+            "在中国情境再呈现，可以借用传统姿态、符号或场面，但你要讲得出你借用了什么，以及你改了什么。",
             "角色不等于影到像某人。你要写这个人在画面里面做着什么，以及哪个细节交代身份。",
             "课堂不放高分学生示例。练习只用方法与你自己的句子。"
           ],
@@ -1250,7 +1270,7 @@
               "options": [
                 "选一个你想呈现的人",
                 "写身份与姿态",
-                "选一个中国语境的细节",
+                "选一个中国情境的细节",
                 "写你改了什么"
               ],
               "explain": "由人到身份，再到细节与改动。"
@@ -1262,13 +1282,13 @@
                 "借用",
                 "改动"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U5-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
               "type": "short",
-              "question": "用两句讲你怎样在中国语境再呈现一个人。提示：第一句写身份与姿态，第二句写一个细节与你改了什么。",
+              "question": "用两句讲你怎样在中国情境再呈现一个人。提示：第一句写身份与姿态，第二句写一个细节与你改了什么。",
               "options": [],
               "explain": "练习结构 · 不用真实试卷"
             }
@@ -1277,8 +1297,8 @@
         {
           "id": "F5-U5-L2",
           "title": "干湿媒介试验",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "干媒介例如铅笔、粉彩、炭笔，笔触较容易留下清楚边缘。湿媒介例如墨、水彩，颜色会渗开。",
             "试验时每次只改一个条件：干或湿、用力轻重，或者纸的干湿。",
@@ -1344,8 +1364,8 @@
                 "干媒介效果",
                 "湿媒介效果"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U5-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1359,8 +1379,8 @@
         {
           "id": "F5-U5-L3",
           "title": "宋元艺术与作品集第二件作品",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U5-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "这课把宋元观察收进作品集第二件作品：你仍然描述一个形式细节，再用它发展角色或画面。",
             "第二件作品用研究与创作结构：主题一句、一件研究证据、一次干或湿媒介试验，以及下一步。",
@@ -1426,8 +1446,8 @@
                 "宋元细节",
                 "第二件作品"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U5-L3.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1438,20 +1458,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U6-CONTEMP",
       "title": "当代中国与创新传承",
       "intro": "这个单元认识徐冰与当代中国书法潮流，以及全球当代艺术的入门比较，再做创新传承练习：立体拼贴与装置。全部在课室完成。也会收束宋元艺术观察。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-CONTEMP.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U6-L1",
           "title": "徐冰与当代中国书法潮流",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "徐冰与当代中国书法潮流在这课是课堂认识：你了解他怎样把文字变成视觉形式。",
             "可以问：文字还认不认得出、笔画怎样被重复或重组、观众要怎样看。",
@@ -1517,8 +1539,8 @@
                 "可不可以认",
                 "笔画重组"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1527,13 +1549,15 @@
               "options": [],
               "explain": "练习结构 · 不用真实试卷"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F5-U6-L2",
           "title": "全球当代艺术入门",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "全球当代艺术入门是一次比较：你选一件课室示意，问它用什么形式与观众对话。",
             "比较可以看：物料是不是日常物件、作品是不是要观众走近才看得完整、标题有没有改你的理解。",
@@ -1599,8 +1623,8 @@
                 "形式",
                 "观看方法"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1613,9 +1637,9 @@
         },
         {
           "id": "F5-U6-L3",
-          "title": "创新传承：立体拼贴与装置",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L3.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "title": "立体拼贴与装置：将符号或文字方法做成课堂作品",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "创新传承是用立体拼贴与装置，把你认识过的符号或文字方法，变成一件可以走近看的课室作品。",
             "徐冰的文字方法可以做概念参考：文字可不可以认、部件可不可以重组。你不抄某一件作品。",
@@ -1681,8 +1705,8 @@
                 "文字方法",
                 "一种物料"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L3.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1691,13 +1715,15 @@
               "options": [],
               "explain": "练习结构 · 不用真实试卷"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F5-U6-L4",
           "title": "宋元艺术收束",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U6-L4.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "宋元艺术收束是回看这年观察过的一个形式：留白、线条、比例，或者宫廷、文人、民间的一个分别。",
             "收束不是再背时间线。你把一个细节写进自己的研究工作簿，并讲它怎样帮到创作。",
@@ -1763,8 +1789,8 @@
                 "宋元细节",
                 "工作簿用途"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U6-L4.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1775,20 +1801,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F5-U7-PORTFOLIO",
       "title": "作品集自评与全年回顾",
       "intro": "这个单元练习回顾自己一年的学习：哪里做得好、哪里还可以改进，以及怎样写一段作品集总览。不用真实试卷或高分示例。",
-      "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U7-PORTFOLIO.png",
-      "coverCredit": "自制 · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F5-U7-L1",
           "title": "怎样回顾自己的强项与下一步",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U7-L1.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "回顾是看自己一年：哪个练习做得稳，哪个步骤仍然乱。",
             "强项要附一件证据，例如一页日记、一次水墨试验，或者一句你写得清楚的主题。",
@@ -1854,8 +1882,8 @@
                 "强项与证据",
                 "下一步"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U7-L1.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1869,8 +1897,8 @@
         {
           "id": "F5-U7-L2",
           "title": "作品集总览写作结构",
-          "coverImage": "/content/learning-map-illustrations/f5-covers/F5-U7-L2.png",
-          "coverCredit": "自制 · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "作品集总览用四句结构：主题一句、研究工作簿做过什么、作品／评赏呈现什么、下一步是什么。",
             "研究工作簿与作品／评赏是作品集的两部分。总览要讲它们怎样互相支持。",
@@ -1936,8 +1964,8 @@
                 "工作簿",
                 "作品／评赏"
               ],
-              "image": "/content/learning-map-illustrations/f5-dualread/F5-U7-L2.png",
-              "imageCredit": "自制 · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "练习结构 · 不用真实试卷"
             },
             {
@@ -1948,7 +1976,9 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     }
   ]
 }

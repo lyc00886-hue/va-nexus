@@ -63,7 +63,18 @@ function plateOf(lessonId: string, side: 'left' | 'right', plate: Plate | undefi
   }
 }
 
-/** Dual-read plates from one content pack. Other images in the pack are not on this list. */
+function plateComplete(plate: Plate | undefined): plate is Plate & {
+  image: string
+  title: string
+  artist: string
+  year: string
+  source: string
+  intro: string
+} {
+  return Boolean(plate?.image && plate.title && plate.artist && plate.year && plate.source && plate.intro)
+}
+
+/** Dual-read plates from one content pack. An empty TO VERIFY slot stays off this list. */
 export function verifiedWorksFromPack(pack: AppreciationPack): VerifiedWork[] {
   const wanted = new Set<string>(VERIFIED_APPRECIATION_LESSONS)
   const found = new Map<string, VerifiedWork[]>()
@@ -71,16 +82,17 @@ export function verifiedWorksFromPack(pack: AppreciationPack): VerifiedWork[] {
     for (const lesson of unit.lessons ?? []) {
       if (!lesson.id || !wanted.has(lesson.id)) continue
       const dual = (lesson.quiz ?? []).find((quiz) => quiz.type === 'dualRead')
+      if (!plateComplete(dual?.plate) || !plateComplete(dual?.right)) continue
       found.set(lesson.id, [
-        plateOf(lesson.id, 'left', dual?.plate),
-        plateOf(lesson.id, 'right', dual?.right),
+        plateOf(lesson.id, 'left', dual.plate),
+        plateOf(lesson.id, 'right', dual.right),
       ])
     }
   }
   return VERIFIED_APPRECIATION_LESSONS.filter((id) => found.has(id)).flatMap((id) => found.get(id) ?? [])
 }
 
-/** Live grids first, then this line's two works. */
+/** Live grids first, then this line's two works. Incomplete slots are omitted. */
 export function verifiedAppreciationList(f4: AppreciationPack, f5: AppreciationPack): VerifiedWork[] {
   const byLesson = new Map<string, VerifiedWork[]>()
   for (const work of [...verifiedWorksFromPack(f4), ...verifiedWorksFromPack(f5)]) {
@@ -88,11 +100,7 @@ export function verifiedAppreciationList(f4: AppreciationPack, f5: AppreciationP
     rows.push(work)
     byLesson.set(work.lessonId, rows)
   }
-  return VERIFIED_APPRECIATION_LESSONS.flatMap((id) => {
-    const rows = byLesson.get(id)
-    if (!rows || rows.length !== 2) throw new Error(`[verified-artworks] ${id} is not on the list`)
-    return rows
-  })
+  return VERIFIED_APPRECIATION_LESSONS.flatMap((id) => byLesson.get(id) ?? [])
 }
 
 export function verifiedWorksForLesson(works: readonly VerifiedWork[], lessonId: string): VerifiedWork[] {

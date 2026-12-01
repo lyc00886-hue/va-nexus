@@ -1,17 +1,22 @@
 {
+  "draftKind": "corrected-in-map-lessons-cards-and-quizzes",
+  "status": "content-draft-only-s2-not-issued",
+  "liveBaseSha": "6ec340464971c06e2beca6b472aa18bec3e7ea67",
+  "locale": "en",
+  "note": "s2 content-correction copy of F6. Homemade VA-Nexus covers and self-made dual-read images left empty (licence not independently verified). F6-U3-L4 Wu Bin remains name-only with no artwork image (TO VERIFY not lifted). No Soft GO, typography PASS, branch, PR, or deploy.",
   "units": [
     {
       "id": "F6-U1-ORIENT",
       "title": "Form 6 VA start: visual diary and portfolio organisation",
       "intro": "This unit starts Form 6 visual arts. You will continue a weekly visual diary and use a clear structure to check and organise your portfolio. Lessons teach method only and leave out school admin steps and year calendars.",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U1-ORIENT.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U1-L1",
           "title": "Form 6 start: visual diary and study habits",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U1-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Form 6 starts by keeping the weekly visual diary, and by making the habit concrete: when you note, how much you note, and what you will ask next week.",
             "A page can still hold a sketch, one observation, and one open question. The habit is repeating these three, not writing a long piece once.",
@@ -21,79 +26,79 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "What is the Form 6 visual-diary habit?",
+              "question": "In this Form 6 lesson, what is the visual diary mainly for?",
               "options": [
-                "Write one very long piece",
-                "Repeat sketch, observation, and question",
-                "Paste scores only",
-                "Collect real exam papers"
+                "Only memorise years and skip everything else",
+                "Organising trials and decisions already made, so useful pages can later go into the portfolio",
+                "Handing in real exam papers and high-score exemplars",
+                "Replacing the whole portfolio"
               ],
-              "answer": "Repeat sketch, observation, and question",
-              "explain": "The habit is repeating three small records each week."
+              "answer": "Organising trials and decisions already made, so useful pages can later go into the portfolio",
+              "explain": "The visual diary is for organising trials and decisions already made. This lesson remains school practice and a school reference."
             },
             {
               "type": "fill",
-              "question": "The study habit should be ＿＿: when you note, how much, and what you ask next week.",
+              "question": "At the end of a visual-diary page, write the next step, and the＿＿.",
               "options": [],
-              "answer": "concrete",
-              "explain": "Concrete detail makes it a habit, not a slogan.",
+              "answer": "reason",
+              "explain": "The reason says how you decided the next step. Do not write only “keep drawing”.",
               "wordBank": [
-                "concrete",
-                "secret",
-                "random",
-                "blank"
+                "reason",
+                "marks",
+                "Only memorise years and skip everything else",
+                "school name"
               ]
             },
             {
               "type": "match",
-              "question": "Match the starting habit",
+              "question": "Match three items on an organising page",
               "options": [
-                "Sketch",
-                "Observation",
-                "Question"
+                "done",
+                "not yet done",
+                "gaps"
               ],
               "answer": {
-                "Sketch": "Note the form",
-                "Observation": "One thing you noticed",
-                "Question": "Left for next week"
+                "done": "what has already been made and already decided",
+                "not yet done": "what is still unfinished or still undecided",
+                "gaps": "where evidence, a trial, or a source is still missing"
               },
-              "explain": "The three together are the weekly habit."
+              "explain": "Today you organise on one page. You do not have to redo the whole year at once."
             },
             {
               "type": "order",
-              "question": "Order one Form 6 diary entry.",
+              "question": "Put the Form 6 visual-diary organising steps in order.",
               "options": [
-                "Set a time to record in class",
-                "Sketch and write one observation",
-                "Leave one question",
-                "Answer that question next week"
+                "List what is done",
+                "List what is not yet done",
+                "List the gaps",
+                "Write the next step and the reason"
               ],
-              "explain": "Time, record, question, then next week."
+              "explain": "Write the three columns first, then the next step and the reason."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: left, this week’s sketch; right, next week’s question.",
+              "question": "On the left, write one gap. On the right, write the next step and the reason. One sentence each.",
               "options": [
-                "This week’s sketch",
-                "Next week’s question"
+                "gap",
+                "next step and reason"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
-              "explain": "Practice structure · lessons do not use a real exam paper"
+              "explain": "Practice structure · not a real exam paper. The page footer already reads “school practice · school reference”.",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "Use “time + record + next-week question” for your Form 6 study habit. Hint: all three are possible in class, and you note them gently.",
+              "question": "Complete one organising page: done, not yet done, gaps, and the next step plus the reason.",
               "options": [],
-              "explain": "Practice structure · lessons do not use a real exam paper"
+              "explain": "This is school practice and a school reference. 0 real exam papers, 0 high-score exemplars."
             }
           ]
         },
         {
           "id": "F6-U1-L2",
           "title": "Checking and organising the portfolio",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U1-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Checking the portfolio means a list of what you have and what is missing: theme sentence, research evidence, a medium test, and an artwork or critical-study page.",
             "Organising means grouping material you already have. It is not an admin form, and it is not copying a year calendar.",
@@ -103,88 +108,90 @@
           "quiz": [
             {
               "type": "mcq",
-              "question": "What does a portfolio check mainly look at?",
+              "question": "What is a portfolio gap check mainly for?",
               "options": [
-                "Whether an admin form is filled",
-                "What you have and what is missing",
-                "A year calendar",
-                "A high-score exemplar"
+                "Comparing marks and ranks with classmates",
+                "Checking the portfolio’s two parts and six steps, and finding missing evidence or steps",
+                "Handing in a real exam paper in place of the gap sheet",
+                "Filling every empty slot with a high-score exemplar"
               ],
-              "answer": "What you have and what is missing",
-              "explain": "The check is a list, not an admin process."
+              "answer": "Checking the portfolio’s two parts and six steps, and finding missing evidence or steps",
+              "explain": "A gap check is structure practice, not official assessment."
             },
             {
               "type": "fill",
-              "question": "Organising means you ＿＿ material you already have, not copy a calendar.",
+              "question": "The two parts of a portfolio are the research workbook and four pieces (artworks / critical studies); of the four pieces, at least one must be an＿＿.",
               "options": [],
-              "answer": "group",
-              "explain": "Grouping shows what is missing.",
+              "answer": "artwork",
+              "explain": "When you check, confirm that at least one piece is an artwork.",
               "wordBank": [
-                "group",
-                "throw away",
-                "hide",
-                "score"
+                "artwork",
+                "high-score exemplar",
+                "real exam paper",
+                "admin form"
               ]
             },
             {
               "type": "match",
-              "question": "Match the check list",
+              "question": "Match three portfolio-check items",
               "options": [
-                "Theme sentence",
-                "Medium test",
-                "A gap"
+                "two parts",
+                "six steps",
+                "next step"
               ],
               "answer": {
-                "Theme sentence": "What you are exploring",
-                "Medium test": "A record of one effect",
-                "A gap": "One classroom way to fill it"
+                "two parts": "the research workbook, and four pieces (artworks / critical studies)",
+                "six steps": "theme exploration, reference research, sketch development, media trials, making the work, and reflection and evaluation",
+                "next step": "the one item that can be filled soonest, and the reason"
               },
-              "explain": "Write both what you have and what is missing."
+              "explain": "Do not change the six locked step names. Choose the one item that can be filled soonest, and write the reason."
             },
             {
               "type": "order",
-              "question": "Order checking and organising.",
+              "question": "Put the portfolio gap-check steps in order.",
               "options": [
-                "List the material you have",
-                "Group it",
-                "Circle one missing item",
-                "Write one classroom way to fill it"
+                "Check whether the two parts are in place",
+                "Check that at least one piece is an artwork",
+                "Mark each of the six steps as done, in progress, or a gap",
+                "Write the one item that can be filled soonest, and the reason"
               ],
-              "explain": "List, group, gap, then one way to fill it."
+              "explain": "Check the structure first, then go through the six steps, and finally write the one item that can be filled soonest, plus the reason."
             },
             {
               "type": "dualRead",
-              "question": "Compare works: left, one item you have; right, one gap and how you will fill it.",
+              "question": "On the left, write which item you chose as the one that can be filled soonest. On the right, write the reason. One sentence each.",
               "options": [
-                "What I have",
-                "A gap and how to fill it"
+                "the item that can be filled soonest",
+                "reason"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U1-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
-              "explain": "Practice structure · lessons do not use a real exam paper"
+              "explain": "Practice structure · not a real exam paper. This lesson remains school practice and a school reference.",
+              "image": "",
+              "imageCredit": ""
             },
             {
               "type": "short",
-              "question": "Use “two items you have + one gap + one way to fill it” to check the portfolio. Hint: the way to fill it is possible in class, and you do not write an admin step.",
+              "question": "Complete the gap-check sheet, and write one sentence: the item that can be filled soonest, and the reason.",
               "options": [],
-              "explain": "Practice structure · lessons do not use a real exam paper"
+              "explain": "This is school practice and a school reference. 0 real exam papers, 0 high-score exemplars. Do not hand in a real exam paper or a high-score exemplar."
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U2-MINGQING",
       "title": "Ming–Qing aesthetics and contemporary comparison",
       "intro": "This unit uses a compact timeline to introduce Ming–Qing aesthetics, and compares them with the Young British Artists (YBA) and related contemporary approaches. You will meet Shen Zhou and Wen Zhengming. This is an introduction only, not a course in copying famous paintings one by one. Lessons do not use real exam papers.",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-MINGQING.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U2-L1",
           "title": "Ming–Qing aesthetics and art-history intro",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "The Ming–Qing introduction uses a compact timeline: learn a rough order, then look at form and a possible everyday use in one work.",
             "An aesthetic question can ask: is the brushwork open or dense, is there more or less empty space, and does the work feel more private or more social?",
@@ -250,8 +257,8 @@
                 "Open or dense brushwork",
                 "A possible use"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U2-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -265,8 +272,8 @@
         {
           "id": "F6-U2-L2",
           "title": "Young British Artists (YBA) and contemporary comparison",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "The Young British Artists (YBA) are one side of a contemporary comparison. Look at how they use material, title, and setting to talk about identity or everyday life.",
             "The other side is the Ming–Qing observation you have started. Compare methods, such as enlarging one object, or turning the everyday into the subject.",
@@ -332,8 +339,8 @@
                 "Young British Artists method",
                 "Ming–Qing form"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U2-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -342,13 +349,15 @@
               "options": [],
               "explain": "Practice structure · lessons do not use a real exam paper"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F6-U2-L3",
           "title": "Shen Zhou and Wen Zhengming",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U2-L3.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Shen Zhou and Wen Zhengming are two artists you meet in the Ming–Qing introduction. This lesson asks for one formal note on each.",
             "A note might cover how rocks are dotted, how dense the trees are, or how an inscription sits with the picture. Say what you see. Do not memorise a full biography.",
@@ -414,8 +423,8 @@
                 "Shen Zhou",
                 "Wen Zhengming"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U2-L3.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -426,20 +435,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U3-DAILY",
       "title": "How heritage shapes everyday life",
       "intro": "This unit starts from how heritage shapes everyday life. You will meet Xu Wei, Chen Chun and Tang Yin, then look at symbols and identity in Bada Shanren, and at figure painting through Chen Hongshou and Wu Bin. You will use ink and mixed media to develop the first portfolio piece. Interviews and collecting stay as classroom practice.",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-DAILY.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U3-L1",
           "title": "How heritage shapes everyday life",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "How heritage shapes everyday life starts from an object you use, a festival colour, or how things are arranged at home.",
             "Write three things: the form, where it appears in a day, and which habit you think is still there.",
@@ -505,8 +516,8 @@
                 "Everyday form",
                 "A habit still there"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -520,8 +531,8 @@
         {
           "id": "F6-U3-L2",
           "title": "Xu Wei, Chen Chun and Tang Yin",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Xu Wei, Chen Chun, and Tang Yin are three artists you meet in this lesson. Write one formal note on each.",
             "A note might be about fast or slow brushwork, how open the leaves are, or whether the inscription or the picture is more prominent.",
@@ -587,8 +598,8 @@
                 "Brushwork",
                 "Leaves or inscription"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -602,8 +613,8 @@
         {
           "id": "F6-U3-L3",
           "title": "Bada Shanren: symbols and identity",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L3.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Bada Shanren is studied here through symbols and identity: how a bird, a rock, or a signature makes you read the maker as a certain kind of person.",
             "Write the sign as “might”. Describe the form, then suggest how it carries identity.",
@@ -669,8 +680,8 @@
                 "Form",
                 "A possible identity"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L3.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -679,13 +690,15 @@
               "options": [],
               "explain": "Practice structure · lessons do not use a real exam paper"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F6-U3-L4",
           "title": "Figure painting, ink, and the first portfolio piece",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U3-L4.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Figure-painting introduction can look at Chen Hongshou and Wu Bin: proportion, the lines of clothing, and how an expression is exaggerated.",
             "Ink tests still change one condition at a time. Record the effect, then decide whether it can serve a figure.",
@@ -751,8 +764,8 @@
                 "Figure form",
                 "Ink effect"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U3-L4.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -761,22 +774,25 @@
               "options": [],
               "explain": "Practice structure · lessons do not use a real exam paper"
             }
-          ]
+          ],
+          "artworkStatus": "Wu Bin (and Chen Hongshou) remain TO VERIFY / later; name only, no artwork image (alignment reference for F5-U3-L2). Homemade VA-Nexus cover left empty."
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U4-LITERATI",
       "title": "Literati painting and traditional symbols",
       "intro": "This unit continues traditional symbol study and introduces literati painting, including the Four Monks and related schools. Practise describing form, brush and ink, and possible meanings. All of it happens in class, and it does not copy public exam questions.",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U4-LITERATI.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U4-L1",
           "title": "Traditional symbols: colour, pattern and painting",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U4-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Traditional symbols can sit in colour, pattern, and painting. Describe the form first, then one possible meaning.",
             "A first look at postmodern method only asks whether meaning can be completed by the viewer, and whether an object can leave its original use. You do not copy an exam prompt.",
@@ -842,8 +858,8 @@
                 "Form",
                 "Possible meaning"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U4-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -857,8 +873,8 @@
         {
           "id": "F6-U4-L2",
           "title": "Literati painting: the Four Monks and related schools",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U4-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Literati painting here includes the Four Monks and related schools. You do not rewrite them as another fixed list. Give one form and one possible meaning.",
             "Form might be dry or wet brush and ink, empty space in the composition, or how an inscription relates to the picture.",
@@ -924,8 +940,8 @@
                 "Brushwork or empty space",
                 "A possible meaning"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U4-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -936,20 +952,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U5-ROLE",
-      "title": "Role-taking: re-presenting in a Chinese context",
+      "title": "Re-presenting in a Chinese art context",
       "intro": "This unit practises role-taking and re-presenting identity: how to re-present a person in a Chinese context. You may compare methods used by artists such as Cindy Sherman to discuss identity through role-play (method only, no copied exam prompts). You will also meet the Yangzhou Eccentrics, Xu Beihong and Qi Baishi, and use wet and dry media to develop the second portfolio piece.",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-ROLE.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U5-L1",
-          "title": "Role-taking and re-presenting identity",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "title": "Identity and representation in a Chinese art context",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Role-taking and re-presenting identity means deciding how a person appears again: clothing, pose, setting, and the angle of looking.",
             "Artists such as Cindy Sherman use role-play to discuss identity. This lesson is method only: which detail makes identity read as another kind of person. No copied exam prompt.",
@@ -1015,8 +1033,8 @@
                 "Role-play detail",
                 "Your change"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U5-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1025,13 +1043,15 @@
               "options": [],
               "explain": "Practice structure · lessons do not use a real exam paper"
             }
-          ]
+          ],
+          "artworkStatus": "TO VERIFY / later",
+          "artworkNote": "Keep named artists already in the live lesson. Do not silently substitute. If a work image is still unverified, use a classroom object or the student's own sketch."
         },
         {
           "id": "F6-U5-L2",
           "title": "Yangzhou Eccentrics, Xu Beihong and Qi Baishi",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "The Yangzhou Eccentrics, Xu Beihong, and Qi Baishi are names you meet here. Write one formal note for each.",
             "A note might be the subject (flowers and birds, figures, animals), dry or wet brushwork, or how much empty space is left.",
@@ -1097,8 +1117,8 @@
                 "Yangzhou Eccentrics",
                 "Xu Beihong or Qi Baishi"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U5-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1112,8 +1132,8 @@
         {
           "id": "F6-U5-L3",
           "title": "Wet and dry media and the second portfolio piece",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U5-L3.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Dry media keep an edge more easily. Wet media spread more easily. Use that difference to develop the second portfolio piece.",
             "The second piece is structured as: theme sentence, one identity detail, one dry or wet test, and a next step.",
@@ -1179,8 +1199,8 @@
                 "Medium effect",
                 "Identity detail"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U5-L3.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1191,20 +1211,22 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     },
     {
       "id": "F6-U6-PORTFOLIO",
       "title": "Portfolio review and reflection",
       "intro": "This unit practises reviewing the Form 6 portfolio: looking at strengths and next steps, and writing a short overview. Lessons do not use real exam papers or high-score exemplars.",
-      "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U6-PORTFOLIO.png",
-      "coverCredit": "Original · VA-Nexus",
+      "coverImage": "",
+      "coverCredit": "",
       "lessons": [
         {
           "id": "F6-U6-L1",
           "title": "How to review the portfolio and next steps",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U6-L1.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "Review the Form 6 portfolio: which page of research is clear, and which work does not yet show the theme.",
             "A strength needs one piece of your own evidence. The next step is one action you can do in class.",
@@ -1270,8 +1292,8 @@
                 "Strength and evidence",
                 "Next step"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U6-L1.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1285,8 +1307,8 @@
         {
           "id": "F6-U6-L2",
           "title": "Structure for a portfolio overview",
-          "coverImage": "/content/learning-map-illustrations/f6-covers/F6-U6-L2.png",
-          "coverCredit": "Original · VA-Nexus",
+          "coverImage": "",
+          "coverCredit": "",
           "cards": [
             "A portfolio overview uses four moves: one theme sentence, what the research workbook did, what the artwork or critical study shows, and the next step.",
             "The two parts support each other. The overview can say which workbook page matches which decision in the work.",
@@ -1352,8 +1374,8 @@
                 "One workbook page",
                 "A decision in the work"
               ],
-              "image": "/content/learning-map-illustrations/f6-dualread/F6-U6-L2.png",
-              "imageCredit": "Self-made · VA-Nexus",
+              "image": "",
+              "imageCredit": "",
               "explain": "Practice structure · lessons do not use a real exam paper"
             },
             {
@@ -1364,7 +1386,9 @@
             }
           ]
         }
-      ]
+      ],
+      "draftKind": "corrected-student-copy",
+      "status": "content-draft-only"
     }
   ]
 }
