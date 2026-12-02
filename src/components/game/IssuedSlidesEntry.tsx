@@ -9,21 +9,14 @@ function linesOf(card: IssuedSlideCard, locale: IssuedSlideLocale): string[] {
 }
 
 /** Issued slide copy for the units on this map. Gamma originals stay closed. */
-export function IssuedSlidesEntry({ unitIds }: { unitIds: readonly string[] }) {
+export function IssuedSlidesEntry({ unitIds, heading = true }: { unitIds: readonly string[]; heading?: boolean }) {
   const { locale } = useT()
   const units = issuedSlideUnits(unitIds)
   const [openId, setOpenId] = useState<string | null>(null)
   const slideLocale: IssuedSlideLocale = locale === 'en' || locale === 'zh-Hans' ? locale : 'zh-Hant'
   if (units.length === 0) return null
-  return (
-    <section data-issued-slides="entry" className="rounded-3xl border-2 border-[#0D9488] bg-white px-4 py-3">
-      <h2 className="text-base font-bold text-[#0D9488]">
-        <BiKey name="lesson.slides.label" />
-      </h2>
-      <p className="mt-1 text-sm leading-relaxed text-slate-600">
-        <BiKey name="lesson.slides.hint" />
-      </p>
-      <ol className="mt-3 space-y-2">
+  const list = (
+      <ol className={heading ? 'mt-3 space-y-2' : 'mt-3 space-y-2'} data-issued-slides={heading ? undefined : 'entry'}>
         {units.map((unit) => {
           const id = unit.id ?? ''
           const open = openId === id
@@ -63,6 +56,17 @@ export function IssuedSlidesEntry({ unitIds }: { unitIds: readonly string[] }) {
           )
         })}
       </ol>
+  )
+  if (!heading) return list
+  return (
+    <section data-issued-slides="entry" className="rounded-3xl border-2 border-[#0D9488] bg-white px-4 py-3">
+      <h2 className="text-base font-bold text-[#0D9488]">
+        <BiKey name="lesson.slides.label" />
+      </h2>
+      <p className="mt-1 text-sm leading-relaxed text-slate-600">
+        <BiKey name="lesson.slides.hint" />
+      </p>
+      {list}
     </section>
   )
 }

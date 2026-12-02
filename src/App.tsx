@@ -11,6 +11,7 @@ import { PracticePapers } from './components/PracticePapers'
 import { PrivacyModal } from './components/PrivacyModal'
 import { MobileNav, Sidebar, STAFF_TAB, TABS } from './components/Sidebar'
 import { Achievements } from './components/game/Achievements'
+import { HomeworkTab } from './components/game/HomeworkTab'
 import { CheckInModal } from './components/game/CheckInModal'
 import { LearningMap } from './components/game/LearningMap'
 import { NudgeToast } from './components/game/NudgeToast'
@@ -18,6 +19,7 @@ import { ResearchLab } from './components/game/ResearchLab'
 import { useT } from './i18n'
 import { requestOpenAbilityChart } from './lib/portfolioSections'
 import { isStudentTab, OPEN_TAB_EVENT } from './lib/openTab'
+import { useMapOneShell } from './lib/useMapOneShell'
 import { isSupabaseConfigured } from './lib/supabase'
 import { useStaffGate } from './lib/useStaffRole'
 import type { TabId } from './types'
@@ -29,7 +31,7 @@ const TAB_KEY = 'va-nexus:tab'
 function initialTab(): TabId {
   try {
     const saved = localStorage.getItem(TAB_KEY) as TabId | null
-    if (saved === 'staff') return saved
+    if (saved === 'staff' || saved === 'homework') return saved
     if (saved && TABS.some((x) => x.id === saved)) return saved
   } catch {
     /* ignore */
@@ -49,8 +51,9 @@ export default function App() {
     setArtistSource(source)
   }, [])
 
+  const mapOne = useMapOneShell()
   const showStaffNav = staffRole != null
-  const activeTab: TabId = tab === 'staff' && !showStaffNav ? 'map' : tab
+  const activeTab: TabId = tab === 'staff' && !showStaffNav ? 'map' : tab === 'homework' && !mapOne ? 'map' : tab
   const extraTabs = showStaffNav ? [STAFF_TAB] : undefined
 
   useEffect(() => {
@@ -116,6 +119,7 @@ export default function App() {
                 </div>
               )}
               {activeTab === 'practice' && <PracticePapers />}
+              {activeTab === 'homework' && mapOne ? <HomeworkTab /> : null}
               {activeTab === 'library' && (
                 <div className="space-y-4">
                   <div>

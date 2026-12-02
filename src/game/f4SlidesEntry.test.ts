@@ -56,15 +56,21 @@ describe('Form 4 demo slides entry', () => {
     assert.equal(entry.includes('lesson.slides.hint'), true)
     assert.match(year, /gradeKey === 'map\.grade\.f4' \? <F4SlidesEntry \/> : null/)
     assert.equal(year.slice(year.indexOf('units.map')).includes('F4SlidesEntry'), false)
-    assert.match(quest, /form === 's4' && !openYear \?/)
-    assert.match(quest, /<F4SlidesEntry \/>/)
+    const fold = read('src/components/game/ClassroomSlidesFold.tsx')
+    assert.match(quest, /!openYear \?/)
+    assert.match(quest, /<ClassroomSlidesFold/)
+    assert.equal(quest.includes('<F4SlidesEntry'), false)
+    assert.equal(quest.includes('<IssuedSlidesEntry'), false)
+    assert.match(fold, /form === 's4' \? <F4SlidesEntry heading=\{false\} \/> : null/)
+    assert.match(fold, /lesson\.slides\.label/)
+    assert.equal((fold.match(/lesson\.slides\.label/g) ?? []).length, 1)
     const panel = quest.slice(quest.indexOf('function F4UnitPanel'))
     assert.equal(panel.includes('F4SlidesEntry'), false)
     assert.equal(panel.includes('gamma.app'), false)
     assert.equal(player.includes('F4SlidesEntry'), false)
     assert.equal(player.includes('gamma.app'), false)
     assert.equal(player.includes('il0yjfxm1yuw5gd'), false)
-    const src = read('src/components/game/F4SlidesEntry.tsx') + year + quest
+    const src = read('src/components/game/F4SlidesEntry.tsx') + year + quest + fold
     assert.equal(src.split('gamma.app').length - 1, 1)
     for (const file of [
       'src/content/f4-demo.json',
