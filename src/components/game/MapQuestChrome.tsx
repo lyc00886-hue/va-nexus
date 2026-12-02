@@ -1,9 +1,11 @@
-import { Settings } from 'lucide-react'
+import { ChevronDown, ChevronUp, Settings, Trophy } from 'lucide-react'
+import { useState } from 'react'
 import { useGame } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
 import { t, useT, type MessageKey } from '../../i18n'
+import { requestOpenTab } from '../../lib/openTab'
 import { QUEST_CHROME, questMotionPlay, type QuestFormId } from '../../lib/mapQuest'
-import { usePrefersReducedMotion, useQuestMotion } from '../../lib/useQuestForm'
+import { usePrefersReducedMotion, useQuestForm, useQuestMotion } from '../../lib/useQuestForm'
 
 const OTTER = '/content/learning-map-illustrations/moods/motion-v2/otter-map-idle.png'
 
@@ -11,7 +13,10 @@ export function QuestOtterMark({ className = 'h-9 w-9' }: { className?: string }
   return <img src={OTTER} alt="" width={64} height={64} decoding="async" className={`${className} rounded-full object-cover`} />
 }
 
-const QUEST_GRADE_OPTIONS: readonly { id: QuestFormId; label: MessageKey; grade: 'f4' | 'f5' | 'f6' }[] = [
+const QUEST_YEAR_OPTIONS: readonly { id: QuestFormId; label: MessageKey; grade: 'f1' | 'f2' | 'f3' | 'f4' | 'f5' | 'f6' }[] = [
+  { id: 's1', label: 'map.grade.f1', grade: 'f1' },
+  { id: 's2', label: 'map.grade.f2', grade: 'f2' },
+  { id: 's3', label: 'map.grade.f3', grade: 'f3' },
   { id: 's4', label: 'map.grade.f4', grade: 'f4' },
   { id: 's5', label: 'map.grade.f5', grade: 'f5' },
   { id: 's6', label: 'map.grade.f6', grade: 'f6' },
@@ -20,12 +25,42 @@ const QUEST_GRADE_OPTIONS: readonly { id: QuestFormId; label: MessageKey; grade:
 const GRADE_CHIP =
   'rounded-full border font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]'
 
-export function QuestSectionSwitch({ form, onChoose }: { form: QuestFormId; onChoose: (id: QuestFormId) => void }) {
+/** Foldable Form 1–Form 6 control for the map1 top bar. Short labels only. */
+export function QuestYearControl() {
+  const [form, choose] = useQuestForm()
+  const [open, setOpen] = useState(false)
+  const current = QUEST_YEAR_OPTIONS.find((item) => item.id === form) ?? QUEST_YEAR_OPTIONS[3]
+
+  if (!open) {
+    return (
+      <button
+        type="button"
+        data-quest-year-control="folded"
+        data-quest-grades
+        data-quest-grade={form}
+        data-quest-grade-toggle="expand"
+        aria-expanded={false}
+        aria-label={t('map.grade.expand')}
+        onClick={() => setOpen(true)}
+        className={`${GRADE_CHIP} inline-flex min-h-9 shrink-0 items-center gap-1 border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm text-[#FFF9E9]`}
+      >
+        <span>{t('map.gradeLabel')}</span>
+        <span>{t(current.label)}</span>
+        <ChevronDown className="h-4 w-4" aria-hidden />
+      </button>
+    )
+  }
+
   return (
-    <div data-quest-grades data-quest-grade={form}>
+    <div
+      data-quest-year-control="open"
+      data-quest-grades
+      data-quest-grade={form}
+      className="order-last flex w-full basis-full items-start gap-1.5"
+    >
       <p className="text-xs font-semibold text-teal-800">{t('map.gradeLabel')}</p>
-      <div role="radiogroup" aria-label={t('map.gradeLabel')} className="mt-2 flex flex-wrap gap-1.5">
-        {QUEST_GRADE_OPTIONS.map((item) => {
+      <div role="radiogroup" aria-label={t('map.gradeLabel')} className="flex min-w-0 flex-1 flex-wrap gap-1.5">
+        {QUEST_YEAR_OPTIONS.map((item) => {
           const selected = item.id === form
           return (
             <button
@@ -36,7 +71,7 @@ export function QuestSectionSwitch({ form, onChoose }: { form: QuestFormId; onCh
               data-quest-section={item.id}
               data-map-grade={item.grade}
               data-selected={selected ? 'true' : 'false'}
-              onClick={() => onChoose(item.id)}
+              onClick={() => choose(item.id)}
               className={
                 selected
                   ? `${GRADE_CHIP} min-h-9 border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm text-[#FFF9E9]`
@@ -48,7 +83,32 @@ export function QuestSectionSwitch({ form, onChoose }: { form: QuestFormId; onCh
           )
         })}
       </div>
+      <button
+        type="button"
+        data-quest-grade-toggle="collapse"
+        aria-expanded={true}
+        aria-label={t('map.grade.collapse')}
+        onClick={() => setOpen(false)}
+        className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#0D9488] bg-white text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+      >
+        <ChevronUp className="h-4 w-4" aria-hidden />
+      </button>
     </div>
+  )
+}
+
+/** Trophy-only achievements entry. The accessible name stays the full achievements title. */
+export function QuestTrophyButton() {
+  return (
+    <button
+      type="button"
+      data-quest-trophy
+      aria-label={t('tab.achievements')}
+      onClick={() => requestOpenTab('achievements')}
+      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-[#0D9488] ring-1 ring-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+    >
+      <Trophy className="h-4 w-4" aria-hidden />
+    </button>
   )
 }
 

@@ -2,10 +2,10 @@
  * Map-home sticky card.
  * On a phone or iPad, scrolling down folds the pinned homework card
  * and leaves a thin control that can open it again.
- * Further downward travel tucks that whole plate away: the year picker
- * and the folded homework bar leave together, and the parent card rails
- * leave with the scroll. A short scroll up brings the plate back.
- * The year picker is a separate control above that card.
+ * Further downward travel tucks that whole plate away: the folded homework
+ * bar leaves, and the parent card rails leave with the scroll.
+ * A short scroll up brings the plate back.
+ * The year control lives on the platform header and is not part of this fold.
  * A desktop fine pointer keeps the card open and keeps the rails.
  */
 
@@ -18,7 +18,7 @@ export const QUEST_CHROME_FOLD_PX = 28
 
 /**
  * Further downward distance, in px, after the card is folded,
- * before the year picker and the folded bar leave together.
+ * before the folded homework bar leaves.
  */
 export const QUEST_CHROME_AWAY_PX = 72
 
@@ -48,10 +48,7 @@ export function questChromeStartsFolded(scrollY: number, foldable: boolean): boo
   return foldable && Math.max(0, scrollY) >= QUEST_CHROME_FOLD_PX
 }
 
-/**
- * True when a restored scroll position should start with the plate tucked away.
- * The year picker and the folded bar leave together.
- */
+/** True when a restored scroll position should start with the plate tucked away. */
 export function questChromeStartsAway(scrollY: number, foldable: boolean): boolean {
   return foldable && Math.max(0, scrollY) >= QUEST_CHROME_FOLD_PX + QUEST_CHROME_AWAY_PX
 }
@@ -82,7 +79,7 @@ export type QuestChromePlateStep = {
 
 /**
  * After the homework card is folded, further downward travel tucks the whole plate.
- * Scroll up, or returning above the fold line, brings the year picker and the bar back together.
+ * Scroll up, or returning above the fold line, brings the homework bar back.
  */
 export function stepQuestChromePlate(step: QuestChromePlateStep): { away: boolean; acc: number } {
   if (!step.foldable || step.now < step.settleUntil || Math.max(0, step.scrollY) < QUEST_CHROME_FOLD_PX) {

@@ -1,6 +1,7 @@
 import { Award, ClipboardList, FileText, FolderOpen, Library, Map, Search, type LucideIcon } from 'lucide-react'
 import { useGame } from '../context/GameContext'
 import { t as tr, useT, type MessageKey } from '../i18n'
+import { useMapOneShell } from '../lib/useMapOneShell'
 import type { TabId } from '../types'
 import { PrivacyLink } from './PrivacyModal'
 
@@ -29,10 +30,17 @@ function tabsFor(extraTabs?: TabItem[]): TabItem[] {
   return [...TABS, ...extraTabs]
 }
 
+/** Official map1 keeps achievements on the top-bar trophy, so the lower nav drops that second entry. */
+function tabsOnShell(tabs: TabItem[], mapOne: boolean): TabItem[] {
+  if (!mapOne) return tabs
+  return tabs.filter((tab) => tab.id !== 'achievements')
+}
+
 export function Sidebar({ active, onChange, extraTabs }: Props) {
   const { level, state } = useGame()
   const { t } = useT()
-  const tabs = tabsFor(extraTabs)
+  const mapOne = useMapOneShell()
+  const tabs = tabsOnShell(tabsFor(extraTabs), mapOne)
   return (
     <nav
       aria-label={t('nav.main')}
@@ -76,7 +84,8 @@ export function Sidebar({ active, onChange, extraTabs }: Props) {
 
 export function MobileNav({ active, onChange, extraTabs }: Props) {
   const { t } = useT()
-  const tabs = tabsFor(extraTabs)
+  const mapOne = useMapOneShell()
+  const tabs = tabsOnShell(tabsFor(extraTabs), mapOne)
   return (
     <nav
       aria-label={t('nav.main')}
