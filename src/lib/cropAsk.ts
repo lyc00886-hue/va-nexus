@@ -113,8 +113,38 @@ const SPECULATION_MAX = 500
 const DATA_URL_MAX = 900_000
 const UNIT_ID = /^F[1-6]-U\d+-[A-Z0-9-]+$/
 
-const BLOCKED_ANALYSIS =
-  /practice-emerging|practice-developing|practice-secure|practice-strong|起步|發展中|发展中|穩固|稳固|良好|正式成績|正式成绩|正式分數|正式分数|公開試成績|公开试成绩|ArtInSight|洞察藝術|洞察艺术|ArtGPT|crop-and-ask|5\*\*|HKEAA/i
+/**
+ * Official-grade phrases and English practice-band ids are a hard leak.
+ * The four Chinese band words are not: they also sit inside live unit titles
+ * (起步) and in ordinary description (構圖穩固, 色彩良好, 技巧仍然發展中).
+ * Those words are blocked only when the field is just that label, or when
+ * the text assigns the student or the work to one of the four bands.
+ */
+const HARD_ANALYSIS_LEAK =
+  /practice-emerging|practice-developing|practice-secure|practice-strong|正式成績|正式成绩|正式分數|正式分数|公開試成績|公开试成绩|ArtInSight|洞察藝術|洞察艺术|ArtGPT|crop-and-ask|5\*\*|HKEAA/i
+
+const PRACTICE_BAND_WORDS = new Set(['起步', '發展中', '发展中', '穩固', '稳固', '良好'])
+const PRACTICE_BAND_WORD = '(?:起步|發展中|发展中|穩固|稳固|良好)'
+const BAND_EDGE = '(?![\\u4e00-\\u9fff])'
+const BAND_SPLIT = /[\s"'「」『』“”‘’（）()【】[\]：:，,。．.！!？?、·・／/]+/
+
+const BAND_ASSIGNMENT = new RegExp(
+  `(?:學生|学生|同學|同学|作品|習作|习作)(?:\\s*[：:]\\s*[「『"“']?${PRACTICE_BAND_WORD}${BAND_EDGE}|.{0,18}?(?:屬於|属于|評為|评为|評做|评做|評成|评成|定為|定为|定做|定成|標成|标成|標為|标为|列為|列为|達到|达到|處於|处于|處于|係|是|屬|属)\\s*[「『"“']?${PRACTICE_BAND_WORD}${BAND_EDGE})`,
+)
+
+const BAND_LABEL = new RegExp(
+  `(?:練習等級|练习等级|練習帶|练习带|表現參考|表现参考|等級|等级|\\bband\\b)[\\s：:係是為为・·／/]{0,4}[「『"“']?${PRACTICE_BAND_WORD}${BAND_EDGE}`,
+  'i',
+)
+
+function isBarePracticeBand(text: string): boolean {
+  const parts = text.split(BAND_SPLIT).filter(Boolean)
+  return parts.length > 0 && parts.every((part) => PRACTICE_BAND_WORDS.has(part))
+}
+
+function blocksAnalysisText(text: string): boolean {
+  return HARD_ANALYSIS_LEAK.test(text) || isBarePracticeBand(text) || BAND_LABEL.test(text) || BAND_ASSIGNMENT.test(text)
+}
 
 /** An estimate must not name a work, an artist, a school, or a date the crop did not confirm. */
 const SPECULATION_FORBIDDEN =
@@ -254,7 +284,7 @@ export function cleanSectionText(value: unknown): string | null {
   if (typeof value !== 'string') return null
   const text = cleanLine(value).slice(0, SECTION_MAX)
   if (text.length < SECTION_MIN || text.length > SECTION_MAX) return null
-  if (BLOCKED_ANALYSIS.test(text)) return null
+  if (blocksAnalysisText(text)) return null
   return text
 }
 
@@ -293,7 +323,7 @@ function cleanSpeculation(value: unknown): string | null {
   if (typeof value !== 'string') return null
   const text = cleanLine(value).slice(0, SPECULATION_MAX)
   if (text.length < SPECULATION_MIN) return null
-  if (BLOCKED_ANALYSIS.test(text) || SPECULATION_FORBIDDEN.test(text)) return null
+  if (blocksAnalysisText(text) || SPECULATION_FORBIDDEN.test(text)) return null
   if (/^(unknown|n\/a|none|null|pending|不詳|不详|未知)$/i.test(text)) return null
   return text
 }
@@ -413,7 +443,7 @@ function decodeUri(value: string): string {
 function backgroundField(value: unknown, max: number, min: number): string | null {
   if (typeof value !== 'string') return null
   const text = cleanLine(value).slice(0, max)
-  if (text.length < min || BLOCKED_ANALYSIS.test(text)) return null
+  if (text.length < min || blocksAnalysisText(text)) return null
   if (/^(unknown|n\/a|none|不詳|不详|未知)$/i.test(text)) return null
   return text
 }

@@ -250,4 +250,111 @@ describe('crop ask route', { concurrency: false }, () => {
     assert.equal(foundBody.understood, SECTIONS.understood)
     assert.equal(foundBody.understood === estimate, false)
   })
+
+  it('accepts a draft that names a live unit title containing 起步, and still fails closed', async () => {
+    process.env.GEMINI_API_KEY = 'test-key'
+    const f6Title = '中六視藝起步：視覺日記同作品集整理'
+    const f5Title = '中五視藝起步：公開試結構同視覺日記'
+    const f6 = {
+      seen: '框入面見到一粒淺色圓形，右下方有一抹較深嘅影子。',
+      understood: '呢個局部可以理解成對齊而家單元「中六視藝起步：視覺日記同作品集整理」，用視覺日記記錄形狀同明暗。',
+      evidence: '圓形右下嘅深色塊同左邊轉折，支持上面對形狀同明暗嘅理解。',
+    }
+    let system = ''
+    setCropAskGeneratorForTests(async (input) => {
+      system = input.system
+      return JSON.stringify(f6)
+    })
+    const form6 = await handleCropAsk(request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f6Title }))
+    assert.equal(form6.status, 200)
+    const form6Body = (await form6.json()) as Record<string, unknown>
+    assert.equal(form6Body.ok, true)
+    assert.equal(form6Body.understood, f6.understood)
+    assert.equal('band' in form6Body, false)
+    assert.equal('score' in form6Body, false)
+    assert.equal('grade' in form6Body, false)
+    assert.match(system, /The student's current unit is: 中六視藝起步：視覺日記同作品集整理/)
+    assert.match(system, /in light of the current unit/)
+
+    setCropAskGeneratorForTests(async () =>
+      JSON.stringify({
+        ...f6,
+        understood: '呢個局部對齊而家單元「中五視藝起步：公開試結構同視覺日記」，圓形同影子可以讀成視覺日記入面嘅觀察。',
+      }),
+    )
+    const form5 = await handleCropAsk(request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f5Title }))
+    assert.equal(form5.status, 200)
+    assert.equal(((await form5.json()) as { ok: boolean }).ok, true)
+
+    setCropAskGeneratorForTests(async () =>
+      JSON.stringify({
+        ...f6,
+        understood: '構圖穩固，色彩良好，技巧仍然發展中，圓形同影子仍然可以對齊寫生對形狀同明暗嘅觀察。',
+      }),
+    )
+    const ordinary = await handleCropAsk(
+      request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f6Title }),
+    )
+    assert.equal(ordinary.status, 200)
+    const ordinaryBody = (await ordinary.json()) as { understood: string }
+    assert.match(ordinaryBody.understood, /構圖穩固/)
+    assert.match(ordinaryBody.understood, /色彩良好/)
+    assert.match(ordinaryBody.understood, /技巧仍然發展中/)
+
+    setCropAskGeneratorForTests(async () =>
+      JSON.stringify({ ...f6, understood: '呢個學生屬於起步，框入面只見到淺色圓形同影子。' }),
+    )
+    const assigned = await handleCropAsk(
+      request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f6Title }),
+    )
+    assert.equal(assigned.status, 502)
+    assert.deepEqual(await assigned.json(), { ok: false, reason: 'failed' })
+
+    setCropAskGeneratorForTests(async () => JSON.stringify({ ...f6, score: 4 }))
+    const scored = await handleCropAsk(request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f6Title }))
+    assert.equal(scored.status, 502)
+    assert.deepEqual(await scored.json(), { ok: false, reason: 'failed' })
+
+    setCropAskGeneratorForTests(async () => JSON.stringify({ ...f6, grade: 'f6' }))
+    const graded = await handleCropAsk(request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'en', unitTitle: 'Form 6 VA start: visual diary and portfolio organisation' }))
+    assert.equal(graded.status, 502)
+
+    const english = {
+      seen: 'A pale circle sits in the selected region, with a darker shadow toward the lower right.',
+      understood: 'This region can be read in light of Form 6 VA start: visual diary and portfolio organisation.',
+      evidence: 'The darker block under the circle supports that reading of shape and light.',
+    }
+    setCropAskGeneratorForTests(async (input) => {
+      system = input.system
+      return JSON.stringify(english)
+    })
+    const en = await handleCropAsk(
+      request({
+        mime: 'image/jpeg',
+        imageBase64: JPEG,
+        locale: 'en',
+        unitTitle: 'Form 6 VA start: visual diary and portfolio organisation',
+      }),
+    )
+    assert.equal(en.status, 200)
+    const enBody = (await en.json()) as Record<string, unknown>
+    assert.equal(enBody.ok, true)
+    assert.equal(enBody.understood, english.understood)
+    assert.match(system, /Form 6 VA start: visual diary and portfolio organisation/)
+
+    setCropAskGeneratorForTests(async () => '')
+    const empty = await handleCropAsk(request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f6Title }))
+    assert.equal(empty.status, 502)
+    assert.deepEqual(await empty.json(), { ok: false, reason: 'failed' })
+
+    setCropAskGeneratorForTests(async () => 'not json at all')
+    const unparsed = await handleCropAsk(
+      request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f6Title }),
+    )
+    assert.equal(unparsed.status, 502)
+    const unparsedBody = (await unparsed.json()) as Record<string, unknown>
+    assert.deepEqual(unparsedBody, { ok: false, reason: 'failed' })
+    assert.equal('seen' in unparsedBody, false)
+    assert.equal('understood' in unparsedBody, false)
+  })
 })

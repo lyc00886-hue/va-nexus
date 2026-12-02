@@ -840,3 +840,232 @@ describe('reasonable estimate when background is unconfirmed', () => {
     assert.equal(written.draft.steps.judge, '')
   })
 })
+
+const F6_TITLE = '中六視藝起步：視覺日記同作品集整理'
+const F5_TITLE = '中五視藝起步：公開試結構同視覺日記'
+const F6_EN_TITLE = 'Form 6 VA start: visual diary and portfolio organisation'
+const REGION_SEEN = '框入面見到一粒淺色圓形，右下方有一抹較深嘅影子。'
+const REGION_EVIDENCE = '圓形右下嘅深色塊同左邊轉折，支持上面對形狀同明暗嘅理解。'
+
+function draft(understood: string) {
+  return { seen: REGION_SEEN, understood, evidence: REGION_EVIDENCE }
+}
+
+describe('unit titles and ordinary description are not practice bands', () => {
+  it('parses a zh-Hant draft whose understood names the live Form 6 unit 1 title', () => {
+    const sections = draft(
+      '呢個局部可以理解成對齊而家單元「中六視藝起步：視覺日記同作品集整理」，用視覺日記記錄形狀同明暗。',
+    )
+    assert.deepEqual(parseCropAskModelText(JSON.stringify(sections)), sections)
+    assert.equal(parseCropAskSections(sections)?.understood.includes(F6_TITLE), true)
+    const system = cropAskSystem('zh-Hant', F6_TITLE)
+    assert.match(system, /The student's current unit is: 中六視藝起步：視覺日記同作品集整理/)
+    assert.match(system, /in light of the current unit/)
+  })
+
+  it('parses the same kind of draft for the live Form 5 unit 1 title', () => {
+    const sections = draft(
+      '呢個局部對齊而家單元「中五視藝起步：公開試結構同視覺日記」，圓形同影子可以讀成視覺日記入面嘅觀察。',
+    )
+    assert.deepEqual(parseCropAskModelText(JSON.stringify(sections)), sections)
+    assert.match(cropAskSystem('zh-Hant', F5_TITLE), new RegExp(F5_TITLE))
+  })
+
+  it('parses ordinary description that uses 穩固, 良好, and 發展中 without assigning a band', () => {
+    const sections = draft('構圖穩固，色彩良好，技巧仍然發展中，圓形同影子仍然可以對齊寫生對形狀同明暗嘅觀察。')
+    assert.deepEqual(parseCropAskModelText(JSON.stringify(sections)), sections)
+    assert.deepEqual(
+      parseCropAskModelText(
+        JSON.stringify(draft('學生構圖穩固，色彩良好，技巧仍然發展中，框入面嘅圓形同影子仍然清楚。')),
+      )?.understood.includes('構圖穩固'),
+      true,
+    )
+    assert.equal(
+      parseCropAskSections(draft('呢件作品構圖穩固，右下方有一抹較深嘅影子，色彩良好。'))?.understood.includes('作品構圖穩固'),
+      true,
+    )
+    assert.equal(
+      parseCropAskSections(draft('中六起步係將每週視覺日記繼續落去，並對齊而家單元入面嘅觀察。'))?.understood.includes('中六起步'),
+      true,
+    )
+    assert.equal(parseCropAskSections(draft('只係起步，圓形同影子仍然清楚，可以對齊視覺日記。'))?.understood.startsWith('只係起步'), true)
+    assert.equal(
+      parseCropAskSections(draft('呢件作品處於發展中階段，圓形同影子仍然清楚，可以對齊視覺日記。'))?.understood.includes('發展中階段'),
+      true,
+    )
+    assert.equal(
+      parseCropAskSections(draft('學生可以達到良好效果，圓形同影子仍然清楚。'))?.understood.includes('良好效果'),
+      true,
+    )
+    const simplified = draft('构图稳固，色彩良好，技巧仍然发展中，圆形和影子仍然清楚。')
+    assert.deepEqual(parseCropAskModelText(JSON.stringify(simplified)), simplified)
+  })
+
+  it('still rejects a bare band label, an explicit assignment, and band, score, or grade keys', () => {
+    const ok = draft('呢個局部可以理解成對齊而家單元「中六視藝起步：視覺日記同作品集整理」，用視覺日記記錄形狀同明暗。')
+    assert.equal(parseCropAskModelText(JSON.stringify({ ...ok, seen: '「發展中」' })), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('起步／發展中／穩固／良好'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('呢個學生屬於起步，框入面只見到淺色圓形同影子。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('呢件作品評為「發展中」，圓形同影子仍然清楚。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('呢件作品處於發展中，圓形同影子仍然清楚。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('呢份習作定為穩固，線條同明暗都睇得到。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('呢個同學標成良好，框入面係一粒淺色圓形。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('學生：起步，框入面只見到淺色圓形同影子。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('这件作品属于发展中，框里面只见到浅色圆形和影子。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('学生评为稳固，线条和明暗都看得到。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('練習等級：起步，框入面見到圓形同影子。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('表現參考・良好，框入面見到圓形同影子。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('The note says band: 起步 for this region only.'))), null)
+    assert.equal(
+      parseCropAskModelText(JSON.stringify(draft('The region is practice-emerging and should not be kept as a draft.'))),
+      null,
+    )
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('呢份分析提到正式成績，所以唔可以留低做草稿。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('呢度寫咗公開試成績，唔可以當學習支援草稿。'))), null)
+    assert.equal(parseCropAskModelText(JSON.stringify(draft('HKEAA result language does not belong in this draft note.'))), null)
+    assert.equal(parseCropAskSections({ ...ok, band: 'practice-strong' }), null)
+    assert.equal(parseCropAskSections({ ...ok, score: 4 }), null)
+    assert.equal(parseCropAskSections({ ...ok, grade: 'f6' }), null)
+  })
+
+  it('keeps the English path, including a unit name that says start', () => {
+    const sections = {
+      seen: 'A pale circle sits in the selected region, with a darker shadow toward the lower right.',
+      understood: 'This region can be read in light of Form 6 VA start: visual diary and portfolio organisation.',
+      evidence: 'The darker block under the circle supports that reading of shape and light.',
+    }
+    assert.deepEqual(parseCropAskModelText(JSON.stringify(sections)), sections)
+    const form5 = {
+      ...sections,
+      understood: 'This region can be read in light of Form 5 VA start: public-exam structure and visual diary.',
+    }
+    assert.deepEqual(parseCropAskSections(form5), form5)
+    assert.match(cropAskSystem('en', F6_EN_TITLE), /Form 6 VA start: visual diary and portfolio organisation/)
+  })
+
+  it('stores a passing draft as pending and does not invent a draft for a real leak', () => {
+    const f6Meta: CropAskMeta = { ...META, unitId: 'F6-U1-ORIENT', unitTitle: F6_TITLE, grade: 'f6' }
+    const image = 'data:image/jpeg;base64,' + 'A'.repeat(80)
+    let store = withCropAskImage(emptyCropAskStore(), f6Meta, image, 'replace')
+    store = withCropAskCrop(store, f6Meta, { x: 0.2, y: 0.2, w: 0.3, h: 0.3 })
+    const sections = draft(
+      '呢個局部可以理解成對齊而家單元「中六視藝起步：視覺日記同作品集整理」，用視覺日記記錄形狀同明暗。',
+    )
+    store = withCropAskAnalysis(store, f6Meta, sections)
+    assert.equal(store.drafts[0].status, 'pending')
+    assert.equal(store.drafts[0].failReason, null)
+    assert.equal(store.drafts[0].unitTitle, F6_TITLE)
+    assert.equal(store.drafts[0].sections?.understood.includes(F6_TITLE), true)
+
+    const f5Meta: CropAskMeta = { ...META, unitId: 'F5-U1-ORIENT', unitTitle: F5_TITLE, grade: 'f5' }
+    let form5 = withCropAskImage(emptyCropAskStore(), f5Meta, image, 'replace')
+    form5 = withCropAskCrop(form5, f5Meta, { x: 0.2, y: 0.2, w: 0.3, h: 0.3 })
+    form5 = withCropAskAnalysis(
+      form5,
+      f5Meta,
+      draft('呢個局部對齊而家單元「中五視藝起步：公開試結構同視覺日記」，圓形同影子可以讀成視覺日記入面嘅觀察。'),
+    )
+    assert.equal(form5.drafts[0].status, 'pending')
+    assert.equal(form5.drafts[0].sections?.understood.includes(F5_TITLE), true)
+
+    const ready = withCropAskCrop(withCropAskImage(emptyCropAskStore(), f6Meta, image, 'replace'), f6Meta, {
+      x: 0.2,
+      y: 0.2,
+      w: 0.3,
+      h: 0.3,
+    })
+    const leaked = withCropAskAnalysis(ready, f6Meta, draft('呢個學生屬於起步，框入面只見到淺色圓形同影子。'))
+    assert.equal(leaked, ready)
+    assert.equal(leaked.drafts[0].status, 'ready')
+    assert.equal(leaked.drafts[0].sections, null)
+  })
+
+  it('keeps ordinary description in an estimate and a background note, and still drops a real leak', () => {
+    const sections = draft('構圖穩固，色彩良好，技巧仍然發展中，圓形同影子仍然可以對齊寫生對形狀同明暗嘅觀察。')
+    const estimate = '框入面構圖穩固，色彩良好，技巧仍然發展中，可能想表達一個安靜主題。'
+    assert.equal(readModelSpeculation(JSON.stringify({ ...sections, speculation: estimate })), estimate)
+    assert.equal(
+      readModelSpeculation(JSON.stringify({ ...sections, speculation: '呢個學生屬於起步，框入面只見到淺色圓形同影子。' })),
+      null,
+    )
+    assert.equal(
+      readModelSpeculation(JSON.stringify({ ...sections, speculation: '呢段提到正式成績，所以唔可以留低。' })),
+      null,
+    )
+    const chunks = [{ uri: 'https://example.test/starry-night', title: 'Starry Night, Vincent van Gogh' }]
+    const found = readBackgroundDecision(
+      JSON.stringify({
+        known: true,
+        title: 'Starry Night',
+        artist: 'Vincent van Gogh',
+        background: 'Painted in 1889 at Saint-Rémy.',
+        meaning: '構圖穩固，色彩良好，技巧仍然發展中，夜空仍然清楚。',
+      }),
+      chunks,
+    )
+    assert.equal(found.status, 'found')
+    if (found.status === 'found') assert.match(found.meaning, /構圖穩固/)
+    assert.deepEqual(
+      readBackgroundDecision(
+        JSON.stringify({
+          known: true,
+          title: '起步',
+          artist: 'Vincent van Gogh',
+          background: 'Painted in 1889 at Saint-Rémy.',
+          meaning: 'A swirling night sky over a quiet town.',
+        }),
+        chunks,
+      ),
+      { status: 'notFound' },
+    )
+    assert.deepEqual(
+      readBackgroundDecision(
+        JSON.stringify({
+          known: true,
+          title: 'Starry Night',
+          artist: 'Vincent van Gogh',
+          background: 'Painted in 1889 at Saint-Rémy.',
+          meaning: '呢段提到公開試成績，所以唔可以當背景。',
+        }),
+        chunks,
+      ),
+      { status: 'notFound' },
+    )
+  })
+
+  it('accepts the titled draft again on the client, instead of turning a 200 into a failure', async () => {
+    const sections = draft(
+      '呢個局部可以理解成對齊而家單元「中六視藝起步：視覺日記同作品集整理」，用視覺日記記錄形狀同明暗。',
+    )
+    const posted = await postCropAsk({
+      locale: 'zh-Hant',
+      unitTitle: F6_TITLE,
+      imageBase64: 'aaaa',
+      fetchImpl: async () => new Response(JSON.stringify({ ok: true, ...sections }), { status: 200 }),
+    })
+    assert.equal(posted.ok, true)
+    if (posted.ok) assert.equal(posted.sections.understood.includes(F6_TITLE), true)
+    const ordinary = await postCropAsk({
+      locale: 'zh-Hant',
+      unitTitle: F6_TITLE,
+      imageBase64: 'aaaa',
+      fetchImpl: async () =>
+        new Response(
+          JSON.stringify({
+            ok: true,
+            ...draft('構圖穩固，色彩良好，技巧仍然發展中，圓形同影子仍然可以對齊寫生對形狀同明暗嘅觀察。'),
+          }),
+          { status: 200 },
+        ),
+    })
+    assert.equal(ordinary.ok, true)
+    const assigned = await postCropAsk({
+      locale: 'zh-Hant',
+      unitTitle: F6_TITLE,
+      imageBase64: 'aaaa',
+      fetchImpl: async () =>
+        new Response(JSON.stringify({ ok: true, ...draft('呢個學生屬於起步，框入面只見到淺色圓形同影子。') }), { status: 200 }),
+    })
+    assert.deepEqual(assigned, { ok: false, reason: 'failed' })
+  })
+})
