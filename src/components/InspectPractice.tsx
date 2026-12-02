@@ -1,6 +1,8 @@
 import { useState } from 'react'
-import { useT } from '../i18n'
+import { useT, type MessageKey } from '../i18n'
 import { GRADE_LABEL } from '../lib/softGoMaps'
+import { useMapOneShell } from '../lib/useMapOneShell'
+import { useQuestForm } from '../lib/useQuestForm'
 import { useTeacherDraftStore } from '../lib/useTeacherDraftStore'
 import {
   attemptsFor,
@@ -18,6 +20,34 @@ import {
 } from '../lib/inspectPractice'
 import { contentJson } from '../i18n/content'
 import { portfolioKey } from '../lib/teacherDraftBand'
+import type { QuestFormId } from '../lib/mapQuest'
+
+const PAUSED_PRACTICE_ID = 'INS-F4-U2-MC'
+const PAUSED_PRACTICE_UNIT = 'F4-U2-DRAW-DESIGN'
+
+const YEAR_LABEL = {
+  f1: 'map.grade.f1',
+  f2: 'map.grade.f2',
+  f3: 'map.grade.f3',
+  f4: 'map.grade.f4',
+  f5: 'map.grade.f5',
+  f6: 'map.grade.f6',
+} as const satisfies Record<string, MessageKey>
+
+type PracticeYear = keyof typeof YEAR_LABEL
+
+function yearFromForm(form: QuestFormId): PracticeYear {
+  if (form === 's1') return 'f1'
+  if (form === 's2') return 'f2'
+  if (form === 's3') return 'f3'
+  if (form === 's5') return 'f5'
+  if (form === 's6') return 'f6'
+  return 'f4'
+}
+
+function livePracticeItems(items: InspectItem[]): InspectItem[] {
+  return items.filter((item) => item.id !== PAUSED_PRACTICE_ID && item.unitId !== PAUSED_PRACTICE_UNIT)
+}
 
 const LETTERS = ['A', 'B', 'C', 'D'] as const
 
@@ -35,14 +65,25 @@ const CHIP =
 
 export function InspectPractice({ initialGrade }: { initialGrade?: InspectGrade }) {
   const { t } = useT()
+  const mapOne = useMapOneShell()
+  const [form] = useQuestForm()
   const drafts = useTeacherDraftStore()
   const practice = useInspectPracticeStore()
   const [grade, setGrade] = useState<InspectGrade>(initialGrade ?? peekInspectOpen() ?? 'f4')
   const [openId, setOpenId] = useState<string | null>(null)
   const [writing, setWriting] = useState<Record<string, string>>({})
-  const bank = parseInspectBank(contentJson<unknown>(`inspect-${grade}`))
+  const year = mapOne ? yearFromForm(form) : grade
+  const [seenYear, setSeenYear] = useState(year)
+  if (seenYear !== year) {
+    setSeenYear(year)
+    setOpenId(null)
+  }
+  const bank =
+    year === 'f1' || year === 'f2' || year === 'f3' ? null : parseInspectBank(contentJson<unknown>(`inspect-${year}`))
+  const items = livePracticeItems(bank?.items ?? [])
   const answerName = portfolioKey(drafts.activePortfolio)
   const attempts = attemptsFor(practice, answerName)
+  const yearLabel = mapOne ? YEAR_LABEL[year] : GRADE_LABEL[grade]
 
   function chooseGrade(next: InspectGrade) {
     setGrade(next)
@@ -50,72 +91,95 @@ export function InspectPractice({ initialGrade }: { initialGrade?: InspectGrade 
   }
 
   return (
-    <div data-testid="inspect-practice" data-inspect-grade={grade} data-soft-motion="off" className="space-y-3">
-      <div role="radiogroup" aria-label={t('map.gradeLabel')} className="flex flex-wrap gap-1.5">
-        {INSPECT_GRADES.map((id) => {
-          const selected = grade === id
-          return (
-            <button
-              key={id}
-              type="button"
-              role="radio"
-              aria-checked={selected}
-              data-inspect-grade-chip={id}
-              onClick={() => chooseGrade(id)}
-              className={
-                selected
-                  ? `${CHIP} min-h-9 border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm text-[#FFF9E9]`
-                  : `${CHIP} min-h-9 border-[#0D9488] bg-white px-3 py-1 text-sm text-[#0D9488]`
-              }
-            >
-              {t(GRADE_LABEL[id])}
-            </button>
-          )
-        })}
-      </div>
-
-      <ul className="m-0 list-none space-y-2 p-0">
-        {(bank?.items ?? []).map((item) => {
-          const attempt = attempts[item.id]
-          const submitted = attempt?.status === 'submitted'
-          const open = openId === item.id
-          return (
-            <li key={item.id} data-inspect-item={item.id} className="rounded-2xl border border-[#0D9488]/30 bg-white">
+    <div data-testid="inspect-practice" data-inspect-grade={year} data-soft-motion="off" className="space-y-3">
+      {mapOne ? null : (
+        <div role="radiogroup" aria-label={t('map.gradeLabel')} className="flex flex-wrap gap-1.5">
+          {INSPECT_GRADES.map((id) => {
+            const selected = grade === id
+            return (
               <button
+                key={id}
                 type="button"
-                aria-expanded={open}
-                onClick={() => setOpenId(open ? null : item.id)}
-                className="flex w-full items-center justify-between gap-3 px-3 py-3 text-left"
+                role="radio"
+                aria-checked={selected}
+                data-inspect-grade-chip={id}
+                onClick={() => chooseGrade(id)}
+                className={
+                  selected
+                    ? `${CHIP} min-h-9 border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm text-[#FFF9E9]`
+                    : `${CHIP} min-h-9 border-[#0D9488] bg-white px-3 py-1 text-sm text-[#0D9488]`
+                }
               >
-                <span className="text-sm font-semibold text-slate-900">{item.title}</span>
-                <span className="inline-flex shrink-0 items-center gap-1">
-                  {submitted ? (
-                    <span className="rounded-full bg-[#e7f7f5] px-2 py-0.5 text-xs font-semibold text-[#0D9488]">
-                      {t('inspect.practice.submitted')}
-                    </span>
-                  ) : null}
-                  <span className="rounded-full border border-[#0D9488] px-2 py-0.5 text-xs font-semibold text-[#0D9488]">
-                    {t('inspect.practice.label')}
-                  </span>
-                </span>
+                {t(GRADE_LABEL[id])}
               </button>
-              {open ? (
-                <ItemBody
-                  item={item}
-                  submitted={submitted}
-                  choice={attempt?.choice}
-                  text={writing[item.id] ?? attempt?.text ?? ''}
-                  answerName={answerName}
-                  onText={(value) => setWriting((prev) => ({ ...prev, [item.id]: value }))}
-                />
-              ) : null}
-            </li>
-          )
-        })}
-      </ul>
-      <p className="text-center text-xs text-slate-500">
-        {t(GRADE_LABEL[grade])} · {t('inspect.practice.label')}
-      </p>
+            )
+          })}
+        </div>
+      )}
+
+      {mapOne && items.length === 0 ? (
+        <p
+          role="status"
+          data-inspect-empty
+          className="rounded-2xl border border-[#0D9488] bg-white px-4 py-6 text-sm leading-relaxed text-slate-800"
+        >
+          {t('inspect.practice.empty')}
+        </p>
+      ) : (
+        <ul className="m-0 list-none space-y-2 p-0">
+          {items.map((item) => {
+            const attempt = attempts[item.id]
+            const submitted = attempt?.status === 'submitted'
+            const open = openId === item.id
+            return (
+              <li key={item.id} data-inspect-item={item.id} className="rounded-2xl border border-[#0D9488]/30 bg-white">
+                <div className="flex items-stretch gap-3 px-3 py-3">
+                  {mapOne ? (
+                    <span
+                      data-inspect-figure="empty"
+                      aria-hidden
+                      className="h-14 w-14 shrink-0 rounded-2xl border border-[#0D9488] bg-[#FFF9E9]"
+                    />
+                  ) : null}
+                  <button
+                    type="button"
+                    aria-expanded={open}
+                    onClick={() => setOpenId(open ? null : item.id)}
+                    className="flex min-w-0 flex-1 items-center justify-between gap-3 text-left"
+                  >
+                    <span className="text-sm font-semibold text-slate-900">{item.title}</span>
+                    <span className="inline-flex shrink-0 items-center gap-1">
+                      {submitted ? (
+                        <span className="rounded-full bg-[#e7f7f5] px-2 py-0.5 text-xs font-semibold text-[#0D9488]">
+                          {t('inspect.practice.submitted')}
+                        </span>
+                      ) : null}
+                      <span className="rounded-full border border-[#0D9488] px-2 py-0.5 text-xs font-semibold text-[#0D9488]">
+                        {t('inspect.practice.label')}
+                      </span>
+                    </span>
+                  </button>
+                </div>
+                {open ? (
+                  <ItemBody
+                    item={item}
+                    submitted={submitted}
+                    choice={attempt?.choice}
+                    text={writing[item.id] ?? attempt?.text ?? ''}
+                    answerName={answerName}
+                    onText={(value) => setWriting((prev) => ({ ...prev, [item.id]: value }))}
+                  />
+                ) : null}
+              </li>
+            )
+          })}
+        </ul>
+      )}
+      {mapOne && items.length === 0 ? null : (
+        <p className="text-center text-xs text-slate-500">
+          {t(yearLabel)} · {t('inspect.practice.label')}
+        </p>
+      )}
     </div>
   )
 }

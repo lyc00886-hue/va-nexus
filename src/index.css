@@ -30,26 +30,32 @@ html {
 }
 
 /*
- * Accessibility dropdown is position:absolute inside the sticky header, so it
- * does not grow the page and scrolling the page does not move it. Cap the
- * panel to the viewport below its offset parent (100% = that header row).
- * 100dvh stays tied to the viewport when --sen-font-scale changes; a rem-only
- * max-height would grow with the font and push the lower controls off-screen.
- * overscroll-behavior contains a touch that starts on the panel. Desktop
- * mouse-wheel is contained in SenSettingsPanel: on some desktops a wheel over
- * this absolute panel still scrolls the page behind it.
+ * Accessibility dropdown and the map1 gear drawer are position:absolute inside
+ * the sticky header, so they do not grow the page. A percentage max-height
+ * never resolves here: the offset parent height is content-sized, so the old
+ * calc was dropped and the wheel handler could not move an unconstrained box.
+ * This definite cap is the fallback. Open panels then measure the viewport
+ * under their own top edge, including the fixed phone tab bar.
  */
 .sen-settings-panel {
-  max-height: calc(100dvh - 100% - 0.75rem);
+  max-height: calc(100dvh - 8.75rem);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+}
+[data-quest-drawer] {
+  max-height: calc(100dvh - 8.75rem);
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior: contain;
   touch-action: pan-y;
 }
 @media (max-width: 767px) {
-  .sen-settings-panel {
-    /* Clear the fixed bottom tab bar (md:hidden). 4.5rem tracks the font scale. */
-    max-height: calc(100dvh - 100% - 4.5rem - env(safe-area-inset-bottom, 0px));
+  .sen-settings-panel,
+  [data-quest-drawer] {
+    /* Clear the fixed bottom tab bar (md:hidden) before measurement runs. */
+    max-height: calc(100dvh - 12.5rem - env(safe-area-inset-bottom, 0px));
   }
 }
 

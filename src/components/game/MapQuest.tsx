@@ -12,7 +12,7 @@ import { getF4Units } from '../../game/f4Demo'
 import { getF5Units } from '../../game/f5Demo'
 import { getF6Units } from '../../game/f6Demo'
 import type { Unit } from '../../game/types'
-import { getLocale, useT, type MessageKey } from '../../i18n'
+import { getLocale, useT } from '../../i18n'
 import { englishAlt } from '../../lib/bilingualCatalog'
 import { beginGestureAutoRead, stopGestureAutoRead } from '../../lib/gestureAutoRead'
 import { openingCardSpeech, speechSeparator } from '../../lib/lessonStepReading'
@@ -33,7 +33,6 @@ import { useQuestForm, useQuestMotionPlay } from '../../lib/useQuestForm'
 import { QuestMotionButton } from './MapQuestChrome'
 import { MapVersionToggle } from './MapVersionToggle'
 import {
-  questBand,
   questCurrentIndex,
   questNodeFramed,
   questNodeProgress,
@@ -41,7 +40,6 @@ import {
   questPathLayout,
   questPathSpacing,
   withPathChestLane,
-  type QuestBandId,
   type QuestNodeProgress,
 } from '../../lib/questPathLayout'
 import { CommitmentFooter } from '../CommitmentBadges'
@@ -53,14 +51,6 @@ import { OfficialUnitHeader } from './OfficialFormat'
 import { PathChestCelebrate, PathChestMarker } from './GoalReward'
 import { QuestPathArt } from './QuestPathArt'
 import { QuestTraining } from './QuestTraining'
-
-const BAND_LABEL: Record<QuestBandId, MessageKey> = {
-  garden: 'map.band.garden',
-  studio: 'map.band.studio',
-  classroom: 'map.band.classroom',
-  frames: 'map.band.frames',
-  exam: 'map.band.exam',
-}
 
 const EMPTY_UNITS: Unit[] = []
 
@@ -286,10 +276,6 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
   const chestLane = withPathChestLane(baseLayout, chestAfter, chestReady && chestPhase !== 'skip')
   const layout = chestLane.layout
   const labelSpan = questLabelSpan(layout.width)
-  const bands = Array.from({ length: yearUnits.length }, (_, index) => {
-    const id = questBand(index)
-    return { id, label: t(BAND_LABEL[id]) }
-  })
 
   function openQuestLesson(id: string | null) {
     if (!id) {
@@ -381,7 +367,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
             data-quest-bilingual={bilingual ? 'on' : 'off'}
             className="relative mt-2 w-full"
           >
-            <QuestPathArt layout={layout} bands={bands} motion={motion} />
+            <QuestPathArt layout={layout} />
             <ol className="absolute inset-0 m-0 list-none p-0">
               {yearUnits.map((unit, index) => {
                 const point = layout.points[index]
@@ -401,7 +387,6 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
                   >
                     <PathNode
                       unitId={unit.id}
-                      cover={unit.coverImage}
                       progress={progress}
                       framed={questNodeFramed(index)}
                       motion={motion}
@@ -485,7 +470,6 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
 
 function PathNode({
   unitId,
-  cover,
   progress,
   framed,
   motion,
@@ -493,7 +477,6 @@ function PathNode({
   onOpen,
 }: {
   unitId: string
-  cover?: string
   progress: QuestNodeProgress
   framed: boolean
   motion: boolean
@@ -512,7 +495,7 @@ function PathNode({
       data-quest-progress={progress}
       data-quest-state={framed ? 'checkpoint' : progress}
       data-quest-shape={framed ? 'frame' : 'ring'}
-      data-unit-image={cover ? 'cover' : 'empty'}
+      data-unit-image="empty"
       aria-current={current ? 'step' : undefined}
       onClick={onOpen}
       className="flex w-full flex-col items-center bg-transparent"
@@ -525,7 +508,6 @@ function PathNode({
             locked ? 'border-[#0D9488]/45 opacity-80' : 'border-[#0D9488]'
           }`}
         >
-          {cover ? <img src={cover} alt="" className="h-full w-full object-cover" /> : null}
           {done ? (
             <span className="absolute right-0 bottom-0 flex h-5 w-5 items-center justify-center rounded-full bg-white ring-1 ring-[#0D9488]">
               <Check className="h-3.5 w-3.5 text-[#0D9488]" strokeWidth={2.6} aria-hidden />

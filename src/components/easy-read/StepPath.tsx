@@ -12,11 +12,11 @@ import { isSequentialUnlocked } from '../../game/mediaCatalog'
 import { getMediaUnits } from '../../game/mediaIntro'
 import { getResearchQuests } from '../../game/research'
 import type { Unit } from '../../game/types'
-import { t, useT, type MessageKey } from '../../i18n'
+import { t, useT } from '../../i18n'
 import { pickEasyEmpty, showOfflineNote } from '../../lib/easyReadMode'
 import { midPathChestAfter, unitGoalsDone } from '../../lib/goalReward'
 import { pathChestCopy, type QuestFormId } from '../../lib/mapQuest'
-import { questBand, questCurrentIndex, questNodeProgress, type QuestBandId } from '../../lib/questPathLayout'
+import { questCurrentIndex, questNodeProgress } from '../../lib/questPathLayout'
 import { useMapOneShell } from '../../lib/useMapOneShell'
 import { useQuestForm } from '../../lib/useQuestForm'
 import { FeldmanWriter } from '../FeldmanWriter'
@@ -28,14 +28,6 @@ import { EasyReadBar } from './EasyReadBar'
 import { EasyReadEmpty } from './EasyReadEmpty'
 
 type Track = 'history' | 'media' | 'f4'
-
-const STEP_BAND: Record<QuestBandId, MessageKey> = {
-  garden: 'map.band.garden',
-  studio: 'map.band.studio',
-  classroom: 'map.band.classroom',
-  frames: 'map.band.frames',
-  exam: 'map.band.exam',
-}
 
 function yearUnitsFor(form: QuestFormId, packs: Record<QuestFormId, Unit[]>): Unit[] {
   return packs[form]
@@ -62,11 +54,6 @@ function StepYearHeadings({
       (units[chestAfter]?.nodes ?? []).map((node) => node.id),
       done,
     )
-  const islands: QuestBandId[] = []
-  for (let index = 0; index < units.length; index += 1) {
-    const id = questBand(index)
-    if (!islands.includes(id)) islands.push(id)
-  }
   return (
     <div data-step-year-headings className="space-y-3">
       <ol className="m-0 list-none space-y-2 p-0">
@@ -95,18 +82,6 @@ function StepYearHeadings({
           )
         })}
       </ol>
-      <ul data-step-islands className="m-0 flex list-none flex-wrap gap-2 p-0">
-        {islands.map((id) => (
-          <li key={id}>
-            <span
-              data-step-island={id}
-              className="inline-flex min-h-9 items-center rounded-full border border-[#0D9488] bg-white px-3 text-sm font-semibold text-[#0D9488]"
-            >
-              {t(STEP_BAND[id])}
-            </span>
-          </li>
-        ))}
-      </ul>
     </div>
   )
 }
