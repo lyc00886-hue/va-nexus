@@ -41,21 +41,31 @@ function novemberLessons(): RawLesson[] {
 }
 
 describe('map1 display and reading on the November cards', () => {
-  it('shows a visible 顯示設定 control on the map1 shell, separate from 遊戲設定', () => {
+  it('opens 顯示同閱讀設定 from the map1 gear and leaves the top-bar chip off', () => {
     const header = read('src/components/Header.tsx')
+    const cluster = header.slice(header.indexOf('function Map1SettingsCluster'), header.indexOf('function QuestSettingsDrawer'))
     const drawer = header.slice(header.indexOf('function QuestSettingsDrawer'), header.indexOf('export function Header'))
-    const trigger = header.slice(header.indexOf('data-sen-trigger'), header.indexOf('<QuestGearButton'))
-    assert.match(trigger, /data-display-settings=\{mapOne \? 'map1' : 'classic'\}/)
-    assert.match(trigger, /aria-label=\{mapOne \? t\('sen\.quick'\) : t\('header\.a11y'\)\}/)
-    assert.match(trigger, /data-testid="map1-display-settings-label">\{t\('header\.senModes'\)\}/)
-    assert.equal(trigger.includes('sr-only'), false)
-    assert.equal(trigger.includes('ach.gameSettings'), false)
-    assert.equal(trigger.includes('遊戲設定'), false)
+    const classicAt = header.indexOf('data-display-settings="classic"')
+    const classic = header.slice(classicAt, header.indexOf('</button>', classicAt))
+    assert.equal(cluster.includes('data-display-settings'), false)
+    assert.equal(cluster.includes('header.senModes'), false)
+    assert.equal(cluster.includes('sen.quick'), false)
+    assert.match(cluster, /<QuestYearControl \/>/)
+    assert.match(cluster, /<QuestTrophyButton \/>/)
+    assert.match(cluster, /<QuestGearButton /)
+    assert.ok(cluster.indexOf('<QuestTrophyButton />') < cluster.indexOf('<QuestGearButton'))
+    assert.match(drawer, /data-quest-display-entry/)
+    assert.match(drawer, /t\('sen\.title'\)/)
+    assert.match(drawer, /chrome\.language/)
+    assert.match(drawer, /chrome\.signIn/)
     assert.equal(drawer.includes('header.senModes'), false)
     assert.equal(drawer.includes('sen.quick'), false)
-    assert.match(header, /QuestGearButton/)
-    assert.equal(/SEN/.test(trigger), false)
-    assert.equal(BANNED.test(trigger), false)
+    assert.match(header, /data-display-settings="classic"/)
+    assert.match(classic, /t\('header\.a11y'\)/)
+    assert.equal(cluster.includes('ach.gameSettings'), false)
+    assert.equal(cluster.includes('遊戲設定'), false)
+    assert.equal(/SEN/.test(cluster + drawer), false)
+    assert.equal(BANNED.test(cluster + drawer), false)
 
     const hant = JSON.parse(read('src/i18n/zh-Hant.json')) as Record<string, string>
     const hans = JSON.parse(read('src/i18n/zh-Hans.json')) as Record<string, string>

@@ -176,52 +176,25 @@ function usePlatformHeaderCollapsed(panelOpen: boolean) {
 }
 
 function Map1SettingsCluster({
-  open,
-  mode,
-  onToggleDisplay,
   gearOpen,
   onToggleGear,
 }: {
-  open: boolean
-  mode: string
-  onToggleDisplay: () => void
   gearOpen: boolean
   onToggleGear: () => void
 }) {
-  const { t } = useT()
-  const mapOne = true
   return (
-    <div className="flex w-full flex-wrap items-center gap-1.5 md:contents">
+    <div data-map1-settings-cluster className="flex w-full flex-wrap items-center gap-1.5 md:contents">
       <QuestYearControl />
-      <button
-        type="button"
-        data-sen-trigger
-        data-display-settings={mapOne ? 'map1' : 'classic'}
-        aria-expanded={open}
-        aria-haspopup="dialog"
-        aria-label={mapOne ? t('sen.quick') : t('header.a11y')}
-        onClick={onToggleDisplay}
-        className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold ${
-          open || mode === 'custom'
-            ? 'border-teal-600 bg-teal-600 text-white'
-            : 'border-teal-200 bg-white text-slate-700 hover:bg-teal-50'
-        }`}
-      >
-        <Accessibility className="h-3.5 w-3.5" aria-hidden />
-        {mapOne ? (
-          <span data-testid="map1-display-settings-label">{t('header.senModes')}</span>
-        ) : (
-          <span>{t('header.a11y')}</span>
-        )}
-      </button>
-      <QuestGearButton open={gearOpen} onClick={onToggleGear} />
-      <QuestTrophyButton />
+      <div data-quest-tools className="flex shrink-0 flex-nowrap items-center gap-1.5">
+        <QuestTrophyButton />
+        <QuestGearButton open={gearOpen} onClick={onToggleGear} />
+      </div>
     </div>
   )
 }
 
-function QuestSettingsDrawer({ onClose }: { onClose: () => void }) {
-  const { locale } = useT()
+function QuestSettingsDrawer({ onClose, onOpenDisplay }: { onClose: () => void; onOpenDisplay: () => void }) {
+  const { locale, t } = useT()
   const { settings, update } = useSen()
   const [, setCalm] = useQuestCalm()
   const chrome = QUEST_CHROME[locale]
@@ -242,6 +215,14 @@ function QuestSettingsDrawer({ onClose }: { onClose: () => void }) {
             {chrome.back}
           </button>
         </div>
+        <button
+          type="button"
+          data-quest-display-entry
+          onClick={onOpenDisplay}
+          className="mt-3 flex w-full items-center justify-center rounded-full border border-[#0D9488] bg-white px-3 py-2 text-sm font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+        >
+          {t('sen.title')}
+        </button>
         <div className="mt-3 space-y-2">
           <div className="rounded-2xl bg-[#FFF9E9] px-3 py-2">
             <p className="text-sm font-bold text-slate-900">{chrome.language}</p>
@@ -336,13 +317,7 @@ export function Header() {
         <div className={mapOne ? 'flex w-full flex-wrap items-center gap-1.5' : 'flex flex-wrap items-center gap-2'}>
           {mapOne ? <QuestStats /> : <LanguageSwitcher />}
           {mapOne ? (
-            <Map1SettingsCluster
-              open={open}
-              mode={mode}
-              onToggleDisplay={() => setOpen((value) => !value)}
-              gearOpen={gear}
-              onToggleGear={() => setGear((value) => !value)}
-            />
+            <Map1SettingsCluster gearOpen={gear} onToggleGear={() => setGear((value) => !value)} />
           ) : (
             <>
               <DisplayModeSwitch />
@@ -370,7 +345,15 @@ export function Header() {
         </div>
 
         {open && <SenSettingsPanel onClose={close} />}
-        {mapOne && gear ? <QuestSettingsDrawer onClose={() => setGear(false)} /> : null}
+        {mapOne && gear ? (
+          <QuestSettingsDrawer
+            onClose={() => setGear(false)}
+            onOpenDisplay={() => {
+              setGear(false)
+              setOpen(true)
+            }}
+          />
+        ) : null}
       </div>
     </header>
   )

@@ -18,7 +18,7 @@ import { beginGestureAutoRead, stopGestureAutoRead } from '../../lib/gestureAuto
 import { openingCardSpeech, speechSeparator } from '../../lib/lessonStepReading'
 import { loadPresentation, useTeacherPresentation } from '../../lib/lessonPresentation'
 import { speakDuringGesture } from '../../lib/useSpeech'
-import { midPathChestAfter, midPathChestPoint, pathChestAwardKey, unitGoalsDone } from '../../lib/goalReward'
+import { midPathChestAfter, pathChestAwardKey, unitGoalsDone } from '../../lib/goalReward'
 import { pathChestCopy, QUEST_CHROME, questXpMoves } from '../../lib/mapQuest'
 import {
   QUEST_CHROME_FOLD_MQ,
@@ -40,6 +40,7 @@ import {
   questLabelSpan,
   questPathLayout,
   questPathSpacing,
+  withPathChestLane,
   type QuestBandId,
   type QuestNodeProgress,
 } from '../../lib/questPathLayout'
@@ -271,8 +272,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
   const spacing = questPathSpacing(pathWidth, bilingual)
   const stageWidth = Math.max(360, pathWidth)
   const phoneTail = pathWidth < 768 ? 96 : 0
-  const layout = questPathLayout(yearUnits.length, spacing.gap, spacing.bottom + phoneTail, stageWidth)
-  const labelSpan = questLabelSpan(layout.width)
+  const baseLayout = questPathLayout(yearUnits.length, spacing.gap, spacing.bottom + phoneTail, stageWidth)
   const currentIndex = questCurrentIndex(0, yearUnits.length)
   const chestAfter = midPathChestAfter(yearUnits.length)
   const chestAnchor = chestAfter == null ? null : (yearUnits[chestAfter] ?? null)
@@ -283,9 +283,9 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
       (id) => Boolean(state.nodes[id]?.completed),
     )
   const chestFace = pathChestCopy()
-  const chestFrom = chestAfter == null ? undefined : layout.points[chestAfter]
-  const chestTo = chestAfter == null ? undefined : layout.points[chestAfter + 1]
-  const chestPoint = chestFrom && chestTo ? midPathChestPoint(chestFrom, chestTo) : null
+  const chestLane = withPathChestLane(baseLayout, chestAfter, chestReady && chestPhase !== 'skip')
+  const layout = chestLane.layout
+  const labelSpan = questLabelSpan(layout.width)
   const bands = Array.from({ length: yearUnits.length }, (_, index) => {
     const id = questBand(index)
     return { id, label: t(BAND_LABEL[id]) }
@@ -414,29 +414,29 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
                   </li>
                 )
               })}
-              {chestPoint ? (
+              {chestLane.marker ? (
                 <li
                   data-path-chest-at={chestAfter ?? undefined}
+                  data-path-chest-lane="clear"
                   className="pointer-events-none absolute text-center"
                   style={{
-                    left: `${(chestPoint.x / layout.width) * 100}%`,
-                    top: `${(chestPoint.y / layout.height) * 100}%`,
-                    width: '7.5rem',
-                    transform: 'translate(-50%, -45%)',
+                    left: `${(chestLane.marker.x / layout.width) * 100}%`,
+                    top: `${(chestLane.marker.y / layout.height) * 100}%`,
+                    width: `${(chestLane.marker.w / layout.width) * 100}%`,
                   }}
                 >
                   <PathChestMarker ready={chestReady} name={chestFace.name} status={chestFace.status} />
                 </li>
               ) : null}
             </ol>
-            {chestReady && chestPhase !== 'skip' && chestPoint ? (
+            {chestLane.celebrate ? (
               <div
-                className="absolute z-20 px-2"
+                className="absolute z-10"
+                data-path-chest-celebrate-lane="clear"
                 style={{
-                  left: '50%',
-                  top: `${(chestPoint.y / layout.height) * 100}%`,
-                  width: 'min(100% - 1rem, 28rem)',
-                  transform: 'translate(-50%, 4.5rem)',
+                  left: `${(chestLane.celebrate.x / layout.width) * 100}%`,
+                  top: `${(chestLane.celebrate.y / layout.height) * 100}%`,
+                  width: `${(chestLane.celebrate.w / layout.width) * 100}%`,
                 }}
               >
                 <PathChestCelebrate

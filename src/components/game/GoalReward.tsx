@@ -112,7 +112,7 @@ export function PathChestCelebrate({
       data-path-chest={opened ? 'open' : 'offer'}
       data-reward-motion="off"
       aria-label={t('mascot.chest')}
-      className="mx-auto mt-4 w-full max-w-md rounded-3xl border-2 border-[#0D9488] bg-white px-5 py-8 text-center"
+      className="mx-auto w-full max-w-md rounded-3xl border-2 border-[#0D9488] bg-white px-5 py-8 text-center"
     >
       <ChestMark />
       <h3 className="mt-3 text-xl font-bold text-slate-900">

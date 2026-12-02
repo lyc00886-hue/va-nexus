@@ -1,9 +1,56 @@
+import { contentJson } from '../i18n/content'
 import { useT } from '../i18n'
-import type { CropAskGrade } from '../lib/cropAsk'
-import { GRADE_LABEL } from '../lib/softGoMaps'
+import { cropAskGradeLabel, type CropAskGrade } from '../lib/cropAsk'
+import { sbaAdviceFromOutline } from '../lib/sbaAdvice'
+import type { SlotId } from '../lib/sbaArtworkSlots'
+import { useSbaSeriesOutlineSnapshot } from '../lib/useSbaSeriesOutline'
 import { CropAskWork } from './CropAskWork'
 
 const CHIP = 'rounded-full border border-[#0D9488] px-2 py-0.5 text-xs font-semibold text-[#0D9488]'
+
+function pieceShortNames(): Partial<Record<SlotId, string>> {
+  const copy = contentJson<{ labels?: { pieceShort?: Record<string, string> } }>('sba-series-outline')
+  const shorts = copy.labels?.pieceShort ?? {}
+  return {
+    1: shorts['1'],
+    2: shorts['2'],
+    3: shorts['3'],
+    4: shorts['4'],
+  }
+}
+
+/** Advice from the saved series outline. Empty outlines stay on the empty sentence. */
+function CropAskSbaAdvice() {
+  const { t } = useT()
+  const advice = sbaAdviceFromOutline(useSbaSeriesOutlineSnapshot(), pieceShortNames())
+  return (
+    <section
+      data-testid="cropask-sba-advice"
+      data-sba-advice={advice.kind}
+      className="mt-4 rounded-2xl border border-[#0D9488]/40 bg-[#FFF9E9] p-3"
+    >
+      <h3 className="text-sm font-bold text-[#0D9488]">{t('cropask.sbaAdvice.title')}</h3>
+      {advice.kind === 'empty' ? (
+        <p className="mt-2 text-sm leading-relaxed text-slate-800">{t('cropask.sbaAdvice.empty')}</p>
+      ) : (
+        <>
+          <p className="mt-2 text-sm leading-relaxed text-slate-800">{t('cropask.sbaAdvice.lead')}</p>
+          {advice.themeTitle ? (
+            <p className="mt-2 text-sm font-semibold text-slate-900">{t('cropask.sbaAdvice.theme', { themeTitle: advice.themeTitle })}</p>
+          ) : null}
+          {advice.pieces.map((piece) => (
+            <p key={piece.slot} className="mt-2 text-sm leading-relaxed text-slate-800">
+              {t('cropask.sbaAdvice.apply', { piece: piece.shortName })}
+            </p>
+          ))}
+        </>
+      )}
+      <p data-testid="cropask-sba-advice-disclaimer" className="mt-2 text-sm font-semibold leading-relaxed text-[#0D9488]">
+        {t('cropask.sbaAdvice.disclaimer')}
+      </p>
+    </section>
+  )
+}
 
 /** Opened Look closely tool. The research pair is the only student entry. */
 export function CropAskEntry({
@@ -44,9 +91,10 @@ export function CropAskEntry({
       </div>
       <div className="mt-2 flex flex-wrap items-center gap-2 text-sm text-slate-700">
         <span className={CHIP}>{t('cropask.gradeLabel')}</span>
-        <span className="rounded-full bg-[#0D9488] px-2 py-0.5 text-xs font-semibold text-white">{t(GRADE_LABEL[grade])}</span>
+        <span className="rounded-full bg-[#0D9488] px-2 py-0.5 text-xs font-semibold text-white">{t(cropAskGradeLabel(grade))}</span>
         <span>{t('cropask.entry.fromUnit')}</span>
       </div>
+      <CropAskSbaAdvice />
       <CropAskWork grade={grade} unit={unit} onOpenWriting={onOpenWriting} />
     </section>
   )
