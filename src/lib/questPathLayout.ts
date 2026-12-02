@@ -1,6 +1,6 @@
 /**
- * Positions for the vertical quest path. Shared by the scene art and the node buttons.
- * Five scene bands reuse one language for every year. The path stays in the open corridor.
+ * Positions for the vertical quest path. Shared by the empty illustration slots and the node buttons.
+ * Band ids still space the path. The map does not paint those scene names onto every year.
  */
 
 export type QuestPathPoint = { x: number; y: number }

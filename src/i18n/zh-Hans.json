@@ -1195,6 +1195,7 @@
   "inspect.practice.submitted": "已交",
   "inspect.practice.notSubmitted": "未交",
   "inspect.practice.saveDraft": "储存草稿",
+  "inspect.practice.empty": "已揀呢個年級之後，暫時未有可做嘅校內練習。",
   "inspect.practice.unitGroup": "{unit}",
   "inspect.axis.theme": "主题清晰度",
   "inspect.axis.research": "研究深度",

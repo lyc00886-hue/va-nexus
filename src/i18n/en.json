@@ -1179,6 +1179,7 @@
   "inspect.practice.submitted": "Submitted",
   "inspect.practice.notSubmitted": "Not submitted",
   "inspect.practice.saveDraft": "Save draft",
+  "inspect.practice.empty": "After this year is selected, there is no in-school practice to do yet.",
   "inspect.practice.unitGroup": "{unit}",
   "inspect.axis.theme": "Theme clarity",
   "inspect.axis.research": "Research depth",

@@ -1,10 +1,13 @@
-import { Accessibility } from 'lucide-react'
+import { Accessibility, Loader2, LogIn, LogOut } from 'lucide-react'
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useEasyRead } from '../context/EasyReadContext'
 import { useSen } from '../context/SenContext'
 import { LOCALE_NAME, LOCALE_SHORT, LOCALES, useT, type LangMode } from '../i18n'
 import { QUEST_CHROME } from '../lib/mapQuest'
 import { PLATFORM_HEADER_MOBILE_MQ, PLATFORM_HEADER_PATH_EVENT, stepPlatformHeader } from '../lib/platformHeaderShell'
+import { avatarUrl, signInWithGoogle, signOut, useAuth } from '../lib/auth'
+import { flushProgressSave } from '../lib/progressSync'
+import { applyPanelMaxHeight, nextContainedScrollTop, wheelDeltaPixels, wheelHitsPanel } from '../lib/panelWheel'
 import { isSupabaseConfigured } from '../lib/supabase'
 import { useMapOneShell } from '../lib/useMapOneShell'
 import { useQuestCalm } from '../lib/useQuestForm'
@@ -175,6 +178,80 @@ function usePlatformHeaderCollapsed(panelOpen: boolean) {
   return collapsed
 }
 
+function Map1LoginButton() {
+  const { locale, t } = useT()
+  const { ready, user } = useAuth()
+  const [busy, setBusy] = useState(false)
+  const chrome = QUEST_CHROME[locale]
+  const longName = t('auth.signIn')
+
+  if (isSupabaseConfigured && !ready) {
+    return (
+      <span data-map1-login="wait" className="inline-flex h-9 w-9 shrink-0 items-center justify-center" aria-hidden>
+        <Loader2 className="h-3.5 w-3.5 animate-spin" />
+      </span>
+    )
+  }
+
+  if (user) {
+    const pic = avatarUrl(user)
+    return (
+      <button
+        type="button"
+        data-map1-login="out"
+        disabled={busy}
+        aria-label={t('auth.signOut')}
+        title={t('auth.signOut')}
+        onClick={async () => {
+          setBusy(true)
+          try {
+            await flushProgressSave()
+            await signOut()
+          } finally {
+            setBusy(false)
+          }
+        }}
+        className="inline-flex h-9 shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-[#0D9488] bg-white px-2.5 text-xs font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488] disabled:opacity-60"
+      >
+        {pic ? (
+          <img src={pic} alt="" referrerPolicy="no-referrer" className="h-5 w-5 rounded-full object-cover" />
+        ) : (
+          <LogOut className="h-3.5 w-3.5" aria-hidden />
+        )}
+        {t('auth.signOut')}
+      </button>
+    )
+  }
+
+  return (
+    <button
+      type="button"
+      data-map1-login="in"
+      disabled={busy}
+      aria-label={longName}
+      title={longName}
+      onClick={async () => {
+        if (!isSupabaseConfigured) {
+          alert(t('auth.unavailable'))
+          return
+        }
+        setBusy(true)
+        try {
+          await signInWithGoogle()
+        } catch (error) {
+          console.warn('[auth] sign-in failed', error)
+          alert(t('auth.unavailable'))
+          setBusy(false)
+        }
+      }}
+      className="inline-flex h-9 shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-[#0D9488] bg-white px-2.5 text-xs font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488] disabled:opacity-60"
+    >
+      {busy ? <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden /> : <LogIn className="h-3.5 w-3.5" aria-hidden />}
+      {chrome.signIn}
+    </button>
+  )
+}
+
 function Map1SettingsCluster({
   gearOpen,
   onToggleGear,
@@ -187,10 +264,19 @@ function Map1SettingsCluster({
       <QuestYearControl />
       <div data-quest-tools className="flex shrink-0 flex-nowrap items-center gap-1.5">
         <QuestTrophyButton />
+        <Map1LoginButton />
         <QuestGearButton open={gearOpen} onClick={onToggleGear} />
       </div>
     </div>
   )
+}
+
+function drawerLineBox(el: HTMLElement): number {
+  const style = getComputedStyle(el)
+  const parsed = Number.parseFloat(style.lineHeight)
+  if (Number.isFinite(parsed) && parsed > 0) return parsed
+  const font = Number.parseFloat(style.fontSize)
+  return Number.isFinite(font) && font > 0 ? font * 1.5 : 16
 }
 
 function QuestSettingsDrawer({ onClose, onOpenDisplay }: { onClose: () => void; onOpenDisplay: () => void }) {
@@ -198,9 +284,58 @@ function QuestSettingsDrawer({ onClose, onOpenDisplay }: { onClose: () => void; 
   const { settings, update } = useSen()
   const [, setCalm] = useQuestCalm()
   const chrome = QUEST_CHROME[locale]
+  const ref = useRef<HTMLDivElement>(null)
+
+  useLayoutEffect(() => {
+    const panel = ref.current
+    if (!panel) return
+    const fit = () => applyPanelMaxHeight(panel)
+    fit()
+    const observer = new ResizeObserver(fit)
+    const header = panel.closest('header')
+    if (header) observer.observe(header)
+    observer.observe(document.documentElement)
+    window.addEventListener('resize', fit)
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('resize', fit)
+    }
+  }, [])
+
+  useEffect(() => {
+    const panel = ref.current
+    if (!panel) return
+    const onWheel = (event: WheelEvent) => {
+      if (event.ctrlKey || event.metaKey) return
+      const rect = panel.getBoundingClientRect()
+      if (
+        !wheelHitsPanel(
+          {
+            contains: (node) => node instanceof Node && panel.contains(node),
+            left: rect.left,
+            top: rect.top,
+            right: rect.right,
+            bottom: rect.bottom,
+          },
+          event,
+        )
+      ) {
+        return
+      }
+      const delta = wheelDeltaPixels(event.deltaY, event.deltaMode, drawerLineBox(panel), panel.clientHeight)
+      event.preventDefault()
+      event.stopPropagation()
+      if (delta === 0) return
+      panel.scrollTop = nextContainedScrollTop(panel.scrollTop, panel.scrollHeight, panel.clientHeight, delta)
+    }
+    window.addEventListener('wheel', onWheel, { capture: true, passive: false })
+    return () => window.removeEventListener('wheel', onWheel, { capture: true })
+  }, [])
+
   return (
     <div className="absolute inset-x-3 top-full z-50 mt-2 sm:inset-x-auto sm:right-3 sm:w-80" role="presentation">
       <div
+        ref={ref}
         role="dialog"
         aria-label={chrome.settings}
         data-quest-drawer
@@ -253,13 +388,6 @@ function QuestSettingsDrawer({ onClose, onOpenDisplay }: { onClose: () => void; 
                 }}
               />
             </label>
-          </div>
-          <div className="rounded-2xl bg-[#FFF9E9] px-3 py-2">
-            <p className="text-sm font-bold text-slate-900">{chrome.signIn}</p>
-            <div className="mt-2">
-              <AuthButton />
-              {isSupabaseConfigured ? null : <p className="text-xs text-slate-500">{chrome.guest}</p>}
-            </div>
           </div>
         </div>
       </div>

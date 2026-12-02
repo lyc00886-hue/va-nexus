@@ -1,13 +1,13 @@
 import { Contrast, Focus, RotateCcw, Sparkles, Type, Wind, X, BookOpenText, Volume2, ClipboardList, Palette, Ruler } from 'lucide-react'
 import { EasyReadBar } from './easy-read/EasyReadBar'
 import { useSenSupport } from '../context/SenSupportContext'
-import { useEffect, useRef, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, type ReactNode } from 'react'
 import { useSen, type FontSizeLevel } from '../context/SenContext'
 import { t, type MessageKey } from '../i18n'
 import { ResetDeviceProgress } from './ResetDeviceProgress'
 import { contentJson } from '../i18n/content'
 import { primeSpeechEngine, stopGestureAutoRead } from '../lib/gestureAutoRead'
-import { nextContainedScrollTop, wheelDeltaPixels, wheelHitsPanel } from '../lib/panelWheel'
+import { applyPanelMaxHeight, nextContainedScrollTop, wheelDeltaPixels, wheelHitsPanel } from '../lib/panelWheel'
 import { useQuestCalm } from '../lib/useQuestForm'
 import { FOCUS_MINUTE_CHOICES, READING_TINT_HEX, type FocusMinutes, type ReadingTint } from '../lib/readingSettings'
 import type { SenMode } from '../types'
@@ -142,6 +142,22 @@ export function SenSettingsPanel({ onClose }: { onClose: () => void }) {
       window.removeEventListener('mousedown', onDown)
     }
   }, [onClose])
+
+  useLayoutEffect(() => {
+    const panel = ref.current
+    if (!panel) return
+    const fit = () => applyPanelMaxHeight(panel)
+    fit()
+    const observer = new ResizeObserver(fit)
+    const header = panel.closest('header')
+    if (header) observer.observe(header)
+    observer.observe(document.documentElement)
+    window.addEventListener('resize', fit)
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('resize', fit)
+    }
+  }, [])
 
   useEffect(() => {
     const panel = ref.current

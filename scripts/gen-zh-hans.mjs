@@ -132,6 +132,8 @@ const OFFICIAL_LOCALE_SUPPLEMENT = new Set([
   'worksheet.l4.diary',
   'worksheet.l4.compare',
   'worksheet.l4.further',
+  // Official empty practice sentence. zh-Hans stays byte-identical, including 揀 / 嘅.
+  'inspect.practice.empty',
   // Official locale table for the Form 4 interactive lesson entrance. zh-Hans keeps 呢 / 喺.
   'hw.interactive.f4Community.title',
   'hw.interactive.f4Community.open',

@@ -87,7 +87,7 @@ describe('quest chrome fold', () => {
     assert.ok(quest.indexOf('data-quest-sticky="controls"') < quest.indexOf('data-quest-path="illustrated"'))
     assert.equal(quest.slice(quest.indexOf('data-quest-follow')).includes('ClassroomSlidesFold'), false)
     assert.match(fold, /lesson\.slides\.label/)
-    assert.match(fold, /useState\(true\)/)
+    assert.match(fold, /useState\(false\)/)
     assert.equal(fold.includes('hw.student'), false)
     assert.equal(fold.includes('map.grade'), false)
     assert.match(student, /if \(joined\) return null/)

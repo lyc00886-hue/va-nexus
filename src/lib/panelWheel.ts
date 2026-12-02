@@ -60,3 +60,23 @@ export function wheelHitsPanel(box: WheelBox, event: WheelHit): boolean {
     event.clientY <= box.bottom
   )
 }
+
+/** Visible room under an absolute header panel, above a fixed phone tab bar. */
+export function panelMaxHeight(top: number, viewportHeight: number, bottomBar: number): number {
+  const room = viewportHeight - top - Math.max(0, bottomBar) - 8
+  if (!Number.isFinite(room)) return 160
+  return Math.max(160, Math.floor(room))
+}
+
+/** Size the open panel to the viewport under its top edge so the last control can scroll into view. */
+export function applyPanelMaxHeight(panel: HTMLElement) {
+  let bar = 0
+  for (const node of document.querySelectorAll('nav.map-one-chrome')) {
+    if (!(node instanceof HTMLElement)) continue
+    const style = getComputedStyle(node)
+    if (style.display === 'none' || style.position !== 'fixed') continue
+    bar = Math.max(bar, node.getBoundingClientRect().height)
+  }
+  const top = panel.getBoundingClientRect().top
+  panel.style.maxHeight = `${panelMaxHeight(top, window.innerHeight, bar)}px`
+}

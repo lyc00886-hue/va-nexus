@@ -195,10 +195,10 @@ describe('quest map structure', () => {
     const quest = read('src/components/game/MapQuest.tsx')
     const chrome = read('src/components/game/MapQuestChrome.tsx')
     const css = read('src/index.css')
-    for (const band of ['garden', 'studio', 'classroom', 'frames', 'exam']) {
-      assert.match(art, new RegExp(`data-quest-band="${band}"`))
-    }
-    assert.match(art, /data-quest-density="bands"/)
+    assert.match(art, /data-quest-slot="empty"/)
+    assert.match(art, /data-quest-density="slots"/)
+    assert.equal(art.includes('data-quest-band='), false)
+    assert.equal(art.includes('應試練習場'), false)
     assert.equal(art.includes('otter-map-idle'), false)
     assert.equal(art.includes('world-map-biome-path-concept'), false)
     assert.equal(quest.includes('useState<string | null>(null)'), true)
@@ -279,8 +279,8 @@ describe('quest map structure', () => {
       }
     }
     assert.match(questSource, /QuestPathArt/)
-    assert.match(questSource, /unit\.coverImage/)
-    assert.match(questSource, /data-unit-image/)
+    assert.equal(questSource.includes('unit.coverImage'), false)
+    assert.match(questSource, /data-unit-image="empty"/)
     assert.equal(questSource.includes('grid-cols-2'), false)
     assert.equal(questSource.includes('TrailCard'), false)
     const year = read('src/components/game/F4YearList.tsx')
