@@ -42,11 +42,11 @@ export function QuestYearControl() {
         aria-expanded={false}
         aria-label={t('map.grade.expand')}
         onClick={() => setOpen(true)}
-        className={`${GRADE_CHIP} inline-flex min-h-9 shrink-0 items-center gap-1 border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm text-[#FFF9E9]`}
+        className={`${GRADE_CHIP} inline-flex min-h-8 shrink-0 items-center gap-0.5 whitespace-nowrap border-[#0D9488] bg-[#0D9488] px-2 py-0.5 text-xs text-[#FFF9E9]`}
       >
         <span>{t('map.gradeLabel')}</span>
         <span>{t(current.label)}</span>
-        <ChevronDown className="h-4 w-4" aria-hidden />
+        <ChevronDown className="h-3.5 w-3.5" aria-hidden />
       </button>
     )
   }
@@ -74,8 +74,8 @@ export function QuestYearControl() {
               onClick={() => choose(item.id)}
               className={
                 selected
-                  ? `${GRADE_CHIP} min-h-9 border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm text-[#FFF9E9]`
-                  : `${GRADE_CHIP} min-h-9 border-[#0D9488] bg-white px-3 py-1 text-sm text-[#0D9488]`
+                  ? `${GRADE_CHIP} min-h-11 shrink-0 border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm text-[#FFF9E9]`
+                  : `${GRADE_CHIP} min-h-11 shrink-0 border-[#0D9488] bg-white px-3 py-1 text-sm text-[#0D9488]`
               }
             >
               {t(item.label)}
@@ -89,7 +89,7 @@ export function QuestYearControl() {
         aria-expanded={true}
         aria-label={t('map.grade.collapse')}
         onClick={() => setOpen(false)}
-        className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#0D9488] bg-white text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+        className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#0D9488] bg-white text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
       >
         <ChevronUp className="h-4 w-4" aria-hidden />
       </button>
@@ -177,7 +177,7 @@ export function QuestGearButton({ open, onClick }: { open: boolean; onClick: () 
       aria-haspopup="dialog"
       aria-label={QUEST_CHROME[locale].settings}
       onClick={onClick}
-      className={`inline-flex h-9 w-9 items-center justify-center rounded-full ring-1 ${
+      className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full ring-1 ${
         open ? 'bg-[#0D9488] text-white ring-[#0D9488]' : 'bg-white text-[#0D9488] ring-[#0D9488]'
       }`}
     >

@@ -12,6 +12,7 @@
 import { SLOT_IDS, type SlotId } from './sbaArtworkSlots.ts'
 
 export const SBA_SERIES_OUTLINE_KEY = 'va-nexus:sba-series-outline:v1'
+export const SBA_SERIES_OUTLINE_EVENT = 'va-nexus:sba-series-outline'
 export const MAX_OUTLINE_TEXT = 4000
 
 export const RWB_STEP_KEYS = ['theme', 'research', 'sketch', 'media', 'making', 'reflection'] as const
@@ -205,6 +206,7 @@ export function saveSbaSeriesOutline(state: OutlineState, storage: OutlineStorag
       SBA_SERIES_OUTLINE_KEY,
       JSON.stringify({ version: 1, portfolio, pieces, rwb: state.rwb, checklist }),
     )
+    if (typeof window !== 'undefined') window.dispatchEvent(new Event(SBA_SERIES_OUTLINE_EVENT))
   } catch {
     /* storage full / disabled */
   }

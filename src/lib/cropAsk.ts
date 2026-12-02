@@ -11,8 +11,22 @@ export const CROP_ASK_PATH = '/api/crop-ask'
 export const CROP_ASK_AXES = ['theme', 'research', 'media', 'process', 'reflect', 'visual'] as const
 export type CropAskAxis = (typeof CROP_ASK_AXES)[number]
 
-export const CROP_ASK_GRADES = ['f4', 'f5', 'f6'] as const
+export const CROP_ASK_GRADES = ['f1', 'f2', 'f3', 'f4', 'f5', 'f6'] as const
 export type CropAskGrade = (typeof CROP_ASK_GRADES)[number]
+
+const CROP_ASK_GRADE_LABEL = {
+  f1: 'map.grade.f1',
+  f2: 'map.grade.f2',
+  f3: 'map.grade.f3',
+  f4: 'map.grade.f4',
+  f5: 'map.grade.f5',
+  f6: 'map.grade.f6',
+} as const
+
+/** Year chip for Look closely. Follows the selected form, including Form 1–3. */
+export function cropAskGradeLabel(grade: CropAskGrade): (typeof CROP_ASK_GRADE_LABEL)[CropAskGrade] {
+  return CROP_ASK_GRADE_LABEL[grade]
+}
 
 export const CROP_ASK_DEMOS = ['a', 'b', 'c'] as const
 export type CropAskDemoId = (typeof CROP_ASK_DEMOS)[number]
@@ -97,7 +111,7 @@ const SECTION_MAX = 500
 const SPECULATION_MIN = 8
 const SPECULATION_MAX = 500
 const DATA_URL_MAX = 900_000
-const UNIT_ID = /^F[456]-U\d+-[A-Z0-9-]+$/
+const UNIT_ID = /^F[1-6]-U\d+-[A-Z0-9-]+$/
 
 const BLOCKED_ANALYSIS =
   /practice-emerging|practice-developing|practice-secure|practice-strong|起步|發展中|发展中|穩固|稳固|良好|正式成績|正式成绩|正式分數|正式分数|公開試成績|公开试成绩|ArtInSight|洞察藝術|洞察艺术|ArtGPT|crop-and-ask|5\*\*|HKEAA/i

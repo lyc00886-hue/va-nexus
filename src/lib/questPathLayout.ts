@@ -131,3 +131,67 @@ export function questLabelBox(
   const maxX = Math.max(0, width - w)
   return { x: Math.min(Math.max(0, point.x - w / 2), maxX), y: point.y + LABEL_TOP, w, h: LABEL_HEIGHT }
 }
+
+export type QuestBox = { x: number; y: number; w: number; h: number }
+
+/** Island button: the ring starts above the anchor, then the name tag. */
+export function questIslandBox(point: QuestPathPoint, width = QUEST_PATH_STAGE): QuestBox {
+  const label = questLabelBox(point, width)
+  const top = point.y - 24
+  const bottom = Math.max(label.y + label.h, top + 64 + 4 + label.h)
+  return { x: label.x, y: top, w: label.w, h: bottom - top }
+}
+
+const CHEST_PAD = 20
+const CHEST_MARKER = { w: 132, h: 148 }
+const CHEST_CELEBRATE = { w: 448, h: 420 }
+
+function chestBox(stageWidth: number, y: number, size: { w: number; h: number }, inset: number): QuestBox {
+  const w = Math.min(size.w, Math.max(96, stageWidth - inset * 2))
+  return { x: Math.max(inset, (stageWidth - w) / 2), y, w, h: size.h }
+}
+
+/**
+ * A vertical lane between two islands, tall enough for the chest marker
+ * and, when the chest can be opened, the celebrate card.
+ * Later islands move down by `shift` so the lane does not cover them.
+ */
+export function pathChestClearance(
+  from: QuestPathPoint,
+  to: QuestPathPoint,
+  stageWidth: number,
+  nextIndex: number,
+  celebrateOpen: boolean,
+): { shift: number; marker: QuestBox; celebrate: QuestBox } {
+  const stage = Math.max(QUEST_PATH_STAGE, stageWidth || QUEST_PATH_STAGE)
+  const island = questIslandBox(from, stage)
+  const nextScene = questSceneBox(nextIndex, to, stage)
+  const nextIslandTop = to.y - 24
+  const obstacleTop = Math.min(nextScene.y, nextIslandTop)
+  const marker = chestBox(stage, island.y + island.h + CHEST_PAD, CHEST_MARKER, 12)
+  const celebrate = chestBox(stage, marker.y + marker.h + CHEST_PAD, CHEST_CELEBRATE, 8)
+  const contentBottom = (celebrateOpen ? celebrate.y + celebrate.h : marker.y + marker.h) + CHEST_PAD
+  const shift = Math.max(0, Math.ceil(contentBottom - obstacleTop))
+  return { shift, marker, celebrate }
+}
+
+/** Insert the chest lane and push every later island down by the same amount. */
+export function withPathChestLane(
+  layout: { width: number; height: number; points: QuestPathPoint[] },
+  after: number | null,
+  celebrateOpen: boolean,
+): { layout: { width: number; height: number; points: QuestPathPoint[] }; marker: QuestBox | null; celebrate: QuestBox | null } {
+  if (after == null) return { layout, marker: null, celebrate: null }
+  const from = layout.points[after]
+  const to = layout.points[after + 1]
+  if (!from || !to) return { layout, marker: null, celebrate: null }
+  const clearance = pathChestClearance(from, to, layout.width, after + 1, celebrateOpen)
+  const points = layout.points.map((point, index) =>
+    index > after ? { x: point.x, y: point.y + clearance.shift } : point,
+  )
+  return {
+    layout: { width: layout.width, height: layout.height + clearance.shift, points },
+    marker: clearance.marker,
+    celebrate: celebrateOpen ? clearance.celebrate : null,
+  }
+}

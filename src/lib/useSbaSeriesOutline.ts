@@ -1,7 +1,10 @@
-import { useCallback, useRef, useState } from 'react'
+import { useCallback, useRef, useState, useSyncExternalStore } from 'react'
 import {
+  emptyOutline,
   loadSbaSeriesOutline,
   saveSbaSeriesOutline,
+  SBA_SERIES_OUTLINE_EVENT,
+  SBA_SERIES_OUTLINE_KEY,
   withChecklistToggle,
   withPieceStatus,
   withPieceText,
@@ -16,6 +19,46 @@ import {
   type RwbStepKey,
 } from './sbaSeriesOutline.ts'
 import type { SlotId } from './sbaArtworkSlots.ts'
+
+const SERVER_OUTLINE = emptyOutline()
+let outlineRaw: string | null | undefined
+let outlineSnapshot: OutlineState = SERVER_OUTLINE
+
+function readOutlineSnapshot(): OutlineState {
+  if (typeof localStorage === 'undefined') return SERVER_OUTLINE
+  let raw: string | null = null
+  try {
+    raw = localStorage.getItem(SBA_SERIES_OUTLINE_KEY)
+  } catch {
+    return SERVER_OUTLINE
+  }
+  if (raw === outlineRaw) return outlineSnapshot
+  outlineRaw = raw
+  outlineSnapshot = loadSbaSeriesOutline()
+  return outlineSnapshot
+}
+
+function subscribeOutline(onChange: () => void) {
+  const refresh = () => {
+    outlineRaw = undefined
+    onChange()
+  }
+  const onStorage = (event: StorageEvent) => {
+    if (event.key && event.key !== SBA_SERIES_OUTLINE_KEY) return
+    refresh()
+  }
+  window.addEventListener('storage', onStorage)
+  window.addEventListener(SBA_SERIES_OUTLINE_EVENT, refresh)
+  return () => {
+    window.removeEventListener('storage', onStorage)
+    window.removeEventListener(SBA_SERIES_OUTLINE_EVENT, refresh)
+  }
+}
+
+/** The outline already stored on this device. Same key the portfolio writes. */
+export function useSbaSeriesOutlineSnapshot(): OutlineState {
+  return useSyncExternalStore(subscribeOutline, readOutlineSnapshot, () => SERVER_OUTLINE)
+}
 
 export function useSbaSeriesOutline() {
   const [state, setState] = useState<OutlineState>(() => loadSbaSeriesOutline())

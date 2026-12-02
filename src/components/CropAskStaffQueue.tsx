@@ -2,6 +2,7 @@ import { useState, type ReactNode } from 'react'
 import { useT, type MessageKey } from '../i18n'
 import { useRealClassrooms } from '../lib/classInvite'
 import {
+  cropAskGradeLabel,
   reviewDrafts,
   speculationDisplay,
   staffNeedsNames,
@@ -12,7 +13,6 @@ import {
 } from '../lib/cropAsk'
 import { useInspectClassStore } from '../lib/inspectClass'
 import { realRoomSubmissions } from '../lib/homeworkSubmit'
-import { GRADE_LABEL } from '../lib/softGoMaps'
 import { confirmCropAsk, saveCropAskTeacherEdit, unconfirmCropAsk, useCropAskStore } from '../lib/useCropAsk'
 import { CropAskDisclaimer, SpeculationBlock } from './CropAskWork'
 import { RealHandInCard } from './RealHandInCard'
@@ -111,7 +111,7 @@ export function CropAskStaffQueue() {
                 </button>
               </div>
               <div className="mt-2 flex flex-wrap items-center gap-2 text-sm">
-                <span className="rounded-full border border-[#0D9488] px-2 py-0.5 text-xs font-semibold text-[#0D9488]">{t(GRADE_LABEL[row.grade])}</span>
+                <span className="rounded-full border border-[#0D9488] px-2 py-0.5 text-xs font-semibold text-[#0D9488]">{t(cropAskGradeLabel(row.grade))}</span>
                 <span className="rounded-full bg-[#0D9488] px-2 py-0.5 text-xs font-semibold text-white">{t('cropask.unitLabel')}</span>
                 <span className="font-semibold text-slate-900">{row.unitTitle}</span>
                 <span className="rounded-full bg-[#FFF4D6] px-2 py-0.5 text-xs font-semibold text-amber-950">{t(STATUS_LABEL[row.status])}</span>
