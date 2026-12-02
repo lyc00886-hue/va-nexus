@@ -5,10 +5,14 @@ import {
   F5_DEMO_ASSIGN_ID,
   LEARNING_WORKSHEET_ASSIGN_ID,
   assignmentsForClass,
+  assignmentsForMapForm,
   useAssignList,
   visibleAssignment,
+  type MapHomeworkForm,
   type StaffAssignment,
 } from '../lib/assignList'
+import { F4CommunityClassroom, F4CommunityInteractiveCard } from './game/F4CommunityInteractive'
+import { useQuestForm } from '../lib/useQuestForm'
 import { learningWorksheetAssignment, withLearningWorksheet } from '../game/learningWorksheet'
 import { LearningWorksheetFile } from './game/LearningWorksheetFile'
 import { joinRealClassroom, submitJoinedHomework, useJoinedClassroom, type InviteRoom } from '../lib/classInvite'
@@ -169,7 +173,7 @@ export function HomeworkMapBody() {
   return (
     <div data-testid="hw-map-body" data-hw-place="above-path" data-soft-motion="off" className="mt-3 space-y-3">
       <p className="text-sm leading-relaxed text-slate-600">{t('hw.student.mapEntry')}</p>
-      <HomeworkStudent />
+      <HomeworkStudent splitByYear />
     </div>
   )
 }
@@ -212,9 +216,32 @@ export function HomeworkMapEntry() {
   )
 }
 
-function JoinedHomework({ room }: { room: InviteRoom }) {
+function HomeworkYearEmpty() {
+  const { t } = useT()
+  return (
+    <div role="status" data-testid="hw-student-empty" className="space-y-2 rounded-2xl bg-white px-3 py-3">
+      <p className="text-sm text-slate-700">{t('hw.student.empty')}</p>
+      <p className="text-sm leading-relaxed text-slate-600">{t('hw.student.emptyHint')}</p>
+    </div>
+  )
+}
+
+export { HomeworkYearEmpty }
+
+type ListedCard = {
+  id: string
+  assignment: StaffAssignment
+  due: string
+  title: string
+  instructions: string
+}
+
+function JoinedHomework({ room, mapForm }: { room: InviteRoom; mapForm: MapHomeworkForm | null }) {
   const { t } = useT()
   const titleId = 'hw-student-joined-title'
+  const [interactiveWanted, setInteractiveWanted] = useState(false)
+  const showInteractive = mapForm === 's4'
+  const interactiveOpen = showInteractive && interactiveWanted
   const live = {
     id: DEMO_ASSIGN_ID,
     classId: room.id,
@@ -235,11 +262,38 @@ function JoinedHomework({ room }: { room: InviteRoom }) {
       attach: row.attach,
       demo: false,
     }))
+  const worksheet = learningWorksheetAssignment(room.id)
+  const cards: ListedCard[] = [
+    {
+      id: live.id,
+      assignment: live,
+      due: t('assign.staff.demoDue'),
+      title: t('assign.staff.demoTitle'),
+      instructions: t('assign.staff.demoInstructions'),
+    },
+    {
+      id: worksheet.id,
+      assignment: worksheet,
+      due: '',
+      title: '',
+      instructions: '',
+    },
+    ...published.map((assignment) => ({
+      id: assignment.id,
+      assignment,
+      due: assignment.due,
+      title: assignment.title,
+      instructions: assignment.instructions,
+    })),
+  ]
+  const shownCards = assignmentsForMapForm(cards, mapForm)
+  const empty = shownCards.length === 0 && !showInteractive
   return (
     <section
       aria-labelledby={titleId}
       data-testid="hw-student-joined"
       data-class-name={room.name}
+      data-hw-form={mapForm ?? 'all'}
       data-soft-motion="off"
       className="space-y-3 rounded-[2rem] border border-[#0D9488]/30 bg-[#FFF9E9] p-4"
     >
@@ -256,42 +310,23 @@ function JoinedHomework({ room }: { room: InviteRoom }) {
         </p>
         <p className="mt-2 text-sm leading-relaxed text-slate-700">{t('class.student.joinedHint')}</p>
       </div>
-      <p className="text-sm leading-relaxed text-slate-600">{t('hw.student.intro')}</p>
-      <ul className="m-0 list-none space-y-3 p-0">
-        <HomeworkCard
-          assignment={live}
-          due={t('assign.staff.demoDue')}
-          title={t('assign.staff.demoTitle')}
-          instructions={t('assign.staff.demoInstructions')}
-          classId={room.id}
-          roomCode={room.code}
-          roomName={room.name}
-          joined
-        />
-        <HomeworkCard
-          assignment={learningWorksheetAssignment(room.id)}
-          due=""
-          title=""
-          instructions=""
-          classId={room.id}
-          roomCode={room.code}
-          roomName=""
-          joined
-        />
-        {published.map((assignment) => (
-          <HomeworkCard
-            key={assignment.id}
-            assignment={assignment}
-            due={assignment.due}
-            title={assignment.title}
-            instructions={assignment.instructions}
+      {empty ? (
+        <HomeworkYearEmpty />
+      ) : (
+        <>
+          <p className="text-sm leading-relaxed text-slate-600">{t('hw.student.intro')}</p>
+          <YearHomeworkList
+            cards={shownCards}
+            showInteractive={showInteractive}
+            interactiveOpen={interactiveOpen}
+            onToggleInteractive={() => setInteractiveWanted((value) => !value)}
             classId={room.id}
             roomCode={room.code}
             roomName={room.name}
             joined
           />
-        ))}
-      </ul>
+        </>
+      )}
       <div className="rounded-3xl border border-[#0D9488]/30 bg-[#F6E7C1] px-4 py-3">
         <p className="text-sm leading-relaxed text-slate-700">{t('hw.student.privateNote')}</p>
         <p className="mt-2 text-sm leading-relaxed text-slate-700">{t('hw.student.mapEntry')}</p>
@@ -301,14 +336,75 @@ function JoinedHomework({ room }: { room: InviteRoom }) {
   )
 }
 
-export function HomeworkStudent() {
+function YearHomeworkList({
+  cards,
+  showInteractive,
+  interactiveOpen,
+  onToggleInteractive,
+  classId = DEMO_CLASS_ID,
+  roomCode = '',
+  roomName = '',
+  joined = false,
+}: {
+  cards: readonly ListedCard[]
+  showInteractive: boolean
+  interactiveOpen: boolean
+  onToggleInteractive: () => void
+  classId?: string
+  roomCode?: string
+  roomName?: string
+  joined?: boolean
+}) {
+  const { t } = useT()
+  const interactive = {
+    title: t('hw.interactive.f4Community.title'),
+    openLabel: t('hw.interactive.f4Community.open'),
+    intro: t('hw.interactive.f4Community.intro'),
+  }
+  return (
+    <div className={interactiveOpen ? 'grid items-start gap-3 xl:grid-cols-[minmax(0,24rem)_minmax(0,1fr)]' : ''}>
+      <ul className="m-0 list-none space-y-3 p-0">
+        {showInteractive ? (
+          <F4CommunityInteractiveCard
+            title={interactive.title}
+            openLabel={interactive.openLabel}
+            intro={interactive.intro}
+            open={interactiveOpen}
+            onToggle={onToggleInteractive}
+          />
+        ) : null}
+        {cards.map((card) => (
+          <HomeworkCard
+            key={card.id}
+            assignment={card.assignment}
+            due={card.due}
+            title={card.title}
+            instructions={card.instructions}
+            classId={joined ? classId : card.assignment.classId}
+            roomCode={roomCode}
+            roomName={card.id === LEARNING_WORKSHEET_ASSIGN_ID ? '' : roomName}
+            joined={joined}
+          />
+        ))}
+      </ul>
+      {interactiveOpen ? <F4CommunityClassroom title={interactive.title} intro={interactive.intro} /> : null}
+    </div>
+  )
+}
+
+export function HomeworkStudent({ splitByYear = false }: { splitByYear?: boolean } = {}) {
   const { t } = useT()
   const joined = useJoinedClassroom()
-  const rows = withLearningWorksheet(
-    assignmentsForClass({ assignments: useAssignList() }, DEMO_CLASS_ID),
-    DEMO_CLASS_ID,
+  const [form] = useQuestForm()
+  const [interactiveWanted, setInteractiveWanted] = useState(false)
+  const mapForm = splitByYear ? form : null
+  const showInteractive = mapForm === 's4'
+  const interactiveOpen = showInteractive && interactiveWanted
+  const rows = assignmentsForMapForm(
+    withLearningWorksheet(assignmentsForClass({ assignments: useAssignList() }, DEMO_CLASS_ID), DEMO_CLASS_ID),
+    mapForm,
   )
-  if (joined) return <JoinedHomework room={joined} />
+  if (joined) return <JoinedHomework room={joined} mapForm={mapForm} />
   const titleId = 'hw-student-title'
   const demoCopy = {
     title: t('assign.staff.demoTitle'),
@@ -320,10 +416,22 @@ export function HomeworkStudent() {
     due: t('assign.staff.f5demoDue'),
     instructions: t('assign.staff.f5demoInstructions'),
   }
+  const cards: ListedCard[] = rows.map((assignment) => {
+    const shown = visibleAssignment(assignment, demoCopy, f5Copy)
+    return {
+      id: assignment.id,
+      assignment,
+      due: shown.due,
+      title: shown.title,
+      instructions: assignment.id === F5_DEMO_ASSIGN_ID ? shown.instructions : '',
+    }
+  })
+  const empty = cards.length === 0 && !showInteractive
   return (
     <section
       aria-labelledby={titleId}
       data-testid="hw-student"
+      data-hw-form={mapForm ?? 'all'}
       data-soft-motion="off"
       className="space-y-3 rounded-[2rem] border border-[#0D9488]/30 bg-[#FFF9E9] p-4"
     >
@@ -333,29 +441,18 @@ export function HomeworkStudent() {
         </h2>
         <p className="mt-1 text-sm font-semibold text-[#0D9488]">{t('hw.student.systemName')}</p>
       </div>
-      {rows.length === 0 ? (
-        <div role="status" data-testid="hw-student-empty" className="space-y-2 rounded-2xl bg-white px-3 py-3">
-          <p className="text-sm text-slate-700">{t('hw.student.empty')}</p>
-          <p className="text-sm leading-relaxed text-slate-600">{t('hw.student.emptyHint')}</p>
-        </div>
+      {empty ? (
+        <HomeworkYearEmpty />
       ) : (
         <>
           <p className="text-sm leading-relaxed text-slate-600">{t('hw.student.intro')}</p>
           <p className="text-sm leading-relaxed text-slate-600">{t('hw.student.privateNote')}</p>
-          <ul className="m-0 list-none space-y-3 p-0">
-            {rows.map((assignment) => {
-              const shown = visibleAssignment(assignment, demoCopy, f5Copy)
-              return (
-                <HomeworkCard
-                  key={assignment.id}
-                  assignment={assignment}
-                  due={shown.due}
-                  title={shown.title}
-                  instructions={assignment.id === F5_DEMO_ASSIGN_ID ? shown.instructions : ''}
-                />
-              )
-            })}
-          </ul>
+          <YearHomeworkList
+            cards={cards}
+            showInteractive={showInteractive}
+            interactiveOpen={interactiveOpen}
+            onToggleInteractive={() => setInteractiveWanted((value) => !value)}
+          />
         </>
       )}
     </section>

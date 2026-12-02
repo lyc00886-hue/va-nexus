@@ -3,12 +3,17 @@ import { useT } from '../i18n'
 import {
   F5_DEMO_ASSIGN_ID,
   assignmentsForClass,
+  assignmentsForMapForm,
   publishStaffAssignment,
   useAssignList,
   visibleAssignment,
   type AssignAttach,
   type StaffAssignment,
 } from '../lib/assignList'
+import { useMapOneShell } from '../lib/useMapOneShell'
+import { useQuestForm } from '../lib/useQuestForm'
+import { F4CommunityClassroom, F4CommunityInteractiveCard } from './game/F4CommunityInteractive'
+import { HomeworkYearEmpty } from './HomeworkStudent'
 import { publishRealAssignment, useRealClassrooms } from '../lib/classInvite'
 import { PORTFOLIO_LABEL_MAX } from '../lib/teacherDraftBand'
 
@@ -29,8 +34,14 @@ export function AssignmentPublish({
   demoClass: boolean
 }) {
   const { t } = useT()
+  const mapOne = useMapOneShell()
+  const [form] = useQuestForm()
   const shared = useRealClassrooms().some((room) => room.id === classId)
-  const rows = assignmentsForClass({ assignments: useAssignList() }, classId)
+  const stored = assignmentsForClass({ assignments: useAssignList() }, classId)
+  const rows = mapOne ? assignmentsForMapForm(stored, form) : stored
+  const showInteractive = mapOne && demoClass && form === 's4'
+  const [interactiveWanted, setInteractiveWanted] = useState(false)
+  const interactiveOpen = showInteractive && interactiveWanted
   const [view, setView] = useState<'compose' | 'list'>('compose')
   const [title, setTitle] = useState(() => (demoClass ? t('assign.staff.demoTitle') : ''))
   const [due, setDue] = useState(() => (demoClass ? t('assign.staff.demoDue') : ''))
@@ -70,11 +81,18 @@ export function AssignmentPublish({
         )}
       </div>
 
-      {view === 'list' && rows.length > 0 ? (
+      {view === 'list' && (rows.length > 0 || showInteractive) ? (
         <div className="rounded-[2rem] border-2 border-[#0D9488] bg-[#FFF9E9] p-3 sm:p-4">
-          <PublishedList rows={rows} headingId={publishedId} />
+          <PublishedList
+            rows={rows}
+            headingId={publishedId}
+            showInteractive={showInteractive}
+            interactiveOpen={interactiveOpen}
+            onToggleInteractive={() => setInteractiveWanted((value) => !value)}
+          />
         </div>
       ) : null}
+      {view === 'list' && mapOne && rows.length === 0 && !showInteractive ? <HomeworkYearEmpty /> : null}
 
       {view === 'list' ? (
         <p data-testid="assign-no-generator" className="text-sm leading-relaxed text-slate-600">
@@ -193,7 +211,14 @@ export function AssignmentPublish({
           <h3 id={publishedId} className="text-lg font-bold text-slate-900">
             {t('assign.staff.published')}
           </h3>
-          <PublishedList rows={rows} headingId={publishedId} />
+          {mapOne && rows.length === 0 && !showInteractive ? <HomeworkYearEmpty /> : null}
+          <PublishedList
+            rows={rows}
+            headingId={publishedId}
+            showInteractive={showInteractive}
+            interactiveOpen={interactiveOpen}
+            onToggleInteractive={() => setInteractiveWanted((value) => !value)}
+          />
         </div>
       ) : null}
     </section>
@@ -209,8 +234,25 @@ function Field({ label, htmlFor, children }: { label: string; htmlFor: string; c
   )
 }
 
-function PublishedList({ rows, headingId }: { rows: StaffAssignment[]; headingId: string }) {
+function PublishedList({
+  rows,
+  headingId,
+  showInteractive = false,
+  interactiveOpen = false,
+  onToggleInteractive,
+}: {
+  rows: StaffAssignment[]
+  headingId: string
+  showInteractive?: boolean
+  interactiveOpen?: boolean
+  onToggleInteractive?: () => void
+}) {
   const { t } = useT()
+  const interactive = {
+    title: t('hw.interactive.f4Community.title'),
+    openLabel: t('hw.interactive.f4Community.open'),
+    intro: t('hw.interactive.f4Community.intro'),
+  }
   const demo = {
     title: t('assign.staff.demoTitle'),
     due: t('assign.staff.demoDue'),
@@ -222,7 +264,17 @@ function PublishedList({ rows, headingId }: { rows: StaffAssignment[]; headingId
     instructions: t('assign.staff.f5demoInstructions'),
   }
   return (
+    <div className={interactiveOpen ? 'grid items-start gap-3 xl:grid-cols-[minmax(0,24rem)_minmax(0,1fr)]' : 'space-y-3'}>
     <ul aria-labelledby={headingId} data-testid="assign-published-list" className="m-0 list-none space-y-3 p-0">
+      {showInteractive && onToggleInteractive ? (
+        <F4CommunityInteractiveCard
+          title={interactive.title}
+          openLabel={interactive.openLabel}
+          intro={interactive.intro}
+          open={interactiveOpen}
+          onToggle={onToggleInteractive}
+        />
+      ) : null}
       {rows.map((row) => {
         const shown = visibleAssignment(row, demo, f5demo)
         const paper = row.id === F5_DEMO_ASSIGN_ID ? t('assign.staff.f5demoAttach') : t('assign.staff.attachPaper')
@@ -252,5 +304,7 @@ function PublishedList({ rows, headingId }: { rows: StaffAssignment[]; headingId
         )
       })}
     </ul>
+    {interactiveOpen ? <F4CommunityClassroom title={interactive.title} intro={interactive.intro} /> : null}
+    </div>
   )
 }
