@@ -11,6 +11,7 @@ import { getResearchQuests } from '../../game/research'
 import type { Unit } from '../../game/types'
 import { t } from '../../i18n'
 import { pickEasyEmpty, showOfflineNote } from '../../lib/easyReadMode'
+import { useMapOneShell } from '../../lib/useMapOneShell'
 import { useQuestForm } from '../../lib/useQuestForm'
 import { FeldmanWriter } from '../FeldmanWriter'
 import { ResearchToolPair } from '../game/ResearchToolPair'
@@ -44,6 +45,7 @@ function currentOf(lessons: { id: string; unlocked: boolean; done: boolean }[]) 
 export function StepMap() {
   const { state, isUnlocked } = useGame()
   const offline = useOffline()
+  const mapOne = useMapOneShell()
   const [form, chooseForm] = useQuestForm()
   const [track, setTrack] = useState<Track>('history')
   const [lessonId, setLessonId] = useState<string | null>(null)
@@ -104,10 +106,12 @@ export function StepMap() {
           {t('er.empty.offline')}
         </p>
       ) : null}
-      <div className="flex flex-wrap gap-2" data-foundation-chips>
-        <F1QuestChip form={form} onChoose={chooseForm} />
-        <F2F3QuestChips form={form} onChoose={chooseForm} />
-      </div>
+      {mapOne ? null : (
+        <div className="flex flex-wrap gap-2" data-foundation-chips>
+          <F1QuestChip form={form} onChoose={chooseForm} />
+          <F2F3QuestChips form={form} onChoose={chooseForm} />
+        </div>
+      )}
       <div className="inline-flex max-w-full flex-wrap rounded-full bg-slate-100 p-1 ring-1 ring-slate-200" role="tablist" aria-label={t('map.track.aria')}>
         {(['history', 'media', 'f4'] as const).map((id) => (
           <button

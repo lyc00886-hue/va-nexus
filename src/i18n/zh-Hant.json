@@ -898,6 +898,8 @@
   "map.grade.f1": "中一",
   "map.grade.f2": "中二",
   "map.grade.f3": "中三",
+  "map.grade.expand": "展開年級",
+  "map.grade.collapse": "收起年級",
   "map.grade.empty": "這個年級未有地圖 · 可揀全部年級",
   "map.motion.off": "動態：關",
   "map.motion.on": "動態：開",

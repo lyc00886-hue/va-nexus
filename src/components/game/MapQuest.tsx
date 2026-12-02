@@ -19,7 +19,7 @@ import { openingCardSpeech, speechSeparator } from '../../lib/lessonStepReading'
 import { loadPresentation, useTeacherPresentation } from '../../lib/lessonPresentation'
 import { speakDuringGesture } from '../../lib/useSpeech'
 import { midPathChestAfter, midPathChestPoint, pathChestAwardKey, unitGoalsDone } from '../../lib/goalReward'
-import { pathChestCopy, QUEST_CHROME, questXpMoves, type QuestFormId } from '../../lib/mapQuest'
+import { pathChestCopy, QUEST_CHROME, questXpMoves } from '../../lib/mapQuest'
 import {
   QUEST_CHROME_FOLD_MQ,
   questChromeRailsOff,
@@ -30,7 +30,7 @@ import {
 } from '../../lib/questChromeFold'
 import { isSupabaseConfigured } from '../../lib/supabase'
 import { useQuestForm, useQuestMotionPlay } from '../../lib/useQuestForm'
-import { QuestMotionButton, QuestSectionSwitch } from './MapQuestChrome'
+import { QuestMotionButton } from './MapQuestChrome'
 import { MapVersionToggle } from './MapVersionToggle'
 import {
   questBand,
@@ -53,9 +53,7 @@ import {
 } from '../HomeworkStudent'
 import { InspectMapEntry } from '../InspectMapEntry'
 import { BiKey, BiSpan } from './BilingualText'
-import { F1QuestChip } from './F1QuestChip'
 import { F1SlidesEntry } from './F1SlidesEntry'
-import { F2F3QuestChips } from './F2F3QuestChips'
 import { IssuedSlidesEntry } from './IssuedSlidesEntry'
 import { F4SlidesEntry } from './F4SlidesEntry'
 import { LessonPlayer } from './LessonPlayer'
@@ -112,10 +110,9 @@ function readQuestChromeFold() {
 
 /**
  * Phone and iPad fold the pinned homework card on scroll-down.
- * The year picker is its own control above that card, so it stays out of the homework block
- * and is read before the homework title. It remains usable while the folded bar is still shown.
- * Further downward travel tucks the year picker and that bar away together.
- * A short scroll up brings both back. The parent rails leave once the card has folded.
+ * The year control sits on the platform header and stays out of this card.
+ * Further downward travel tucks the folded homework bar away.
+ * A short scroll up brings that bar back. The parent rails leave once the card has folded.
  * Opening the card again waits out the height change, then a further downward scroll.
  * Desktop keeps the card open and keeps the rails.
  */
@@ -254,7 +251,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
   const { folded, away, railsOff, foldable, expand, collapse } = useQuestChromeFold()
   const pathRef = useRef<HTMLDivElement>(null)
   const [pathWidth, setPathWidth] = useState(360)
-  const [form, choose] = useQuestForm()
+  const [form] = useQuestForm()
   const motion = useQuestMotionPlay()
   const [openUnitId, setOpenUnitId] = useState<string | null>(null)
   const [lessonId, setLessonId] = useState<string | null>(null)
@@ -304,12 +301,6 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
     const id = questBand(index)
     return { id, label: t(BAND_LABEL[id]) }
   })
-
-  function chooseForm(next: QuestFormId) {
-    choose(next)
-    setOpenUnitId(null)
-    setLessonId(null)
-  }
 
   function openQuestLesson(id: string | null) {
     if (!id) {
@@ -364,13 +355,6 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         aria-hidden={away || undefined}
         className="quest-map-sticky -mx-3 flex shrink-0 flex-col gap-2 px-3 pt-2.5 pb-2 sm:-mx-4 sm:px-4"
       >
-        <div data-quest-grade-plate className="rounded-2xl border-2 border-[#0D9488] bg-[#FFF9E9] px-3 py-2.5">
-          <QuestSectionSwitch form={form} onChoose={chooseForm} />
-          <div className="flex flex-wrap gap-2" data-foundation-chips>
-            <F1QuestChip form={form} onChoose={chooseForm} />
-            <F2F3QuestChips form={form} onChoose={chooseForm} />
-          </div>
-        </div>
         <div
           data-quest-chrome={folded ? 'folded' : 'open'}
           className={`rounded-2xl border-2 border-[#0D9488] bg-[#FFF9E9] px-3 ${

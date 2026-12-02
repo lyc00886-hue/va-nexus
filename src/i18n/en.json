@@ -882,6 +882,8 @@
   "map.grade.f1": "Form 1",
   "map.grade.f2": "Form 2",
   "map.grade.f3": "Form 3",
+  "map.grade.expand": "Expand year",
+  "map.grade.collapse": "Collapse year",
   "map.grade.empty": "No map for this year yet. Choose all years.",
   "map.motion.off": "Motion: Off",
   "map.motion.on": "Motion: On",

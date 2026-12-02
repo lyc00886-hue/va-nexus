@@ -159,7 +159,7 @@ describe('Form 1 issued pack', () => {
     assert.equal(entry.includes('l8zfpsoqhvnozku'), false)
   })
 
-  it('adds Form 1 chip copy and leaves the year buttons on Form 4 to Form 6', () => {
+  it('keeps Form 1 chip copy, and puts the short Form 1 label on the map1 year control', () => {
     const hant = messages('src/i18n/zh-Hant.json')
     const hans = messages('src/i18n/zh-Hans.json')
     const en = messages('src/i18n/en.json')
@@ -202,12 +202,14 @@ describe('Form 1 issued pack', () => {
     const player = read('src/components/game/LessonPlayer.tsx')
     const chip = read('src/components/game/F1QuestChip.tsx')
     const slides = read('src/components/game/F1SlidesEntry.tsx')
-    assert.equal(chrome.includes('map.grade.f1'), false)
-    assert.equal(chrome.includes('map.grade.f2'), false)
-    assert.equal(chrome.includes('map.grade.f3'), false)
+    assert.match(chrome, /map\.grade\.f1/)
+    assert.match(chrome, /map\.grade\.f2/)
+    assert.match(chrome, /map\.grade\.f3/)
     assert.equal(chrome.includes('map.chip.f1'), false)
+    assert.equal(chrome.includes('中一基礎'), false)
     assert.match(quest, /form === 's1' \? getF1Units\(\)/)
-    assert.match(quest, /<F1QuestChip /)
+    assert.equal(quest.includes('<F1QuestChip'), false)
+    assert.equal(quest.includes('data-foundation-chips'), false)
     assert.match(quest, /form === 's1' && !openYear/)
     assert.match(map, /getF1Units\(\)/)
     assert.match(map, /<F1QuestChip /)

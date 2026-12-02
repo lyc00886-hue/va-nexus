@@ -9,7 +9,7 @@ import { isSupabaseConfigured } from '../lib/supabase'
 import { useMapOneShell } from '../lib/useMapOneShell'
 import { useQuestCalm } from '../lib/useQuestForm'
 import { AuthButton } from './AuthButton'
-import { QuestGearButton, QuestOtterMark, QuestStats } from './game/MapQuestChrome'
+import { QuestGearButton, QuestOtterMark, QuestStats, QuestTrophyButton, QuestYearControl } from './game/MapQuestChrome'
 import { ProgressSync } from './ProgressSync'
 import { SenSettingsPanel } from './SenSettingsPanel'
 
@@ -175,6 +175,51 @@ function usePlatformHeaderCollapsed(panelOpen: boolean) {
   return collapsed
 }
 
+function Map1SettingsCluster({
+  open,
+  mode,
+  onToggleDisplay,
+  gearOpen,
+  onToggleGear,
+}: {
+  open: boolean
+  mode: string
+  onToggleDisplay: () => void
+  gearOpen: boolean
+  onToggleGear: () => void
+}) {
+  const { t } = useT()
+  const mapOne = true
+  return (
+    <div className="flex w-full flex-wrap items-center gap-1.5 md:contents">
+      <QuestYearControl />
+      <button
+        type="button"
+        data-sen-trigger
+        data-display-settings={mapOne ? 'map1' : 'classic'}
+        aria-expanded={open}
+        aria-haspopup="dialog"
+        aria-label={mapOne ? t('sen.quick') : t('header.a11y')}
+        onClick={onToggleDisplay}
+        className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold ${
+          open || mode === 'custom'
+            ? 'border-teal-600 bg-teal-600 text-white'
+            : 'border-teal-200 bg-white text-slate-700 hover:bg-teal-50'
+        }`}
+      >
+        <Accessibility className="h-3.5 w-3.5" aria-hidden />
+        {mapOne ? (
+          <span data-testid="map1-display-settings-label">{t('header.senModes')}</span>
+        ) : (
+          <span>{t('header.a11y')}</span>
+        )}
+      </button>
+      <QuestGearButton open={gearOpen} onClick={onToggleGear} />
+      <QuestTrophyButton />
+    </div>
+  )
+}
+
 function QuestSettingsDrawer({ onClose }: { onClose: () => void }) {
   const { locale } = useT()
   const { settings, update } = useSen()
@@ -290,31 +335,37 @@ export function Header() {
 
         <div className={mapOne ? 'flex w-full flex-wrap items-center gap-1.5' : 'flex flex-wrap items-center gap-2'}>
           {mapOne ? <QuestStats /> : <LanguageSwitcher />}
-          {mapOne ? null : <DisplayModeSwitch />}
-
-          <button
-            type="button"
-            data-sen-trigger
-            data-display-settings={mapOne ? 'map1' : 'classic'}
-            aria-expanded={open}
-            aria-haspopup="dialog"
-            aria-label={mapOne ? t('sen.quick') : t('header.a11y')}
-            onClick={() => setOpen((o) => !o)}
-            className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold ${
-              open || mode === 'custom'
-                ? 'border-teal-600 bg-teal-600 text-white'
-                : 'border-teal-200 bg-white text-slate-700 hover:bg-teal-50'
-            }`}
-          >
-            <Accessibility className="h-3.5 w-3.5" aria-hidden />
-            {mapOne ? (
-              <span data-testid="map1-display-settings-label">{t('header.senModes')}</span>
-            ) : (
-              <span>{t('header.a11y')}</span>
-            )}
-          </button>
-
-          {mapOne ? <QuestGearButton open={gear} onClick={() => setGear((value) => !value)} /> : <AuthButton />}
+          {mapOne ? (
+            <Map1SettingsCluster
+              open={open}
+              mode={mode}
+              onToggleDisplay={() => setOpen((value) => !value)}
+              gearOpen={gear}
+              onToggleGear={() => setGear((value) => !value)}
+            />
+          ) : (
+            <>
+              <DisplayModeSwitch />
+              <button
+                type="button"
+                data-sen-trigger
+                data-display-settings="classic"
+                aria-expanded={open}
+                aria-haspopup="dialog"
+                aria-label={t('header.a11y')}
+                onClick={() => setOpen((value) => !value)}
+                className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold ${
+                  open || mode === 'custom'
+                    ? 'border-teal-600 bg-teal-600 text-white'
+                    : 'border-teal-200 bg-white text-slate-700 hover:bg-teal-50'
+                }`}
+              >
+                <Accessibility className="h-3.5 w-3.5" aria-hidden />
+                <span>{t('header.a11y')}</span>
+              </button>
+              <AuthButton />
+            </>
+          )}
           <ProgressSync />
         </div>
 
