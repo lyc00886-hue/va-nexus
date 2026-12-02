@@ -10,7 +10,10 @@ import {
   type AppreciationPack,
   type VerifiedWork,
 } from '../game/verifiedArtworks'
-import { LEARNING_WORKSHEET_ASSIGN_ID, assignmentsForClass, useAssignList, visibleAssignment } from '../lib/assignList'
+import { LEARNING_WORKSHEET_ASSIGN_ID, assignmentsForClass, assignmentsForMapForm, useAssignList, visibleAssignment } from '../lib/assignList'
+import { useMapOneShell } from '../lib/useMapOneShell'
+import { useQuestForm } from '../lib/useQuestForm'
+import { HomeworkYearEmpty } from './HomeworkStudent'
 import { withLearningWorksheet } from '../game/learningWorksheet'
 import { LearningWorksheetFile } from './game/LearningWorksheetFile'
 import type { InviteRoom } from '../lib/classInvite'
@@ -53,11 +56,14 @@ export function HomeworkReview({
   sharedRoom?: InviteRoom | null
 }) {
   const { t } = useT()
+  const mapOne = useMapOneShell()
+  const [form] = useQuestForm()
   const localAssignments = assignmentsForClass({ assignments: useAssignList() }, classId)
   const listed = sharedRoom
     ? mergeSharedAssignments(assignmentsForSharedRoom(sharedRoom), localAssignments)
     : localAssignments
-  const assignments = demoClass ? withLearningWorksheet(listed, classId) : listed
+  const yearRows = demoClass ? withLearningWorksheet(listed, classId) : listed
+  const assignments = mapOne ? assignmentsForMapForm(yearRows, form) : yearRows
   const localSubmissions = useHomeworkSubmissions()
   const remoteSubmissions = sharedRoom ? realRoomSubmissions(sharedRoom) : []
   const submissions = [...localSubmissions, ...remoteSubmissions]
@@ -126,6 +132,7 @@ export function HomeworkReview({
           {open ? (
             <div id="hw-staff-list" className="space-y-4">
               <p className="text-sm leading-relaxed text-slate-600">{t('hw.staff.intro')}</p>
+              {mapOne && assignments.length === 0 ? <HomeworkYearEmpty /> : null}
               {assignments.map((assignment) => {
                 const shown = visibleAssignment(assignment, demoCopy, f5Copy)
                 const rows = homeworkRows({ submissions }, classId, assignment.id, roster)

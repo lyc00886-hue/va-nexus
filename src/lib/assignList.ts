@@ -144,6 +144,25 @@ export function assignmentsForClass(store: AssignStore, classId: string): StaffA
   return store.assignments.filter((row) => row.classId === classId)
 }
 
+/** Map1 year ids. Same order as the live top-bar control. */
+export const MAP_HOMEWORK_FORMS = ['s1', 's2', 's3', 's4', 's5', 's6'] as const
+export type MapHomeworkForm = (typeof MAP_HOMEWORK_FORMS)[number]
+
+/**
+ * Official rows follow one form. A class publish with no official year stays on Form 4,
+ * the live default when the form query is absent. Passing null keeps the classic list whole.
+ */
+export function assignmentOnMapForm(id: string, form: MapHomeworkForm): boolean {
+  if (id === DEMO_ASSIGN_ID || id === LEARNING_WORKSHEET_ASSIGN_ID) return form === 's4'
+  if (id === F5_DEMO_ASSIGN_ID) return form === 's5'
+  return form === 's4'
+}
+
+export function assignmentsForMapForm<T extends { id: string }>(rows: readonly T[], form: MapHomeworkForm | null): T[] {
+  if (form == null) return [...rows]
+  return rows.filter((row) => assignmentOnMapForm(row.id, form))
+}
+
 /** Demo rows show the official sample copy. Published rows show what was stored. */
 export function visibleAssignment(
   row: StaffAssignment,

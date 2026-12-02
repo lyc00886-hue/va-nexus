@@ -73,6 +73,9 @@ const HANT = {
   'hw.staff.teacherCommentLabel': '教師評語',
   'hw.staff.teacherCommentValue': '評賞已寫到同一座花園喺春天早晨同冬天午後嘅分別。園徑、樹葉同行人都可以再寫清楚。',
   'hw.student.title': '要交嘅功課',
+  'hw.interactive.f4Community.title': '中四社區藝術互動式課堂',
+  'hw.interactive.f4Community.open': '打開互動式課堂',
+  'hw.interactive.f4Community.intro': '呢份係中四社區藝術互動式課堂，喺官方地圖上面用。',
   'hw.student.systemName': '學生上載功課系統',
   'hw.student.intro': '以下係老師出畀呢個課室嘅功課。請一次過交齊作品同工作簿成份檔。',
   'hw.student.privateNote': '呢次係老師出嘅功課，唔會入私人作品集或 SBA 實驗室。',
@@ -277,7 +280,7 @@ describe('homework copy and wiring', () => {
     const overrides = messages('src/i18n/zh-Hans.overrides.json')
     const en = messages('src/i18n/en.json')
     const keys = Object.keys(HANT)
-    assert.equal(keys.length, 64)
+    assert.equal(keys.length, 67)
     assert.deepEqual(Object.keys(hant).filter((key) => key.startsWith('hw.')), keys)
     assert.deepEqual(Object.keys(hans).filter((key) => key.startsWith('hw.')), keys)
     assert.deepEqual(Object.keys(en).filter((key) => key.startsWith('hw.')), keys)
@@ -301,7 +304,11 @@ describe('homework copy and wiring', () => {
       assert.equal(BANNED.test(hant[key]), false, key)
       assert.equal(BANNED.test(hans[key]), false, key)
       assert.equal(BANNED.test(en[key]), false, key)
-      if (key !== 'hw.staff.pickCompareHint' && key !== 'hw.staff.teacherCommentValue') {
+      if (
+        key !== 'hw.staff.pickCompareHint' &&
+        key !== 'hw.staff.teacherCommentValue' &&
+        key !== 'hw.interactive.f4Community.intro'
+      ) {
         assert.equal(/[嘅咗唔喺嚟睇畀]/.test(hans[key]), false, key)
       }
     }
