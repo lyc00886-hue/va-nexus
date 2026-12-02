@@ -8,20 +8,13 @@ function linesOf(card: { 'zh-Hant'?: string[]; 'zh-Hans'?: string[]; en?: string
 }
 
 /** Issued Form 1 slide copy. Gamma originals stay closed. */
-export function F1SlidesEntry() {
+export function F1SlidesEntry({ heading = true }: { heading?: boolean } = {}) {
   const { locale } = useT()
   const pack = f1SlidesPack()
   const [openId, setOpenId] = useState<string | null>(null)
   const slideLocale: F1SlideLocale = locale === 'en' || locale === 'zh-Hans' ? locale : 'zh-Hant'
-  return (
-    <section data-f1-slides="entry" className="rounded-3xl border-2 border-[#0D9488] bg-white px-4 py-3">
-      <h2 className="text-base font-bold text-[#0D9488]">
-        <BiKey name="lesson.slides.label" />
-      </h2>
-      <p className="mt-1 text-sm leading-relaxed text-slate-600">
-        <BiKey name="lesson.slides.hint" />
-      </p>
-      <ol className="mt-3 space-y-2">
+  const list = (
+      <ol className={heading ? 'mt-3 space-y-2' : 'space-y-2'} data-f1-slides={heading ? undefined : 'entry'}>
         {(pack.units ?? []).map((unit) => {
           const id = unit.id ?? ''
           const open = openId === id
@@ -52,6 +45,17 @@ export function F1SlidesEntry() {
           )
         })}
       </ol>
+  )
+  if (!heading) return list
+  return (
+    <section data-f1-slides="entry" className="rounded-3xl border-2 border-[#0D9488] bg-white px-4 py-3">
+      <h2 className="text-base font-bold text-[#0D9488]">
+        <BiKey name="lesson.slides.label" />
+      </h2>
+      <p className="mt-1 text-sm leading-relaxed text-slate-600">
+        <BiKey name="lesson.slides.hint" />
+      </p>
+      {list}
     </section>
   )
 }

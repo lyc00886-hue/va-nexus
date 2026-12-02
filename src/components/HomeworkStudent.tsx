@@ -33,7 +33,7 @@ import {
   useHomeworkSubmissions,
 } from '../lib/homeworkSubmit'
 
-function ClassInviteJoin() {
+function ClassInviteJoin({ showMapEntry = true }: { showMapEntry?: boolean } = {}) {
   const { t } = useT()
   const [code, setCode] = useState('')
   const [pending, setPending] = useState(false)
@@ -90,7 +90,7 @@ function ClassInviteJoin() {
       </form>
       <div className="rounded-3xl border border-[#0D9488]/30 bg-[#F6E7C1] px-4 py-3">
         <p className="text-sm leading-relaxed text-slate-700">{t('class.student.inviteIntro')}</p>
-        <p className="mt-2 text-sm leading-relaxed text-slate-700">{t('hw.student.mapEntry')}</p>
+        {showMapEntry ? <p className="mt-2 text-sm leading-relaxed text-slate-700">{t('hw.student.mapEntry')}</p> : null}
       </div>
     </section>
   )
@@ -228,6 +228,21 @@ function HomeworkYearEmpty() {
 
 export { HomeworkYearEmpty }
 
+/** Map1 homework tab. Not joined: the issued invite-code join. Joined: the year-split list. */
+export function HomeworkTabFace() {
+  const { t } = useT()
+  const joined = useJoinedClassroom()
+  if (!joined) {
+    return (
+      <section data-testid="hw-tab" data-hw-tab="join" data-soft-motion="off" className="space-y-3">
+        <h2 className="text-xl font-bold text-slate-900">{t('hw.student.title')}</h2>
+        <ClassInviteJoin showMapEntry={false} />
+      </section>
+    )
+  }
+  return <HomeworkStudent splitByYear showMapEntry={false} />
+}
+
 type ListedCard = {
   id: string
   assignment: StaffAssignment
@@ -236,7 +251,15 @@ type ListedCard = {
   instructions: string
 }
 
-function JoinedHomework({ room, mapForm }: { room: InviteRoom; mapForm: MapHomeworkForm | null }) {
+function JoinedHomework({
+  room,
+  mapForm,
+  showMapEntry = true,
+}: {
+  room: InviteRoom
+  mapForm: MapHomeworkForm | null
+  showMapEntry?: boolean
+}) {
   const { t } = useT()
   const titleId = 'hw-student-joined-title'
   const [interactiveWanted, setInteractiveWanted] = useState(false)
@@ -329,7 +352,7 @@ function JoinedHomework({ room, mapForm }: { room: InviteRoom; mapForm: MapHomew
       )}
       <div className="rounded-3xl border border-[#0D9488]/30 bg-[#F6E7C1] px-4 py-3">
         <p className="text-sm leading-relaxed text-slate-700">{t('hw.student.privateNote')}</p>
-        <p className="mt-2 text-sm leading-relaxed text-slate-700">{t('hw.student.mapEntry')}</p>
+        {showMapEntry ? <p className="mt-2 text-sm leading-relaxed text-slate-700">{t('hw.student.mapEntry')}</p> : null}
         <p className="mt-2 text-sm leading-relaxed text-slate-700">{t('hw.student.teacherCanOpen')}</p>
       </div>
     </section>
@@ -392,7 +415,10 @@ function YearHomeworkList({
   )
 }
 
-export function HomeworkStudent({ splitByYear = false }: { splitByYear?: boolean } = {}) {
+export function HomeworkStudent({
+  splitByYear = false,
+  showMapEntry = true,
+}: { splitByYear?: boolean; showMapEntry?: boolean } = {}) {
   const { t } = useT()
   const joined = useJoinedClassroom()
   const [form] = useQuestForm()
@@ -404,7 +430,7 @@ export function HomeworkStudent({ splitByYear = false }: { splitByYear?: boolean
     withLearningWorksheet(assignmentsForClass({ assignments: useAssignList() }, DEMO_CLASS_ID), DEMO_CLASS_ID),
     mapForm,
   )
-  if (joined) return <JoinedHomework room={joined} mapForm={mapForm} />
+  if (joined) return <JoinedHomework room={joined} mapForm={mapForm} showMapEntry={showMapEntry} />
   const titleId = 'hw-student-title'
   const demoCopy = {
     title: t('assign.staff.demoTitle'),

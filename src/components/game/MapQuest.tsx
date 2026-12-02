@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { Check, ChevronDown, ChevronUp } from 'lucide-react'
+import { Check } from 'lucide-react'
 import { useGame } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
 import { OTTER_CHEST_XP } from '../../game/otterMascot'
@@ -44,18 +44,9 @@ import {
   type QuestNodeProgress,
 } from '../../lib/questPathLayout'
 import { CommitmentFooter } from '../CommitmentBadges'
-import {
-  HomeworkMapBody,
-  HomeworkMapInvite,
-  HomeworkMapInviteButton,
-  HomeworkMapProvider,
-  HomeworkMapSticky,
-} from '../HomeworkStudent'
 import { InspectMapEntry } from '../InspectMapEntry'
-import { BiKey, BiSpan } from './BilingualText'
-import { F1SlidesEntry } from './F1SlidesEntry'
-import { IssuedSlidesEntry } from './IssuedSlidesEntry'
-import { F4SlidesEntry } from './F4SlidesEntry'
+import { ClassroomSlidesFold } from './ClassroomSlidesFold'
+import { BiSpan } from './BilingualText'
 import { LessonPlayer } from './LessonPlayer'
 import { OfficialUnitHeader } from './OfficialFormat'
 import { PathChestCelebrate, PathChestMarker } from './GoalReward'
@@ -109,12 +100,10 @@ function readQuestChromeFold() {
 }
 
 /**
- * Phone and iPad fold the pinned homework card on scroll-down.
- * The year control sits on the platform header and stays out of this card.
- * Further downward travel tucks the folded homework bar away.
- * A short scroll up brings that bar back. The parent rails leave once the card has folded.
- * Opening the card again waits out the height change, then a further downward scroll.
- * Desktop keeps the card open and keeps the rails.
+ * Phone and iPad tuck the sticky map-version bar on scroll-down.
+ * The year control stays on the platform header. The slides fold is separate.
+ * Further downward travel tucks that bar away. A short scroll up brings it back.
+ * Desktop keeps the bar open and keeps the rails.
  */
 function useQuestChromeFold() {
   const [start] = useState(readQuestChromeFold)
@@ -248,7 +237,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
   const { settings } = useSen()
   const teacherPresentation = useTeacherPresentation()
   usePlatformHeaderOffset()
-  const { folded, away, railsOff, foldable, expand, collapse } = useQuestChromeFold()
+  const { away, railsOff } = useQuestChromeFold()
   const pathRef = useRef<HTMLDivElement>(null)
   const [pathWidth, setPathWidth] = useState(360)
   const [form] = useQuestForm()
@@ -337,7 +326,6 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
 
   return (
     <>
-    <HomeworkMapProvider>
     <section
       data-quest-map
       data-quest-form={form}
@@ -347,82 +335,27 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         railsOff ? 'rounded-none border-transparent' : 'rounded-[1.75rem] border-[#0D9488]'
       }`}
     >
+      {!openYear ? (
+        <div className="pt-2.5">
+          <ClassroomSlidesFold form={form} unitIds={yearUnits.map((unit) => unit.id)} />
+        </div>
+      ) : null}
       <div
         data-quest-sticky="controls"
         data-quest-plate={away ? 'away' : 'shown'}
+        data-quest-chrome="open"
         data-soft-motion="off"
         inert={away || undefined}
         aria-hidden={away || undefined}
         className="quest-map-sticky -mx-3 flex shrink-0 flex-col gap-2 px-3 pt-2.5 pb-2 sm:-mx-4 sm:px-4"
       >
-        <div
-          data-quest-chrome={folded ? 'folded' : 'open'}
-          className={`rounded-2xl border-2 border-[#0D9488] bg-[#FFF9E9] px-3 ${
-            folded ? 'py-1.5' : 'pt-2.5 pb-3'
-          }`}
-        >
-          {folded ? (
-            <button
-              type="button"
-              data-quest-chrome-toggle="expand"
-              aria-expanded={false}
-              onClick={expand}
-              className="flex min-h-11 w-full items-center justify-between gap-3 rounded-xl py-1 text-left text-base font-bold text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
-            >
-              <span className="min-w-0 flex-1">
-                <BiKey name="hw.student.title" />
-              </span>
-              <ChevronDown className="h-5 w-5 shrink-0 text-[#0D9488]" aria-hidden />
-            </button>
-          ) : (
-            <>
-              {foldable ? (
-                <div className="flex items-start gap-1">
-                  <div className="min-w-0 flex-1">
-                    <HomeworkMapSticky />
-                  </div>
-                  <button
-                    type="button"
-                    data-quest-chrome-toggle="collapse"
-                    aria-expanded={true}
-                    onClick={collapse}
-                    className="mt-0.5 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
-                  >
-                    <span className="sr-only">{t('hw.student.title')}</span>
-                    <ChevronUp className="h-5 w-5" aria-hidden />
-                  </button>
-                </div>
-              ) : (
-                <HomeworkMapSticky />
-              )}
-              <HomeworkMapInviteButton />
-              <MapVersionToggle mapOne bar />
-              <div className="mt-2 flex flex-wrap justify-end">
-                <QuestMotionButton />
-              </div>
-            </>
-          )}
+        <MapVersionToggle mapOne bar />
+        <div className="flex flex-wrap justify-end">
+          <QuestMotionButton />
         </div>
       </div>
       <div data-quest-under className="quest-map-under">
         <div data-quest-bottom-clearance className="pb-32">
-        <HomeworkMapBody />
-        <HomeworkMapInvite />
-        {form === 's4' && !openYear ? (
-          <div className="mt-3">
-            <F4SlidesEntry />
-          </div>
-        ) : null}
-        {form === 's1' && !openYear ? (
-          <div className="mt-3">
-            <F1SlidesEntry />
-          </div>
-        ) : null}
-        {!openYear && form !== 's1' ? (
-          <div className="mt-3">
-            <IssuedSlidesEntry unitIds={yearUnits.map((unit) => unit.id)} />
-          </div>
-        ) : null}
         {openYear ? (
           <F4UnitPanel
             unit={openYear}
@@ -530,7 +463,6 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         </div>
       </div>
     </section>
-    </HomeworkMapProvider>
     {typeof document === 'undefined'
       ? null
       : createPortal(

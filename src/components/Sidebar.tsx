@@ -1,4 +1,4 @@
-import { Award, ClipboardList, FileText, FolderOpen, Library, Map, Search, type LucideIcon } from 'lucide-react'
+import { Award, ClipboardCheck, ClipboardList, FileText, FolderOpen, Library, Map, Search, type LucideIcon } from 'lucide-react'
 import { useGame } from '../context/GameContext'
 import { t as tr, useT, type MessageKey } from '../i18n'
 import { useMapOneShell } from '../lib/useMapOneShell'
@@ -30,10 +30,19 @@ function tabsFor(extraTabs?: TabItem[]): TabItem[] {
   return [...TABS, ...extraTabs]
 }
 
-/** Official map1 keeps achievements on the top-bar trophy, so the lower nav drops that second entry. */
+/** Homework sits on map1 only, in the slot left after achievements moved to the top bar. */
+const HOMEWORK_TAB: TabItem = { id: 'homework', icon: ClipboardCheck }
+
+/**
+ * Official map1 keeps achievements on the top-bar trophy, so the lower nav drops that second entry.
+ * The homework option takes the freed slot after 練習. Classic keeps its existing tabs.
+ */
 function tabsOnShell(tabs: TabItem[], mapOne: boolean): TabItem[] {
   if (!mapOne) return tabs
-  return tabs.filter((tab) => tab.id !== 'achievements')
+  const withoutAward = tabs.filter((tab) => tab.id !== 'achievements' && tab.id !== 'homework')
+  const practiceAt = withoutAward.findIndex((tab) => tab.id === 'practice')
+  const at = practiceAt >= 0 ? practiceAt + 1 : withoutAward.length
+  return [...withoutAward.slice(0, at), HOMEWORK_TAB, ...withoutAward.slice(at)]
 }
 
 export function Sidebar({ active, onChange, extraTabs }: Props) {
