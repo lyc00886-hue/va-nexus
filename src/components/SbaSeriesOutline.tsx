@@ -1,10 +1,12 @@
 import type { ReactNode } from 'react'
 import { contentJson } from '../i18n/content'
+import { useT } from '../i18n'
 import type { SlotId } from '../lib/sbaArtworkSlots'
 import {
   fillProgressionPrompt,
   isOutlinePieceStatus,
   isRwbStepKey,
+  outlineFieldLabel,
   type OutlinePieceStatus,
   type OutlinePieceType,
   type OutlineState,
@@ -68,6 +70,8 @@ type Props = {
   onPieceStatus: (slot: SlotId, status: OutlinePieceStatus) => void
   onRwb: (step: RwbStepKey, index: number, value: string) => void
   onToggleCheck: (slot: SlotId, itemId: string) => void
+  onSave: () => void
+  saved: boolean
   children?: ReactNode
 }
 
@@ -80,12 +84,15 @@ export function SbaSeriesOutline({
   onPieceStatus,
   onRwb,
   onToggleCheck,
+  onSave,
+  saved,
   children,
 }: Props) {
   const copy = contentJson<OutlineCopy>('sba-series-outline')
   const piece = state.pieces[active]
   const short = copy.labels.pieceShort[String(active)] ?? String(active)
   const hasArtwork = ([1, 2, 3, 4] as const).some((id) => state.pieces[id].type === 'artwork')
+  const arcFilled = ([1, 2, 3, 4] as const).some((n) => state.portfolio[`arc${n}`].trim().length > 0)
 
   return (
     <div className="space-y-4" data-testid="sba-series-outline">
@@ -99,7 +106,10 @@ export function SbaSeriesOutline({
           {copy.labels.portfolio}
         </h3>
         <div className="mt-3 space-y-3">
-          <Field label={copy.portfolio.themeTitle.label} testId="sba-outline-theme-title">
+          <Field
+            label={outlineFieldLabel(copy.portfolio.themeTitle.label, state.portfolio.themeTitle.trim().length > 0)}
+            testId="sba-outline-theme-title"
+          >
             <input
               className={FIELD}
               value={state.portfolio.themeTitle}
@@ -107,7 +117,10 @@ export function SbaSeriesOutline({
               onChange={(event) => onPortfolio('themeTitle', event.target.value)}
             />
           </Field>
-          <Field label={copy.portfolio.themeWhy.label} testId="sba-outline-theme-why">
+          <Field
+            label={outlineFieldLabel(copy.portfolio.themeWhy.label, state.portfolio.themeWhy.trim().length > 0)}
+            testId="sba-outline-theme-why"
+          >
             <textarea
               className={FIELD}
               rows={2}
@@ -115,7 +128,10 @@ export function SbaSeriesOutline({
               onChange={(event) => onPortfolio('themeWhy', event.target.value)}
             />
           </Field>
-          <Field label={copy.portfolio.keywords.label} testId="sba-outline-keywords">
+          <Field
+            label={outlineFieldLabel(copy.portfolio.keywords.label, state.portfolio.keywords.trim().length > 0)}
+            testId="sba-outline-keywords"
+          >
             <input
               className={FIELD}
               value={state.portfolio.keywords}
@@ -124,7 +140,9 @@ export function SbaSeriesOutline({
             />
           </Field>
           <fieldset>
-            <legend className="text-sm font-medium text-slate-800">{copy.portfolio.plannedArc.label}</legend>
+            <legend className="text-sm font-medium text-slate-800">
+              {outlineFieldLabel(copy.portfolio.plannedArc.label, arcFilled)}
+            </legend>
             <p className="mt-1 text-xs leading-relaxed text-slate-500">{copy.portfolio.plannedArc.hint}</p>
             <div className="mt-2 grid gap-2 sm:grid-cols-2">
               {([1, 2, 3, 4] as const).map((n) => {
@@ -151,6 +169,7 @@ export function SbaSeriesOutline({
           >
             {copy.portfolio.atLeastOneArtworkReminder}
           </p>
+          <OutlineSave saved={saved} onSave={onSave} testId="sba-outline-save" />
         </div>
       </section>
 
@@ -263,6 +282,7 @@ export function SbaSeriesOutline({
               onChange={(event) => onPieceText(active, 'progressionFromPrev', event.target.value)}
             />
           </label>
+          <OutlineSave saved={saved} onSave={onSave} testId="sba-outline-save-piece" />
         </div>
       </section>
 
@@ -335,6 +355,27 @@ export function SbaSeriesOutline({
           })}
         </div>
       </section>
+    </div>
+  )
+}
+
+function OutlineSave({ saved, onSave, testId }: { saved: boolean; onSave: () => void; testId: string }) {
+  const { t } = useT()
+  return (
+    <div className="flex flex-wrap items-center gap-2 pt-1">
+      <button
+        type="button"
+        data-testid={testId}
+        className="rounded-full bg-[#0D9488] px-4 py-2 text-sm font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+        onClick={onSave}
+      >
+        {t('sba.outline.save')}
+      </button>
+      {saved ? (
+        <p role="status" data-testid={`${testId}-status`} className="text-sm font-semibold text-[#0D9488]">
+          {t('sba.outline.saved')}
+        </p>
+      ) : null}
     </div>
   )
 }

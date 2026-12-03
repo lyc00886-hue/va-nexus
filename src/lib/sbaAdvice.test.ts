@@ -71,6 +71,17 @@ describe('series outline advice', () => {
       ],
     })
     assert.equal(sbaAdviceFromOutline(state, {}).kind, 'empty')
+    const arcOnly = withPortfolio(emptyOutline(), 'arc1', '測試作品一發展')
+    assert.deepEqual(sbaAdviceFromOutline(arcOnly, SHORT), {
+      kind: 'ready',
+      themeTitle: '',
+      pieces: [{ slot: 1, shortName: '作品 1：測試作品一發展' }],
+    })
+    let both = withPortfolio(emptyOutline(), 'arc1', '測試作品一發展')
+    both = withPieceText(both, 1, 'workingTitle', '第一幅窗')
+    const named = sbaAdviceFromOutline(both, SHORT)
+    assert.equal(named.kind, 'ready')
+    if (named.kind === 'ready') assert.deepEqual(named.pieces, [{ slot: 1, shortName: '作品 1' }])
   })
 })
 

@@ -893,6 +893,8 @@ export function SbaQuest() {
             onPieceStatus={outline.setPieceStatus}
             onRwb={outline.setRwb}
             onToggleCheck={outline.toggleCheck}
+            onSave={outline.flushSave}
+            saved={outline.saved}
           >
             {renderSlotSwitcher('sba-artwork')}
           </SbaSeriesOutline>

@@ -8,6 +8,7 @@ import {
   emptyOutline,
   fillProgressionPrompt,
   loadSbaSeriesOutline,
+  outlineFieldLabel,
   pieceHasOutlineWork,
   reconcilePieceTypes,
   saveSbaSeriesOutline,
@@ -233,6 +234,43 @@ describe('sba series outline progress ids', () => {
     assert.equal(answers.fields['media-size'], 'ink / A4')
     assert.ok(outlineStepFillCounts(state).slice(0, 5).some((step) => step.filled > 0))
     assert.equal(Object.keys(answers.fields).some((id) => id.startsWith('self-')), false)
+  })
+})
+
+describe('outline blank labels', () => {
+  it('hides the blank marker only after the field has text', () => {
+    const copy = JSON.parse(readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), '../content/sba-series-outline.json'), 'utf8')) as {
+      portfolio: {
+        themeTitle: { label: string }
+        themeWhy: { label: string }
+        keywords: { label: string }
+        plannedArc: { label: string }
+      }
+    }
+    assert.equal(copy.portfolio.themeTitle.label, '主題名稱（空白）')
+    assert.equal(copy.portfolio.themeWhy.label, '為甚麼選這個主題？（空白）')
+    assert.equal(copy.portfolio.keywords.label, '關鍵字（空白）')
+    assert.equal(copy.portfolio.plannedArc.label, '四件作品推進計劃（空白）')
+    assert.equal(outlineFieldLabel(copy.portfolio.themeTitle.label, false), '主題名稱（空白）')
+    assert.equal(outlineFieldLabel(copy.portfolio.themeTitle.label, true), '主題名稱')
+    assert.equal(outlineFieldLabel(copy.portfolio.themeWhy.label, true), '為甚麼選這個主題？')
+    assert.equal(outlineFieldLabel(copy.portfolio.keywords.label, false), '關鍵字（空白）')
+    assert.equal(outlineFieldLabel(copy.portfolio.plannedArc.label, true), '四件作品推進計劃')
+    assert.equal(outlineFieldLabel('Theme title (blank)', false), 'Theme title (blank)')
+    assert.equal(outlineFieldLabel('Theme title (blank)', true), 'Theme title')
+    const hant = JSON.parse(readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), '../i18n/zh-Hant.json'), 'utf8')) as Record<string, string>
+    const forbidden = /[\u7684\u628A\u5572\u4F86\u6765\u771E\u54EA\u754C\u5487\u5609\u5649\u95D8\u5728\u5427\u55F0\u55EC\u564F\u95DE]/
+    for (const key of ['sba.outline.save', 'sba.outline.saved', 'cropask.clearImage']) {
+      assert.equal(forbidden.test(hant[key] ?? ''), false, hant[key])
+    }
+    assert.equal(hant['sba.outline.save'], '儲存大綱')
+    assert.equal(hant['sba.outline.saved'], '已儲存系列大綱嘅改動')
+    assert.equal(hant['cropask.clearImage'], '清除呢張圖')
+    const outline = readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), '../components/SbaSeriesOutline.tsx'), 'utf8')
+    assert.match(outline, /outlineFieldLabel/)
+    assert.match(outline, /sba\.outline\.save/)
+    assert.match(outline, /sba\.outline\.saved/)
+    assert.match(outline, /onSave/)
   })
 })
 

@@ -58,6 +58,8 @@ export type CropAskOutlinePiece = {
   media: string
   linkToTheme: string
   progressionFromPrev: string
+  /** Text from the four-work plan (`portfolio.arc1`–`arc4`), separate from the piece-detail fields. */
+  plannedArc: string
 }
 
 export type CropAskOutlineContext = {
@@ -85,6 +87,11 @@ export type CropAskDraft = {
   studentKey: string
   demoId: CropAskDemoId | null
   imageDataUrl: string | null
+  /**
+   * The student removed this look-closely image.
+   * While true, a later-preview URL must not fill the empty slot back in.
+   */
+  imageClearedByUser: boolean
   crop: CropRect | null
   sections: CropAskSections | null
   modelSections: CropAskSections | null
@@ -416,6 +423,15 @@ function clipOutlineField(value: string): string {
   return cleanLine(value).slice(0, OUTLINE_FIELD_MAX)
 }
 
+function plannedArcField(outline: OutlineState, slot: 1 | 2 | 3 | 4): string {
+  return clipOutlineField(outline.portfolio[`arc${slot}`])
+}
+
+function pieceHasSavedText(piece: CropAskOutlinePiece | undefined): boolean {
+  if (!piece) return false
+  return Boolean(piece.workingTitle || piece.media || piece.linkToTheme || piece.progressionFromPrev || piece.plannedArc)
+}
+
 export const CROP_ASK_EMPTY_USE = {
   'zh-Hant': '系列大綱暫時未有可跟嘅資料。你可先去作品集填主題或作品 1 至 4，再返嚟睇意見。呢度唔會另造一套課程。',
   'zh-Hans': '系列大纲暂时没有可参考的资料。你可以先到作品集填写主题或作品 1 至 4，再回来看意见。这里不会另造一套课程。',
@@ -442,9 +458,10 @@ export function cropAskOutlineFromState(state: OutlineState | null | undefined):
     const media = clipOutlineField(piece.media)
     const linkToTheme = clipOutlineField(piece.linkToTheme)
     const progressionFromPrev = clipOutlineField(piece.progressionFromPrev)
+    const plannedArc = plannedArcField(outline, slot)
     const started = piece.status !== 'notStarted'
-    if (!started && !workingTitle && !media && !linkToTheme && !progressionFromPrev) continue
-    pieces.push({ slot, workingTitle, media, linkToTheme, progressionFromPrev })
+    if (!started && !workingTitle && !media && !linkToTheme && !progressionFromPrev && !plannedArc) continue
+    pieces.push({ slot, workingTitle, media, linkToTheme, progressionFromPrev, plannedArc })
   }
   return {
     themeTitle: clipOutlineField(outline.portfolio.themeTitle),
@@ -473,6 +490,7 @@ export function readCropAskOutline(value: unknown): CropAskOutlineContext {
         media: text((row as { media?: unknown }).media),
         linkToTheme: text((row as { linkToTheme?: unknown }).linkToTheme),
         progressionFromPrev: text((row as { progressionFromPrev?: unknown }).progressionFromPrev),
+        plannedArc: text((row as { plannedArc?: unknown }).plannedArc),
       })
     }
   }
@@ -504,7 +522,7 @@ export function outlineQuoteTokens(locale: string, outline: CropAskOutlineContex
     for (const slot of [1, 2, 3, 4] as const) tokens.push(pieceSlotLabel(locale, slot))
   }
   for (const piece of outline.pieces) {
-    for (const value of [piece.workingTitle, piece.media, piece.linkToTheme, piece.progressionFromPrev]) {
+    for (const value of [piece.workingTitle, piece.media, piece.linkToTheme, piece.progressionFromPrev, piece.plannedArc]) {
       if (value) tokens.push(value)
     }
   }
@@ -584,6 +602,13 @@ function groundingLines(locale: string, outline: CropAskOutlineContext, hay: str
     if (piece?.progressionFromPrev && !fieldShown(locale, hay, piece.progressionFromPrev)) {
       bits.push(locale === 'en' ? `progress ${shownField(locale, piece.progressionFromPrev)}` : `進度係${shownField(locale, piece.progressionFromPrev)}`)
     }
+    if (piece?.plannedArc && !fieldShown(locale, hay, piece.plannedArc)) {
+      bits.push(
+        locale === 'en'
+          ? `planned development ${shownField(locale, piece.plannedArc)}`
+          : `推進計劃係${shownField(locale, piece.plannedArc)}`,
+      )
+    }
     const labelMissing = !pieceLabelShown(locale, hay, slot)
     if (bits.length === 0 && !labelMissing) continue
     if (bits.length === 0) {
@@ -595,7 +620,7 @@ function groundingLines(locale: string, outline: CropAskOutlineContext, hay: str
   return lines
 }
 
-function useFollowsOutline(locale: string, use: string, outline: CropAskOutlineContext): boolean {
+function outlineUseFollows(locale: string, use: string, outline: CropAskOutlineContext): boolean {
   if (outline.themeTitle && !fieldShown(locale, use, outline.themeTitle)) return false
   if (outline.themeWhy && !fieldShown(locale, use, outline.themeWhy)) return false
   if (splitKeywords(outline.keywords).some((word) => !fieldShown(locale, use, word))) return false
@@ -608,19 +633,36 @@ function useFollowsOutline(locale: string, use: string, outline: CropAskOutlineC
     if (piece.media && !fieldShown(locale, use, piece.media)) return false
     if (piece.linkToTheme && !fieldShown(locale, use, piece.linkToTheme)) return false
     if (piece.progressionFromPrev && !fieldShown(locale, use, piece.progressionFromPrev)) return false
+    if (piece.plannedArc && !fieldShown(locale, use, piece.plannedArc)) return false
   }
   return true
 }
 
+/** Drops a "no saved fields" claim for a slot that already has piece text or a planned arc. */
+function dropFalseUnsavedClaims(locale: string, text: string, outline: CropAskOutlineContext): string {
+  const bySlot = new Map(outline.pieces.map((piece) => [piece.slot, piece]))
+  let next = text
+  for (const slot of [1, 2, 3, 4] as const) {
+    if (!pieceHasSavedText(bySlot.get(slot))) continue
+    if (locale === 'en') {
+      next = next.replace(new RegExp(`Piece\\s*${slot}\\s+has no saved fields\\s*[.;,]*`, 'gi'), '')
+      continue
+    }
+    const cn = PIECE_CN[slot - 1]
+    next = next.replace(new RegExp(`作品\\s*(?:${slot}|${cn})(?:無已儲存欄位|未有已存欄位)\\s*[；;，,。．.]*`, 'g'), '')
+  }
+  return next.replace(/[ \t]{2,}/g, ' ').trim()
+}
+
 /** Keeps the model's use note, then adds any saved outline field it missed. */
 function ensureOutlineGroundedUse(locale: string, modelUse: string | null, outline: CropAskOutlineContext): string | null {
-  let hay = modelUse ?? ''
+  let hay = dropFalseUnsavedClaims(locale, modelUse ?? '', outline)
   const extra = groundingLines(locale, outline, hay)
   if (extra.length > 0) hay = hay ? `${hay}\n${extra.join('。')}` : extra.join('。')
   if (locale === 'zh-Hant') hay = normalizeCantoneseText(hay)
   const text = cleanLine(hay).slice(0, USE_SECTION_MAX)
   if (text.length < SECTION_MIN) return null
-  if (blocksAnalysisText(text) || !officialOutputOk(locale, text) || !useFollowsOutline(locale, text, outline)) return null
+  if (blocksAnalysisText(text) || !officialOutputOk(locale, text) || !outlineUseFollows(locale, text, outline)) return null
   return text
 }
 
@@ -776,7 +818,7 @@ function outlineFrameClause(locale: string, outline: CropAskOutlineContext): str
   }
   const lines = [
     'Saved series outline fields follow. Include every saved value, and name all four piece labels below.',
-    'Say how the crop can be used in the work, and how each of the four pieces applies. For a piece with no saved fields, name that label and do not invent a title, medium, or course.',
+    'Say how the crop can be used in the work, and how each of the four pieces applies. Planned development is a saved field. When it is present, use that text even if the title, medium, theme link, and progress are none. When both planned development and those piece fields are saved, use both. For a piece with no saved fields, name that label and do not invent a title, medium, planned development, or course.',
     'Do not write SBA or DSE next to a number.',
     'Do not invent a theme, a piece title, a medium, or a course for any field marked none.',
     `Saved theme title: ${outline.themeTitle || 'none'}`,
@@ -788,11 +830,11 @@ function outlineFrameClause(locale: string, outline: CropAskOutlineContext): str
     const label = pieceSlotLabel(locale, slot)
     const piece = bySlot.get(slot)
     if (!piece) {
-      lines.push(`${label}: no saved fields. Do not invent a title, medium, theme link, progress, or course for this piece.`)
+      lines.push(`${label}: no saved fields. Do not invent a title, medium, theme link, progress, planned development, or course for this piece.`)
       continue
     }
     lines.push(
-      `${label}: working title ${piece.workingTitle || 'none'}; medium ${piece.media || 'none'}; theme link ${piece.linkToTheme || 'none'}; progress ${piece.progressionFromPrev || 'none'}.`,
+      `${label}: working title ${piece.workingTitle || 'none'}; medium ${piece.media || 'none'}; theme link ${piece.linkToTheme || 'none'}; progress ${piece.progressionFromPrev || 'none'}; planned development ${piece.plannedArc || 'none'}.`,
     )
   }
   return lines.join('\n')
@@ -1011,6 +1053,7 @@ function sanitizeDraft(raw: unknown): CropAskDraft | null {
     studentKey: typeof item.studentKey === 'string' ? portfolioKey(item.studentKey) : '',
     demoId,
     imageDataUrl: imageUrl(item.imageDataUrl),
+    imageClearedByUser: item.imageClearedByUser === true,
     crop,
     sections,
     modelSections,
@@ -1074,6 +1117,7 @@ function blank(meta: CropAskMeta): CropAskDraft {
     studentKey: portfolioKey(meta.studentKey),
     demoId: meta.demoId,
     imageDataUrl: null,
+    imageClearedByUser: false,
     crop: null,
     sections: null,
     modelSections: null,
@@ -1121,11 +1165,13 @@ export function withCropAskOpen(store: CropAskStore, open: boolean): CropAskStor
 export function withCropAskImage(store: CropAskStore, meta: CropAskMeta, dataUrl: string, mode: 'replace' | 'keep'): CropAskStore {
   if (!metaOk(meta) || !imageUrl(dataUrl)) return store
   const current = find(store, meta) ?? blank(meta)
+  if (mode === 'keep' && current.imageClearedByUser) return store
   if (mode === 'keep' && current.imageDataUrl === dataUrl) return store
   const next = retitle(current, meta)
   next.imageDataUrl = dataUrl
   next.failReason = null
   if (mode === 'replace') {
+    next.imageClearedByUser = false
     next.crop = null
     next.sections = null
     next.modelSections = null
@@ -1135,6 +1181,46 @@ export function withCropAskImage(store: CropAskStore, meta: CropAskMeta, dataUrl
     next.axes = referenceAxesForUnit(meta.unitId)
   }
   return upsert(store, next)
+}
+
+/** Clears the look-closely image, crop, and pending draft, and blocks a later-preview refill. */
+export function withCropAskImageCleared(store: CropAskStore, meta: CropAskMeta): CropAskStore {
+  if (!metaOk(meta)) return store
+  const current = find(store, meta) ?? blank(meta)
+  if (
+    current.imageClearedByUser &&
+    !current.imageDataUrl &&
+    !current.crop &&
+    !current.sections &&
+    !current.modelSections &&
+    !current.background &&
+    !current.speculation &&
+    !current.failReason &&
+    current.status === 'noImage'
+  ) {
+    return store
+  }
+  const next = retitle(current, meta)
+  next.imageDataUrl = null
+  next.imageClearedByUser = true
+  next.crop = null
+  next.sections = null
+  next.modelSections = null
+  next.background = null
+  next.speculation = null
+  next.failReason = null
+  next.status = 'noImage'
+  return upsert(store, next)
+}
+
+/** Visible look-closely image. A student clear blocks the later-preview refill; a stored image still wins. */
+export function cropAskShownImage(
+  draft: { imageDataUrl: string | null; imageClearedByUser?: boolean } | null,
+  reusedPreview: string | null,
+): string | null {
+  if (draft?.imageDataUrl) return draft.imageDataUrl
+  if (draft?.imageClearedByUser) return null
+  return reusedPreview
 }
 
 export function withCropAskCrop(store: CropAskStore, meta: CropAskMeta, crop: CropRect | null): CropAskStore {
