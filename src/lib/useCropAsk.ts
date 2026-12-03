@@ -8,6 +8,7 @@ import {
   withCropAskAnalysis,
   withCropAskCancel,
   withCropAskCleared,
+  withCropAskImageCleared,
   withCropAskConfirmed,
   withCropAskCrop,
   withCropAskFailure,
@@ -90,6 +91,10 @@ export function saveCropAskCrop(meta: CropAskMeta, crop: CropRect) {
 
 export function clearCropAskRegion(meta: CropAskMeta) {
   publish(withCropAskCleared(snapshot, meta))
+}
+
+export function clearCropAskImage(meta: CropAskMeta) {
+  publish(withCropAskImageCleared(snapshot, meta))
 }
 
 export function markCropAskGenerating(meta: CropAskMeta) {

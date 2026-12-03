@@ -38,10 +38,13 @@ import {
   withCropAskAnalysis,
   withCropAskCancel,
   withCropAskConfirmed,
+  cropAskShownImage,
+  withCropAskCleared,
   withCropAskCrop,
   withCropAskFailure,
   withCropAskGenerating,
   withCropAskImage,
+  withCropAskImageCleared,
   withCropAskUnconfirmed,
   withTeacherSections,
   CROP_ASK_AXES,
@@ -556,6 +559,12 @@ describe('locale and wiring', () => {
     assert.match(entry, /cropask\.title/)
     assert.match(work, /regionJpegBase64/)
     assert.equal(work.includes('drawImage(img, 0, 0'), false)
+    assert.match(work, /cropask\.clearImage/)
+    assert.match(work, /clearCropAskImage/)
+    assert.match(work, /cropAskShownImage/)
+    assert.match(work, /clearCropAskRegion/)
+    assert.match(store, /clearCropAskImage/)
+    assert.match(store, /withCropAskImageCleared/)
     assert.match(work, /cropask\.crop\.required/)
     assert.match(work, /cropask\.section\.seen/)
     assert.match(work, /cropask\.section\.meaning/)
@@ -1131,6 +1140,7 @@ const FILLED_OUTLINE: CropAskOutlineContext = {
       media: '水彩',
       linkToTheme: '窗光連繫',
       progressionFromPrev: '由素描去水彩',
+      plannedArc: '',
     },
   ],
 }
@@ -1160,7 +1170,9 @@ describe('series outline is the analysis frame', () => {
       pieces: [{ slot: 9, workingTitle: '唔收' }, { slot: 1, media: '水彩' }],
     })
     assert.equal(read.themeTitle, '窗邊靜物')
-    assert.deepEqual(read.pieces, [{ slot: 1, workingTitle: '', media: '水彩', linkToTheme: '', progressionFromPrev: '' }])
+    assert.deepEqual(read.pieces, [
+      { slot: 1, workingTitle: '', media: '水彩', linkToTheme: '', progressionFromPrev: '', plannedArc: '' },
+    ])
     assert.equal(JSON.stringify(read).includes('中四視藝入門'), false)
   })
 
@@ -1282,5 +1294,108 @@ describe('series outline is the analysis frame', () => {
     const passed = acceptCropAskModel('zh-Hant', savedDe, JSON.stringify({ seen: REGION_SEEN, meaning: MEANING, use: savedUse }))
     assert.match(passed?.use ?? '', /窗邊嘅光/)
     assert.equal(passed?.use.includes('\u7684'), false)
+  })
+
+  it('follows planned arcs when the piece-detail fields are still empty', () => {
+    let state = withPortfolio(emptyOutline(), 'arc1', '測試作品一發展')
+    state = withPortfolio(state, 'arc2', '測試作品二發展')
+    const outline = cropAskOutlineFromState(state)
+    assert.deepEqual(
+      outline.pieces.map((piece) => [piece.slot, piece.plannedArc, piece.workingTitle]),
+      [
+        [1, '測試作品一發展', ''],
+        [2, '測試作品二發展', ''],
+      ],
+    )
+    const system = cropAskSystem('zh-Hant', outline)
+    assert.match(system, /測試作品一發展/)
+    assert.match(system, /測試作品二發展/)
+    assert.equal(system.includes('作品1: no saved fields'), false)
+    assert.equal(system.includes('作品2: no saved fields'), false)
+    assert.match(system, /作品3: no saved fields/)
+    assert.match(system, /作品4: no saved fields/)
+    const grounded = acceptCropAskModel(
+      'zh-Hant',
+      outline,
+      JSON.stringify({
+        seen: REGION_SEEN,
+        meaning: MEANING,
+        use: '可以將框入面嘅光用喺作品。作品1無已儲存欄位；作品2無已儲存欄位；作品3無已儲存欄位；作品4無已儲存欄位。',
+      }),
+    )
+    assert.match(grounded?.use ?? '', /測試作品一發展/)
+    assert.match(grounded?.use ?? '', /測試作品二發展/)
+    assert.equal(grounded?.use.includes('作品1無已儲存欄位'), false)
+    assert.equal(grounded?.use.includes('作品2無已儲存欄位'), false)
+    assert.match(grounded?.use ?? '', /作品3/)
+    assert.match(grounded?.use ?? '', /作品4/)
+  })
+
+  it('keeps planned-arc text beside piece-detail fields', () => {
+    let state = withPortfolio(emptyOutline(), 'arc1', '測試作品一發展')
+    state = withPieceText(state, 1, 'workingTitle', '第一幅窗')
+    state = withPieceText(state, 1, 'media', '水彩')
+    state = withPieceText(state, 1, 'progressionFromPrev', '由素描去水彩')
+    const outline = cropAskOutlineFromState(state)
+    assert.equal(outline.pieces[0]?.plannedArc, '測試作品一發展')
+    assert.equal(outline.pieces[0]?.workingTitle, '第一幅窗')
+    assert.equal(outline.pieces[0]?.media, '水彩')
+    const system = cropAskSystem('zh-Hant', outline)
+    assert.match(system, /測試作品一發展/)
+    assert.match(system, /第一幅窗/)
+    assert.match(system, /水彩/)
+    assert.match(system, /由素描去水彩/)
+    const read = readCropAskOutline(outline)
+    assert.equal(read.pieces[0]?.plannedArc, '測試作品一發展')
+    assert.equal(read.pieces[0]?.media, '水彩')
+  })
+})
+
+describe('clear look-closely image', () => {
+  it('clears the image and blocks a later preview, while clear-crop keeps the image', () => {
+    const image = 'data:image/jpeg;base64,' + 'A'.repeat(40)
+    const preview = 'data:image/jpeg;base64,' + 'C'.repeat(40)
+    let store = withCropAskImage(emptyCropAskStore(), META, image, 'replace')
+    store = withCropAskCrop(store, META, { x: 0.2, y: 0.2, w: 0.3, h: 0.3 })
+    store = withCropAskAnalysis(store, META, SECTIONS)
+    assert.equal(store.drafts[0].imageClearedByUser, false)
+    const cropCleared = withCropAskCleared(store, META)
+    assert.equal(cropCleared.drafts[0].imageDataUrl, image)
+    assert.equal(cropCleared.drafts[0].crop, null)
+    assert.equal(cropCleared.drafts[0].sections, null)
+    assert.equal(cropCleared.drafts[0].status, 'needCrop')
+    assert.equal(cropCleared.drafts[0].imageClearedByUser, false)
+    assert.equal(cropAskShownImage(cropCleared.drafts[0], preview), image)
+
+    const cleared = withCropAskImageCleared(store, META)
+    assert.equal(cleared.drafts[0].imageDataUrl, null)
+    assert.equal(cleared.drafts[0].crop, null)
+    assert.equal(cleared.drafts[0].sections, null)
+    assert.equal(cleared.drafts[0].modelSections, null)
+    assert.equal(cleared.drafts[0].background, null)
+    assert.equal(cleared.drafts[0].speculation, null)
+    assert.equal(cleared.drafts[0].failReason, null)
+    assert.equal(cleared.drafts[0].status, 'noImage')
+    assert.equal(cleared.drafts[0].imageClearedByUser, true)
+    const reloaded = sanitizeCropAskStore(JSON.parse(JSON.stringify(cleared)))
+    assert.equal(reloaded.drafts[0].imageClearedByUser, true)
+    assert.equal(reloaded.drafts[0].imageDataUrl, null)
+    assert.equal(reloaded.drafts[0].status, 'noImage')
+    assert.equal(withCropAskImage(reloaded, META, preview, 'keep'), reloaded)
+    assert.equal(cropAskShownImage(reloaded.drafts[0], preview), null)
+    assert.equal(cropAskShownImage(null, preview), preview)
+    const replaced = withCropAskImage(reloaded, META, preview, 'replace')
+    assert.equal(replaced.drafts[0].imageClearedByUser, false)
+    assert.equal(replaced.drafts[0].imageDataUrl, preview)
+    assert.equal(replaced.drafts[0].status, 'needCrop')
+    assert.equal(cropAskShownImage(replaced.drafts[0], image), preview)
+
+    const legacy = sanitizeCropAskStore({
+      version: 1,
+      open: false,
+      drafts: [{ ...replaced.drafts[0], imageClearedByUser: undefined }],
+    })
+    assert.equal(legacy.drafts[0].imageClearedByUser, false)
+    assert.equal(legacy.drafts[0].imageDataUrl, preview)
   })
 })

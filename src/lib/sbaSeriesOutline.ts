@@ -219,6 +219,14 @@ export function pieceHasOutlineWork(state: OutlineState, slot: SlotId): boolean 
   return Object.values(state.checklist[slot]).some(Boolean)
 }
 
+const OUTLINE_BLANK_SUFFIX = /(?:（空白）|\(blank\))\s*$/i
+
+/** Hides the static blank marker once the field has text. Empty fields keep the stored label. */
+export function outlineFieldLabel(label: string, filled: boolean): string {
+  if (!filled) return label
+  return label.replace(OUTLINE_BLANK_SUFFIX, '').trim()
+}
+
 export function withPortfolio(state: OutlineState, key: PortfolioKey, value: string): OutlineState {
   if (state.portfolio[key] === value) return state
   return { ...state, portfolio: { ...state.portfolio, [key]: clip(value) } }

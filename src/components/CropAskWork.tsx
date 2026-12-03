@@ -3,6 +3,7 @@ import { useEffect, useId, useMemo, useRef, useState, type PointerEvent, type Re
 import { useT, type MessageKey } from '../i18n'
 import {
   cropAskOutlineFromState,
+  cropAskShownImage,
   displayPhase,
   existingUploadedImage,
   findCropAskDraft,
@@ -24,6 +25,7 @@ import { BRING_CHOICES, type CropSectionId, type FeldmanStepId } from '../lib/fe
 import { bringFeldmanStep } from '../lib/useFeldmanDraft'
 import {
   cancelCropAskRequest,
+  clearCropAskImage,
   clearCropAskRegion,
   commitCropAskAnalysis,
   failCropAsk,
@@ -120,10 +122,8 @@ export function CropAskWork({
     [unit.id, unit.title, grade, binding],
   )
   const draft = findCropAskDraft(store, unit.id, binding.studentId)
-  const reused = draft?.imageDataUrl
-    ? null
-    : existingUploadedImage({ previewUrl: later.previewUrl, mime: later.draft?.mime ?? null })
-  const shown = draft?.imageDataUrl ?? reused
+  const reusedPreview = existingUploadedImage({ previewUrl: later.previewUrl, mime: later.draft?.mime ?? null })
+  const shown = cropAskShownImage(draft, reusedPreview)
   const phase = displayPhase(draft ?? null, Boolean(shown))
   const statusKey = STATUS_LABEL[phase]
   const fileId = useId()
@@ -163,7 +163,7 @@ export function CropAskWork({
   }, [stream])
 
   useEffect(() => {
-    if (draft?.imageDataUrl || !reused) return
+    if (draft?.imageDataUrl || draft?.imageClearedByUser || !shown) return
     const img = imgRef.current
     if (!img) return
     const save = () => {
@@ -174,11 +174,20 @@ export function CropAskWork({
     }
     if (img.complete) save()
     else img.addEventListener('load', save, { once: true })
-  }, [draft?.imageDataUrl, reused])
+    return () => img.removeEventListener('load', save)
+  }, [draft?.imageDataUrl, draft?.imageClearedByUser, shown])
 
   function stopCamera() {
     stream?.getTracks().forEach((track) => track.stop())
     setStream(null)
+  }
+
+  function clearShownImage() {
+    if (fileRef.current) fileRef.current.value = ''
+    stopCamera()
+    setDrag(null)
+    setNote(null)
+    clearCropAskImage(metaRef.current)
   }
 
   async function openCamera() {
@@ -399,6 +408,17 @@ export function CropAskWork({
           <Camera className="mr-1 inline h-4 w-4" aria-hidden />
           {t('cropask.camera')}
         </button>
+        {shown ? (
+          <button
+            type="button"
+            data-testid="crop-ask-clear-image"
+            className={OUTLINE}
+            disabled={!shown || phase === 'generating'}
+            onClick={clearShownImage}
+          >
+            {t('cropask.clearImage')}
+          </button>
+        ) : null}
       </div>
 
       {shown ? (

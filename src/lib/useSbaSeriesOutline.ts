@@ -62,6 +62,7 @@ export function useSbaSeriesOutlineSnapshot(): OutlineState {
 
 export function useSbaSeriesOutline() {
   const [state, setState] = useState<OutlineState>(() => loadSbaSeriesOutline())
+  const [saved, setSaved] = useState(false)
   const ref = useRef(state)
 
   const commit = useCallback((next: OutlineState) => {
@@ -69,7 +70,17 @@ export function useSbaSeriesOutline() {
     ref.current = next
     saveSbaSeriesOutline(next)
     setState(next)
+    setSaved(false)
   }, [])
+
+  const markSaved = useCallback(() => {
+    setSaved(true)
+  }, [])
+
+  const flushSave = useCallback(() => {
+    saveSbaSeriesOutline(ref.current)
+    markSaved()
+  }, [markSaved])
 
   const setPortfolio = useCallback(
     (key: PortfolioKey, value: string) => commit(withPortfolio(ref.current, key, value)),
@@ -99,6 +110,7 @@ export function useSbaSeriesOutline() {
 
   return {
     state,
+    saved,
     setPortfolio,
     setPieceText,
     setPieceType,
@@ -106,5 +118,7 @@ export function useSbaSeriesOutline() {
     setRwb,
     toggleCheck,
     replace,
+    flushSave,
+    markSaved,
   }
 }
