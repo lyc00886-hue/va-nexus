@@ -404,7 +404,7 @@ describe('crop ask route', { concurrency: false }, () => {
     assert.equal('meaning' in unparsedBody, false)
   })
 
-  it('uses a filled outline in the main analysis and refuses a unit-only use section', async () => {
+  it('uses a filled outline in the main analysis even when the model misses saved fields', async () => {
     process.env.GEMINI_API_KEY = 'test-key'
     let system = ''
     setCropAskGeneratorForTests(async (input) => {
@@ -447,10 +447,11 @@ describe('crop ask route', { concurrency: false }, () => {
     setCropAskGeneratorForTests(async () =>
       JSON.stringify({
         ...SECTIONS,
-        use: '對齊中四視藝入門：課程同 SBA 作品集，課室靜物觀察。',
+        seen: '框入面見到青绿色嘅圓形同較深嘅影子。',
+        use: '作品 1 可以試吓光，但未抄齊欄位。',
       }),
     )
-    const ignored = await handleCropAsk(
+    const partial = await handleCropAsk(
       request({
         mime: 'image/jpeg',
         imageBase64: JPEG,
@@ -459,9 +460,32 @@ describe('crop ask route', { concurrency: false }, () => {
         outline: FILLED_OUTLINE,
       }),
     )
-    assert.equal(ignored.status, 502)
-    const ignoredBody = (await ignored.json()) as Record<string, unknown>
-    assert.deepEqual(ignoredBody, { ok: false, reason: 'failed' })
-    assert.equal('seen' in ignoredBody, false)
+    assert.equal(partial.status, 200)
+    const partialBody = (await partial.json()) as Record<string, string>
+    assert.equal(partialBody.seen.includes('\u7EFF'), false)
+    assert.match(partialBody.seen, /青\u7DA0色/)
+    assert.match(partialBody.use, /窗邊靜物/)
+    assert.match(partialBody.use, /水彩/)
+    assert.match(partialBody.use, /由素描去水彩/)
+    assert.match(partialBody.use, /作品2/)
+    assert.equal(partialBody.use.includes('正式成績'), false)
+    assert.equal(partialBody.seen.includes('中四視藝入門'), false)
+
+    setCropAskGeneratorForTests(async () =>
+      JSON.stringify({
+        ...SECTIONS,
+        seen: '框入面見到青绿色嘅圓形同較深嘅影子。',
+        use: '模型亂寫一個海洋課程同作品2。',
+      }),
+    )
+    const emptyOutline = await handleCropAsk(
+      request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: '中四視藝入門：課程同 SBA 作品集' }),
+    )
+    assert.equal(emptyOutline.status, 200)
+    const emptyBody = (await emptyOutline.json()) as Record<string, string>
+    assert.equal(emptyBody.use, EMPTY_USE['zh-Hant'])
+    assert.equal(emptyBody.seen.includes('\u7EFF'), false)
+    assert.match(emptyBody.seen, /\u7DA0/)
+    assert.equal(emptyBody.use.includes('海洋'), false)
   })
 })

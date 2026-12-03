@@ -1196,7 +1196,13 @@ describe('series outline is the analysis frame', () => {
         use: '對齊中四視藝入門：課程同 SBA 作品集，課室靜物觀察。',
       }),
     )
-    assert.equal(unitOnly, null)
+    assert.equal(unitOnly?.seen, REGION_SEEN)
+    assert.match(unitOnly?.use ?? '', /窗邊靜物/)
+    assert.match(unitOnly?.use ?? '', /水彩/)
+    assert.match(unitOnly?.use ?? '', /作品1/)
+    assert.match(unitOnly?.use ?? '', /作品2/)
+    assert.match(unitOnly?.use ?? '', /作品4/)
+    assert.equal(unitOnly?.use.includes('正式成績'), false)
     const invented = acceptCropAskModel(
       'zh-Hant',
       NO_OUTLINE,
@@ -1228,13 +1234,53 @@ describe('series outline is the analysis frame', () => {
       NO_OUTLINE,
       JSON.stringify({ seen: '框入面見到的影子同形狀仍然清楚。', meaning: MEANING, use: 'ignored here' }),
     )
-    assert.equal(written, null)
+    assert.equal(written?.seen.includes('\u7684'), false)
+    assert.match(written?.seen ?? '', /嘅影子/)
+    assert.equal(written?.use, CROP_ASK_EMPTY_USE['zh-Hant'])
+    const green = acceptCropAskModel(
+      'zh-Hant',
+      NO_OUTLINE,
+      JSON.stringify({ seen: '框入面見到青绿色嘅圓形同較深嘅影子。', meaning: MEANING, use: '模型亂寫主題。' }),
+    )
+    assert.match(green?.seen ?? '', /\u7DA0/)
+    assert.equal(green?.seen.includes('\u7EFF'), false)
+    assert.equal(green?.use, CROP_ASK_EMPTY_USE['zh-Hant'])
+    assert.equal(green?.use.includes('海洋'), false)
+    const spaced = acceptCropAskModel(
+      'zh-Hant',
+      FILLED_OUTLINE,
+      JSON.stringify({
+        seen: '框入面見到青绿色嘅圓形同影子。',
+        meaning: MEANING,
+        use: '作品 1、作品 2、作品三同作品 4 可以試吓呢個光。',
+      }),
+    )
+    assert.match(spaced?.seen ?? '', /青\u7DA0色/)
+    assert.equal(spaced?.seen.includes('\u7EFF'), false)
+    assert.match(spaced?.use ?? '', /窗邊靜物/)
+    assert.match(spaced?.use ?? '', /水彩/)
+    assert.match(spaced?.use ?? '', /由素描去水彩/)
+    assert.match(spaced?.use ?? '', /作品1|作品 1/)
+    const leaked = acceptCropAskModel(
+      'zh-Hant',
+      FILLED_OUTLINE,
+      JSON.stringify({
+        seen: REGION_SEEN,
+        meaning: MEANING,
+        use: '呢段寫咗正式成績，所以唔可以照用。',
+      }),
+    )
+    assert.match(leaked?.use ?? '', /窗邊靜物/)
+    assert.equal(leaked?.use.includes('正式成績'), false)
+    assert.equal(readModelSpeculation(JSON.stringify({ speculation: '框入面係青绿色嘅圓形同深色影子。' }), 'zh-Hant')?.includes('\u7EFF'), false)
+    assert.match(readModelSpeculation(JSON.stringify({ speculation: '框入面係青绿色嘅圓形同深色影子。' }), 'zh-Hant') ?? '', /\u7DA0/)
     const savedDe = {
       ...FILLED_OUTLINE,
       themeTitle: '窗邊的光',
     }
     const savedUse = FILLED_USE.replaceAll('窗邊靜物', '窗邊的光')
     const passed = acceptCropAskModel('zh-Hant', savedDe, JSON.stringify({ seen: REGION_SEEN, meaning: MEANING, use: savedUse }))
-    assert.equal(passed?.use.includes('窗邊的光'), true)
+    assert.match(passed?.use ?? '', /窗邊嘅光/)
+    assert.equal(passed?.use.includes('\u7684'), false)
   })
 })

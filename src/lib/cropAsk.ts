@@ -126,6 +126,7 @@ const GRADE_SET = new Set<string>(CROP_ASK_GRADES)
 const DEMO_SET = new Set<string>(CROP_ASK_DEMOS)
 const SECTION_MIN = 4
 const SECTION_MAX = 500
+const USE_SECTION_MAX = 4000
 const SPECULATION_MIN = 8
 const SPECULATION_MAX = 500
 const DATA_URL_MAX = 900_000
@@ -308,9 +309,108 @@ export function cleanSectionText(value: unknown): string | null {
 
 const OUTLINE_FIELD_MAX = 240
 
-/** New official zh-Hant output. Saved outline tokens are removed before this scan. */
-const NEW_ZH_HANT_FORBIDDEN =
-  /[\u7684\u628A\u5572\u4F86\u6765\u771E\u54EA\u754C\u5487\u5609\u5649\u564F\u55EC\u5618\u95D8\u5728\u5427\u55F0\u95DE\u647B]/
+/**
+ * Simplified characters and written forms that must not appear in new zh-Hant analysis.
+ * Each source character is rewritten before the text is shown.
+ */
+const REPLACEMENTS: ReadonlyArray<readonly [string, string]> = [
+  ['\u7EFF', '\u7DA0'],
+  ['\u7EA2', '\u7D05'],
+  ['\u84DD', '\u85CD'],
+  ['\u9EC4', '\u9EC3'],
+  ['\u989C', '\u984F'],
+  ['\u753B', '\u756B'],
+  ['\u7EBF', '\u7DDA'],
+  ['\u6784', '\u69CB'],
+  ['\u56FE', '\u5716'],
+  ['\u5BF9', '\u5C0D'],
+  ['\u5C42', '\u5C64'],
+  ['\u8D28', '\u8CEA'],
+  ['\u7EC6', '\u7D30'],
+  ['\u8282', '\u7BC0'],
+  ['\u89C2', '\u89C0'],
+  ['\u827A', '\u85DD'],
+  ['\u672F', '\u8853'],
+  ['\u521B', '\u5275'],
+  ['\u73B0', '\u73FE'],
+  ['\u70B9', '\u9EDE'],
+  ['\u8FB9', '\u908A'],
+  ['\u9634', '\u9670'],
+  ['\u8C03', '\u8ABF'],
+  ['\u5757', '\u584A'],
+  ['\u7B14', '\u7B46'],
+  ['\u89E6', '\u89F8'],
+  ['\u89C6', '\u8996'],
+  ['\u89C9', '\u89BA'],
+  ['\u5B9E', '\u5BE6'],
+  ['\u56FD', '\u570B'],
+  ['\u95E8', '\u9580'],
+  ['\u957F', '\u9577'],
+  ['\u8FD9', '\u9019'],
+  ['\u4E2A', '\u500B'],
+  ['\u8FD8', '\u9084'],
+  ['\u8FC7', '\u904E'],
+  ['\u65F6', '\u6642'],
+  ['\u95F4', '\u9593'],
+  ['\u4E3A', '\u70BA'],
+  ['\u4E0E', '\u8207'],
+  ['\u4ECE', '\u5F9E'],
+  ['\u4F1A', '\u6703'],
+  ['\u8BF4', '\u8AAA'],
+  ['\u8BA9', '\u8B93'],
+  ['\u7ED9', '\u7D66'],
+  ['\u65E0', '\u7121'],
+  ['\u4E1C', '\u6771'],
+  ['\u534E', '\u83EF'],
+  ['\u4E3D', '\u9E97'],
+  ['\u4F53', '\u9AD4'],
+  ['\u98CE', '\u98A8'],
+  ['\u6C14', '\u6C23'],
+  ['\u4E91', '\u96F2'],
+  ['\u7535', '\u96FB'],
+  ['\u673A', '\u6A5F'],
+  ['\u5F00', '\u958B'],
+  ['\u5173', '\u95DC'],
+  ['\u4E66', '\u66F8'],
+  ['\u5199', '\u5BEB'],
+  ['\u5E08', '\u5E2B'],
+  ['\u5B66', '\u5B78'],
+  ['\u4E60', '\u7FD2'],
+  ['\u9898', '\u984C'],
+  ['\u95EE', '\u554F'],
+  ['\u540E', '\u5F8C'],
+  ['\u7684', '\u5605'],
+  ['\u5728', '\u55BA'],
+  ['\u628A', '\u5C07'],
+  ['\u4F86', '\u53BB'],
+  ['\u6765', '\u53BB'],
+  ['\u54EA', '\u908A'],
+  ['\u5427', '\u5566'],
+  ['\u771E', '\u771F'],
+  ['\u5649', '\u5481'],
+  ['\u55F0', '\u5462'],
+  ['\u5572', ''],
+  ['\u754C', ''],
+  ['\u5487', ''],
+  ['\u5609', ''],
+  ['\u95D8', ''],
+  ['\u5618', ''],
+  ['\u55EC', ''],
+  ['\u564F', ''],
+  ['\u95DE', ''],
+  ['\u647B', ''],
+]
+
+const NEW_ZH_HANT_FORBIDDEN = new RegExp(`[${REPLACEMENTS.map(([from]) => from).join('')}]`)
+
+/** Rewrites simplified characters and written forms before a zh-Hant analysis is shown. */
+export function normalizeCantoneseText(value: string): string {
+  let text = value
+  for (const [from, to] of REPLACEMENTS) {
+    if (text.includes(from)) text = text.split(from).join(to)
+  }
+  return text
+}
 
 function clipOutlineField(value: string): string {
   return cleanLine(value).slice(0, OUTLINE_FIELD_MAX)
@@ -411,17 +511,117 @@ export function outlineQuoteTokens(locale: string, outline: CropAskOutlineContex
   return tokens
 }
 
-function quotesOutline(locale: string, use: string, outline: CropAskOutlineContext): boolean {
-  return outlineQuoteTokens(locale, outline).every((token) => use.includes(token))
+function compactText(value: string): string {
+  return value.replace(/\s+/g, '')
 }
 
-function officialOutputOk(locale: string, text: string, outline: CropAskOutlineContext): boolean {
+function shownField(locale: string, value: string): string {
+  return locale === 'zh-Hant' ? normalizeCantoneseText(value) : value
+}
+
+function fieldShown(locale: string, hay: string, token: string): boolean {
+  const needle = compactText(shownField(locale, token))
+  if (!needle) return true
+  return compactText(shownField(locale, hay)).includes(needle)
+}
+
+const PIECE_CN = ['一', '二', '三', '四'] as const
+
+function pieceLabelShown(locale: string, hay: string, slot: 1 | 2 | 3 | 4): boolean {
+  if (locale === 'en') return new RegExp(`\\bPiece\\s*${slot}\\b`, 'i').test(hay)
+  const flat = compactText(hay)
+  return flat.includes(`作品${slot}`) || flat.includes(`作品${PIECE_CN[slot - 1]}`)
+}
+
+function splitKeywords(value: string): string[] {
+  return value
+    .split(/[,，、/]+/)
+    .map((part) => part.trim())
+    .filter(Boolean)
+}
+
+function officialOutputOk(locale: string, text: string): boolean {
   if (locale !== 'zh-Hant') return true
-  let rest = text
-  for (const token of outlineQuoteTokens(locale, outline)) {
-    if (token) rest = rest.split(token).join('')
+  return !NEW_ZH_HANT_FORBIDDEN.test(text)
+}
+
+function officialSection(locale: string, value: unknown, max: number): string | null {
+  if (typeof value !== 'string') return null
+  const prepared = locale === 'zh-Hant' ? normalizeCantoneseText(value) : value
+  const text = cleanLine(prepared).slice(0, max)
+  if (text.length < SECTION_MIN) return null
+  if (blocksAnalysisText(text) || !officialOutputOk(locale, text)) return null
+  return text
+}
+
+function groundingLines(locale: string, outline: CropAskOutlineContext, hay: string): string[] {
+  const lines: string[] = []
+  if (outline.themeTitle && !fieldShown(locale, hay, outline.themeTitle)) {
+    const theme = shownField(locale, outline.themeTitle)
+    lines.push(locale === 'en' ? `Saved theme: ${theme}` : `已存主題：${theme}`)
   }
-  return !NEW_ZH_HANT_FORBIDDEN.test(rest)
+  if (outline.themeWhy && !fieldShown(locale, hay, outline.themeWhy)) {
+    const why = shownField(locale, outline.themeWhy)
+    lines.push(locale === 'en' ? `Saved reason: ${why}` : `已存原因：${why}`)
+  }
+  for (const word of splitKeywords(outline.keywords)) {
+    if (fieldShown(locale, hay, word)) continue
+    const keyword = shownField(locale, word)
+    lines.push(locale === 'en' ? `Keyword: ${keyword}` : `關鍵字：${keyword}`)
+  }
+  const bySlot = new Map(outline.pieces.map((piece) => [piece.slot, piece]))
+  for (const slot of [1, 2, 3, 4] as const) {
+    const label = pieceSlotLabel(locale, slot)
+    const piece = bySlot.get(slot)
+    const bits: string[] = []
+    if (piece?.workingTitle && !fieldShown(locale, hay, piece.workingTitle)) bits.push(shownField(locale, piece.workingTitle))
+    if (piece?.media && !fieldShown(locale, hay, piece.media)) {
+      bits.push(locale === 'en' ? `medium ${shownField(locale, piece.media)}` : `媒介係${shownField(locale, piece.media)}`)
+    }
+    if (piece?.linkToTheme && !fieldShown(locale, hay, piece.linkToTheme)) {
+      bits.push(locale === 'en' ? `theme link ${shownField(locale, piece.linkToTheme)}` : `主題連繫係${shownField(locale, piece.linkToTheme)}`)
+    }
+    if (piece?.progressionFromPrev && !fieldShown(locale, hay, piece.progressionFromPrev)) {
+      bits.push(locale === 'en' ? `progress ${shownField(locale, piece.progressionFromPrev)}` : `進度係${shownField(locale, piece.progressionFromPrev)}`)
+    }
+    const labelMissing = !pieceLabelShown(locale, hay, slot)
+    if (bits.length === 0 && !labelMissing) continue
+    if (bits.length === 0) {
+      lines.push(locale === 'en' ? `${label} has no saved fields` : `${label}未有已存欄位`)
+      continue
+    }
+    lines.push(locale === 'en' ? `${label}: ${bits.join('; ')}` : `${label}：${bits.join('，')}`)
+  }
+  return lines
+}
+
+function useFollowsOutline(locale: string, use: string, outline: CropAskOutlineContext): boolean {
+  if (outline.themeTitle && !fieldShown(locale, use, outline.themeTitle)) return false
+  if (outline.themeWhy && !fieldShown(locale, use, outline.themeWhy)) return false
+  if (splitKeywords(outline.keywords).some((word) => !fieldShown(locale, use, word))) return false
+  if (!cropAskOutlineFollowable(outline)) return true
+  for (const slot of [1, 2, 3, 4] as const) {
+    if (!pieceLabelShown(locale, use, slot)) return false
+  }
+  for (const piece of outline.pieces) {
+    if (piece.workingTitle && !fieldShown(locale, use, piece.workingTitle)) return false
+    if (piece.media && !fieldShown(locale, use, piece.media)) return false
+    if (piece.linkToTheme && !fieldShown(locale, use, piece.linkToTheme)) return false
+    if (piece.progressionFromPrev && !fieldShown(locale, use, piece.progressionFromPrev)) return false
+  }
+  return true
+}
+
+/** Keeps the model's use note, then adds any saved outline field it missed. */
+function ensureOutlineGroundedUse(locale: string, modelUse: string | null, outline: CropAskOutlineContext): string | null {
+  let hay = modelUse ?? ''
+  const extra = groundingLines(locale, outline, hay)
+  if (extra.length > 0) hay = hay ? `${hay}\n${extra.join('。')}` : extra.join('。')
+  if (locale === 'zh-Hant') hay = normalizeCantoneseText(hay)
+  const text = cleanLine(hay).slice(0, USE_SECTION_MAX)
+  if (text.length < SECTION_MIN) return null
+  if (blocksAnalysisText(text) || !officialOutputOk(locale, text) || !useFollowsOutline(locale, text, outline)) return null
+  return text
 }
 
 export function parseCropAskSections(raw: unknown): CropAskSections | null {
@@ -458,19 +658,19 @@ export function parseCropAskModelText(raw: string): CropAskSections | null {
 /**
  * Settles the three sections against the saved outline.
  * An empty outline keeps seen and meaning, and forces the empty-state sentence into use.
- * A filled outline keeps use only when it repeats the saved fields.
+ * A filled outline keeps the model's note and fills in any saved field it missed.
  */
 export function acceptCropAskModel(locale: string, outline: CropAskOutlineContext, raw: string): CropAskSections | null {
   const record = parseModelRecord(raw)
   if (!record) return null
   if ('band' in record || 'score' in record || 'grade' in record) return null
-  const seen = cleanSectionText(record.seen)
-  const meaning = cleanSectionText(record.meaning)
+  const seen = officialSection(locale, record.seen, SECTION_MAX)
+  const meaning = officialSection(locale, record.meaning, SECTION_MAX)
   if (!seen || !meaning) return null
-  if (!officialOutputOk(locale, seen, outline) || !officialOutputOk(locale, meaning, outline)) return null
   if (!cropAskOutlineFollowable(outline)) return { seen, meaning, use: emptyUseSentence(locale) }
-  const use = cleanSectionText(record.use)
-  if (!use || !quotesOutline(locale, use, outline) || !officialOutputOk(locale, use, outline)) return null
+  const modelUse = officialSection(locale, record.use, USE_SECTION_MAX)
+  const use = ensureOutlineGroundedUse(locale, modelUse, outline)
+  if (!use) return null
   return { seen, meaning, use }
 }
 
@@ -489,10 +689,15 @@ export function speculationForStatus(status: CropAskBackgroundStatus | null, val
   return cleanSpeculation(value)
 }
 
-export function readModelSpeculation(raw: string): string | null {
+export function readModelSpeculation(raw: string, locale?: string): string | null {
   const record = parseModelRecord(raw)
   if (!record) return null
-  return cleanSpeculation(record.speculation)
+  const value = record.speculation
+  const prepared = locale === 'zh-Hant' && typeof value === 'string' ? normalizeCantoneseText(value) : value
+  const text = cleanSpeculation(prepared)
+  if (!text) return null
+  if (locale === 'zh-Hant' && !officialOutputOk(locale, text)) return null
+  return text
 }
 
 export function speculationDisplay(background: CropAskBackgroundStatus | null, speculation: string | null): SpeculationDisplay {
@@ -526,7 +731,7 @@ export function understoodBringText(input: {
 
 export function teacherSectionText(value: unknown): string | null {
   if (typeof value !== 'string') return null
-  const text = cleanLine(value).slice(0, SECTION_MAX)
+  const text = cleanLine(value).slice(0, USE_SECTION_MAX)
   if (!text) return null
   return text
 }
@@ -570,8 +775,9 @@ function outlineFrameClause(locale: string, outline: CropAskOutlineContext): str
     ].join('\n')
   }
   const lines = [
-    'Saved series outline fields follow. The use section must include every saved value verbatim, and must name all four SBA piece labels below.',
-    'Say how the crop can be used in the work, and how each of the four SBA pieces applies. For a piece with no saved fields, name the label and do not invent a title, medium, or course.',
+    'Saved series outline fields follow. Include every saved value, and name all four piece labels below.',
+    'Say how the crop can be used in the work, and how each of the four pieces applies. For a piece with no saved fields, name that label and do not invent a title, medium, or course.',
+    'Do not write SBA or DSE next to a number.',
     'Do not invent a theme, a piece title, a medium, or a course for any field marked none.',
     `Saved theme title: ${outline.themeTitle || 'none'}`,
     `Saved theme reason: ${outline.themeWhy || 'none'}`,
@@ -598,7 +804,7 @@ export function cropAskSystem(locale: string, outline: CropAskOutlineContext, ba
       ? 'English'
       : locale === 'zh-Hans'
         ? 'Simplified Chinese'
-        : 'Traditional Chinese (Hong Kong), in typography-clean Cantonese'
+        : 'Traditional Chinese (Hong Kong), in typography-clean Cantonese. Use Hong Kong Traditional characters such as \u7DA0, never the simplified form \u7EFF. Write clean Cantonese: use \u5605, \u55BA, \u53BB, and \u5C07. Do not use \u7684, \u5728, \u4F86, \u6765, \u628A, \u54EA, or \u5427.'
   const unconfirmed = background != null && background.status !== 'found'
   const reply = unconfirmed
     ? 'Reply with JSON only: {"seen":"...","meaning":"...","use":"...","speculation":"..."}'

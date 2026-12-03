@@ -249,7 +249,7 @@ export async function handleCropAsk(request: Request): Promise<Response> {
   if (!text) return failed(502)
   const sections = acceptCropAskModel(page.locale, page.outline, text)
   if (!sections) return failed(502)
-  const speculation = lookup.status === 'found' ? null : readModelSpeculation(text)
+  const speculation = lookup.status === 'found' ? null : readModelSpeculation(text, page.locale)
   return json(200, {
     ok: true,
     seen: sections.seen,
