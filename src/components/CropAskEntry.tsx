@@ -1,6 +1,6 @@
 import { contentJson } from '../i18n/content'
 import { useT } from '../i18n'
-import { cropAskGradeLabel, type CropAskGrade } from '../lib/cropAsk'
+import { cropAskGradeLabel, cropAskOutlineFollowable, cropAskOutlineFromState, type CropAskGrade } from '../lib/cropAsk'
 import { sbaAdviceFromOutline } from '../lib/sbaAdvice'
 import type { SlotId } from '../lib/sbaArtworkSlots'
 import { useSbaSeriesOutlineSnapshot } from '../lib/useSbaSeriesOutline'
@@ -65,10 +65,15 @@ export function CropAskEntry({
   onOpenWriting?: () => void
 }) {
   const { t } = useT()
+  const outline = useSbaSeriesOutlineSnapshot()
+  const followable = cropAskOutlineFollowable(cropAskOutlineFromState(outline))
+  const advice = sbaAdviceFromOutline(outline, pieceShortNames())
+  const themeTitle = advice.kind === 'ready' ? advice.themeTitle : ''
   return (
     <section
       data-crop-ask-entry
       data-crop-ask-unit={unit.id}
+      data-crop-ask-outline={followable ? 'ready' : 'empty'}
       data-soft-motion="off"
       className="mt-4 rounded-3xl border-2 border-[#0D9488] bg-white p-4"
     >
@@ -85,14 +90,20 @@ export function CropAskEntry({
         ) : null}
       </div>
       <p className="mt-2 text-sm leading-relaxed text-slate-700">{t('cropask.intro')}</p>
-      <div className="mt-3 flex flex-wrap items-center gap-2 text-sm text-slate-800">
-        <span className={CHIP}>{t('cropask.unitLabel')}</span>
-        <span className="font-semibold">{unit.title}</span>
-      </div>
+      {followable ? (
+        <div data-testid="cropask-outline-context" className="mt-3 flex flex-wrap items-center gap-2 text-sm text-slate-800">
+          <span className={CHIP}>{t('portfolio.section.outline')}</span>
+          {themeTitle ? <span className="font-semibold">{t('cropask.sbaAdvice.theme', { themeTitle })}</span> : null}
+          <span>{t('cropask.entry.fromOutline')}</span>
+        </div>
+      ) : (
+        <p data-testid="cropask-outline-context" className="mt-3 text-sm leading-relaxed text-slate-800">
+          {t('cropask.sbaAdvice.empty')}
+        </p>
+      )}
       <div className="mt-2 flex flex-wrap items-center gap-2 text-sm text-slate-700">
         <span className={CHIP}>{t('cropask.gradeLabel')}</span>
         <span className="rounded-full bg-[#0D9488] px-2 py-0.5 text-xs font-semibold text-white">{t(cropAskGradeLabel(grade))}</span>
-        <span>{t('cropask.entry.fromUnit')}</span>
       </div>
       <CropAskSbaAdvice />
       <CropAskWork grade={grade} unit={unit} onOpenWriting={onOpenWriting} />

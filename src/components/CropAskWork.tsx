@@ -2,6 +2,7 @@ import { Camera, Upload } from 'lucide-react'
 import { useEffect, useId, useMemo, useRef, useState, type PointerEvent, type ReactNode } from 'react'
 import { useT, type MessageKey } from '../i18n'
 import {
+  cropAskOutlineFromState,
   displayPhase,
   existingUploadedImage,
   findCropAskDraft,
@@ -18,6 +19,7 @@ import {
   type CropRect,
 } from '../lib/cropAsk'
 import { captureFrameDataUrl, fileToDataUrl, fullJpegBase64, regionJpegBase64, resizeImageToDataUrl } from '../lib/cropAskImage'
+import { loadSbaSeriesOutline } from '../lib/sbaSeriesOutline'
 import { BRING_CHOICES, type CropSectionId, type FeldmanStepId } from '../lib/feldmanDraft'
 import { bringFeldmanStep } from '../lib/useFeldmanDraft'
 import {
@@ -244,7 +246,7 @@ export function CropAskWork({
     abortRef.current = controller
     const result = await postCropAsk({
       locale,
-      unitTitle: current.unitTitle,
+      outline: cropAskOutlineFromState(loadSbaSeriesOutline()),
       imageBase64: bytes,
       sourceImageBase64: source ?? undefined,
       signal: controller.signal,
@@ -475,16 +477,16 @@ export function CropAskWork({
             extra={canBring(phase) ? <BringInto section="seen" text={draft.sections.seen} /> : null}
           />
           <UnderstoodSection
-            title={t('cropask.section.understood')}
-            body={draft.sections.understood}
+            title={t('cropask.section.meaning')}
+            body={draft.sections.meaning}
             background={draft.background}
             speculation={draft.speculation}
             extra={
               canBring(phase) ? (
                 <BringInto
-                  section="understood"
+                  section="meaning"
                   text={understoodBringText({
-                    understood: draft.sections.understood,
+                    meaning: draft.sections.meaning,
                     background: draft.background,
                     speculation: draft.speculation,
                     note: t('cropask.speculation.note'),
@@ -495,9 +497,9 @@ export function CropAskWork({
             }
           />
           <Section
-            title={t('cropask.section.evidence')}
-            body={draft.sections.evidence}
-            extra={canBring(phase) ? <BringInto section="evidence" text={draft.sections.evidence} /> : null}
+            title={t('cropask.section.use')}
+            body={draft.sections.use}
+            extra={canBring(phase) ? <BringInto section="use" text={draft.sections.use} /> : null}
           />
           {onOpenWriting ? (
             <button type="button" data-testid="crop-to-writing" className={OUTLINE} onClick={onOpenWriting}>
@@ -593,7 +595,7 @@ function UnderstoodSection({
           : null
   return (
     <section
-      data-testid="crop-ask-understood"
+      data-testid="crop-ask-meaning"
       data-background={background ?? 'none'}
       className={
         pale

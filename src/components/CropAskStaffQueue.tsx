@@ -60,8 +60,8 @@ export function CropAskStaffQueue() {
   const [openId, setOpenId] = useState<string | null>(null)
   const [editing, setEditing] = useState(false)
   const [seen, setSeen] = useState('')
-  const [understood, setUnderstood] = useState('')
-  const [evidence, setEvidence] = useState('')
+  const [meaning, setMeaning] = useState('')
+  const [useText, setUseText] = useState('')
   const [regionOnly, setRegionOnly] = useState(false)
   const demo = !hasReal && staffUsesDemo(roster.students, rows)
   const noNames = !hasReal && staffNeedsNames(roster.students, rows)
@@ -72,8 +72,8 @@ export function CropAskStaffQueue() {
     setEditing(false)
     setRegionOnly(false)
     setSeen(row.sections.seen)
-    setUnderstood(row.sections.understood)
-    setEvidence(row.sections.evidence)
+    setMeaning(row.sections.meaning)
+    setUseText(row.sections.use)
   }
 
   return (
@@ -112,8 +112,6 @@ export function CropAskStaffQueue() {
               </div>
               <div className="mt-2 flex flex-wrap items-center gap-2 text-sm">
                 <span className="rounded-full border border-[#0D9488] px-2 py-0.5 text-xs font-semibold text-[#0D9488]">{t(cropAskGradeLabel(row.grade))}</span>
-                <span className="rounded-full bg-[#0D9488] px-2 py-0.5 text-xs font-semibold text-white">{t('cropask.unitLabel')}</span>
-                <span className="font-semibold text-slate-900">{row.unitTitle}</span>
                 <span className="rounded-full bg-[#FFF4D6] px-2 py-0.5 text-xs font-semibold text-amber-950">{t(STATUS_LABEL[row.status])}</span>
               </div>
               {row.status === 'confirmed' && !expanded ? (
@@ -159,15 +157,15 @@ export function CropAskStaffQueue() {
                   {editing ? (
                     <div className="space-y-3">
                       <Field label={t('cropask.section.seen')} hint={t('cropask.section.seenHint')} value={seen} onChange={setSeen} />
-                      <Field label={t('cropask.section.understood')} hint={t('cropask.section.understoodHint')} value={understood} onChange={setUnderstood} />
-                      <Field label={t('cropask.section.evidence')} hint={t('cropask.section.evidenceHint')} value={evidence} onChange={setEvidence} />
+                      <Field label={t('cropask.section.meaning')} hint={t('cropask.section.meaningHint')} value={meaning} onChange={setMeaning} />
+                      <Field label={t('cropask.section.use')} hint={t('cropask.section.useHint')} value={useText} onChange={setUseText} />
                       <div className="flex flex-wrap gap-2">
                         <button
                           type="button"
                           className="rounded-full bg-[#0D9488] px-4 py-2 text-sm font-semibold text-white disabled:opacity-40"
-                          disabled={!seen.trim() || !understood.trim() || !evidence.trim()}
+                          disabled={!seen.trim() || !meaning.trim() || !useText.trim()}
                           onClick={() => {
-                            saveCropAskTeacherEdit(row.id, { seen, understood, evidence })
+                            saveCropAskTeacherEdit(row.id, { seen, meaning, use: useText })
                             setEditing(false)
                           }}
                         >
@@ -178,8 +176,8 @@ export function CropAskStaffQueue() {
                           className="rounded-full border border-[#0D9488] bg-white px-4 py-2 text-sm font-semibold text-[#0D9488]"
                           onClick={() => {
                             setSeen(row.sections.seen)
-                            setUnderstood(row.sections.understood)
-                            setEvidence(row.sections.evidence)
+                            setMeaning(row.sections.meaning)
+                            setUseText(row.sections.use)
                             setEditing(false)
                           }}
                         >
@@ -191,8 +189,8 @@ export function CropAskStaffQueue() {
                     <div className="space-y-3">
                       <ReadSection title={t('cropask.section.seen')} body={row.sections.seen} />
                       <ReadSection
-                        title={t('cropask.section.understood')}
-                        body={row.sections.understood}
+                        title={t('cropask.section.meaning')}
+                        body={row.sections.meaning}
                         note={
                           row.background === 'found'
                             ? t('cropask.background.foundNote')
@@ -211,7 +209,7 @@ export function CropAskStaffQueue() {
                           />
                         }
                       />
-                      <ReadSection title={t('cropask.section.evidence')} body={row.sections.evidence} />
+                      <ReadSection title={t('cropask.section.use')} body={row.sections.use} />
                       <div>
                         <p className="text-sm font-semibold text-slate-800">{t('cropask.axisHint')}</p>
                         <ul className="mt-2 flex flex-wrap gap-2">
@@ -228,8 +226,8 @@ export function CropAskStaffQueue() {
                           className="rounded-full border border-[#0D9488] bg-white px-4 py-2 text-sm font-semibold text-[#0D9488]"
                           onClick={() => {
                             setSeen(row.sections.seen)
-                            setUnderstood(row.sections.understood)
-                            setEvidence(row.sections.evidence)
+                            setMeaning(row.sections.meaning)
+                            setUseText(row.sections.use)
                             setEditing(true)
                           }}
                         >

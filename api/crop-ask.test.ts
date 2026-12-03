@@ -11,10 +11,33 @@ const JPEG =
   '/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBUQEBIVEBUQFREVFRUVFRUVFRUVFRUWFhUVFRUYHSggGBolHRUVITEhJSsrLi4uFx8zODMtNygtLisBCgoKDg0OGhAQGi0fHyUtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIAAEAAQMBIgACEQEDEQH/xAAbAAACAwEBAQAAAAAAAAAAAAADBAECBQYAB//EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAAEQEBAQEBAQEBAQEAAAAAAAAAAQIDEQQSITFBURMiYf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AJrS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tP/2Q=='
 
 const SECTIONS = {
-  seen: '框入面見到一粒淺色圓形，右下方有一抹較深的影子。',
-  understood: '呢個局部可以理解成寫生時對形狀同明暗的觀察。',
-  evidence: '圓形右下的深色塊支持上面對光源方向的理解。',
+  seen: '框入面見到一粒淺色圓形，右下方有一抹較深嘅影子。',
+  meaning: '呢個局部可能想表達一種安靜嘅光，只係按所見作出嘅推測，唔當已知出處。',
+  use: '跟已存系列大綱，可以將呢個光用喺作品入面。',
 }
+
+const EMPTY_USE = {
+  'zh-Hant': '系列大綱暫時未有可跟嘅資料。你可先去作品集填主題或作品 1 至 4，再返嚟睇意見。呢度唔會另造一套課程。',
+  en: 'The series outline has nothing to follow yet. Fill in the theme or pieces 1 to 4 in the portfolio, then come back for advice. This will not invent a second curriculum.',
+}
+
+const FILLED_OUTLINE = {
+  themeTitle: '窗邊靜物',
+  themeWhy: '想再睇光',
+  keywords: '窗光',
+  pieces: [
+    {
+      slot: 1,
+      workingTitle: '第一幅窗',
+      media: '水彩',
+      linkToTheme: '窗光連繫',
+      progressionFromPrev: '由素描去水彩',
+    },
+  ],
+}
+
+const FILLED_USE =
+  '可以將框入面嘅光用喺作品1「第一幅窗」，媒介係水彩，連繫窗光連繫，進度由素描去水彩。主題係窗邊靜物，原因係想再睇光，關鍵字係窗光。作品2、作品3、作品4未有已存欄位。'
 
 function request(body: unknown, method = 'POST'): Request {
   return new Request('https://example.test/api/crop-ask', {
@@ -58,7 +81,7 @@ describe('crop ask route', { concurrency: false }, () => {
     assert.deepEqual(await banded.json(), { ok: false, reason: 'failed' })
 
     setCropAskGeneratorForTests(async () =>
-      JSON.stringify({ describe: SECTIONS.seen, analyze: SECTIONS.understood, interpret: SECTIONS.evidence, judge: SECTIONS.evidence }),
+      JSON.stringify({ describe: SECTIONS.seen, analyze: SECTIONS.meaning, interpret: SECTIONS.use, judge: SECTIONS.use }),
     )
     const feldman = await handleCropAsk(
       request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'en', unitTitle: 'Drawing and design' }),
@@ -81,16 +104,22 @@ describe('crop ask route', { concurrency: false }, () => {
     const body = (await res.json()) as Record<string, unknown>
     assert.equal(body.ok, true)
     assert.equal(body.seen, SECTIONS.seen)
-    assert.equal(body.understood, SECTIONS.understood)
-    assert.equal(body.evidence, SECTIONS.evidence)
+    assert.equal(body.meaning, SECTIONS.meaning)
+    assert.equal(body.use, EMPTY_USE['zh-Hant'])
+    assert.equal(String(body.use).includes('寫生'), false)
     assert.equal(body.background, 'notFound')
     assert.equal(body.speculation, null)
     assert.equal('band' in body, false)
+    assert.equal('score' in body, false)
+    assert.equal('understood' in body, false)
+    assert.equal('evidence' in body, false)
     assert.match(seen[0].system, /selected region only/)
     assert.match(seen[0].system, /Do not invent a title/)
     assert.match(seen[0].system, /reasonable estimate/)
     assert.equal(seen[0].system.includes('Do not guess.'), false)
-    assert.match(seen[0].system, /寫生、美感同設計思維/)
+    assert.equal(seen[0].system.includes('寫生、美感同設計思維'), false)
+    assert.equal(seen[0].system.includes('current unit'), false)
+    assert.match(seen[0].system, /series outline/)
     assert.equal(seen[0].system.includes('practice-secure'), false)
     assert.equal(seen[0].user.includes('only the cropped region'), true)
   })
@@ -149,7 +178,8 @@ describe('crop ask route', { concurrency: false }, () => {
     assert.equal(res.status, 200)
     const body = (await res.json()) as Record<string, unknown>
     assert.equal(body.background, 'found')
-    assert.equal(body.understood, SECTIONS.understood)
+    assert.equal(body.meaning, SECTIONS.meaning)
+    assert.equal(body.use, EMPTY_USE['zh-Hant'])
     assert.equal(body.speculation, null)
     assert.equal('studentId' in body, false)
     assert.equal('title' in body, false)
@@ -204,7 +234,8 @@ describe('crop ask route', { concurrency: false }, () => {
     const missedBody = (await missed.json()) as Record<string, unknown>
     assert.equal(missedBody.background, 'notFound')
     assert.equal(missedBody.speculation, estimate)
-    assert.equal(missedBody.understood, SECTIONS.understood)
+    assert.equal(missedBody.meaning, SECTIONS.meaning)
+    assert.equal(missedBody.use, EMPTY_USE.en)
 
     setCropAskGeneratorForTests(async () => JSON.stringify({ ...SECTIONS, speculation: '' }))
     const empty = await handleCropAsk(
@@ -220,7 +251,7 @@ describe('crop ask route', { concurrency: false }, () => {
     assert.equal(invented.status, 200)
     const inventedBody = (await invented.json()) as Record<string, unknown>
     assert.equal(inventedBody.speculation, null)
-    assert.equal(inventedBody.understood, SECTIONS.understood)
+    assert.equal(inventedBody.meaning, SECTIONS.meaning)
 
     setCropAskBackgroundFinderForTests(async () => ({ status: 'failed' }))
     setCropAskGeneratorForTests(async () => JSON.stringify({ ...SECTIONS, speculation: estimate }))
@@ -247,18 +278,19 @@ describe('crop ask route', { concurrency: false }, () => {
     const foundBody = (await found.json()) as Record<string, unknown>
     assert.equal(foundBody.background, 'found')
     assert.equal(foundBody.speculation, null)
-    assert.equal(foundBody.understood, SECTIONS.understood)
-    assert.equal(foundBody.understood === estimate, false)
+    assert.equal(foundBody.meaning, SECTIONS.meaning)
+    assert.equal(foundBody.meaning === estimate, false)
+    assert.equal(foundBody.use, EMPTY_USE.en)
   })
 
-  it('accepts a draft that names a live unit title containing 起步, and still fails closed', async () => {
+  it('accepts a draft that names 起步, and does not frame on the classroom title', async () => {
     process.env.GEMINI_API_KEY = 'test-key'
     const f6Title = '中六視藝起步：視覺日記同作品集整理'
     const f5Title = '中五視藝起步：公開試結構同視覺日記'
     const f6 = {
       seen: '框入面見到一粒淺色圓形，右下方有一抹較深嘅影子。',
-      understood: '呢個局部可以理解成對齊而家單元「中六視藝起步：視覺日記同作品集整理」，用視覺日記記錄形狀同明暗。',
-      evidence: '圓形右下嘅深色塊同左邊轉折，支持上面對形狀同明暗嘅理解。',
+      meaning: '呢個局部可以理解成「中六視藝起步：視覺日記同作品集整理」，用視覺日記記錄形狀同明暗。',
+      use: '模型寫咗一個杜撰主題同學海課程。',
     }
     let system = ''
     setCropAskGeneratorForTests(async (input) => {
@@ -269,40 +301,44 @@ describe('crop ask route', { concurrency: false }, () => {
     assert.equal(form6.status, 200)
     const form6Body = (await form6.json()) as Record<string, unknown>
     assert.equal(form6Body.ok, true)
-    assert.equal(form6Body.understood, f6.understood)
+    assert.equal(form6Body.meaning, f6.meaning)
+    assert.equal(form6Body.use, EMPTY_USE['zh-Hant'])
+    assert.equal(String(form6Body.use).includes('學海'), false)
     assert.equal('band' in form6Body, false)
     assert.equal('score' in form6Body, false)
     assert.equal('grade' in form6Body, false)
-    assert.match(system, /The student's current unit is: 中六視藝起步：視覺日記同作品集整理/)
-    assert.match(system, /in light of the current unit/)
+    assert.equal(system.includes(f6Title), false)
+    assert.equal(system.includes('current unit'), false)
+    assert.match(system, /series outline/)
 
     setCropAskGeneratorForTests(async () =>
       JSON.stringify({
         ...f6,
-        understood: '呢個局部對齊而家單元「中五視藝起步：公開試結構同視覺日記」，圓形同影子可以讀成視覺日記入面嘅觀察。',
+        meaning: '呢個局部對齊「中五視藝起步：公開試結構同視覺日記」，圓形同影子可以讀成視覺日記入面嘅觀察。',
       }),
     )
     const form5 = await handleCropAsk(request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f5Title }))
     assert.equal(form5.status, 200)
-    assert.equal(((await form5.json()) as { ok: boolean }).ok, true)
+    assert.equal(((await form5.json()) as { meaning: string }).meaning.includes(f5Title), true)
 
     setCropAskGeneratorForTests(async () =>
       JSON.stringify({
         ...f6,
-        understood: '構圖穩固，色彩良好，技巧仍然發展中，圓形同影子仍然可以對齊寫生對形狀同明暗嘅觀察。',
+        meaning: '構圖穩固，色彩良好，技巧仍然發展中，圓形同影子仍然可以對齊寫生對形狀同明暗嘅觀察。',
       }),
     )
     const ordinary = await handleCropAsk(
       request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f6Title }),
     )
     assert.equal(ordinary.status, 200)
-    const ordinaryBody = (await ordinary.json()) as { understood: string }
-    assert.match(ordinaryBody.understood, /構圖穩固/)
-    assert.match(ordinaryBody.understood, /色彩良好/)
-    assert.match(ordinaryBody.understood, /技巧仍然發展中/)
+    const ordinaryBody = (await ordinary.json()) as { meaning: string; use: string }
+    assert.match(ordinaryBody.meaning, /構圖穩固/)
+    assert.match(ordinaryBody.meaning, /色彩良好/)
+    assert.match(ordinaryBody.meaning, /技巧仍然發展中/)
+    assert.equal(ordinaryBody.use, EMPTY_USE['zh-Hant'])
 
     setCropAskGeneratorForTests(async () =>
-      JSON.stringify({ ...f6, understood: '呢個學生屬於起步，框入面只見到淺色圓形同影子。' }),
+      JSON.stringify({ ...f6, meaning: '呢個學生屬於起步，框入面只見到淺色圓形同影子。' }),
     )
     const assigned = await handleCropAsk(
       request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f6Title }),
@@ -316,13 +352,21 @@ describe('crop ask route', { concurrency: false }, () => {
     assert.deepEqual(await scored.json(), { ok: false, reason: 'failed' })
 
     setCropAskGeneratorForTests(async () => JSON.stringify({ ...f6, grade: 'f6' }))
-    const graded = await handleCropAsk(request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'en', unitTitle: 'Form 6 VA start: visual diary and portfolio organisation' }))
+    const graded = await handleCropAsk(
+      request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'en', unitTitle: 'Form 6 VA start: visual diary and portfolio organisation' }),
+    )
     assert.equal(graded.status, 502)
+
+    setCropAskGeneratorForTests(async () =>
+      JSON.stringify({ ...f6, meaning: '呢段寫咗 DSE 5，唔可以留低做分析。' }),
+    )
+    const dse = await handleCropAsk(request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f6Title }))
+    assert.equal(dse.status, 502)
 
     const english = {
       seen: 'A pale circle sits in the selected region, with a darker shadow toward the lower right.',
-      understood: 'This region can be read in light of Form 6 VA start: visual diary and portfolio organisation.',
-      evidence: 'The darker block under the circle supports that reading of shape and light.',
+      meaning: 'This region can be read in light of Form 6 VA start: visual diary and portfolio organisation.',
+      use: 'Invented course about a classroom unit.',
     }
     setCropAskGeneratorForTests(async (input) => {
       system = input.system
@@ -339,8 +383,10 @@ describe('crop ask route', { concurrency: false }, () => {
     assert.equal(en.status, 200)
     const enBody = (await en.json()) as Record<string, unknown>
     assert.equal(enBody.ok, true)
-    assert.equal(enBody.understood, english.understood)
-    assert.match(system, /Form 6 VA start: visual diary and portfolio organisation/)
+    assert.equal(enBody.meaning, english.meaning)
+    assert.equal(enBody.use, EMPTY_USE.en)
+    assert.equal(system.includes('Form 6 VA start: visual diary and portfolio organisation'), false)
+    assert.match(system, /series outline/)
 
     setCropAskGeneratorForTests(async () => '')
     const empty = await handleCropAsk(request({ mime: 'image/jpeg', imageBase64: JPEG, locale: 'zh-Hant', unitTitle: f6Title }))
@@ -355,6 +401,67 @@ describe('crop ask route', { concurrency: false }, () => {
     const unparsedBody = (await unparsed.json()) as Record<string, unknown>
     assert.deepEqual(unparsedBody, { ok: false, reason: 'failed' })
     assert.equal('seen' in unparsedBody, false)
-    assert.equal('understood' in unparsedBody, false)
+    assert.equal('meaning' in unparsedBody, false)
+  })
+
+  it('uses a filled outline in the main analysis and refuses a unit-only use section', async () => {
+    process.env.GEMINI_API_KEY = 'test-key'
+    let system = ''
+    setCropAskGeneratorForTests(async (input) => {
+      system = input.system
+      return JSON.stringify({ ...SECTIONS, use: FILLED_USE })
+    })
+    const filled = await handleCropAsk(
+      request({
+        mime: 'image/jpeg',
+        imageBase64: JPEG,
+        locale: 'zh-Hant',
+        unitTitle: '中四視藝入門：課程同 SBA 作品集',
+        outline: FILLED_OUTLINE,
+      }),
+    )
+    assert.equal(filled.status, 200)
+    const body = (await filled.json()) as Record<string, unknown>
+    assert.equal(body.seen, SECTIONS.seen)
+    assert.equal(body.meaning, SECTIONS.meaning)
+    assert.equal(body.use, FILLED_USE)
+    assert.match(String(body.use), /窗邊靜物/)
+    assert.match(String(body.use), /水彩/)
+    assert.match(String(body.use), /作品1/)
+    assert.match(String(body.use), /作品2/)
+    assert.match(String(body.use), /作品3/)
+    assert.match(String(body.use), /作品4/)
+    assert.match(String(body.use), /由素描去水彩/)
+    assert.match(system, /窗邊靜物/)
+    assert.match(system, /想再睇光/)
+    assert.match(system, /窗光連繫/)
+    assert.match(system, /作品1/)
+    assert.match(system, /作品2/)
+    assert.match(system, /作品3/)
+    assert.match(system, /作品4/)
+    assert.equal(system.includes('中四視藝入門'), false)
+    assert.equal(system.includes('current unit'), false)
+    assert.equal('score' in body, false)
+    assert.equal('band' in body, false)
+
+    setCropAskGeneratorForTests(async () =>
+      JSON.stringify({
+        ...SECTIONS,
+        use: '對齊中四視藝入門：課程同 SBA 作品集，課室靜物觀察。',
+      }),
+    )
+    const ignored = await handleCropAsk(
+      request({
+        mime: 'image/jpeg',
+        imageBase64: JPEG,
+        locale: 'zh-Hant',
+        unitTitle: '中四視藝入門：課程同 SBA 作品集',
+        outline: FILLED_OUTLINE,
+      }),
+    )
+    assert.equal(ignored.status, 502)
+    const ignoredBody = (await ignored.json()) as Record<string, unknown>
+    assert.deepEqual(ignoredBody, { ok: false, reason: 'failed' })
+    assert.equal('seen' in ignoredBody, false)
   })
 })
