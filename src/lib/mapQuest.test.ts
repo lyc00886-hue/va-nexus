@@ -280,7 +280,9 @@ describe('quest map structure', () => {
     }
     assert.match(questSource, /QuestPathArt/)
     assert.equal(questSource.includes('unit.coverImage'), false)
-    assert.match(questSource, /data-unit-image="empty"/)
+    assert.match(questSource, /coverForStudent\(unit\)\.coverImage/)
+    assert.match(questSource, /data-unit-image=\{showCover \? 'cover' : 'empty'\}/)
+    assert.match(questSource, /onError=\{\(\) => setBrokenSrc\(src\)\}/)
     assert.equal(questSource.includes('grid-cols-2'), false)
     assert.equal(questSource.includes('TrailCard'), false)
     const year = read('src/components/game/F4YearList.tsx')

@@ -5,6 +5,7 @@ import { useGame } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
 import { OTTER_CHEST_XP } from '../../game/otterMascot'
 import { isCommunityCaseLesson } from '../../game/communityCases'
+import { coverForStudent } from '../../game/issuedPackImage'
 import { getF1Units } from '../../game/f1Demo'
 import { getF2Units } from '../../game/f2Demo'
 import { getF3Units } from '../../game/f3Demo'
@@ -391,6 +392,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
                       framed={questNodeFramed(index)}
                       motion={motion}
                       label={unit.title}
+                      coverImage={coverForStudent(unit).coverImage}
                       onOpen={() => {
                         setLessonId(null)
                         setOpenUnitId(unit.id)
@@ -474,6 +476,7 @@ function PathNode({
   framed,
   motion,
   label,
+  coverImage,
   onOpen,
 }: {
   unitId: string
@@ -481,12 +484,16 @@ function PathNode({
   framed: boolean
   motion: boolean
   label: string
+  coverImage?: string
   onOpen: () => void
 }) {
   const moves = questXpMoves()
   const current = progress === 'current'
   const done = progress === 'done'
   const locked = progress === 'locked'
+  const [brokenSrc, setBrokenSrc] = useState('')
+  const src = coverImage?.trim() ?? ''
+  const showCover = src.length > 0 && brokenSrc !== src
   return (
     <button
       type="button"
@@ -495,7 +502,7 @@ function PathNode({
       data-quest-progress={progress}
       data-quest-state={framed ? 'checkpoint' : progress}
       data-quest-shape={framed ? 'frame' : 'ring'}
-      data-unit-image="empty"
+      data-unit-image={showCover ? 'cover' : 'empty'}
       aria-current={current ? 'step' : undefined}
       onClick={onOpen}
       className="flex w-full flex-col items-center bg-transparent"
@@ -508,8 +515,17 @@ function PathNode({
             locked ? 'border-[#0D9488]/45 opacity-80' : 'border-[#0D9488]'
           }`}
         >
+          {showCover ? (
+            <img
+              src={src}
+              alt=""
+              decoding="async"
+              className="h-full w-full object-cover"
+              onError={() => setBrokenSrc(src)}
+            />
+          ) : null}
           {done ? (
-            <span className="absolute right-0 bottom-0 flex h-5 w-5 items-center justify-center rounded-full bg-white ring-1 ring-[#0D9488]">
+            <span className="absolute right-0 bottom-0 z-10 flex h-5 w-5 items-center justify-center rounded-full bg-white ring-1 ring-[#0D9488]">
               <Check className="h-3.5 w-3.5 text-[#0D9488]" strokeWidth={2.6} aria-hidden />
             </span>
           ) : null}
