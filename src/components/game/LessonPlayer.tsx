@@ -1,4 +1,4 @@
-import { Check, Pause, Trophy, X } from 'lucide-react'
+import { Pause, Trophy, X } from 'lucide-react'
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useGame, type FinishOutcome } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
@@ -30,6 +30,7 @@ import {
   unitSliceFor,
 } from '../../game/otterMascot'
 import { PASS_ACCURACY, getBadgeById, masteryFor, masteryHint, masteryLabel } from '../../game/rewards'
+import { MAP_ICONS } from '../../game/mapIcons'
 import { SOFT_EASE, SOFT_EVENTS, lessonMotionPlay } from '../../game/softMotion'
 import { getLocale, joinList, t, tIn, useT } from '../../i18n'
 import { bilingualSpeech, spokenCardText, speechSeparator } from '../../lib/lessonStepReading'
@@ -192,6 +193,7 @@ export function LessonPlayer({
   const { reportSignal } = useSenSupport()
   const [questMotionPref] = useQuestMotion()
   const prefersReducedMotion = usePrefersReducedMotion()
+  const [paceGlow, setPaceGlow] = useState(0)
   const playSoft = lessonMotionPlay({
     soundMotion: settings.soundMotion,
     questMotionPref,
@@ -304,6 +306,7 @@ export function LessonPlayer({
     if (!question) return
     setFeedback({ correct, explain })
     if (!(question.id in firstTry)) setFirstTry((f) => ({ ...f, [question.id]: correct }))
+    if (correct && playSoft && question.type === 'mcq') setPaceGlow((n) => n + 1)
     if (!correct) {
       setWrongByType((w) => ({ ...w, [question.type]: (w[question.type] ?? 0) + 1 }))
       reportSignal({ kind: 'wrong', qtype: question.type })
@@ -537,13 +540,15 @@ export function LessonPlayer({
             aria-label={t('lp.progress')}
           >
             <div
-              className="h-full rounded-full bg-[#0D9488]"
+              className="relative h-full rounded-full bg-[#0D9488]"
               data-pace-motion={playSoft ? 'on' : 'off'}
               style={{
                 width: `${progress}%`,
                 transition: playSoft ? `width ${SOFT_EVENTS.stepAdvance.ms}ms ${SOFT_EASE}` : 'none',
               }}
-            />
+            >
+              {playSoft && paceGlow > 0 ? <span key={paceGlow} data-pace-glow="on" className="quest-pace-glow" aria-hidden /> : null}
+            </div>
           </div>
         </div>
 
@@ -686,6 +691,7 @@ export function LessonPlayer({
               <button
                 type="button"
                 aria-disabled={primaryDisabled}
+                data-quiz-primary={primaryDisabled ? 'wait' : 'ready'}
                 data-quiz-continue={showQuizTray && feedback?.correct ? 'ready' : undefined}
                 onClick={() => {
                   if (primaryDisabled) return
@@ -954,21 +960,29 @@ function QuizCheckTray({
     <div role="status" className="mb-3">
       {feedback.correct ? (
         <div className="flex flex-wrap items-center gap-2">
-          {otterOn ? (
-            <OtterPose
-              pose="encourage"
-              label={t('mascot.encourage')}
-              reduceMotion={!playSoft}
-              size="sm"
-              testId="otter-pose-encourage"
-            />
-          ) : null}
-          <p className="font-bold text-[#0D9488]">{t('lp.correct')}</p>
+          <div
+            data-quiz-beat="otter"
+            className={`flex flex-wrap items-center gap-2${playSoft ? ' quest-beat-in' : ''}`}
+            style={playSoft ? { animationDelay: `${SOFT_EVENTS.stepAdvance.ms}ms` } : undefined}
+          >
+            {otterOn ? (
+              <OtterPose
+                pose="encourage"
+                label={t('mascot.encourage')}
+                reduceMotion={!playSoft}
+                size="sm"
+                testId="otter-pose-encourage"
+              />
+            ) : null}
+            <p className="font-bold text-[#0D9488]">{t('lp.correct')}</p>
+          </div>
           <p
             data-quiz-xp="1"
-            className={`inline-flex items-center rounded-full bg-[#0D9488] px-2.5 py-0.5 text-xs font-bold text-[#FFF9E9]${playSoft ? ' quest-xp-pop' : ''}`}
+            data-quiz-beat="gain"
+            className={playSoft ? 'quest-xp-pop' : undefined}
+            style={playSoft ? { animationDelay: `${SOFT_EVENTS.stepAdvance.ms * 2}ms` } : undefined}
           >
-            {t('lp.gain', { n: 1 })}
+            <img src={MAP_ICONS.pointsPlusOne} alt={t('lp.gain', { n: 1 })} decoding="async" className="h-20 w-auto" />
           </p>
         </div>
       ) : (
@@ -1280,7 +1294,12 @@ function Mcq({ q, locked, easyRead, presentation = 'standard', playSoft = false,
     <div>
       <LessonCardArt image={q.image} credit={q.imageCredit} />
       <MetWorkFacts image={q.image} />
-      <p data-lesson-body className={`mt-3 font-semibold leading-relaxed text-slate-900 ${easyRead || presentation === 'easy' ? 'text-2xl leading-loose' : 'text-xl'}`}>
+      <p
+        data-lesson-body
+        data-quiz-beat="prompt"
+        className={`mt-3 font-semibold leading-relaxed text-slate-900 ${easyRead || presentation === 'easy' ? 'text-2xl leading-loose' : 'text-xl'}${playSoft ? ' quest-mcq-in' : ''}`}
+        style={playSoft ? { animationDelay: '0ms' } : undefined}
+      >
         <BiSpan text={q.prompt} />
       </p>
       <div className={`mt-4 grid gap-3 ${presentation === 'easy' && q.options.length === 2 ? 'grid-cols-2' : ''}`}>
@@ -1295,13 +1314,22 @@ function Mcq({ q, locked, easyRead, presentation = 'standard', playSoft = false,
               disabled={locked}
               aria-pressed={sel === i}
               data-quiz-choice={st}
+              data-quiz-beat="option"
               onClick={() => setSel(i)}
-              className={`flex min-h-14 items-center justify-between gap-3 rounded-2xl px-4 text-left ${presentation === 'easy' ? 'min-h-16 py-4 text-xl leading-relaxed' : 'py-3 text-base'} ${mcqCardClass(st, gentle)} ${dim ? 'opacity-60' : ''} ${playSoft && !locked ? 'quest-press' : ''} ${nudge ? 'quest-wrong-nudge' : ''}`}
+              className={`flex min-h-14 items-center justify-between gap-3 rounded-2xl px-4 text-left ${presentation === 'easy' ? 'min-h-16 py-4 text-xl leading-relaxed' : 'py-3 text-base'} ${mcqCardClass(st, gentle)} ${dim ? 'opacity-60' : ''} ${playSoft ? 'quest-mcq-in' : ''} ${playSoft && !locked ? 'quest-press' : ''} ${nudge ? 'quest-wrong-nudge' : ''}`}
+              style={playSoft ? { animationDelay: `${(i + 1) * SOFT_EVENTS.stepAdvance.ms}ms` } : undefined}
             >
               <span className="min-w-0 flex-1">
                 <BiSpan text={o} />
               </span>
-              {locked && i === q.answer ? <Check className="h-5 w-5 shrink-0 text-[#0D9488]" aria-hidden /> : null}
+              {locked && i === q.answer ? (
+                <img
+                  src={MAP_ICONS.iconCheckmark}
+                  alt=""
+                  decoding="async"
+                  className={`h-6 w-6 shrink-0 object-contain${playSoft ? ' quest-check-pop' : ''}`}
+                />
+              ) : null}
             </button>
           )
         })}

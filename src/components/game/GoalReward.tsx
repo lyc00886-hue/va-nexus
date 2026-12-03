@@ -1,9 +1,9 @@
+import { MAP_ICONS } from '../../game/mapIcons'
 import { SOFT_EVENTS } from '../../game/softMotion'
 import { GOAL_STAR_CTA, GOAL_STAR_SUB, GOAL_STAR_TITLE } from '../../lib/goalReward'
 import type { QuestCopy } from '../../lib/mapQuest'
 import { t, useT } from '../../i18n'
 import { BiKey, BiSpan } from './BilingualText'
-import { ChestOpenFrame } from './SoftMotion'
 
 /** One filled star. Static, so it stays visible when motion is off. */
 function OneStar() {
@@ -17,16 +17,9 @@ function OneStar() {
   )
 }
 
-/** Small closed chest. Cream and teal only. No motion. */
-function ChestMark() {
-  return (
-    <svg width="44" height="36" viewBox="0 0 44 36" aria-hidden className="mx-auto h-9 w-11">
-      <path d="M8 14h28v2H8z" fill="#0D9488" />
-      <rect x="6" y="15" width="32" height="16" rx="3" fill="#0D9488" />
-      <path d="M8 15V11a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v4" fill="#FFF9E9" stroke="#0D9488" strokeWidth="2" />
-      <rect x="19" y="20" width="6" height="5" rx="1" fill="#FFF9E9" />
-    </svg>
-  )
+/** One of the three toy chests. Closed, openable, and celebrating stay the same set. */
+function ChestArt({ src, className = 'h-24 w-24' }: { src: string; className?: string }) {
+  return <img src={src} alt="" width={160} height={160} decoding="async" className={`mx-auto object-contain ${className}`} />
 }
 
 function ChestLines({ name, status }: { name: QuestCopy; status: QuestCopy }) {
@@ -78,16 +71,37 @@ export function GoalStar({ onContinue }: { onContinue: () => void }) {
 /** Chest marker on the path. The status line is the existing ready copy. */
 export function PathChestMarker({
   ready,
+  play = false,
   name,
   status,
 }: {
   ready: boolean
+  /** Map motion opt-in. The openable hint plays only while this is true. */
+  play?: boolean
   name: QuestCopy
   status: QuestCopy
 }) {
+  const hint = ready && play
   return (
-    <div data-testid="path-chest" data-path-chest={ready ? 'ready' : 'locked'} data-reward-motion="off" className="flex flex-col items-center">
-      <ChestMark />
+    <div
+      data-testid="path-chest"
+      data-path-chest={ready ? 'ready' : 'locked'}
+      data-chest-hint={hint ? 'openable' : 'closed'}
+      data-reward-motion="off"
+      className="flex flex-col items-center"
+    >
+      <span className="relative inline-block">
+        <ChestArt src={MAP_ICONS.chestClosed} />
+        {hint ? (
+          <img
+            src={MAP_ICONS.chestOpenable}
+            alt=""
+            decoding="async"
+            className="quest-chest-hint absolute inset-0 h-full w-full object-contain"
+            style={{ animationDuration: `${SOFT_EVENTS.chestOpen.ms * 2}ms` }}
+          />
+        ) : null}
+      </span>
       <span className="mt-1 block w-full rounded-xl bg-white/95 px-2 py-1 text-center text-xs font-bold leading-snug shadow-sm ring-1 ring-[#d7efe9]">
         <ChestLines name={name} status={status} />
       </span>
@@ -121,8 +135,8 @@ export function PathChestCelebrate({
       aria-label={t('mascot.chest')}
       className="mx-auto w-full max-w-md rounded-3xl border-2 border-[#0D9488] bg-white px-5 py-8 text-center"
     >
-      <div className={popping ? 'quest-chest-pop' : undefined}>
-        {popping ? <ChestOpenFrame play /> : <ChestMark />}
+      <div className={popping ? 'quest-chest-pop' : undefined} data-chest-art={opened ? 'celebrating' : 'openable'}>
+        <ChestArt src={opened ? MAP_ICONS.chestCelebrating : MAP_ICONS.chestOpenable} className="h-36 w-36" />
       </div>
       <h3 className="mt-3 text-xl font-bold text-slate-900">
         <BiKey name="mascot.chest" />
