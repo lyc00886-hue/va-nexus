@@ -387,6 +387,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
                     }}
                   >
                     <PathNode
+                      key={unit.id}
                       unitId={unit.id}
                       progress={progress}
                       framed={questNodeFramed(index)}
@@ -491,9 +492,10 @@ function PathNode({
   const current = progress === 'current'
   const done = progress === 'done'
   const locked = progress === 'locked'
-  const [brokenSrc, setBrokenSrc] = useState('')
+  const [brokenUnitSrc, setBrokenUnitSrc] = useState('')
   const src = coverImage?.trim() ?? ''
-  const showCover = src.length > 0 && brokenSrc !== src
+  const unitSrcKey = `${unitId}:${src}`
+  const showCover = src.length > 0 && brokenUnitSrc !== unitSrcKey
   return (
     <button
       type="button"
@@ -517,11 +519,16 @@ function PathNode({
         >
           {showCover ? (
             <img
+              key={unitSrcKey}
               src={src}
               alt=""
               decoding="async"
               className="h-full w-full object-cover"
-              onError={() => setBrokenSrc(src)}
+              onError={(e) => {
+                if (e.currentTarget.naturalWidth === 0) {
+                  setBrokenUnitSrc(unitSrcKey)
+                }
+              }}
             />
           ) : null}
           {done ? (
