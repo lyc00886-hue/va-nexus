@@ -10,13 +10,13 @@ export const FELDMAN_STEPS = ['describe', 'analyse', 'interpret', 'judge'] as co
 
 export type FeldmanStepId = (typeof FELDMAN_STEPS)[number]
 
-export type CropSectionId = 'seen' | 'understood' | 'evidence'
+export type CropSectionId = 'seen' | 'meaning' | 'use'
 
 /** Default step, then the steps a student may choose instead. */
 export const BRING_CHOICES: Record<CropSectionId, readonly FeldmanStepId[]> = {
   seen: ['describe'],
-  understood: ['analyse', 'interpret'],
-  evidence: ['judge', 'describe', 'analyse', 'interpret'],
+  meaning: ['analyse', 'interpret'],
+  use: ['judge', 'describe', 'analyse', 'interpret'],
 }
 
 export type FeldmanDraft = {

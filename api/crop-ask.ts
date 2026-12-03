@@ -6,9 +6,10 @@
 import { geminiModels } from './feedback.ts'
 import {
   CROP_ASK_USER_PROMPT,
+  acceptCropAskModel,
   cropAskSystem,
-  parseCropAskModelText,
   readBackgroundDecision,
+  readCropAskOutline,
   readModelSpeculation,
   type CropAskBackgroundLookup,
   type GroundingChunk,
@@ -132,16 +133,20 @@ function jpegBase64(value: unknown): string | null {
   return base64
 }
 
-function pageFromBody(body: unknown): { locale: string; unitTitle: string; mime: string; base64: string; sourceBase64: string | null } | null {
+function pageFromBody(body: unknown): {
+  locale: string
+  outline: ReturnType<typeof readCropAskOutline>
+  mime: string
+  base64: string
+  sourceBase64: string | null
+} | null {
   if (!body || typeof body !== 'object') return null
-  const record = body as { locale?: unknown; unitTitle?: unknown; mime?: unknown; imageBase64?: unknown; sourceImageBase64?: unknown }
+  const record = body as { locale?: unknown; outline?: unknown; mime?: unknown; imageBase64?: unknown; sourceImageBase64?: unknown }
   if (record.mime !== 'image/jpeg') return null
   const base64 = jpegBase64(record.imageBase64)
   if (!base64) return null
   const locale = record.locale === 'en' || record.locale === 'zh-Hans' || record.locale === 'zh-Hant' ? record.locale : 'zh-Hant'
-  const unitTitle = typeof record.unitTitle === 'string' ? record.unitTitle.replace(/\s+/g, ' ').trim().slice(0, 200) : ''
-  if (!unitTitle) return null
-  return { locale, unitTitle, mime: 'image/jpeg', base64, sourceBase64: jpegBase64(record.sourceImageBase64) }
+  return { locale, outline: readCropAskOutline(record.outline), mime: 'image/jpeg', base64, sourceBase64: jpegBase64(record.sourceImageBase64) }
 }
 
 function groundingChunks(payload: unknown): GroundingChunk[] {
@@ -232,7 +237,7 @@ export async function handleCropAsk(request: Request): Promise<Response> {
   if (!page) return failed(400)
   const lookupImage = { mime: 'image/jpeg', base64: page.sourceBase64 ?? page.base64 }
   const lookup = await resolveBackground(apiKey, lookupImage)
-  const system = cropAskSystem(page.locale, page.unitTitle, lookup)
+  const system = cropAskSystem(page.locale, page.outline, lookup)
   let text: string | null = null
   try {
     text = generator
@@ -242,14 +247,14 @@ export async function handleCropAsk(request: Request): Promise<Response> {
     text = null
   }
   if (!text) return failed(502)
-  const sections = parseCropAskModelText(text)
+  const sections = acceptCropAskModel(page.locale, page.outline, text)
   if (!sections) return failed(502)
-  const speculation = lookup.status === 'found' ? null : readModelSpeculation(text)
+  const speculation = lookup.status === 'found' ? null : readModelSpeculation(text, page.locale)
   return json(200, {
     ok: true,
     seen: sections.seen,
-    understood: sections.understood,
-    evidence: sections.evidence,
+    meaning: sections.meaning,
+    use: sections.use,
     background: lookup.status,
     speculation,
   })

@@ -3,6 +3,8 @@
  * A draft is learning support. It never writes a practice band,
  * a school reference, or an official score.
  */
+import { SLOT_IDS } from './sbaArtworkSlots.ts'
+import { emptyOutline, type OutlineState } from './sbaSeriesOutline.ts'
 import { portfolioKey } from './teacherDraftBand.ts'
 
 export const CROP_ASK_KEY = 'va-nexus:crop-ask:v1'
@@ -45,8 +47,24 @@ export type CropRect = { x: number; y: number; w: number; h: number }
 
 export type CropAskSections = {
   seen: string
-  understood: string
-  evidence: string
+  meaning: string
+  use: string
+}
+
+/** Saved series-outline fields the main analysis is allowed to follow. */
+export type CropAskOutlinePiece = {
+  slot: 1 | 2 | 3 | 4
+  workingTitle: string
+  media: string
+  linkToTheme: string
+  progressionFromPrev: string
+}
+
+export type CropAskOutlineContext = {
+  themeTitle: string
+  themeWhy: string
+  keywords: string
+  pieces: CropAskOutlinePiece[]
 }
 
 /** Result of checking the uploaded image before the three sections are written. */
@@ -100,7 +118,7 @@ export type CropAskResult =
   | { ok: true; sections: CropAskSections; background: CropAskBackgroundStatus | null; speculation: string | null }
   | { ok: false; reason: 'failed' | 'unavailable' | 'aborted' }
 
-/** Shown inside 「點樣理解」 only when the uploaded work is not confirmed. */
+/** Shown inside the meaning section only when the uploaded work is not confirmed. */
 export type SpeculationDisplay = { kind: 'hidden' } | { kind: 'estimate'; text: string } | { kind: 'pending' }
 
 const AXIS_SET = new Set<string>(CROP_ASK_AXES)
@@ -108,6 +126,7 @@ const GRADE_SET = new Set<string>(CROP_ASK_GRADES)
 const DEMO_SET = new Set<string>(CROP_ASK_DEMOS)
 const SECTION_MIN = 4
 const SECTION_MAX = 500
+const USE_SECTION_MAX = 4000
 const SPECULATION_MIN = 8
 const SPECULATION_MAX = 500
 const DATA_URL_MAX = 900_000
@@ -121,7 +140,7 @@ const UNIT_ID = /^F[1-6]-U\d+-[A-Z0-9-]+$/
  * the text assigns the student or the work to one of the four bands.
  */
 const HARD_ANALYSIS_LEAK =
-  /practice-emerging|practice-developing|practice-secure|practice-strong|正式成績|正式成绩|正式分數|正式分数|公開試成績|公开试成绩|ArtInSight|洞察藝術|洞察艺术|ArtGPT|crop-and-ask|5\*\*|HKEAA/i
+  /practice-emerging|practice-developing|practice-secure|practice-strong|正式成績|正式成绩|正式分數|正式分数|公開試成績|公开试成绩|校本評核分數|校本评核分数|\bDSE\b|\bSBA\s*[0-9]|ArtInSight|洞察藝術|洞察艺术|ArtGPT|crop-and-ask|5\*\*|HKEAA/i
 
 const PRACTICE_BAND_WORDS = new Set(['起步', '發展中', '发展中', '穩固', '稳固', '良好'])
 const PRACTICE_BAND_WORD = '(?:起步|發展中|发展中|穩固|稳固|良好)'
@@ -288,15 +307,332 @@ export function cleanSectionText(value: unknown): string | null {
   return text
 }
 
+const OUTLINE_FIELD_MAX = 240
+
+/**
+ * Simplified characters and written forms that must not appear in new zh-Hant analysis.
+ * Each source character is rewritten before the text is shown.
+ */
+const REPLACEMENTS: ReadonlyArray<readonly [string, string]> = [
+  ['\u7EFF', '\u7DA0'],
+  ['\u7EA2', '\u7D05'],
+  ['\u84DD', '\u85CD'],
+  ['\u9EC4', '\u9EC3'],
+  ['\u989C', '\u984F'],
+  ['\u753B', '\u756B'],
+  ['\u7EBF', '\u7DDA'],
+  ['\u6784', '\u69CB'],
+  ['\u56FE', '\u5716'],
+  ['\u5BF9', '\u5C0D'],
+  ['\u5C42', '\u5C64'],
+  ['\u8D28', '\u8CEA'],
+  ['\u7EC6', '\u7D30'],
+  ['\u8282', '\u7BC0'],
+  ['\u89C2', '\u89C0'],
+  ['\u827A', '\u85DD'],
+  ['\u672F', '\u8853'],
+  ['\u521B', '\u5275'],
+  ['\u73B0', '\u73FE'],
+  ['\u70B9', '\u9EDE'],
+  ['\u8FB9', '\u908A'],
+  ['\u9634', '\u9670'],
+  ['\u8C03', '\u8ABF'],
+  ['\u5757', '\u584A'],
+  ['\u7B14', '\u7B46'],
+  ['\u89E6', '\u89F8'],
+  ['\u89C6', '\u8996'],
+  ['\u89C9', '\u89BA'],
+  ['\u5B9E', '\u5BE6'],
+  ['\u56FD', '\u570B'],
+  ['\u95E8', '\u9580'],
+  ['\u957F', '\u9577'],
+  ['\u8FD9', '\u9019'],
+  ['\u4E2A', '\u500B'],
+  ['\u8FD8', '\u9084'],
+  ['\u8FC7', '\u904E'],
+  ['\u65F6', '\u6642'],
+  ['\u95F4', '\u9593'],
+  ['\u4E3A', '\u70BA'],
+  ['\u4E0E', '\u8207'],
+  ['\u4ECE', '\u5F9E'],
+  ['\u4F1A', '\u6703'],
+  ['\u8BF4', '\u8AAA'],
+  ['\u8BA9', '\u8B93'],
+  ['\u7ED9', '\u7D66'],
+  ['\u65E0', '\u7121'],
+  ['\u4E1C', '\u6771'],
+  ['\u534E', '\u83EF'],
+  ['\u4E3D', '\u9E97'],
+  ['\u4F53', '\u9AD4'],
+  ['\u98CE', '\u98A8'],
+  ['\u6C14', '\u6C23'],
+  ['\u4E91', '\u96F2'],
+  ['\u7535', '\u96FB'],
+  ['\u673A', '\u6A5F'],
+  ['\u5F00', '\u958B'],
+  ['\u5173', '\u95DC'],
+  ['\u4E66', '\u66F8'],
+  ['\u5199', '\u5BEB'],
+  ['\u5E08', '\u5E2B'],
+  ['\u5B66', '\u5B78'],
+  ['\u4E60', '\u7FD2'],
+  ['\u9898', '\u984C'],
+  ['\u95EE', '\u554F'],
+  ['\u540E', '\u5F8C'],
+  ['\u7684', '\u5605'],
+  ['\u5728', '\u55BA'],
+  ['\u628A', '\u5C07'],
+  ['\u4F86', '\u53BB'],
+  ['\u6765', '\u53BB'],
+  ['\u54EA', '\u908A'],
+  ['\u5427', '\u5566'],
+  ['\u771E', '\u771F'],
+  ['\u5649', '\u5481'],
+  ['\u55F0', '\u5462'],
+  ['\u5572', ''],
+  ['\u754C', ''],
+  ['\u5487', ''],
+  ['\u5609', ''],
+  ['\u95D8', ''],
+  ['\u5618', ''],
+  ['\u55EC', ''],
+  ['\u564F', ''],
+  ['\u95DE', ''],
+  ['\u647B', ''],
+]
+
+const NEW_ZH_HANT_FORBIDDEN = new RegExp(`[${REPLACEMENTS.map(([from]) => from).join('')}]`)
+
+/** Rewrites simplified characters and written forms before a zh-Hant analysis is shown. */
+export function normalizeCantoneseText(value: string): string {
+  let text = value
+  for (const [from, to] of REPLACEMENTS) {
+    if (text.includes(from)) text = text.split(from).join(to)
+  }
+  return text
+}
+
+function clipOutlineField(value: string): string {
+  return cleanLine(value).slice(0, OUTLINE_FIELD_MAX)
+}
+
+export const CROP_ASK_EMPTY_USE = {
+  'zh-Hant': '系列大綱暫時未有可跟嘅資料。你可先去作品集填主題或作品 1 至 4，再返嚟睇意見。呢度唔會另造一套課程。',
+  'zh-Hans': '系列大纲暂时没有可参考的资料。你可以先到作品集填写主题或作品 1 至 4，再回来看意见。这里不会另造一套课程。',
+  en: 'The series outline has nothing to follow yet. Fill in the theme or pieces 1 to 4 in the portfolio, then come back for advice. This will not invent a second curriculum.',
+} as const
+
+export function emptyUseSentence(locale: string): string {
+  if (locale === 'en') return CROP_ASK_EMPTY_USE.en
+  if (locale === 'zh-Hans') return CROP_ASK_EMPTY_USE['zh-Hans']
+  return CROP_ASK_EMPTY_USE['zh-Hant']
+}
+
+export function emptyCropAskOutline(): CropAskOutlineContext {
+  return { themeTitle: '', themeWhy: '', keywords: '', pieces: [] }
+}
+
+/** Reads the outline already stored for the portfolio. Empty fields stay empty. */
+export function cropAskOutlineFromState(state: OutlineState | null | undefined): CropAskOutlineContext {
+  const outline = state ?? emptyOutline()
+  const pieces: CropAskOutlinePiece[] = []
+  for (const slot of SLOT_IDS) {
+    const piece = outline.pieces[slot]
+    const workingTitle = clipOutlineField(piece.workingTitle)
+    const media = clipOutlineField(piece.media)
+    const linkToTheme = clipOutlineField(piece.linkToTheme)
+    const progressionFromPrev = clipOutlineField(piece.progressionFromPrev)
+    const started = piece.status !== 'notStarted'
+    if (!started && !workingTitle && !media && !linkToTheme && !progressionFromPrev) continue
+    pieces.push({ slot, workingTitle, media, linkToTheme, progressionFromPrev })
+  }
+  return {
+    themeTitle: clipOutlineField(outline.portfolio.themeTitle),
+    themeWhy: clipOutlineField(outline.portfolio.themeWhy),
+    keywords: clipOutlineField(outline.portfolio.keywords),
+    pieces,
+  }
+}
+
+export function readCropAskOutline(value: unknown): CropAskOutlineContext {
+  if (!value || typeof value !== 'object') return emptyCropAskOutline()
+  const record = value as Record<string, unknown>
+  const text = (item: unknown) => (typeof item === 'string' ? clipOutlineField(item) : '')
+  const pieces: CropAskOutlinePiece[] = []
+  const seen = new Set<number>()
+  if (Array.isArray(record.pieces)) {
+    for (const row of record.pieces) {
+      if (!row || typeof row !== 'object') continue
+      const slot = (row as { slot?: unknown }).slot
+      if (slot !== 1 && slot !== 2 && slot !== 3 && slot !== 4) continue
+      if (seen.has(slot)) continue
+      seen.add(slot)
+      pieces.push({
+        slot,
+        workingTitle: text((row as { workingTitle?: unknown }).workingTitle),
+        media: text((row as { media?: unknown }).media),
+        linkToTheme: text((row as { linkToTheme?: unknown }).linkToTheme),
+        progressionFromPrev: text((row as { progressionFromPrev?: unknown }).progressionFromPrev),
+      })
+    }
+  }
+  pieces.sort((a, b) => a.slot - b.slot)
+  return {
+    themeTitle: text(record.themeTitle),
+    themeWhy: text(record.themeWhy),
+    keywords: text(record.keywords),
+    pieces,
+  }
+}
+
+export function cropAskOutlineFollowable(outline: CropAskOutlineContext): boolean {
+  if (outline.themeTitle || outline.themeWhy || outline.keywords) return true
+  return outline.pieces.length > 0
+}
+
+export function pieceSlotLabel(locale: string, slot: 1 | 2 | 3 | 4): string {
+  return locale === 'en' ? `Piece ${slot}` : `作品${slot}`
+}
+
+/** Strings the filled use section must repeat from the saved outline, including all four SBA pieces. */
+export function outlineQuoteTokens(locale: string, outline: CropAskOutlineContext): string[] {
+  const tokens: string[] = []
+  for (const value of [outline.themeTitle, outline.themeWhy, outline.keywords]) {
+    if (value) tokens.push(value)
+  }
+  if (cropAskOutlineFollowable(outline)) {
+    for (const slot of [1, 2, 3, 4] as const) tokens.push(pieceSlotLabel(locale, slot))
+  }
+  for (const piece of outline.pieces) {
+    for (const value of [piece.workingTitle, piece.media, piece.linkToTheme, piece.progressionFromPrev]) {
+      if (value) tokens.push(value)
+    }
+  }
+  return tokens
+}
+
+function compactText(value: string): string {
+  return value.replace(/\s+/g, '')
+}
+
+function shownField(locale: string, value: string): string {
+  return locale === 'zh-Hant' ? normalizeCantoneseText(value) : value
+}
+
+function fieldShown(locale: string, hay: string, token: string): boolean {
+  const needle = compactText(shownField(locale, token))
+  if (!needle) return true
+  return compactText(shownField(locale, hay)).includes(needle)
+}
+
+const PIECE_CN = ['一', '二', '三', '四'] as const
+
+function pieceLabelShown(locale: string, hay: string, slot: 1 | 2 | 3 | 4): boolean {
+  if (locale === 'en') return new RegExp(`\\bPiece\\s*${slot}\\b`, 'i').test(hay)
+  const flat = compactText(hay)
+  return flat.includes(`作品${slot}`) || flat.includes(`作品${PIECE_CN[slot - 1]}`)
+}
+
+function splitKeywords(value: string): string[] {
+  return value
+    .split(/[,，、/]+/)
+    .map((part) => part.trim())
+    .filter(Boolean)
+}
+
+function officialOutputOk(locale: string, text: string): boolean {
+  if (locale !== 'zh-Hant') return true
+  return !NEW_ZH_HANT_FORBIDDEN.test(text)
+}
+
+function officialSection(locale: string, value: unknown, max: number): string | null {
+  if (typeof value !== 'string') return null
+  const prepared = locale === 'zh-Hant' ? normalizeCantoneseText(value) : value
+  const text = cleanLine(prepared).slice(0, max)
+  if (text.length < SECTION_MIN) return null
+  if (blocksAnalysisText(text) || !officialOutputOk(locale, text)) return null
+  return text
+}
+
+function groundingLines(locale: string, outline: CropAskOutlineContext, hay: string): string[] {
+  const lines: string[] = []
+  if (outline.themeTitle && !fieldShown(locale, hay, outline.themeTitle)) {
+    const theme = shownField(locale, outline.themeTitle)
+    lines.push(locale === 'en' ? `Saved theme: ${theme}` : `已存主題：${theme}`)
+  }
+  if (outline.themeWhy && !fieldShown(locale, hay, outline.themeWhy)) {
+    const why = shownField(locale, outline.themeWhy)
+    lines.push(locale === 'en' ? `Saved reason: ${why}` : `已存原因：${why}`)
+  }
+  for (const word of splitKeywords(outline.keywords)) {
+    if (fieldShown(locale, hay, word)) continue
+    const keyword = shownField(locale, word)
+    lines.push(locale === 'en' ? `Keyword: ${keyword}` : `關鍵字：${keyword}`)
+  }
+  const bySlot = new Map(outline.pieces.map((piece) => [piece.slot, piece]))
+  for (const slot of [1, 2, 3, 4] as const) {
+    const label = pieceSlotLabel(locale, slot)
+    const piece = bySlot.get(slot)
+    const bits: string[] = []
+    if (piece?.workingTitle && !fieldShown(locale, hay, piece.workingTitle)) bits.push(shownField(locale, piece.workingTitle))
+    if (piece?.media && !fieldShown(locale, hay, piece.media)) {
+      bits.push(locale === 'en' ? `medium ${shownField(locale, piece.media)}` : `媒介係${shownField(locale, piece.media)}`)
+    }
+    if (piece?.linkToTheme && !fieldShown(locale, hay, piece.linkToTheme)) {
+      bits.push(locale === 'en' ? `theme link ${shownField(locale, piece.linkToTheme)}` : `主題連繫係${shownField(locale, piece.linkToTheme)}`)
+    }
+    if (piece?.progressionFromPrev && !fieldShown(locale, hay, piece.progressionFromPrev)) {
+      bits.push(locale === 'en' ? `progress ${shownField(locale, piece.progressionFromPrev)}` : `進度係${shownField(locale, piece.progressionFromPrev)}`)
+    }
+    const labelMissing = !pieceLabelShown(locale, hay, slot)
+    if (bits.length === 0 && !labelMissing) continue
+    if (bits.length === 0) {
+      lines.push(locale === 'en' ? `${label} has no saved fields` : `${label}未有已存欄位`)
+      continue
+    }
+    lines.push(locale === 'en' ? `${label}: ${bits.join('; ')}` : `${label}：${bits.join('，')}`)
+  }
+  return lines
+}
+
+function useFollowsOutline(locale: string, use: string, outline: CropAskOutlineContext): boolean {
+  if (outline.themeTitle && !fieldShown(locale, use, outline.themeTitle)) return false
+  if (outline.themeWhy && !fieldShown(locale, use, outline.themeWhy)) return false
+  if (splitKeywords(outline.keywords).some((word) => !fieldShown(locale, use, word))) return false
+  if (!cropAskOutlineFollowable(outline)) return true
+  for (const slot of [1, 2, 3, 4] as const) {
+    if (!pieceLabelShown(locale, use, slot)) return false
+  }
+  for (const piece of outline.pieces) {
+    if (piece.workingTitle && !fieldShown(locale, use, piece.workingTitle)) return false
+    if (piece.media && !fieldShown(locale, use, piece.media)) return false
+    if (piece.linkToTheme && !fieldShown(locale, use, piece.linkToTheme)) return false
+    if (piece.progressionFromPrev && !fieldShown(locale, use, piece.progressionFromPrev)) return false
+  }
+  return true
+}
+
+/** Keeps the model's use note, then adds any saved outline field it missed. */
+function ensureOutlineGroundedUse(locale: string, modelUse: string | null, outline: CropAskOutlineContext): string | null {
+  let hay = modelUse ?? ''
+  const extra = groundingLines(locale, outline, hay)
+  if (extra.length > 0) hay = hay ? `${hay}\n${extra.join('。')}` : extra.join('。')
+  if (locale === 'zh-Hant') hay = normalizeCantoneseText(hay)
+  const text = cleanLine(hay).slice(0, USE_SECTION_MAX)
+  if (text.length < SECTION_MIN) return null
+  if (blocksAnalysisText(text) || !officialOutputOk(locale, text) || !useFollowsOutline(locale, text, outline)) return null
+  return text
+}
+
 export function parseCropAskSections(raw: unknown): CropAskSections | null {
   if (!raw || typeof raw !== 'object') return null
   const record = raw as Record<string, unknown>
   if ('band' in record || 'score' in record || 'grade' in record) return null
   const seen = cleanSectionText(record.seen)
-  const understood = cleanSectionText(record.understood)
-  const evidence = cleanSectionText(record.evidence)
-  if (!seen || !understood || !evidence) return null
-  return { seen, understood, evidence }
+  const meaning = cleanSectionText(record.meaning)
+  const use = cleanSectionText(record.use)
+  if (!seen || !meaning || !use) return null
+  return { seen, meaning, use }
 }
 
 function parseModelRecord(raw: string): Record<string, unknown> | null {
@@ -319,6 +655,25 @@ export function parseCropAskModelText(raw: string): CropAskSections | null {
   return parseCropAskSections(record)
 }
 
+/**
+ * Settles the three sections against the saved outline.
+ * An empty outline keeps seen and meaning, and forces the empty-state sentence into use.
+ * A filled outline keeps the model's note and fills in any saved field it missed.
+ */
+export function acceptCropAskModel(locale: string, outline: CropAskOutlineContext, raw: string): CropAskSections | null {
+  const record = parseModelRecord(raw)
+  if (!record) return null
+  if ('band' in record || 'score' in record || 'grade' in record) return null
+  const seen = officialSection(locale, record.seen, SECTION_MAX)
+  const meaning = officialSection(locale, record.meaning, SECTION_MAX)
+  if (!seen || !meaning) return null
+  if (!cropAskOutlineFollowable(outline)) return { seen, meaning, use: emptyUseSentence(locale) }
+  const modelUse = officialSection(locale, record.use, USE_SECTION_MAX)
+  const use = ensureOutlineGroundedUse(locale, modelUse, outline)
+  if (!use) return null
+  return { seen, meaning, use }
+}
+
 function cleanSpeculation(value: unknown): string | null {
   if (typeof value !== 'string') return null
   const text = cleanLine(value).slice(0, SPECULATION_MAX)
@@ -334,10 +689,15 @@ export function speculationForStatus(status: CropAskBackgroundStatus | null, val
   return cleanSpeculation(value)
 }
 
-export function readModelSpeculation(raw: string): string | null {
+export function readModelSpeculation(raw: string, locale?: string): string | null {
   const record = parseModelRecord(raw)
   if (!record) return null
-  return cleanSpeculation(record.speculation)
+  const value = record.speculation
+  const prepared = locale === 'zh-Hant' && typeof value === 'string' ? normalizeCantoneseText(value) : value
+  const text = cleanSpeculation(prepared)
+  if (!text) return null
+  if (locale === 'zh-Hant' && !officialOutputOk(locale, text)) return null
+  return text
 }
 
 export function speculationDisplay(background: CropAskBackgroundStatus | null, speculation: string | null): SpeculationDisplay {
@@ -348,38 +708,39 @@ export function speculationDisplay(background: CropAskBackgroundStatus | null, s
 }
 
 /**
- * Confirmed background stays the understood text alone.
+ * Confirmed background stays the meaning text alone.
  * An unconfirmed block adds the marked estimate, or the pending sentence when none was made.
  */
 export function understoodBringText(input: {
-  understood: string
+  meaning: string
   background: CropAskBackgroundStatus | null
   speculation: string | null
   note: string
   pending: string
 }): string {
   const display = speculationDisplay(input.background, input.speculation)
-  if (display.kind === 'hidden') return input.understood
+  if (display.kind === 'hidden') return input.meaning
   if (display.kind === 'pending') {
     const line = cleanLine(input.pending)
-    return line ? `${input.understood}\n\n${line}` : input.understood
+    return line ? `${input.meaning}\n\n${line}` : input.meaning
   }
   const note = cleanLine(input.note)
   const marked = note ? `${note}\n${display.text}` : display.text
-  return `${input.understood}\n\n${marked}`
+  return `${input.meaning}\n\n${marked}`
 }
 
 export function teacherSectionText(value: unknown): string | null {
   if (typeof value !== 'string') return null
-  const text = cleanLine(value).slice(0, SECTION_MAX)
+  const text = cleanLine(value).slice(0, USE_SECTION_MAX)
   if (!text) return null
   return text
 }
 
 const BACKGROUND_MISS = [
   'Background check: this uploaded image was not confirmed as a known artwork that can be found online, the background search failed, or it looks like a student exercise or a private photo.',
-  'In the understood section, write how this cropped region can be understood from what is visible in the crop and the current unit.',
-  'Add a speculation field: a reasonable estimate of the likely theme, or of the meaning this crop may express, using only visual elements that are visible in THIS crop and aligned to the current unit.',
+  'In the meaning section, write the possible meaning of this reference image or cropped region from what is visible in THIS crop.',
+  'If a series outline is saved, connect that meaning to the saved outline. Do not use a classroom unit title as the frame.',
+  'Add a speculation field: a reasonable estimate of the likely theme, or of the meaning this crop may express, using only visual elements that are visible in THIS crop.',
   'The estimate must be specific to this crop. Do not use a generic sentence that is unrelated to the crop.',
   'Do not invent a title, an artist, a school or style attribution, or historical facts that are not visible in the crop.',
   'Do not present the estimate as a confirmed source, an artist biography, or a formal identification.',
@@ -394,7 +755,8 @@ function backgroundClause(background: CropAskBackgroundLookup): string {
     `Artist: ${background.artist}`,
     `Background: ${background.background}`,
     `Meaning: ${background.meaning}`,
-    'In the understood section only, add this background and this meaning, and still write about the cropped region and the current unit.',
+    'In the meaning section only, add this background and this meaning, and still write about the cropped region.',
+    'If a series outline is saved, connect the meaning to that outline. Do not use a classroom unit title as the frame.',
     'Do not replace this confirmed background with a reasonable estimate.',
     'Do not describe the confirmed background as only a reasonable estimate.',
     'Do not add a speculation field.',
@@ -403,26 +765,64 @@ function backgroundClause(background: CropAskBackgroundLookup): string {
   ].join('\n')
 }
 
-export function cropAskSystem(locale: string, unitTitle: string, background?: CropAskBackgroundLookup): string {
-  const language = locale === 'en' ? 'English' : locale === 'zh-Hans' ? 'Simplified Chinese' : 'Traditional Chinese (Hong Kong)'
-  const unit = cleanLine(unitTitle).slice(0, 200) || 'the current unit'
+function outlineFrameClause(locale: string, outline: CropAskOutlineContext): string {
+  if (!cropAskOutlineFollowable(outline)) {
+    return [
+      'The series outline has no saved theme, piece, medium, theme link, or progress to follow.',
+      'Do not invent a theme, an artwork slot, or a course.',
+      'Sections seen and meaning may still describe the cropped region and the possible meaning of the reference image.',
+      `The use section must be exactly this sentence and nothing else: ${emptyUseSentence(locale)}`,
+    ].join('\n')
+  }
+  const lines = [
+    'Saved series outline fields follow. Include every saved value, and name all four piece labels below.',
+    'Say how the crop can be used in the work, and how each of the four pieces applies. For a piece with no saved fields, name that label and do not invent a title, medium, or course.',
+    'Do not write SBA or DSE next to a number.',
+    'Do not invent a theme, a piece title, a medium, or a course for any field marked none.',
+    `Saved theme title: ${outline.themeTitle || 'none'}`,
+    `Saved theme reason: ${outline.themeWhy || 'none'}`,
+    `Saved keywords: ${outline.keywords || 'none'}`,
+  ]
+  const bySlot = new Map(outline.pieces.map((piece) => [piece.slot, piece]))
+  for (const slot of [1, 2, 3, 4] as const) {
+    const label = pieceSlotLabel(locale, slot)
+    const piece = bySlot.get(slot)
+    if (!piece) {
+      lines.push(`${label}: no saved fields. Do not invent a title, medium, theme link, progress, or course for this piece.`)
+      continue
+    }
+    lines.push(
+      `${label}: working title ${piece.workingTitle || 'none'}; medium ${piece.media || 'none'}; theme link ${piece.linkToTheme || 'none'}; progress ${piece.progressionFromPrev || 'none'}.`,
+    )
+  }
+  return lines.join('\n')
+}
+
+export function cropAskSystem(locale: string, outline: CropAskOutlineContext, background?: CropAskBackgroundLookup): string {
+  const language =
+    locale === 'en'
+      ? 'English'
+      : locale === 'zh-Hans'
+        ? 'Simplified Chinese'
+        : 'Traditional Chinese (Hong Kong), in typography-clean Cantonese. Use Hong Kong Traditional characters such as \u7DA0, never the simplified form \u7EFF. Write clean Cantonese: use \u5605, \u55BA, \u53BB, and \u5C07. Do not use \u7684, \u5728, \u4F86, \u6765, \u628A, \u54EA, or \u5427.'
   const unconfirmed = background != null && background.status !== 'found'
   const reply = unconfirmed
-    ? 'Reply with JSON only: {"seen":"...","understood":"...","evidence":"...","speculation":"..."}'
-    : 'Reply with JSON only: {"seen":"...","understood":"...","evidence":"..."}'
+    ? 'Reply with JSON only: {"seen":"...","meaning":"...","use":"...","speculation":"..."}'
+    : 'Reply with JSON only: {"seen":"...","meaning":"...","use":"..."}'
   const base = [
     'You write a structured learning-support note about one cropped region of a student artwork.',
     'The attached image is the selected region only. Do not describe anything outside it, and do not switch to the whole artwork.',
-    `The student's current unit is: ${unit}.`,
+    'The analysis frame is the series outline already saved by the student. Do not use a classroom unit title as the frame.',
     'Write three short sections:',
     '- seen: what is visible inside the region',
-    '- understood: how this region can be understood, in light of the current unit',
-    '- evidence: places or details inside the region that support that reading',
-    'This is learning support. It is not an official grade, not an SBA score, not a public-exam result, and not a practice band.',
+    '- meaning: the possible meaning of this reference image or selected region',
+    '- use: how this region can be used in the student work, following the saved series outline',
+    'This is learning support. It is not an official grade, not an SBA score, not a DSE score, and not a practice band.',
     'Do not assign a band or a numeric mark.',
     'Do not use four-step criticism titles. Do not invent details that are not visible.',
     `Write in ${language}.`,
     reply,
+    outlineFrameClause(locale, outline),
   ].join('\n')
   if (!background) return base
   return `${base}\n${backgroundClause(background)}`
@@ -482,7 +882,7 @@ export function readBackgroundDecision(text: string, chunks: readonly GroundingC
 }
 
 export const CROP_ASK_USER_PROMPT =
-  'The attached image is only the cropped region. Describe that region in the three sections. Do not award a grade.'
+  'The attached image is only the cropped region. Describe that region in the three sections. Follow the saved series outline from the system note. Do not use a classroom unit title as the frame. Do not award a grade.'
 
 function backgroundStatus(value: unknown): CropAskBackgroundStatus | null {
   return value === 'found' || value === 'notFound' || value === 'failed' ? value : null
@@ -490,7 +890,7 @@ function backgroundStatus(value: unknown): CropAskBackgroundStatus | null {
 
 export async function postCropAsk(input: {
   locale: string
-  unitTitle: string
+  outline: CropAskOutlineContext
   imageBase64: string
   sourceImageBase64?: string
   signal?: AbortSignal
@@ -503,13 +903,13 @@ export async function postCropAsk(input: {
   const fetchImpl = input.fetchImpl ?? fetch
   const body: {
     locale: string
-    unitTitle: string
+    outline: CropAskOutlineContext
     mime: 'image/jpeg'
     imageBase64: string
     sourceImageBase64?: string
   } = {
     locale: input.locale,
-    unitTitle: cleanLine(input.unitTitle).slice(0, 200),
+    outline: readCropAskOutline(input.outline),
     mime: 'image/jpeg',
     imageBase64,
   }
@@ -563,10 +963,10 @@ function storedSections(value: unknown): CropAskSections | null {
   if (!value || typeof value !== 'object') return null
   const record = value as Record<string, unknown>
   const seen = teacherSectionText(record.seen)
-  const understood = teacherSectionText(record.understood)
-  const evidence = teacherSectionText(record.evidence)
-  if (!seen || !understood || !evidence) return null
-  return { seen, understood, evidence }
+  const meaning = teacherSectionText(record.meaning)
+  const use = teacherSectionText(record.use)
+  if (!seen || !meaning || !use) return null
+  return { seen, meaning, use }
 }
 
 function storedAxes(value: unknown, unitId: string): CropAskAxis[] {
@@ -838,20 +1238,20 @@ export function withCropAskCancel(store: CropAskStore, meta: CropAskMeta, resume
 export function withTeacherSections(store: CropAskStore, id: string, sections: CropAskSections, now?: string): CropAskStore {
   const current = store.drafts.find((item) => item.id === id)
   const seen = teacherSectionText(sections.seen)
-  const understood = teacherSectionText(sections.understood)
-  const evidence = teacherSectionText(sections.evidence)
-  if (!current?.modelSections || !seen || !understood || !evidence) return store
-  const nextSections = { seen, understood, evidence }
+  const meaning = teacherSectionText(sections.meaning)
+  const use = teacherSectionText(sections.use)
+  if (!current?.modelSections || !seen || !meaning || !use) return store
+  const nextSections = { seen, meaning, use }
   const changed =
     nextSections.seen !== current.modelSections.seen ||
-    nextSections.understood !== current.modelSections.understood ||
-    nextSections.evidence !== current.modelSections.evidence
+    nextSections.meaning !== current.modelSections.meaning ||
+    nextSections.use !== current.modelSections.use
   const status: CropAskPhase = changed ? 'edited' : current.status === 'confirmed' ? 'confirmed' : 'pending'
   if (
     current.sections &&
     current.sections.seen === nextSections.seen &&
-    current.sections.understood === nextSections.understood &&
-    current.sections.evidence === nextSections.evidence &&
+    current.sections.meaning === nextSections.meaning &&
+    current.sections.use === nextSections.use &&
     current.status === status
   ) {
     return store
@@ -873,8 +1273,8 @@ export function withCropAskUnconfirmed(store: CropAskStore, id: string, now?: st
   const changed =
     !current.modelSections ||
     current.sections.seen !== current.modelSections.seen ||
-    current.sections.understood !== current.modelSections.understood ||
-    current.sections.evidence !== current.modelSections.evidence
+    current.sections.meaning !== current.modelSections.meaning ||
+    current.sections.use !== current.modelSections.use
   return upsert(store, {
     ...current,
     status: changed ? 'edited' : 'pending',

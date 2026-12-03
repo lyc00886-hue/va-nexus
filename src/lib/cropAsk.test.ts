@@ -6,19 +6,26 @@ import { fileURLToPath } from 'node:url'
 import { imageFileIssue } from './cropAskImage.ts'
 import { bringSectionIntoStep, emptyFeldmanDraft, withFeldmanStep } from './feldmanDraft.ts'
 import {
+  acceptCropAskModel,
   bindCropAskStudent,
+  CROP_ASK_EMPTY_USE,
+  cropAskOutlineFollowable,
+  cropAskOutlineFromState,
   cropAskSystem,
   cropSourceRect,
   currentUnitFace,
   displayPhase,
+  emptyCropAskOutline,
   emptyCropAskStore,
   existingUploadedImage,
   normalizeCrop,
+  outlineQuoteTokens,
   parseCropAskModelText,
   parseCropAskSections,
   pendingReviewCount,
   postCropAsk,
   readBackgroundDecision,
+  readCropAskOutline,
   readModelSpeculation,
   referenceAxesForUnit,
   requestGuard,
@@ -40,7 +47,9 @@ import {
   CROP_ASK_AXES,
   CROP_ASK_KEY,
   type CropAskMeta,
+  type CropAskOutlineContext,
 } from './cropAsk.ts'
+import { emptyOutline, withPieceStatus, withPieceText, withPortfolio } from './sbaSeriesOutline.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..')
 const read = (path: string) => readFileSync(join(root, path), 'utf8')
@@ -49,7 +58,7 @@ const LOCK = {
   "hant": {
     "cropask.title": "局部觀察",
     "cropask.shortTitle": "局部觀察",
-    "cropask.intro": "上傳或拍攝一件作品，框選一個局部，就可以得到有結構嘅分析。分析會對齊而家嘅單元，等老師先改或確認。",
+    "cropask.intro": "上傳或拍攝一件作品，框選一個局部，就可以得到有結構嘅分析。分析會跟你已存喺系列大綱嘅資料，等老師先改或確認。",
     "cropask.disclaimer": "呢份分析係學習支援，唔係公開試或校本正式成績。",
     "cropask.unitLabel": "現有單元",
     "cropask.gradeLabel": "年級",
@@ -62,6 +71,11 @@ const LOCK = {
     "cropask.section.evidenceHint": "指出框入面邊啲位置或細節支持上面嘅理解。",
     "cropask.entry.cta": "開始局部觀察",
     "cropask.entry.fromUnit": "由而家嘅單元開始",
+    "cropask.entry.fromOutline": "由已存系列大綱開始",
+    "cropask.section.meaning": "參考圖可能嘅含意",
+    "cropask.section.meaningHint": "寫呢張參考圖或所選局部可能想表達嘅含意。若已確認係可查到嘅已知作品，先講作品背後可能嘅含意；認唔到就只按所見作出合理推測，並標明唔當已知出處。",
+    "cropask.section.use": "可以點樣用喺作品",
+    "cropask.section.useHint": "跟你已存系列大綱嘅主題、作品、媒介同進度，寫可以點樣用喺呢件作品。若大綱未有可跟資料，只提示先去作品集填系列大綱，唔好杜撰主題或課程。",
     "cropask.upload": "上傳圖片",
     "cropask.camera": "拍攝作品",
     "cropask.replaceImage": "換另一張圖",
@@ -109,7 +123,7 @@ const LOCK = {
   "hans": {
     "cropask.title": "局部观察",
     "cropask.shortTitle": "局部观察",
-    "cropask.intro": "上传或拍摄一件作品，框选一个局部，就可以得到有结构的分析。分析会对齐现在的单元，等老师先改或确认。",
+    "cropask.intro": "上传或拍摄一件作品，框选一个局部，就可以得到有结构的分析。分析会跟你已保存在系列大纲的资料，等老师先改或确认。",
     "cropask.disclaimer": "这份分析是学习支援，不是公开试或校本正式成绩。",
     "cropask.unitLabel": "现有单元",
     "cropask.gradeLabel": "年级",
@@ -122,6 +136,11 @@ const LOCK = {
     "cropask.section.evidenceHint": "指出框里面哪些位置或细节支持上面的理解。",
     "cropask.entry.cta": "开始局部观察",
     "cropask.entry.fromUnit": "从现在的单元开始",
+    "cropask.entry.fromOutline": "从已存系列大纲开始",
+    "cropask.section.meaning": "参考图可能的含意",
+    "cropask.section.meaningHint": "写这张参考图或所选局部可能想表达的含意。若已确认是可查到的已知作品，先讲作品背后可能的含意；认不到就只按所见作出合理推测，并标明不当已知出处。",
+    "cropask.section.use": "可以怎样用在作品",
+    "cropask.section.useHint": "跟你已存系列大纲的主题、作品、媒介和进度，写可以怎样用在这件作品。若大纲未有可跟资料，只提示先去作品集填系列大纲，不要杜撰主题或课程。",
     "cropask.upload": "上传图片",
     "cropask.camera": "拍摄作品",
     "cropask.replaceImage": "换另一张图",
@@ -169,7 +188,7 @@ const LOCK = {
   "en": {
     "cropask.title": "Look closely",
     "cropask.shortTitle": "Look closely",
-    "cropask.intro": "Upload or photograph a work, then select a region, to get a structured analysis. It is mapped to the current unit, and a teacher can edit or confirm it first.",
+    "cropask.intro": "Upload or photograph a work, then select a region, to get a structured analysis. The analysis follows what you already saved in the series outline, and a teacher can edit or confirm it first.",
     "cropask.disclaimer": "This analysis is learning support, not an official public-exam or school grade.",
     "cropask.unitLabel": "Current unit",
     "cropask.gradeLabel": "Year",
@@ -182,6 +201,11 @@ const LOCK = {
     "cropask.section.evidenceHint": "Point to places or details in the region that support the reading above.",
     "cropask.entry.cta": "Start looking closely",
     "cropask.entry.fromUnit": "Start from the current unit",
+    "cropask.entry.fromOutline": "Start from the saved series outline",
+    "cropask.section.meaning": "Possible meaning of the reference image",
+    "cropask.section.meaningHint": "Write the possible meaning this reference image or selected region may express. If it is confirmed as a known work that can be looked up, write the possible meaning behind the work first. If it cannot be recognised, make only a reasonable estimate from what is visible, and mark it as not a known source.",
+    "cropask.section.use": "How it can be used in the work",
+    "cropask.section.useHint": "Using the theme, pieces, medium, and progress already saved in your series outline, write how this can be used in the work. If the outline has nothing to follow, only say to fill in the series outline in the portfolio first. Do not invent a theme or a course.",
     "cropask.upload": "Upload an image",
     "cropask.camera": "Photograph a work",
     "cropask.replaceImage": "Use a different image",
@@ -238,10 +262,11 @@ const META: CropAskMeta = {
   now: '2026-11-11T04:00:00.000Z',
 }
 
-const SEEN = '框入面見到一粒淺色圓形，右下方有一抹較深的影子。'
-const UNDERSTOOD = '呢個局部可以理解成寫生時對形狀同明暗的觀察。'
-const EVIDENCE = '圓形右下的深色塊同左邊轉折，支持上面對形狀同光源的理解。'
-const SECTIONS = { seen: SEEN, understood: UNDERSTOOD, evidence: EVIDENCE }
+const SEEN = '框入面見到一粒淺色圓形，右下方有一抹較深嘅影子。'
+const MEANING = '呢個局部可能想表達一種安靜嘅光，只係按所見作出嘅推測，唔當已知出處。'
+const USE = '跟已存系列大綱，可以將呢個光用喺作品入面，對齊已記低嘅媒介同進度。'
+const SECTIONS = { seen: SEEN, meaning: MEANING, use: USE }
+const NO_OUTLINE = emptyCropAskOutline()
 const ESTIMATE = '框入面嘅淺色圓形同右下方深色影子，可能想表達一個安靜、被光包圍嘅主題，對齊寫生對形狀同明暗嘅觀察。'
 const SPECULATION_NOTE = '呢段係根據框入面見到嘅視覺元素作出嘅合理推測，係學習支援，唔係已知出處或正式鑑定。'
 const SPECULATION_PENDING = '暫時未能按框入面嘅視覺元素作出合理推測。'
@@ -316,13 +341,13 @@ describe('draft library', () => {
     store = withCropAskCrop(store, META, { x: 0.15, y: 0.2, w: 0.35, h: 0.35 })
     store = withCropAskAnalysis(store, META, SECTIONS)
     const id = store.drafts[0].id
-    store = withTeacherSections(store, id, { ...SECTIONS, understood: '老師改咗對呢個局部的理解，仍然對齊寫生單元。' })
+    store = withTeacherSections(store, id, { ...SECTIONS, meaning: '老師改咗對呢個局部嘅理解，仍然係學習支援。' })
     assert.equal(store.drafts[0].status, 'edited')
     assert.equal(pendingReviewCount(store), 1)
     store = withCropAskConfirmed(store, id)
     assert.equal(store.drafts[0].status, 'confirmed')
     assert.equal(pendingReviewCount(store), 0)
-    assert.equal(reviewDrafts(store)[0].sections.understood.includes('老師改咗'), true)
+    assert.equal(reviewDrafts(store)[0].sections.meaning.includes('老師改咗'), true)
     assert.equal(JSON.stringify(store).includes('practice-emerging'), false)
     store = withCropAskUnconfirmed(store, id)
     assert.equal(store.drafts[0].status, 'edited')
@@ -332,7 +357,7 @@ describe('draft library', () => {
 
   it('does not accept a model band, a full-frame fallback, or Feldman step names', () => {
     assert.equal(parseCropAskSections({ ...SECTIONS, band: 'practice-secure' }), null)
-    assert.equal(parseCropAskModelText(JSON.stringify({ describe: SEEN, analyze: UNDERSTOOD, interpret: EVIDENCE, judge: EVIDENCE })), null)
+    assert.equal(parseCropAskModelText(JSON.stringify({ describe: SEEN, analyze: MEANING, interpret: USE, judge: USE })), null)
     assert.deepEqual(parseCropAskModelText(JSON.stringify(SECTIONS)), SECTIONS)
     assert.equal(parseCropAskModelText(JSON.stringify({ ...SECTIONS, seen: '起步' })), null)
     const cancelled = withCropAskCancel(withCropAskGenerating(withCropAskCrop(withPicture(), META, { x: 0.2, y: 0.2, w: 0.3, h: 0.3 }), META), META, 'ready')
@@ -398,7 +423,7 @@ describe('draft library', () => {
     const seen: unknown[] = []
     const ok = await postCropAsk({
       locale: 'zh-Hant',
-      unitTitle: '寫生、美感同設計思維',
+      outline: NO_OUTLINE,
       imageBase64: 'aaaa',
       fetchImpl: async (_url, init) => {
         seen.push(JSON.parse(String(init?.body)))
@@ -412,6 +437,8 @@ describe('draft library', () => {
     assert.equal('band' in body, false)
     assert.equal('studentId' in body, false)
     assert.equal('studentName' in body, false)
+    assert.equal('unitTitle' in body, false)
+    assert.equal('outline' in body, true)
     assert.equal('sourceImageBase64' in body, false)
     assert.equal(ok.ok, true)
     if (ok.ok) {
@@ -420,7 +447,7 @@ describe('draft library', () => {
     }
     const confirmed = await postCropAsk({
       locale: 'en',
-      unitTitle: 'Drawing',
+      outline: NO_OUTLINE,
       imageBase64: 'aaaa',
       fetchImpl: async () =>
         new Response(JSON.stringify({ ok: true, ...SECTIONS, background: 'found', speculation: ESTIMATE }), { status: 200 }),
@@ -429,11 +456,11 @@ describe('draft library', () => {
     if (confirmed.ok) {
       assert.equal(confirmed.background, 'found')
       assert.equal(confirmed.speculation, null)
-      assert.equal(confirmed.sections.understood, SECTIONS.understood)
+      assert.equal(confirmed.sections.meaning, SECTIONS.meaning)
     }
     const unconfirmed = await postCropAsk({
       locale: 'zh-Hant',
-      unitTitle: '寫生、美感同設計思維',
+      outline: NO_OUTLINE,
       imageBase64: 'aaaa',
       fetchImpl: async () =>
         new Response(JSON.stringify({ ok: true, ...SECTIONS, background: 'notFound', speculation: ESTIMATE }), { status: 200 }),
@@ -442,7 +469,7 @@ describe('draft library', () => {
     if (unconfirmed.ok) assert.equal(unconfirmed.speculation, ESTIMATE)
     const pending = await postCropAsk({
       locale: 'zh-Hant',
-      unitTitle: '寫生、美感同設計思維',
+      outline: NO_OUTLINE,
       imageBase64: 'aaaa',
       fetchImpl: async () =>
         new Response(JSON.stringify({ ok: true, ...SECTIONS, background: 'failed', speculation: 'The title is Starry Night.' }), { status: 200 }),
@@ -451,14 +478,14 @@ describe('draft library', () => {
     if (pending.ok) assert.equal(pending.speculation, null)
     const down = await postCropAsk({
       locale: 'zh-Hant',
-      unitTitle: '寫生、美感同設計思維',
+      outline: NO_OUTLINE,
       imageBase64: 'aaaa',
       fetchImpl: async () => new Response(JSON.stringify({ ok: false, reason: 'unavailable' }), { status: 503 }),
     })
     assert.deepEqual(down, { ok: false, reason: 'unavailable' })
     const banded = await postCropAsk({
       locale: 'en',
-      unitTitle: 'Drawing',
+      outline: NO_OUTLINE,
       imageBase64: 'aaaa',
       fetchImpl: async () => new Response(JSON.stringify({ ok: true, ...SECTIONS, band: 'practice-secure' }), { status: 200 }),
     })
@@ -530,6 +557,19 @@ describe('locale and wiring', () => {
     assert.match(work, /regionJpegBase64/)
     assert.equal(work.includes('drawImage(img, 0, 0'), false)
     assert.match(work, /cropask\.crop\.required/)
+    assert.match(work, /cropask\.section\.seen/)
+    assert.match(work, /cropask\.section\.meaning/)
+    assert.match(work, /cropask\.section\.use/)
+    assert.equal(work.includes('cropask.section.understood'), false)
+    assert.equal(work.includes('cropask.section.evidence'), false)
+    assert.match(work, /cropAskOutlineFromState/)
+    assert.equal(work.includes('unitTitle: current.unitTitle'), false)
+    assert.match(entry, /cropask\.entry\.fromOutline/)
+    assert.match(entry, /portfolio\.section\.outline/)
+    assert.match(entry, /cropask\.sbaAdvice\.empty/)
+    assert.equal(entry.includes('cropask.unitLabel'), false)
+    assert.equal(entry.includes('cropask.entry.fromUnit'), false)
+    assert.equal(entry.includes('unit.title'), false)
     assert.match(work, /cropask\.disclaimer/)
     assert.match(work, /cropask\.cameraDenied/)
     assert.match(staff, /<CropAskDisclaimer \/>/)
@@ -590,14 +630,14 @@ const ADDED = {
     'cropask.background.failed': '暫時未能查背景。「點樣理解」唔會杜撰作品名或作者；下面仍可按框入面嘅視覺元素作出合理推測。你可以再試一次查背景。',
     'cropask.speculation.note': '呢段係根據框入面見到嘅視覺元素作出嘅合理推測，係學習支援，唔係已知出處或正式鑑定。',
     'cropask.speculation.pending': '暫時未能按框入面嘅視覺元素作出合理推測。',
-    'cropask.toWriting': '去費德曼四步寫作',
+    'cropask.toWriting': '去評賞寫作',
     'cropask.bringInto': '帶入「{step}」',
     'cropask.bringIntoOther': '改去其他一步',
     'cropask.bringIntoConfirm': '「{step}」已有文字。確認之後先會寫入，唔會默默覆蓋。',
     'cropask.bringIntoDone': '已帶入「{step}」',
     'cropask.bringIntoEmpty': '呢一截仲未有內容，暫時未能帶入。',
-    'research.pair.hint': '局部觀察同費德曼四步寫作放喺呢度一齊用。你可以框選作品局部，再將觀察帶入四步寫作。',
-    'research.pair.writingCta': '開始費德曼四步寫作',
+    'research.pair.hint': '局部觀察同評賞寫作放喺呢度一齊用。你可以框選作品局部，再將觀察帶入評賞寫作。',
+    'research.pair.writingCta': '開始評賞寫作',
     'fw.toLookClosely': '用局部觀察睇呢件作品',
   },
   hans: {
@@ -608,14 +648,14 @@ const ADDED = {
     'cropask.background.failed': '暂时未能查背景。「怎样理解」不会杜撰作品名或作者；下面仍可按框里面的视觉元素作出合理推测。你可以再试一次查背景。',
     'cropask.speculation.note': '这段是根据框里面见到的视觉元素作出的合理推测，是学习支援，不是已知出处或正式鉴定。',
     'cropask.speculation.pending': '暂时未能按框里面的视觉元素作出合理推测。',
-    'cropask.toWriting': '去费德曼四步写作',
+    'cropask.toWriting': '去评赏写作',
     'cropask.bringInto': '带入「{step}」',
     'cropask.bringIntoOther': '改去其他一步',
     'cropask.bringIntoConfirm': '「{step}」已有文字。确认之后才会写入，不会默默覆盖。',
     'cropask.bringIntoDone': '已带入「{step}」',
     'cropask.bringIntoEmpty': '这一截还没有内容，暂时不能带入。',
-    'research.pair.hint': '局部观察和费德曼四步写作放在这里一起用。你可以框选作品局部，再把观察带入四步写作。',
-    'research.pair.writingCta': '开始费德曼四步写作',
+    'research.pair.hint': '局部观察和评赏写作放在这里一起用。你可以框选作品局部，再将观察带入评赏写作。',
+    'research.pair.writingCta': '开始评赏写作',
     'fw.toLookClosely': '用局部观察看这件作品',
   },
   en: {
@@ -626,14 +666,14 @@ const ADDED = {
     'cropask.background.failed': 'The background check is unavailable for now. “How it is understood” does not invent a title or artist. A reasonable estimate from visual elements in the crop may still appear. You can try the background check again.',
     'cropask.speculation.note': 'This is a reasonable estimate from the visual elements in the crop. It is learning support, not a known source or a formal identification.',
     'cropask.speculation.pending': 'A reasonable estimate from the visual elements in the crop is not available yet.',
-    'cropask.toWriting': 'Go to Feldman four-step writing',
+    'cropask.toWriting': 'Go to appreciation writing',
     'cropask.bringInto': 'Add to “{step}”',
     'cropask.bringIntoOther': 'Choose a different step',
     'cropask.bringIntoConfirm': '“{step}” already has text. It is added only after you confirm, and is not silently overwritten.',
     'cropask.bringIntoDone': 'Added to “{step}”',
     'cropask.bringIntoEmpty': 'This part is still empty, so it cannot be added yet.',
-    'research.pair.hint': 'Look closely and Feldman four-step writing are here together. You can crop a region, then bring those observations into the four steps.',
-    'research.pair.writingCta': 'Start Feldman four-step writing',
+    'research.pair.hint': 'Look closely and appreciation writing are here together. You can crop a region, then bring those observations into appreciation writing.',
+    'research.pair.writingCta': 'Start appreciation writing',
     'fw.toLookClosely': 'Look closely at this work',
   },
 } as const
@@ -661,7 +701,7 @@ describe('research pair locale', () => {
     assert.match(bags.hans['cropask.background.notFound'], /不会杜撰作品名或作者/)
     assert.match(bags.en['cropask.background.notFound'], /does not invent a title or artist/)
     assert.match(bags.en['cropask.background.failed'], /does not invent a title or artist/)
-    assert.equal(bags.hant['fw.title'], '費德曼四步寫作')
+    assert.equal(bags.hant['fw.title'], '評賞寫作')
     assert.equal(bags.hant['fw.artwork'], '評賞作品（選填）')
     assert.equal(bags.hant['fw.ai.title'], 'AI 學習建議')
     assert.equal(bags.hant['fw.ai.enable'], '啟用 AI 學習建議（僅限 18+）')
@@ -675,7 +715,7 @@ describe('research pair locale', () => {
     assert.equal(bags.hant['practice.layer.E'].codePointAt(0), 0x8a55)
     assert.equal(bags.hant['practice.layer.E'].codePointAt(1), 0x50f9)
     assert.match(bags.hant['atlas.card.feldman.tip'], /判斷/)
-    assert.equal(bags.hant['island.mq.critique.tag'], '費德曼 · 形式分析')
+    assert.equal(bags.hant['island.mq.critique.tag'], '評賞活動 · 形式分析')
     assert.equal(bags.hant['tab.research'], '研究室')
     assert.equal(bags.en['research.socratic.gateTitle'], undefined)
     assert.equal(bags.en['research.pair.lookCloselyCta'], undefined)
@@ -711,8 +751,8 @@ describe('uploaded image background', () => {
     assert.deepEqual(blocked, { status: 'notFound' })
   })
 
-  it('writes background into the understood prompt and refuses invented names when unconfirmed', () => {
-    const found = cropAskSystem('en', 'Drawing and design', {
+  it('writes background into the meaning prompt and refuses invented names when unconfirmed', () => {
+    const found = cropAskSystem('en', NO_OUTLINE, {
       status: 'found',
       title: 'Starry Night',
       artist: 'Vincent van Gogh',
@@ -722,22 +762,26 @@ describe('uploaded image background', () => {
     assert.match(found, /selected region only/)
     assert.match(found, /Starry Night/)
     assert.match(found, /not a formal identification/)
-    assert.match(found, /Drawing and design/)
+    assert.equal(found.includes('Drawing and design'), false)
+    assert.equal(found.includes('current unit'), false)
+    assert.match(found, /series outline/)
     assert.match(found, /Do not replace this confirmed background/)
     assert.match(found, /Do not add a speculation field/)
     assert.equal(found.includes('"speculation"'), false)
-    const missed = cropAskSystem('zh-Hant', '寫生、美感同設計思維', { status: 'notFound' })
+    const missed = cropAskSystem('zh-Hant', NO_OUTLINE, { status: 'notFound' })
     assert.match(missed, /Do not invent a title/)
     assert.match(missed, /reasonable estimate/)
     assert.match(missed, /THIS crop/)
     assert.equal(missed.includes('Do not guess.'), false)
     assert.equal(missed.includes('Starry Night'), false)
+    assert.equal(missed.includes('寫生、美感同設計思維'), false)
     assert.match(missed, /cropped region/)
-    const failed = cropAskSystem('zh-Hans', '写生', { status: 'failed' })
+    assert.match(missed, /系列大綱暫時未有可跟/)
+    const failed = cropAskSystem('zh-Hans', NO_OUTLINE, { status: 'failed' })
     assert.match(failed, /Do not invent a title/)
     assert.match(failed, /reasonable estimate/)
     assert.equal(failed.includes('Vincent van Gogh'), false)
-    const exercise = cropAskSystem('en', 'Drawing and design', { status: 'notFound' })
+    const exercise = cropAskSystem('en', NO_OUTLINE, { status: 'notFound' })
     assert.match(exercise, /student exercise or a private photo/)
     assert.match(exercise, /"speculation"/)
   })
@@ -748,7 +792,7 @@ describe('uploaded image background', () => {
     store = withCropAskAnalysis(store, META, SECTIONS, 'found', ESTIMATE)
     assert.equal(store.drafts[0].background, 'found')
     assert.equal(store.drafts[0].speculation, null)
-    assert.equal(store.drafts[0].sections?.understood, UNDERSTOOD)
+    assert.equal(store.drafts[0].sections?.meaning, MEANING)
     assert.equal(store.drafts[0].status, 'pending')
     const kept = sanitizeCropAskStore(store)
     assert.equal(kept.drafts[0].background, 'found')
@@ -758,7 +802,7 @@ describe('uploaded image background', () => {
       drafts: [{ ...kept.drafts[0], speculation: ESTIMATE, background: 'found' }],
     })
     assert.equal(poisoned.drafts[0].speculation, null)
-    assert.equal(poisoned.drafts[0].sections?.understood, UNDERSTOOD)
+    assert.equal(poisoned.drafts[0].sections?.meaning, MEANING)
     store = withCropAskCrop(store, META, { x: 0.3, y: 0.3, w: 0.3, h: 0.3 })
     assert.equal(store.drafts[0].background, null)
     assert.equal(store.drafts[0].speculation, null)
@@ -789,23 +833,23 @@ describe('reasonable estimate when background is unconfirmed', () => {
     store = withCropAskCrop(store, META, { x: 0.2, y: 0.2, w: 0.3, h: 0.3 })
     store = withCropAskAnalysis(store, META, SECTIONS, 'notFound', ESTIMATE)
     assert.equal(store.drafts[0].speculation, ESTIMATE)
-    assert.equal(store.drafts[0].sections?.understood, UNDERSTOOD)
+    assert.equal(store.drafts[0].sections?.meaning, MEANING)
     store = withCropAskAnalysis(store, META, SECTIONS, 'found', ESTIMATE)
     assert.equal(store.drafts[0].background, 'found')
     assert.equal(store.drafts[0].speculation, null)
-    assert.equal(store.drafts[0].sections?.understood, UNDERSTOOD)
+    assert.equal(store.drafts[0].sections?.meaning, MEANING)
 
     const foundBring = understoodBringText({
-      understood: UNDERSTOOD,
+      meaning: MEANING,
       background: 'found',
       speculation: ESTIMATE,
       note: SPECULATION_NOTE,
       pending: SPECULATION_PENDING,
     })
-    assert.equal(foundBring, UNDERSTOOD)
+    assert.equal(foundBring, MEANING)
 
     const missedBring = understoodBringText({
-      understood: UNDERSTOOD,
+      meaning: MEANING,
       background: 'notFound',
       speculation: ESTIMATE,
       note: SPECULATION_NOTE,
@@ -813,10 +857,10 @@ describe('reasonable estimate when background is unconfirmed', () => {
     })
     assert.equal(missedBring.includes(ESTIMATE), true)
     assert.equal(missedBring.includes(SPECULATION_NOTE), true)
-    assert.equal(missedBring.startsWith(UNDERSTOOD), true)
+    assert.equal(missedBring.startsWith(MEANING), true)
 
     const pendingBring = understoodBringText({
-      understood: UNDERSTOOD,
+      meaning: MEANING,
       background: 'failed',
       speculation: 'The title is Starry Night.',
       note: SPECULATION_NOTE,
@@ -847,8 +891,8 @@ const F6_EN_TITLE = 'Form 6 VA start: visual diary and portfolio organisation'
 const REGION_SEEN = '框入面見到一粒淺色圓形，右下方有一抹較深嘅影子。'
 const REGION_EVIDENCE = '圓形右下嘅深色塊同左邊轉折，支持上面對形狀同明暗嘅理解。'
 
-function draft(understood: string) {
-  return { seen: REGION_SEEN, understood, evidence: REGION_EVIDENCE }
+function draft(meaning: string, use = REGION_EVIDENCE) {
+  return { seen: REGION_SEEN, meaning, use }
 }
 
 describe('unit titles and ordinary description are not practice bands', () => {
@@ -857,10 +901,12 @@ describe('unit titles and ordinary description are not practice bands', () => {
       '呢個局部可以理解成對齊而家單元「中六視藝起步：視覺日記同作品集整理」，用視覺日記記錄形狀同明暗。',
     )
     assert.deepEqual(parseCropAskModelText(JSON.stringify(sections)), sections)
-    assert.equal(parseCropAskSections(sections)?.understood.includes(F6_TITLE), true)
-    const system = cropAskSystem('zh-Hant', F6_TITLE)
-    assert.match(system, /The student's current unit is: 中六視藝起步：視覺日記同作品集整理/)
-    assert.match(system, /in light of the current unit/)
+    assert.equal(parseCropAskSections(sections)?.meaning.includes(F6_TITLE), true)
+    const system = cropAskSystem('zh-Hant', NO_OUTLINE)
+    assert.equal(system.includes(F6_TITLE), false)
+    assert.equal(system.includes('current unit'), false)
+    assert.match(system, /series outline/)
+    assert.match(system, /Do not invent a theme/)
   })
 
   it('parses the same kind of draft for the live Form 5 unit 1 title', () => {
@@ -868,7 +914,9 @@ describe('unit titles and ordinary description are not practice bands', () => {
       '呢個局部對齊而家單元「中五視藝起步：公開試結構同視覺日記」，圓形同影子可以讀成視覺日記入面嘅觀察。',
     )
     assert.deepEqual(parseCropAskModelText(JSON.stringify(sections)), sections)
-    assert.match(cropAskSystem('zh-Hant', F5_TITLE), new RegExp(F5_TITLE))
+    const system = cropAskSystem('zh-Hant', NO_OUTLINE)
+    assert.equal(system.includes(F5_TITLE), false)
+    assert.match(system, /series outline/)
   })
 
   it('parses ordinary description that uses 穩固, 良好, and 發展中 without assigning a band', () => {
@@ -877,24 +925,24 @@ describe('unit titles and ordinary description are not practice bands', () => {
     assert.deepEqual(
       parseCropAskModelText(
         JSON.stringify(draft('學生構圖穩固，色彩良好，技巧仍然發展中，框入面嘅圓形同影子仍然清楚。')),
-      )?.understood.includes('構圖穩固'),
+      )?.meaning.includes('構圖穩固'),
       true,
     )
     assert.equal(
-      parseCropAskSections(draft('呢件作品構圖穩固，右下方有一抹較深嘅影子，色彩良好。'))?.understood.includes('作品構圖穩固'),
+      parseCropAskSections(draft('呢件作品構圖穩固，右下方有一抹較深嘅影子，色彩良好。'))?.meaning.includes('作品構圖穩固'),
       true,
     )
     assert.equal(
-      parseCropAskSections(draft('中六起步係將每週視覺日記繼續落去，並對齊而家單元入面嘅觀察。'))?.understood.includes('中六起步'),
+      parseCropAskSections(draft('中六起步係將每週視覺日記繼續落去，並對齊而家單元入面嘅觀察。'))?.meaning.includes('中六起步'),
       true,
     )
-    assert.equal(parseCropAskSections(draft('只係起步，圓形同影子仍然清楚，可以對齊視覺日記。'))?.understood.startsWith('只係起步'), true)
+    assert.equal(parseCropAskSections(draft('只係起步，圓形同影子仍然清楚，可以對齊視覺日記。'))?.meaning.startsWith('只係起步'), true)
     assert.equal(
-      parseCropAskSections(draft('呢件作品處於發展中階段，圓形同影子仍然清楚，可以對齊視覺日記。'))?.understood.includes('發展中階段'),
+      parseCropAskSections(draft('呢件作品處於發展中階段，圓形同影子仍然清楚，可以對齊視覺日記。'))?.meaning.includes('發展中階段'),
       true,
     )
     assert.equal(
-      parseCropAskSections(draft('學生可以達到良好效果，圓形同影子仍然清楚。'))?.understood.includes('良好效果'),
+      parseCropAskSections(draft('學生可以達到良好效果，圓形同影子仍然清楚。'))?.meaning.includes('良好效果'),
       true,
     )
     const simplified = draft('构图稳固，色彩良好，技巧仍然发展中，圆形和影子仍然清楚。')
@@ -931,16 +979,18 @@ describe('unit titles and ordinary description are not practice bands', () => {
   it('keeps the English path, including a unit name that says start', () => {
     const sections = {
       seen: 'A pale circle sits in the selected region, with a darker shadow toward the lower right.',
-      understood: 'This region can be read in light of Form 6 VA start: visual diary and portfolio organisation.',
-      evidence: 'The darker block under the circle supports that reading of shape and light.',
+      meaning: 'This region can be read in light of Form 6 VA start: visual diary and portfolio organisation.',
+      use: 'The darker block under the circle supports that reading of shape and light.',
     }
     assert.deepEqual(parseCropAskModelText(JSON.stringify(sections)), sections)
     const form5 = {
       ...sections,
-      understood: 'This region can be read in light of Form 5 VA start: public-exam structure and visual diary.',
+      meaning: 'This region can be read in light of Form 5 VA start: public-exam structure and visual diary.',
     }
     assert.deepEqual(parseCropAskSections(form5), form5)
-    assert.match(cropAskSystem('en', F6_EN_TITLE), /Form 6 VA start: visual diary and portfolio organisation/)
+    const system = cropAskSystem('en', NO_OUTLINE)
+    assert.equal(system.includes(F6_EN_TITLE), false)
+    assert.match(system, /series outline/)
   })
 
   it('stores a passing draft as pending and does not invent a draft for a real leak', () => {
@@ -955,7 +1005,7 @@ describe('unit titles and ordinary description are not practice bands', () => {
     assert.equal(store.drafts[0].status, 'pending')
     assert.equal(store.drafts[0].failReason, null)
     assert.equal(store.drafts[0].unitTitle, F6_TITLE)
-    assert.equal(store.drafts[0].sections?.understood.includes(F6_TITLE), true)
+    assert.equal(store.drafts[0].sections?.meaning.includes(F6_TITLE), true)
 
     const f5Meta: CropAskMeta = { ...META, unitId: 'F5-U1-ORIENT', unitTitle: F5_TITLE, grade: 'f5' }
     let form5 = withCropAskImage(emptyCropAskStore(), f5Meta, image, 'replace')
@@ -966,7 +1016,7 @@ describe('unit titles and ordinary description are not practice bands', () => {
       draft('呢個局部對齊而家單元「中五視藝起步：公開試結構同視覺日記」，圓形同影子可以讀成視覺日記入面嘅觀察。'),
     )
     assert.equal(form5.drafts[0].status, 'pending')
-    assert.equal(form5.drafts[0].sections?.understood.includes(F5_TITLE), true)
+    assert.equal(form5.drafts[0].sections?.meaning.includes(F5_TITLE), true)
 
     const ready = withCropAskCrop(withCropAskImage(emptyCropAskStore(), f6Meta, image, 'replace'), f6Meta, {
       x: 0.2,
@@ -1039,15 +1089,15 @@ describe('unit titles and ordinary description are not practice bands', () => {
     )
     const posted = await postCropAsk({
       locale: 'zh-Hant',
-      unitTitle: F6_TITLE,
+      outline: NO_OUTLINE,
       imageBase64: 'aaaa',
       fetchImpl: async () => new Response(JSON.stringify({ ok: true, ...sections }), { status: 200 }),
     })
     assert.equal(posted.ok, true)
-    if (posted.ok) assert.equal(posted.sections.understood.includes(F6_TITLE), true)
+    if (posted.ok) assert.equal(posted.sections.meaning.includes(F6_TITLE), true)
     const ordinary = await postCropAsk({
       locale: 'zh-Hant',
-      unitTitle: F6_TITLE,
+      outline: NO_OUTLINE,
       imageBase64: 'aaaa',
       fetchImpl: async () =>
         new Response(
@@ -1061,11 +1111,176 @@ describe('unit titles and ordinary description are not practice bands', () => {
     assert.equal(ordinary.ok, true)
     const assigned = await postCropAsk({
       locale: 'zh-Hant',
-      unitTitle: F6_TITLE,
+      outline: NO_OUTLINE,
       imageBase64: 'aaaa',
       fetchImpl: async () =>
         new Response(JSON.stringify({ ok: true, ...draft('呢個學生屬於起步，框入面只見到淺色圓形同影子。') }), { status: 200 }),
     })
     assert.deepEqual(assigned, { ok: false, reason: 'failed' })
+  })
+})
+
+const FILLED_OUTLINE: CropAskOutlineContext = {
+  themeTitle: '窗邊靜物',
+  themeWhy: '想再睇光',
+  keywords: '窗光',
+  pieces: [
+    {
+      slot: 1,
+      workingTitle: '第一幅窗',
+      media: '水彩',
+      linkToTheme: '窗光連繫',
+      progressionFromPrev: '由素描去水彩',
+    },
+  ],
+}
+
+const FILLED_USE =
+  '可以將框入面嘅光用喺作品1「第一幅窗」，媒介係水彩，連繫窗光連繫，進度由素描去水彩。主題係窗邊靜物，原因係想再睇光，關鍵字係窗光。作品2、作品3、作品4未有已存欄位。'
+
+describe('series outline is the analysis frame', () => {
+  it('follows saved theme and piece fields, and stays empty when nothing is saved', () => {
+    assert.equal(cropAskOutlineFollowable(cropAskOutlineFromState(emptyOutline())), false)
+    assert.equal(cropAskOutlineFollowable(cropAskOutlineFromState(null)), false)
+    let state = withPortfolio(emptyOutline(), 'themeTitle', '窗邊靜物')
+    state = withPortfolio(state, 'themeWhy', '想再睇光')
+    state = withPortfolio(state, 'keywords', '窗光')
+    state = withPieceText(state, 1, 'workingTitle', '第一幅窗')
+    state = withPieceText(state, 1, 'media', '水彩')
+    state = withPieceText(state, 1, 'linkToTheme', '窗光連繫')
+    state = withPieceText(state, 1, 'progressionFromPrev', '由素描去水彩')
+    assert.deepEqual(cropAskOutlineFromState(state), FILLED_OUTLINE)
+    const started = cropAskOutlineFromState(withPieceStatus(emptyOutline(), 3, 'inProgress'))
+    assert.equal(started.pieces.length, 1)
+    assert.equal(started.pieces[0]?.slot, 3)
+    assert.equal(cropAskOutlineFollowable(started), true)
+    const read = readCropAskOutline({
+      themeTitle: '窗邊靜物',
+      unitTitle: '中四視藝入門：課程同 SBA 作品集',
+      pieces: [{ slot: 9, workingTitle: '唔收' }, { slot: 1, media: '水彩' }],
+    })
+    assert.equal(read.themeTitle, '窗邊靜物')
+    assert.deepEqual(read.pieces, [{ slot: 1, workingTitle: '', media: '水彩', linkToTheme: '', progressionFromPrev: '' }])
+    assert.equal(JSON.stringify(read).includes('中四視藝入門'), false)
+  })
+
+  it('puts the saved outline into the main analysis and keeps section 3 empty when nothing is saved', () => {
+    const hant = JSON.parse(read('src/i18n/zh-Hant.json')) as Record<string, string>
+    assert.equal(CROP_ASK_EMPTY_USE['zh-Hant'], hant['cropask.sbaAdvice.empty'])
+    assert.equal(CROP_ASK_EMPTY_USE.en, JSON.parse(read('src/i18n/en.json'))['cropask.sbaAdvice.empty'])
+    assert.equal(CROP_ASK_EMPTY_USE['zh-Hans'], JSON.parse(read('src/i18n/zh-Hans.json'))['cropask.sbaAdvice.empty'])
+    const system = cropAskSystem('zh-Hant', FILLED_OUTLINE)
+    for (const token of outlineQuoteTokens('zh-Hant', FILLED_OUTLINE)) assert.match(system, new RegExp(token))
+    assert.match(system, /作品2/)
+    assert.match(system, /作品3/)
+    assert.match(system, /作品4/)
+    assert.equal(system.includes('中四視藝入門'), false)
+    assert.equal(system.includes('current unit'), false)
+    assert.match(system, /not an SBA score/)
+    assert.match(system, /not a DSE score/)
+    const kept = acceptCropAskModel(
+      'zh-Hant',
+      FILLED_OUTLINE,
+      JSON.stringify({ seen: REGION_SEEN, meaning: MEANING, use: FILLED_USE }),
+    )
+    assert.equal(kept?.use, FILLED_USE)
+    assert.equal(kept?.seen, REGION_SEEN)
+    assert.equal(kept?.meaning, MEANING)
+    assert.deepEqual(kept ? Object.keys(kept) : [], ['seen', 'meaning', 'use'])
+    const unitOnly = acceptCropAskModel(
+      'zh-Hant',
+      FILLED_OUTLINE,
+      JSON.stringify({
+        seen: REGION_SEEN,
+        meaning: MEANING,
+        use: '對齊中四視藝入門：課程同 SBA 作品集，課室靜物觀察。',
+      }),
+    )
+    assert.equal(unitOnly?.seen, REGION_SEEN)
+    assert.match(unitOnly?.use ?? '', /窗邊靜物/)
+    assert.match(unitOnly?.use ?? '', /水彩/)
+    assert.match(unitOnly?.use ?? '', /作品1/)
+    assert.match(unitOnly?.use ?? '', /作品2/)
+    assert.match(unitOnly?.use ?? '', /作品4/)
+    assert.equal(unitOnly?.use.includes('正式成績'), false)
+    const invented = acceptCropAskModel(
+      'zh-Hant',
+      NO_OUTLINE,
+      JSON.stringify({
+        seen: REGION_SEEN,
+        meaning: MEANING,
+        use: '主題係海洋課程，作品位係作品2。',
+      }),
+    )
+    assert.equal(invented?.seen, REGION_SEEN)
+    assert.equal(invented?.meaning, MEANING)
+    assert.equal(invented?.use, CROP_ASK_EMPTY_USE['zh-Hant'])
+    assert.equal(invented?.use.includes('海洋'), false)
+    assert.equal(invented?.use.includes('作品2'), false)
+    const scored = acceptCropAskModel(
+      'zh-Hant',
+      FILLED_OUTLINE,
+      JSON.stringify({ seen: REGION_SEEN, meaning: MEANING, use: FILLED_USE, score: 5 }),
+    )
+    assert.equal(scored, null)
+    const dse = acceptCropAskModel(
+      'zh-Hant',
+      NO_OUTLINE,
+      JSON.stringify({ seen: REGION_SEEN, meaning: '呢段寫咗 DSE 5，唔可以留低做分析。', use: FILLED_USE }),
+    )
+    assert.equal(dse, null)
+    const written = acceptCropAskModel(
+      'zh-Hant',
+      NO_OUTLINE,
+      JSON.stringify({ seen: '框入面見到的影子同形狀仍然清楚。', meaning: MEANING, use: 'ignored here' }),
+    )
+    assert.equal(written?.seen.includes('\u7684'), false)
+    assert.match(written?.seen ?? '', /嘅影子/)
+    assert.equal(written?.use, CROP_ASK_EMPTY_USE['zh-Hant'])
+    const green = acceptCropAskModel(
+      'zh-Hant',
+      NO_OUTLINE,
+      JSON.stringify({ seen: '框入面見到青绿色嘅圓形同較深嘅影子。', meaning: MEANING, use: '模型亂寫主題。' }),
+    )
+    assert.match(green?.seen ?? '', /\u7DA0/)
+    assert.equal(green?.seen.includes('\u7EFF'), false)
+    assert.equal(green?.use, CROP_ASK_EMPTY_USE['zh-Hant'])
+    assert.equal(green?.use.includes('海洋'), false)
+    const spaced = acceptCropAskModel(
+      'zh-Hant',
+      FILLED_OUTLINE,
+      JSON.stringify({
+        seen: '框入面見到青绿色嘅圓形同影子。',
+        meaning: MEANING,
+        use: '作品 1、作品 2、作品三同作品 4 可以試吓呢個光。',
+      }),
+    )
+    assert.match(spaced?.seen ?? '', /青\u7DA0色/)
+    assert.equal(spaced?.seen.includes('\u7EFF'), false)
+    assert.match(spaced?.use ?? '', /窗邊靜物/)
+    assert.match(spaced?.use ?? '', /水彩/)
+    assert.match(spaced?.use ?? '', /由素描去水彩/)
+    assert.match(spaced?.use ?? '', /作品1|作品 1/)
+    const leaked = acceptCropAskModel(
+      'zh-Hant',
+      FILLED_OUTLINE,
+      JSON.stringify({
+        seen: REGION_SEEN,
+        meaning: MEANING,
+        use: '呢段寫咗正式成績，所以唔可以照用。',
+      }),
+    )
+    assert.match(leaked?.use ?? '', /窗邊靜物/)
+    assert.equal(leaked?.use.includes('正式成績'), false)
+    assert.equal(readModelSpeculation(JSON.stringify({ speculation: '框入面係青绿色嘅圓形同深色影子。' }), 'zh-Hant')?.includes('\u7EFF'), false)
+    assert.match(readModelSpeculation(JSON.stringify({ speculation: '框入面係青绿色嘅圓形同深色影子。' }), 'zh-Hant') ?? '', /\u7DA0/)
+    const savedDe = {
+      ...FILLED_OUTLINE,
+      themeTitle: '窗邊的光',
+    }
+    const savedUse = FILLED_USE.replaceAll('窗邊靜物', '窗邊的光')
+    const passed = acceptCropAskModel('zh-Hant', savedDe, JSON.stringify({ seen: REGION_SEEN, meaning: MEANING, use: savedUse }))
+    assert.match(passed?.use ?? '', /窗邊嘅光/)
+    assert.equal(passed?.use.includes('\u7684'), false)
   })
 })

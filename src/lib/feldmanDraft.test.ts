@@ -16,8 +16,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '../..')
 describe('bring a Look closely section into a Feldman step', () => {
   it('uses the locked default steps and the allowed retargets', () => {
     assert.deepEqual(BRING_CHOICES.seen, ['describe'])
-    assert.deepEqual(BRING_CHOICES.understood, ['analyse', 'interpret'])
-    assert.deepEqual(BRING_CHOICES.evidence, ['judge', 'describe', 'analyse', 'interpret'])
+    assert.deepEqual(BRING_CHOICES.meaning, ['analyse', 'interpret'])
+    assert.deepEqual(BRING_CHOICES.use, ['judge', 'describe', 'analyse', 'interpret'])
   })
 
   it('writes into an empty step and waits before replacing text', () => {
