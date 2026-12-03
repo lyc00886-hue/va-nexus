@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { Check } from 'lucide-react'
+import { Check, ChevronRight } from 'lucide-react'
 import { useGame } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
 import { OTTER_CHEST_XP } from '../../game/otterMascot'
@@ -331,7 +331,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         data-quest-sticky="controls"
         data-quest-plate={away ? 'away' : 'shown'}
         data-quest-chrome="open"
-        data-soft-motion="off"
+        data-soft-motion={motion ? 'on' : 'off'}
         inert={away || undefined}
         aria-hidden={away || undefined}
         className="quest-map-sticky -mx-3 flex shrink-0 flex-col gap-2 px-3 pt-2.5 pb-2 sm:-mx-4 sm:px-4"
@@ -350,6 +350,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
             art={art}
             media={media}
             backLabel={chrome.back}
+            motion={motion}
             onBack={() => {
               setOpenUnitId(null)
               setLessonId(null)
@@ -428,6 +429,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
                 }}
               >
                 <PathChestCelebrate
+                  play={motion}
                   opened={chestPhase === 'open'}
                   onOpen={() => {
                     if (chestAnchor) {
@@ -507,13 +509,14 @@ function PathNode({
       data-unit-image={showCover ? 'cover' : 'empty'}
       aria-current={current ? 'step' : undefined}
       onClick={onOpen}
-      className="flex w-full flex-col items-center bg-transparent"
+      className={`flex w-full flex-col items-center bg-transparent${motion ? ' quest-puck-press' : ''}`}
     >
       <span className="relative flex h-16 w-16 items-center justify-center">
-        {motion ? <QuestNodeRings moves={moves} /> : null}
-        {current && !motion ? <QuestCurrentMark moves={moves} /> : null}
+        {motion && current ? <QuestNodeRings moves={moves} /> : null}
+        {current ? <QuestCurrentMark moves={moves} bob={motion} /> : null}
         <span
-          className={`relative h-12 w-12 overflow-hidden rounded-full border-2 bg-[#FFF9E9] ${
+          data-quest-lip={locked ? 'locked' : 'solid'}
+          className={`quest-puck relative h-12 w-12 overflow-hidden rounded-full border-2 bg-[#FFF9E9] ${
             locked ? 'border-[#0D9488]/45 opacity-80' : 'border-[#0D9488]'
           }`}
         >
@@ -545,7 +548,7 @@ function PathNode({
   )
 }
 
-/** Same concentric rings on every title button once path motion is already on. */
+/** Concentric rings on the current node once path motion is already on. */
 function QuestNodeRings({ moves }: { moves: boolean }) {
   return (
     <>
@@ -562,11 +565,11 @@ function QuestNodeRings({ moves }: { moves: boolean }) {
   )
 }
 
-/** Already-live current step: a still pointer, with no pulsing rings. */
-function QuestCurrentMark({ moves }: { moves: boolean }) {
+/** Current step pointer. Still when motion is off. One short bob when motion is on. */
+function QuestCurrentMark({ moves, bob }: { moves: boolean; bob: boolean }) {
   return (
     <span
-      data-quest-mark="static"
+      data-quest-mark={bob ? 'bob' : 'static'}
       data-quest-xp="static"
       data-quest-xp-moves={moves ? 'on' : 'off'}
       className="quest-current-mark pointer-events-none absolute -top-2 left-1/2 z-[1] -translate-x-1/2"
@@ -585,6 +588,7 @@ function F4UnitPanel({
   art,
   media,
   backLabel,
+  motion,
   onBack,
   onLesson,
 }: {
@@ -593,6 +597,7 @@ function F4UnitPanel({
   art: Unit[]
   media: Unit[]
   backLabel: string
+  motion: boolean
   onBack: () => void
   onLesson: (id: string | null) => void
 }) {
@@ -605,18 +610,26 @@ function F4UnitPanel({
         <BiSpan text={unit.title} keepWords />
       </h2>
       <OfficialUnitHeader unitId={unit.id} />
-      <ul className="mt-4 space-y-2">
-        {unit.nodes.map((node) => {
+      <ul className="mt-4 space-y-2" data-quest-lessons={motion ? 'on' : 'off'}>
+        {unit.nodes.map((node, index) => {
           const shown = node.id === lessonId
           return (
-            <li key={node.id} data-f4-lesson={node.id} className="rounded-2xl bg-[#FFF9E9] px-3 py-2 ring-1 ring-[#b7e4df]">
+            <li
+              key={node.id}
+              data-f4-lesson={node.id}
+              className={`rounded-2xl border-2 border-[#0D9488]/30 border-b-4 border-b-[#0D9488] bg-[#FFF9E9] px-3 py-2${motion ? ' quest-row-in' : ''}`}
+              style={motion ? { animationDelay: `${index * 30}ms` } : undefined}
+            >
               <button
                 type="button"
                 aria-expanded={shown}
                 onClick={() => onLesson(shown ? null : node.id)}
-                className="quest-label block w-full min-w-0 text-left text-sm font-bold text-slate-900"
+                className="quest-label flex w-full min-w-0 items-center gap-2 text-left text-sm font-bold text-slate-900"
               >
-                <BiSpan text={node.title} keepWords />
+                <span className="min-w-0 flex-1">
+                  <BiSpan text={node.title} keepWords />
+                </span>
+                <ChevronRight className="h-4 w-4 shrink-0 text-[#0D9488]" aria-hidden />
               </button>
             </li>
           )

@@ -66,9 +66,34 @@ export function celebratePoses(play: boolean): readonly CelebratePose[] {
   return play ? ['idle', 'clap', 'nod', 'idle'] : ['idle']
 }
 
-/** True only after an explicit gear opt-in, and never while display reduce-motion is on. */
-export function softMotionPlay(input: { soundMotion: boolean; reduceMotion: boolean }): boolean {
-  return input.soundMotion === true && input.reduceMotion !== true
+/**
+ * True only after an explicit opt-in, and never while a reduce-motion signal is on.
+ * prefers-reduced-motion is optional so older gear-only callers stay valid.
+ * When it is passed, it wins even if the student already turned motion on.
+ */
+export function softMotionPlay(input: {
+  soundMotion: boolean
+  reduceMotion: boolean
+  prefersReducedMotion?: boolean
+}): boolean {
+  return input.soundMotion === true && input.reduceMotion !== true && input.prefersReducedMotion !== true
+}
+
+/**
+ * Lesson motion follows the gear switch or the map/lesson 動態 switch.
+ * Either reduce-motion signal forces the still state.
+ */
+export function lessonMotionPlay(input: {
+  soundMotion: boolean
+  questMotionPref: boolean
+  reduceMotion: boolean
+  prefersReducedMotion?: boolean
+}): boolean {
+  return softMotionPlay({
+    soundMotion: input.soundMotion === true || input.questMotionPref === true,
+    reduceMotion: input.reduceMotion,
+    prefersReducedMotion: input.prefersReducedMotion,
+  })
 }
 
 /**

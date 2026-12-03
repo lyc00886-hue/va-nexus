@@ -1,7 +1,9 @@
+import { SOFT_EVENTS } from '../../game/softMotion'
 import { GOAL_STAR_CTA, GOAL_STAR_SUB, GOAL_STAR_TITLE } from '../../lib/goalReward'
 import type { QuestCopy } from '../../lib/mapQuest'
 import { t, useT } from '../../i18n'
 import { BiKey, BiSpan } from './BilingualText'
+import { ChestOpenFrame } from './SoftMotion'
 
 /** One filled star. Static, so it stays visible when motion is off. */
 function OneStar() {
@@ -99,26 +101,40 @@ export function PathChestMarker({
  */
 export function PathChestCelebrate({
   opened,
+  play = false,
   onOpen,
   onSkip,
 }: {
   opened: boolean
+  /** Map motion opt-in. Offer and open stay still when this is false. */
+  play?: boolean
   onOpen: () => void
   onSkip: () => void
 }) {
+  const popping = play && opened
   return (
     <section
       data-testid="path-chest-celebrate"
       data-path-chest={opened ? 'open' : 'offer'}
-      data-reward-motion="off"
+      data-reward-motion={play ? 'on' : 'off'}
+      data-soft-motion={popping ? SOFT_EVENTS.chestOpen.motion : 'off'}
       aria-label={t('mascot.chest')}
       className="mx-auto w-full max-w-md rounded-3xl border-2 border-[#0D9488] bg-white px-5 py-8 text-center"
     >
-      <ChestMark />
+      <div className={popping ? 'quest-chest-pop' : undefined}>
+        {popping ? <ChestOpenFrame play /> : <ChestMark />}
+      </div>
       <h3 className="mt-3 text-xl font-bold text-slate-900">
         <BiKey name="mascot.chest" />
       </h3>
-      <p className="mt-1 text-base font-bold text-[#0D9488]">
+      <p
+        data-path-chest-xp={opened ? 'shown' : 'offer'}
+        className={
+          opened
+            ? `mt-3 inline-flex items-center rounded-full bg-[#0D9488] px-2.5 py-0.5 text-xs font-bold text-[#FFF9E9]${play ? ' quest-xp-pop' : ''}`
+            : 'mt-1 text-base font-bold text-[#0D9488]'
+        }
+      >
         <BiKey name="mascot.chest.reward" />
       </p>
       {opened ? null : (

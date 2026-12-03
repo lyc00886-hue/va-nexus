@@ -19,6 +19,7 @@ import {
   SOFT_EVENTS,
   SOUND_MOTION_DEFAULT,
   celebratePoses,
+  lessonMotionPlay,
   mapMotionPlay,
   mapPathAdvanced,
   mapPoseDelay,
@@ -54,6 +55,29 @@ describe('early wire covers and soft motion', () => {
     assert.equal(softMotionPlay({ soundMotion: false, reduceMotion: true }), false)
     assert.equal(softMotionPlay({ soundMotion: true, reduceMotion: true }), false)
     assert.equal(softMotionPlay({ soundMotion: true, reduceMotion: false }), true)
+    assert.equal(softMotionPlay({ soundMotion: true, reduceMotion: false, prefersReducedMotion: true }), false)
+    assert.equal(lessonMotionPlay({ soundMotion: false, questMotionPref: false, reduceMotion: false }), false)
+    assert.equal(lessonMotionPlay({ soundMotion: false, questMotionPref: true, reduceMotion: false, prefersReducedMotion: false }), true)
+    assert.equal(lessonMotionPlay({ soundMotion: true, questMotionPref: false, reduceMotion: false, prefersReducedMotion: false }), true)
+    assert.equal(lessonMotionPlay({ soundMotion: true, questMotionPref: true, reduceMotion: true, prefersReducedMotion: false }), false)
+    assert.equal(lessonMotionPlay({ soundMotion: false, questMotionPref: true, reduceMotion: false, prefersReducedMotion: true }), false)
+    const player = read('src/components/game/LessonPlayer.tsx')
+    assert.match(player, /lessonMotionPlay\(/)
+    assert.match(player, /questMotionPref/)
+    assert.match(player, /prefersReducedMotion/)
+    assert.equal(player.includes('soundMotion: true'), false)
+    assert.match(player, /data-pace-motion=\{playSoft \? 'on' : 'off'\}/)
+    assert.match(player, /SOFT_EVENTS\.stepAdvance\.ms/)
+    assert.match(player, /transition: playSoft \? `width \$\{SOFT_EVENTS\.stepAdvance\.ms\}ms \$\{SOFT_EASE\}` : 'none'/)
+    assert.match(player, /otter-pose-encourage/)
+    assert.equal(player.includes('className="hidden"'), false)
+    assert.match(player, /data-quiz-xp="1"/)
+    assert.match(player, /quest-xp-pop/)
+    assert.match(player, /data-quiz-tray=/)
+    assert.match(player, /quest-tray-in/)
+    assert.match(player, /border-b-4/)
+    assert.match(player, /quest-wrong-nudge/)
+    assert.match(player, /<LessonCompleteFrame play=\{playSoft\} \/>/)
     const settings = read('src/context/SenContext.tsx')
     assert.match(read('src/lib/readingSettings.ts'), /soundMotion: false/)
     assert.match(settings, /dataset\.soundMotion/)

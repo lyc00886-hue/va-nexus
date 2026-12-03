@@ -118,13 +118,15 @@ export function QuestMotionButton() {
   const { settings } = useSen()
   const prefersReducedMotion = usePrefersReducedMotion()
   const play = questMotionPlay({ pref, reduceMotion: settings.reduceMotion, prefersReducedMotion })
+  const held = settings.reduceMotion === true || prefersReducedMotion === true
   return (
     <button
       type="button"
       data-quest-motion={play ? 'on' : 'off'}
+      data-quest-motion-held={held ? 'on' : 'off'}
       aria-pressed={pref}
       onClick={() => setPref(!pref)}
-      className="mb-0.5 shrink-0 rounded-full border border-[#0D9488] bg-white px-3 py-1 text-xs font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+      className={`mb-0.5 shrink-0 rounded-full border border-[#0D9488] bg-white px-3 py-1 text-xs font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]${held ? ' opacity-60' : ''}`}
     >
       {t(play ? 'map.motion.on' : 'map.motion.off')}
     </button>
