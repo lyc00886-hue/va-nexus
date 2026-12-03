@@ -1,4 +1,4 @@
-import { Pause, Trophy, X } from 'lucide-react'
+import { Check, Pause, Trophy, X } from 'lucide-react'
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useGame, type FinishOutcome } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
@@ -30,7 +30,7 @@ import {
   unitSliceFor,
 } from '../../game/otterMascot'
 import { PASS_ACCURACY, getBadgeById, masteryFor, masteryHint, masteryLabel } from '../../game/rewards'
-import { softMotionPlay } from '../../game/softMotion'
+import { SOFT_EASE, SOFT_EVENTS, lessonMotionPlay } from '../../game/softMotion'
 import { getLocale, joinList, t, tIn, useT } from '../../i18n'
 import { bilingualSpeech, spokenCardText, speechSeparator } from '../../lib/lessonStepReading'
 import { englishAlt } from '../../lib/bilingualCatalog'
@@ -79,6 +79,7 @@ import { OtterChest, OtterPose } from './OtterPose'
 import { PresentationBar } from './PresentationBar'
 import { CritiqueFace, ImageBlockedFace, ImageRuleFace } from './ClassroomFaces'
 import { QuestMotionButton } from './MapQuestChrome'
+import { usePrefersReducedMotion, useQuestMotion } from '../../lib/useQuestForm'
 import { DualReadBoard, OrderBoard, ShortBoard, ThinPace } from './ThinPractice'
 
 const IDLE_MS = 90_000
@@ -189,8 +190,14 @@ export function LessonPlayer({
   const readingEasy = easyRead || readingMode === 'easy'
   const { state, finishLesson, awardOnce } = useGame()
   const { reportSignal } = useSenSupport()
-  const motion = !settings.reduceMotion
-  const playSoft = softMotionPlay({ soundMotion: settings.soundMotion, reduceMotion: settings.reduceMotion })
+  const [questMotionPref] = useQuestMotion()
+  const prefersReducedMotion = usePrefersReducedMotion()
+  const playSoft = lessonMotionPlay({
+    soundMotion: settings.soundMotion,
+    questMotionPref,
+    reduceMotion: settings.reduceMotion,
+    prefersReducedMotion,
+  })
 
   const built = stepsFor(lesson)
   const [lessonSeen, setLessonSeen] = useState(lesson.id)
@@ -443,7 +450,6 @@ export function LessonPlayer({
         outcome={outcome}
         result={result}
         kind={kind}
-        motion={motion}
         playSoft={playSoft}
         otterOn={otterOn}
         chestKey={chestKey}
@@ -488,6 +494,8 @@ export function LessonPlayer({
       )
     : ''
   const critiqueOpen = Boolean(feedback) && critiqueLine.length > 0 && question?.type === 'dualRead' && !licenceFace
+  const gentleRetry = readingMode === 'easy' && Boolean(feedback && !feedback.correct)
+  const showQuizTray = phase === 'quiz' && Boolean(feedback) && !licenceFace && !critiqueOpen
   const speakAlt = (text: string) => englishAlt(zhSide, text)
   const questionRead = question ? questionSpeech(question, bilingual, speakAlt) : ''
   const critiqueRead = critiqueSpeech(critiqueLine, bilingual, speakAlt)
@@ -506,9 +514,9 @@ export function LessonPlayer({
       ref={shellRef}
       data-lesson-wizard=""
       data-focus-tunnel={focusTunnel ? 'on' : 'off'}
-      className="fixed inset-0 z-50 w-full max-w-none space-y-3 overflow-y-auto wrap-anywhere bg-[#FFF9E9] p-3 sm:p-6"
+      className="fixed inset-0 z-50 flex w-full max-w-none wrap-anywhere space-y-3 flex-col overflow-y-auto bg-[#FFF9E9] p-3 sm:p-6"
     >
-      <div className="mx-auto flex w-full max-w-none flex-col space-y-4 wrap-anywhere rounded-[1.75rem] border-2 border-[#0D9488] bg-white px-4 py-3 md:max-w-2xl">
+      <div className="mx-auto flex min-h-0 w-full max-w-none flex-1 flex-col space-y-4 wrap-anywhere rounded-[1.75rem] border-2 border-[#0D9488] bg-white px-4 py-3 md:max-w-2xl">
         {frame}
         <div className="shrink-0">
           <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2">
@@ -528,7 +536,14 @@ export function LessonPlayer({
             aria-valuemax={100}
             aria-label={t('lp.progress')}
           >
-            <div className="h-full rounded-full bg-[#0D9488]" style={{ width: `${progress}%` }} />
+            <div
+              className="h-full rounded-full bg-[#0D9488]"
+              data-pace-motion={playSoft ? 'on' : 'off'}
+              style={{
+                width: `${progress}%`,
+                transition: playSoft ? `width ${SOFT_EVENTS.stepAdvance.ms}ms ${SOFT_EASE}` : 'none',
+              }}
+            />
           </div>
         </div>
 
@@ -640,8 +655,7 @@ export function LessonPlayer({
                         attemptSeed={attemptSeed}
                         easyRead={readingEasy}
                         presentation={readingMode}
-                        otterOn={otterOn}
-                        reduceMotion={!motion}
+                        playSoft={playSoft}
                         onAnswer={answer}
                         onGate={onGate}
                         leading={leading}
@@ -653,10 +667,26 @@ export function LessonPlayer({
             </article>
           )}
           {step?.kind === 'rest' ? null : (
-            <div className="z-10 shrink-0 bg-[#FFF9E9] pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+            <div
+              data-quiz-tray={
+                showQuizTray && feedback ? (feedback.correct ? 'correct' : gentleRetry ? 'gentle' : 'retry') : undefined
+              }
+              data-quiz-tray-motion={showQuizTray ? (playSoft ? 'on' : 'off') : undefined}
+              className={
+                showQuizTray && feedback
+                  ? `z-10 shrink-0 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] ${
+                      feedback.correct ? 'bg-[#E7F6F3]' : gentleRetry ? 'bg-[#FFF9E9]' : 'bg-[#FDECEA]'
+                    }${playSoft ? ' quest-tray-in' : ''}`
+                  : 'z-10 shrink-0 bg-[#FFF9E9] pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]'
+              }
+            >
+              {showQuizTray && feedback ? (
+                <QuizCheckTray feedback={feedback} gentle={gentleRetry} otterOn={otterOn} playSoft={playSoft} />
+              ) : null}
               <button
                 type="button"
                 aria-disabled={primaryDisabled}
+                data-quiz-continue={showQuizTray && feedback?.correct ? 'ready' : undefined}
                 onClick={() => {
                   if (primaryDisabled) return
                   onPrimary()
@@ -834,8 +864,7 @@ function QuizStage({
   attemptSeed,
   easyRead,
   presentation,
-  otterOn,
-  reduceMotion,
+  playSoft,
   onAnswer,
   onGate,
   leading,
@@ -847,8 +876,7 @@ function QuizStage({
   attemptSeed: number
   easyRead: boolean
   presentation: PresentationMode
-  otterOn: boolean
-  reduceMotion: boolean
+  playSoft: boolean
   onAnswer: (correct: boolean, explain: string) => void
   onGate: (gate: AnswerGate) => void
   leading?: ReactNode
@@ -856,7 +884,6 @@ function QuizStage({
   const { settings } = useSen()
   const mark = exerciseIdForQuestion(question.type)
   const staged = question.type === 'dualRead' || question.type === 'order' || question.type === 'short'
-  const gentle = presentation === 'easy' && Boolean(feedback && !feedback.correct)
   return (
     <div
       {...lessonCardReadingAttrs({
@@ -868,19 +895,26 @@ function QuizStage({
     >
       <div className="px-4 pt-3">
         <ThinPace clear />
-        <p className="mt-2">
+        <p className="mt-2 flex flex-wrap items-center gap-2">
           <span
             data-qtype-current={question.type}
             className="inline-flex rounded-full bg-[#0D9488] px-3 py-1 text-sm font-bold text-[#FFF9E9]"
           >
             {t(STEP_CHIP[question.type])}
           </span>
+          {showRetry ? (
+            <span
+              data-quiz-retry="on"
+              className="inline-flex rounded-full bg-[#FFF9E9] px-2.5 py-0.5 text-xs font-semibold text-[#9A3412] ring-1 ring-[#E7C98A]"
+            >
+              {t('lp.retry')}
+            </span>
+          ) : null}
         </p>
       </div>
       {mark ? (
         <span className="sr-only">
           <ExerciseMark id={mark} />
-          {showRetry ? t('lp.retry') : ''}
         </span>
       ) : null}
       <div
@@ -896,46 +930,59 @@ function QuizStage({
           easyRead={easyRead}
           presentation={presentation}
           lessonId={lessonId}
+          playSoft={playSoft}
           onAnswer={onAnswer}
           onGate={onGate}
         />
       </div>
-      {feedback ? (
-        <div
-          role="status"
-          className={`mx-4 mb-4 shrink-0 rounded-2xl border px-4 py-3 ${
-            feedback.correct
-              ? 'border-[#0D9488] bg-[#E7F6F3] text-slate-900'
-              : gentle
-                ? 'border-[#E7C98A] bg-[#FFF9E9] text-slate-900'
-                : 'border-[#E38B82] bg-[#FDECEA] text-slate-900'
-          }`}
-        >
-          {otterOn && feedback.correct ? (
-            <div className="hidden">
-              <OtterPose
-                pose="encourage"
-                label={t('mascot.encourage')}
-                reduceMotion={reduceMotion}
-                size="sm"
-                testId="otter-pose-encourage"
-              />
-            </div>
+    </div>
+  )
+}
+
+function QuizCheckTray({
+  feedback,
+  gentle,
+  otterOn,
+  playSoft,
+}: {
+  feedback: { correct: boolean; explain: string }
+  gentle: boolean
+  otterOn: boolean
+  playSoft: boolean
+}) {
+  return (
+    <div role="status" className="mb-3">
+      {feedback.correct ? (
+        <div className="flex flex-wrap items-center gap-2">
+          {otterOn ? (
+            <OtterPose
+              pose="encourage"
+              label={t('mascot.encourage')}
+              reduceMotion={!playSoft}
+              size="sm"
+              testId="otter-pose-encourage"
+            />
           ) : null}
-          <p className={`font-bold ${feedback.correct ? 'text-[#0D9488]' : gentle ? 'text-lg text-slate-800' : 'text-[#9A3412]'}`}>
-            {feedback.correct ? t('lp.correct') : gentle ? t('lp.retry') : t('lp.wrong')}
+          <p className="font-bold text-[#0D9488]">{t('lp.correct')}</p>
+          <p
+            data-quiz-xp="1"
+            className={`inline-flex items-center rounded-full bg-[#0D9488] px-2.5 py-0.5 text-xs font-bold text-[#FFF9E9]${playSoft ? ' quest-xp-pop' : ''}`}
+          >
+            {t('lp.gain', { n: 1 })}
           </p>
-          {feedback.correct ? (
-            <p className="mt-1 text-sm font-semibold text-[#0D9488]">{t('lp.gain', { n: 1 })}</p>
-          ) : gentle ? null : (
-            <p className="mt-1 text-sm font-semibold text-[#9A3412]">{t('lp.retry')}</p>
-          )}
-          {feedback.explain ? (
-            <p className="mt-1 text-sm text-slate-700">
-              <BiSpan text={feedback.explain} />
-            </p>
-          ) : null}
         </div>
+      ) : (
+        <p className={`font-bold ${gentle ? 'text-lg text-slate-800' : 'text-[#9A3412]'}`}>
+          {gentle ? t('lp.retry') : t('lp.wrong')}
+        </p>
+      )}
+      {!feedback.correct && !gentle ? (
+        <p className="mt-1 text-sm font-semibold text-[#9A3412]">{t('lp.retry')}</p>
+      ) : null}
+      {feedback.explain ? (
+        <p className="mt-1 text-sm text-slate-700">
+          <BiSpan text={feedback.explain} />
+        </p>
       ) : null}
     </div>
   )
@@ -971,7 +1018,6 @@ function ResultStage({
   outcome,
   result,
   kind,
-  motion,
   playSoft,
   otterOn,
   chestKey,
@@ -984,7 +1030,6 @@ function ResultStage({
   outcome: FinishOutcome
   result: SessionResult
   kind: 'lesson' | 'quest'
-  motion: boolean
   playSoft: boolean
   otterOn: boolean
   chestKey: string | null
@@ -1046,7 +1091,7 @@ function ResultStage({
         </button>
         {otterOn && chestKey && chestPhase !== 'skip' ? (
           <OtterChest
-            reduceMotion={!motion}
+            reduceMotion={!playSoft}
             play={playSoft}
             opened={chestPhase === 'open'}
             badgeIds={outcome.newBadges}
@@ -1179,6 +1224,7 @@ type QProps<T> = {
   easyRead: boolean
   presentation?: PresentationMode
   lessonId?: string
+  playSoft?: boolean
   onAnswer: (correct: boolean, explain: string) => void
   onGate: (gate: AnswerGate) => void
 }
@@ -1212,8 +1258,21 @@ const optCls = (state: 'idle' | 'selected' | 'right' | 'wrong', gentle = false) 
     wrong: gentle ? 'border-[#E7C98A] bg-[#FFF4DE]' : 'border-[#E38B82] bg-[#FDECEA]',
   })[state]
 
-function Mcq({ q, locked, easyRead, presentation = 'standard', onAnswer, onGate }: QProps<McqQuestion>) {
+function mcqCardClass(state: 'idle' | 'selected' | 'right' | 'wrong', gentle: boolean) {
+  const lip = 'border-2 border-b-4'
+  if (state === 'selected') return `${lip} border-[#0D9488] bg-[#E7F6F3]/60 font-semibold text-[#0D9488]`
+  if (state === 'right') return `${lip} border-[#0D9488] bg-[#E7F6F3] font-semibold text-[#0D9488]`
+  if (state === 'wrong') {
+    return gentle
+      ? `${lip} border-[#E7C98A] bg-[#FFF9E9] font-semibold text-slate-900`
+      : `${lip} border-[#E38B82] bg-[#FDECEA] font-semibold text-slate-900`
+  }
+  return `${lip} border-[#e5dec9] bg-[#FFF9E9] text-slate-900`
+}
+
+function Mcq({ q, locked, easyRead, presentation = 'standard', playSoft = false, onAnswer, onGate }: QProps<McqQuestion>) {
   const [sel, setSel] = useState<number | null>(null)
+  const gentle = presentation === 'easy'
   useAnswerGate(sel !== null && !locked, () => {
     if (sel !== null) onAnswer(sel === q.answer, q.explain)
   }, onGate)
@@ -1226,17 +1285,23 @@ function Mcq({ q, locked, easyRead, presentation = 'standard', onAnswer, onGate 
       </p>
       <div className={`mt-4 grid gap-3 ${presentation === 'easy' && q.options.length === 2 ? 'grid-cols-2' : ''}`}>
         {q.options.map((o, i) => {
-          const st = locked ? (sel === i ? (i === q.answer ? 'right' : 'wrong') : 'idle') : sel === i ? 'selected' : 'idle'
+          const st = locked ? (i === q.answer ? 'right' : sel === i ? 'wrong' : 'idle') : sel === i ? 'selected' : 'idle'
+          const nudge = locked && st === 'wrong' && playSoft && !gentle
+          const dim = locked && st === 'idle'
           return (
             <button
               key={o}
               type="button"
               disabled={locked}
               aria-pressed={sel === i}
+              data-quiz-choice={st}
               onClick={() => setSel(i)}
-              className={`min-h-14 rounded-2xl border-2 px-4 text-left ${presentation === 'easy' ? 'min-h-16 py-4 text-xl leading-relaxed' : 'py-3 text-base'} ${optCls(st, presentation === 'easy')}`}
+              className={`flex min-h-14 items-center justify-between gap-3 rounded-2xl px-4 text-left ${presentation === 'easy' ? 'min-h-16 py-4 text-xl leading-relaxed' : 'py-3 text-base'} ${mcqCardClass(st, gentle)} ${dim ? 'opacity-60' : ''} ${playSoft && !locked ? 'quest-press' : ''} ${nudge ? 'quest-wrong-nudge' : ''}`}
             >
-              <BiSpan text={o} />
+              <span className="min-w-0 flex-1">
+                <BiSpan text={o} />
+              </span>
+              {locked && i === q.answer ? <Check className="h-5 w-5 shrink-0 text-[#0D9488]" aria-hidden /> : null}
             </button>
           )
         })}

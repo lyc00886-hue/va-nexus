@@ -651,8 +651,139 @@ html:has([data-quest-map]) .platform-header {
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
 }
-.quest-current-mark {
+.quest-current-mark[data-quest-mark='static'] {
   animation: none;
+}
+@keyframes quest-mark-bob {
+  0% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-3px);
+  }
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+}
+.quest-current-mark[data-quest-mark='bob'] {
+  animation: quest-mark-bob 400ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.quest-puck[data-quest-lip='solid'] {
+  box-shadow: 0 4px 0 0 #0d9488;
+}
+.quest-puck[data-quest-lip='locked'] {
+  box-shadow: 0 4px 0 0 rgba(13, 148, 136, 0.35);
+}
+[data-quest-node]:active .quest-puck {
+  box-shadow: 0 2px 0 0 #0d9488;
+}
+.quest-puck-press:active .quest-puck {
+  transform: translateY(2px);
+}
+@keyframes quest-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.quest-row-in {
+  animation: quest-row-in 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes quest-chest-pop {
+  from {
+    transform: scale(0.92);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+.quest-chest-pop {
+  animation: quest-chest-pop 400ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes quest-xp-pop {
+  from {
+    transform: translateY(6px) scale(0.9);
+  }
+  to {
+    transform: translateY(0) scale(1);
+  }
+}
+.quest-xp-pop {
+  animation: quest-xp-pop 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes quest-tray-in {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.quest-tray-in {
+  animation: quest-tray-in 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes quest-wrong-nudge {
+  0% {
+    transform: translateX(0);
+  }
+  35% {
+    transform: translateX(-4px);
+  }
+  70% {
+    transform: translateX(4px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+.quest-wrong-nudge {
+  animation: quest-wrong-nudge 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.quest-press {
+  transition: transform 120ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.quest-press:active {
+  transform: scale(0.99);
+}
+@media (prefers-reduced-motion: reduce) {
+  .quest-current-mark[data-quest-mark='bob'],
+  .quest-row-in,
+  .quest-chest-pop,
+  .quest-xp-pop,
+  .quest-tray-in,
+  .quest-wrong-nudge {
+    animation: none !important;
+  }
+  .quest-puck-press:active .quest-puck,
+  .quest-press,
+  .quest-press:active {
+    transition: none !important;
+    transform: none !important;
+  }
+  [data-pace-motion='on'] {
+    transition: none !important;
+  }
+}
+.sen-reduce-motion .quest-current-mark[data-quest-mark='bob'],
+.sen-reduce-motion .quest-row-in,
+.sen-reduce-motion .quest-chest-pop,
+.sen-reduce-motion .quest-xp-pop,
+.sen-reduce-motion .quest-tray-in,
+.sen-reduce-motion .quest-wrong-nudge {
+  animation: none !important;
+}
+.sen-reduce-motion .quest-puck-press:active .quest-puck,
+.sen-reduce-motion .quest-press,
+.sen-reduce-motion .quest-press:active {
+  transition: none !important;
+  transform: none !important;
+}
+.sen-reduce-motion [data-pace-motion='on'] {
+  transition: none !important;
 }
 /* Lesson-card credits stay in the locked art component. Scale the caption with the root step. */
 [data-testid='lesson-card-art'] figcaption {
