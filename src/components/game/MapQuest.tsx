@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { Check, ChevronRight } from 'lucide-react'
+import { Check } from 'lucide-react'
 import { useGame } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
 import { OTTER_CHEST_XP } from '../../game/otterMascot'
 import { isCommunityCaseLesson } from '../../game/communityCases'
 import { coverForStudent } from '../../game/issuedPackImage'
+import { MAP_ICONS, mapNodeFace } from '../../game/mapIcons'
+import { SOFT_EVENTS } from '../../game/softMotion'
 import { getF1Units } from '../../game/f1Demo'
 import { getF2Units } from '../../game/f2Demo'
 import { getF3Units } from '../../game/f3Demo'
@@ -414,7 +416,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
                     width: `${(chestLane.marker.w / layout.width) * 100}%`,
                   }}
                 >
-                  <PathChestMarker ready={chestReady} name={chestFace.name} status={chestFace.status} />
+                  <PathChestMarker ready={chestReady} play={motion} name={chestFace.name} status={chestFace.status} />
                 </li>
               ) : null}
             </ol>
@@ -495,9 +497,30 @@ function PathNode({
   const done = progress === 'done'
   const locked = progress === 'locked'
   const [brokenUnitSrc, setBrokenUnitSrc] = useState('')
+  const [rejecting, setRejecting] = useState(false)
+  const rejectTimer = useRef<number | null>(null)
+  useEffect(() => {
+    return () => {
+      if (rejectTimer.current != null) window.clearTimeout(rejectTimer.current)
+    }
+  }, [])
   const src = coverImage?.trim() ?? ''
   const unitSrcKey = `${unitId}:${src}`
   const showCover = src.length > 0 && brokenUnitSrc !== unitSrcKey
+  const face = mapNodeFace(progress, showCover)
+  function press() {
+    if (!locked || !motion) {
+      onOpen()
+      return
+    }
+    setRejecting(true)
+    if (rejectTimer.current != null) window.clearTimeout(rejectTimer.current)
+    rejectTimer.current = window.setTimeout(() => {
+      rejectTimer.current = null
+      setRejecting(false)
+      onOpen()
+    }, SOFT_EVENTS.stepAdvance.ms)
+  }
   return (
     <button
       type="button"
@@ -508,38 +531,69 @@ function PathNode({
       data-quest-shape={framed ? 'frame' : 'ring'}
       data-unit-image={showCover ? 'cover' : 'empty'}
       aria-current={current ? 'step' : undefined}
-      onClick={onOpen}
-      className={`flex w-full flex-col items-center bg-transparent${motion ? ' quest-puck-press' : ''}`}
+      onClick={press}
+      className={`flex w-full flex-col items-center bg-transparent${motion ? ' quest-puck-press' : ''}${rejecting ? ' quest-lock-nudge' : ''}`}
     >
       <span className="relative flex h-16 w-16 items-center justify-center">
         {motion && current ? <QuestNodeRings moves={moves} /> : null}
         {current ? <QuestCurrentMark moves={moves} bob={motion} /> : null}
-        <span
-          data-quest-lip={locked ? 'locked' : 'solid'}
-          className={`quest-puck relative h-12 w-12 overflow-hidden rounded-full border-2 bg-[#FFF9E9] ${
-            locked ? 'border-[#0D9488]/45 opacity-80' : 'border-[#0D9488]'
-          }`}
-        >
-          {showCover ? (
-            <img
-              key={unitSrcKey}
-              src={src}
-              alt=""
-              decoding="async"
-              className="h-full w-full object-cover"
-              onError={(e) => {
-                if (e.currentTarget.naturalWidth === 0) {
-                  setBrokenUnitSrc(unitSrcKey)
-                }
-              }}
-            />
-          ) : null}
-          {done ? (
-            <span className="absolute right-0 bottom-0 z-10 flex h-5 w-5 items-center justify-center rounded-full bg-white ring-1 ring-[#0D9488]">
-              <Check className="h-3.5 w-3.5 text-[#0D9488]" strokeWidth={2.6} aria-hidden />
-            </span>
-          ) : null}
-        </span>
+        {framed ? (
+          <span
+            data-quest-lip={locked ? 'locked' : 'solid'}
+            className={`quest-puck relative h-12 w-12 overflow-hidden rounded-full border-2 bg-[#FFF9E9] ${
+              locked ? 'border-[#0D9488]/45 opacity-80' : 'border-[#0D9488]'
+            }`}
+          >
+            {showCover ? (
+              <img
+                key={unitSrcKey}
+                src={src}
+                alt=""
+                decoding="async"
+                className="h-full w-full object-cover"
+                onError={(e) => {
+                  if (e.currentTarget.naturalWidth === 0) {
+                    setBrokenUnitSrc(unitSrcKey)
+                  }
+                }}
+              />
+            ) : null}
+            {done ? (
+              <span className="absolute right-0 bottom-0 z-10 flex h-5 w-5 items-center justify-center rounded-full bg-white ring-1 ring-[#0D9488]">
+                <Check className="h-3.5 w-3.5 text-[#0D9488]" strokeWidth={2.6} aria-hidden />
+              </span>
+            ) : null}
+          </span>
+        ) : (
+          <span data-quest-lip={locked ? 'locked' : 'solid'} data-quest-face="icon" className="quest-puck relative h-16 w-16">
+            <img src={face} alt="" decoding="async" className={`h-full w-full object-contain${done && !showCover && motion ? ' quest-check-pop' : ''}`} />
+            {showCover ? (
+              <img
+                key={unitSrcKey}
+                src={src}
+                alt=""
+                decoding="async"
+                className="absolute top-1/2 left-1/2 h-7 w-7 -translate-x-1/2 -translate-y-1/2 rounded-full object-cover"
+                onError={(e) => {
+                  if (e.currentTarget.naturalWidth === 0) {
+                    setBrokenUnitSrc(unitSrcKey)
+                  }
+                }}
+              />
+            ) : null}
+            {locked && showCover ? (
+              <img src={MAP_ICONS.iconLock} alt="" decoding="async" className="absolute right-0 bottom-0 h-6 w-6 object-contain" />
+            ) : null}
+            {done && showCover ? (
+              <img
+                src={MAP_ICONS.iconCheckmark}
+                alt=""
+                decoding="async"
+                className={`absolute right-0 bottom-0 h-6 w-6 object-contain${motion ? ' quest-check-pop' : ''}`}
+              />
+            ) : null}
+          </span>
+        )}
       </span>
       <span className="quest-label mt-1 block w-full rounded-xl bg-white/95 px-2 py-1 text-center text-xs font-bold leading-snug text-slate-900 shadow-sm ring-1 ring-[#d7efe9]">
         <BiSpan text={label} keepWords />
@@ -602,7 +656,7 @@ function F4UnitPanel({
   onLesson: (id: string | null) => void
 }) {
   return (
-    <div data-quest-unit={unit.id} className="mt-4 w-full max-w-none">
+    <div data-quest-unit={unit.id} className={`mt-4 w-full max-w-none${motion ? ' quest-panel-in' : ''}`}>
       <button type="button" onClick={onBack} className="text-sm font-semibold text-[#0D9488]">
         {backLabel}
       </button>
@@ -629,7 +683,14 @@ function F4UnitPanel({
                 <span className="min-w-0 flex-1">
                   <BiSpan text={node.title} keepWords />
                 </span>
-                <ChevronRight className="h-4 w-4 shrink-0 text-[#0D9488]" aria-hidden />
+                <img
+                  src={MAP_ICONS.arrowSmall}
+                  alt=""
+                  width={24}
+                  height={24}
+                  decoding="async"
+                  className={`h-8 w-8 shrink-0 object-contain${motion ? ' quest-arrow-nudge' : ''}`}
+                />
               </button>
             </li>
           )
