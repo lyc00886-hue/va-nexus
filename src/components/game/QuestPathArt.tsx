@@ -1,7 +1,7 @@
 /**
  * Cream / teal quest path.
- * Each unit keeps an empty illustration slot. Scene names are not painted onto every year.
- * Official pictures wait until they are confirmed for that unit.
+ * Each unit keeps a path-side decorative slot: cream rounded rect, teal stroke.
+ * A confirmed picture can sit inside that slot. The slot stays decorative.
  */
 
 import type { QuestPathPoint } from '../../lib/questPathLayout'
@@ -24,19 +24,42 @@ function sandyPath(points: QuestPathPoint[]): string {
   return d
 }
 
-function EmptySlot({ box }: { box: { x: number; y: number; w: number; h: number } }) {
+function SceneSlot({
+  box,
+  src,
+  clipId,
+}: {
+  box: { x: number; y: number; w: number; h: number }
+  src?: string
+  clipId: string
+}) {
   const { x, y, w, h } = box
+  const inset = 3
   return (
-    <g data-quest-slot="empty" transform={`translate(${x} ${y})`}>
-      <rect width={w} height={h} rx="16" fill={CREAM} stroke={TEAL} strokeWidth="2" />
+    <g data-quest-slot="empty">
+      <rect x={x} y={y} width={w} height={h} rx="16" fill={CREAM} />
+      {src ? (
+        <image
+          href={src}
+          x={x + inset}
+          y={y + inset}
+          width={w - inset * 2}
+          height={h - inset * 2}
+          preserveAspectRatio="xMidYMid slice"
+          clipPath={`url(#${clipId})`}
+        />
+      ) : null}
+      <rect x={x} y={y} width={w} height={h} rx="16" fill="none" stroke={TEAL} strokeWidth="2" />
     </g>
   )
 }
 
 export function QuestPathArt({
   layout,
+  frames = [],
 }: {
   layout: { width: number; height: number; points: QuestPathPoint[] }
+  frames?: readonly (string | undefined)[]
 }) {
   const { width, height, points } = layout
   const d = sandyPath(points)
@@ -51,6 +74,18 @@ export function QuestPathArt({
       aria-hidden
     >
       <rect width={width} height={height} fill={CREAM} />
+      <defs>
+        {points.map((point, index) => {
+          if (!frames[index]) return null
+          const box = questSceneBox(index, point, width)
+          const inset = 3
+          return (
+            <clipPath id={`quest-scene-${index}`} key={`clip-${point.y}`}>
+              <rect x={box.x + inset} y={box.y + inset} width={box.w - inset * 2} height={box.h - inset * 2} rx="13" />
+            </clipPath>
+          )
+        })}
+      </defs>
       {d ? (
         <>
           <path d={d} fill="none" stroke={SAND} strokeWidth={road} strokeLinecap="round" strokeLinejoin="round" />
@@ -59,7 +94,12 @@ export function QuestPathArt({
         </>
       ) : null}
       {points.map((point, index) => (
-        <EmptySlot key={`slot-${point.y}`} box={questSceneBox(index, point, width)} />
+        <SceneSlot
+          key={`slot-${point.y}`}
+          box={questSceneBox(index, point, width)}
+          src={frames[index]}
+          clipId={`quest-scene-${index}`}
+        />
       ))}
     </svg>
   )

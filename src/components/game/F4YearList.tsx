@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { classicListCover } from '../../content/unitVisuals'
 import type { Unit } from '../../game/types'
 import { t, type MessageKey } from '../../i18n'
 import { UnitImageCard, LessonTrail } from './ClassroomTrail'
@@ -48,7 +49,7 @@ export function F4YearList({
                 data-f4-unit={unit.id}
                 aria-expanded={selected}
                 selected={selected}
-                cover={unit.coverImage}
+                cover={unit.coverImage || classicListCover(unit.id)}
                 title={unit.title}
                 onClick={() => {
                   setLessonId(null)
