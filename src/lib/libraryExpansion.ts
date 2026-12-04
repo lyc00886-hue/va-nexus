@@ -1,8 +1,5 @@
 /**
- * Preview-only Track A library expansion.
- *
- * Official production builds keep the live 126. Preview and local builds
- * append the checked seed in the browser. Nothing here writes to Supabase.
+ * 官方 production、preview、本機都用瀏覽器追加已核對 Track A 種子；呢度唔寫入 Supabase。
  */
 import type { Artist } from '../types'
 import { mediumFamilies } from './mediumTaxonomy.ts'
@@ -63,9 +60,9 @@ function readVercelEnv(): string {
   return __VERCEL_ENV__
 }
 
-/** Production stays on the live 126. Preview and local builds show the seed. */
+/** Production, preview, and local load the seed. `disabled` and `off` stay off. */
 export function libraryExpansionEnabled(vercelEnv = readVercelEnv()): boolean {
-  return vercelEnv !== 'production'
+  return vercelEnv !== 'disabled' && vercelEnv !== 'off'
 }
 
 let seedPromise: Promise<ExpansionFile | null> | null = null
