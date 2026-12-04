@@ -41,10 +41,12 @@ function liveArtist(index: number): Artist {
 }
 
 describe('track A preview expansion', () => {
-  it('keeps production on the live catalog and preview on the seed', () => {
-    assert.equal(libraryExpansionEnabled('production'), false)
+  it('loads the checked seed on production, preview, and local', () => {
+    assert.equal(libraryExpansionEnabled('production'), true)
     assert.equal(libraryExpansionEnabled('preview'), true)
     assert.equal(libraryExpansionEnabled(''), true)
+    assert.equal(libraryExpansionEnabled('disabled'), false)
+    assert.equal(libraryExpansionEnabled('off'), false)
     assert.equal(SOUND_MOTION_DEFAULT, false)
     assert.match(read('src/game/softMotion.ts'), /SOUND_MOTION_DEFAULT = false/)
     assert.match(read('src/components/ArtistCompare.tsx'), /libraryExpansionEnabled|loadExpansionSeed/)
@@ -84,11 +86,11 @@ describe('track A preview expansion', () => {
     const live = Array.from({ length: 126 }, (_, index) => liveArtist(index))
     const merged = applyLibraryExpansion(live, file, 'zh-Hant')
     assert.equal(merged.length, 126 + file.track_a_count)
+    assert.equal(file.track_a_count, 500)
+    assert.equal(merged.length, 626)
     assert.equal(file.track_a_count, file.wave1_count + file.wave2_count)
     assert.equal(file.honest_gap, Math.max(0, 500 - file.track_a_count))
-    if (file.track_a_count === 500) {
-      assert.equal(merged.length - LIBRARY_FIRST_PAINT, 602)
-    }
+    assert.equal(merged.length - LIBRARY_FIRST_PAINT, 602)
     const blob = JSON.stringify(file)
     for (const marker of [
       'clevelandart.org/art/1997.95',
@@ -140,8 +142,10 @@ describe('track A preview expansion', () => {
     assert.equal(blob.includes('水墨設色／風俗／界畫'), true)
     const cheng = file.artists.find((row) => row.artist_id === 'CN-CHENGJIASUI-01')
     const chengArt = file.media.find((row) => row.id === 'ex-CN-CHENGJIASUI-01-art')
-    assert.equal(cheng?.name_zh_en, '程嘉燧 (Cheng Jiasui)')
-    assert.equal(cheng?.wikidata_qid, 'Q1022213')
+    assert.ok(cheng)
+    assert.equal(cheng.name_zh_en, '程嘉燧 (Cheng Jiasui)')
+    assert.equal(matchesQuery(expansionArtist(cheng, 'zh-Hant'), '程嘉燧'), true)
+    assert.equal(cheng.wikidata_qid, 'Q1022213')
     assert.deepEqual(cheng?.search_aliases, ['偈庵', '松圓', '孟陽', '松圓詩老'])
     assert.equal(chengArt?.status, 'ok')
     assert.equal(chengArt?.license, 'Public domain')
