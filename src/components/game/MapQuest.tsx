@@ -33,7 +33,8 @@ import {
   stepQuestChromePlate,
 } from '../../lib/questChromeFold'
 import { isSupabaseConfigured } from '../../lib/supabase'
-import { useQuestForm, useQuestMotionPlay } from '../../lib/useQuestForm'
+import { useMapPathAdvance } from '../../lib/useMapPathAdvance'
+import { useQuestForm, useQuestMotion, useQuestMotionPlay } from '../../lib/useQuestForm'
 import { QuestMotionButton } from './MapQuestChrome'
 import { MapVersionToggle } from './MapVersionToggle'
 import {
@@ -53,6 +54,7 @@ import { BiSpan } from './BilingualText'
 import { LessonPlayer } from './LessonPlayer'
 import { OfficialUnitHeader } from './OfficialFormat'
 import { PathChestCelebrate, PathChestMarker } from './GoalReward'
+import { MapPresence } from './MapPresence'
 import { QuestPathArt } from './QuestPathArt'
 import { QuestTraining } from './QuestTraining'
 
@@ -237,6 +239,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
   const [pathWidth, setPathWidth] = useState(360)
   const [form] = useQuestForm()
   const motion = useQuestMotionPlay()
+  const [questMotionPref] = useQuestMotion()
   const [openUnitId, setOpenUnitId] = useState<string | null>(null)
   const [lessonId, setLessonId] = useState<string | null>(null)
   const [chestPhase, setChestPhase] = useState<'offer' | 'open' | 'skip'>('offer')
@@ -268,6 +271,10 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
   const phoneTail = pathWidth < 768 ? 96 : 0
   const baseLayout = questPathLayout(yearUnits.length, spacing.gap, spacing.bottom + phoneTail, stageWidth)
   const currentIndex = questCurrentIndex(0, yearUnits.length)
+  const advancing = useMapPathAdvance(
+    yearUnits[currentIndex]?.id ?? null,
+    yearUnits.map((unit) => unit.id),
+  )
   const chestAfter = midPathChestAfter(yearUnits.length)
   const chestAnchor = chestAfter == null ? null : (yearUnits[chestAfter] ?? null)
   const chestReady =
@@ -403,6 +410,13 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
                         setOpenUnitId(unit.id)
                       }}
                     />
+                    {progress === 'current' ? (
+                      <div
+                        className={`pointer-events-none absolute top-1 z-[3] w-12 ${index % 2 === 0 ? '-left-1' : '-right-1'}`}
+                      >
+                        <MapPresence advancing={advancing} questMotionPref={questMotionPref} compact />
+                      </div>
+                    ) : null}
                   </li>
                 )
               })}
@@ -536,6 +550,7 @@ function PathNode({
       className={`flex w-full flex-col items-center bg-transparent${motion ? ' quest-puck-press' : ''}${rejecting ? ' quest-lock-nudge' : ''}`}
     >
       <span className="relative flex h-16 w-16 items-center justify-center">
+        {current ? <QuestStillRing moves={moves} /> : null}
         {motion && current ? <QuestNodeRings moves={moves} /> : null}
         {current ? <QuestCurrentMark moves={moves} bob={motion} /> : null}
         {framed ? (
@@ -566,7 +581,7 @@ function PathNode({
             ) : null}
           </span>
         ) : (
-          <span data-quest-lip={locked ? 'locked' : 'solid'} data-quest-face="icon" className="quest-puck relative h-16 w-16">
+          <span data-quest-lip={locked ? 'locked' : 'solid'} data-quest-face="icon" className="quest-puck relative h-16 w-16 rounded-full">
             <img src={face} alt="" decoding="async" className={`h-full w-full object-contain${done && !showCover && motion ? ' quest-check-pop' : ''}`} />
             {showCover ? (
               <img
@@ -574,7 +589,7 @@ function PathNode({
                 src={src}
                 alt=""
                 decoding="async"
-                className="absolute top-1/2 left-1/2 h-7 w-7 -translate-x-1/2 -translate-y-1/2 rounded-full object-cover"
+                className="absolute top-1/2 left-1/2 h-9 w-9 -translate-x-1/2 -translate-y-1/2 rounded-full object-cover ring-[3px] ring-white"
                 onError={(e) => {
                   if (e.currentTarget.naturalWidth === 0) {
                     setBrokenUnitSrc(unitSrcKey)
@@ -596,10 +611,23 @@ function PathNode({
           </span>
         )}
       </span>
-      <span className="quest-label mt-1 block w-full rounded-xl bg-white/95 px-2 py-1 text-center text-xs font-bold leading-snug text-slate-900 shadow-sm ring-1 ring-[#d7efe9]">
+      <span className="quest-label mt-2 block w-full rounded-xl border-2 border-[#0F766E]/20 border-b-4 border-b-[#0F766E] bg-white px-2 py-1 text-center text-xs font-bold leading-snug text-slate-900">
         <BiSpan text={label} keepWords />
       </span>
     </button>
+  )
+}
+
+/** Steady halo on the current node. It stays up when path motion is off. */
+function QuestStillRing({ moves }: { moves: boolean }) {
+  return (
+    <span
+      data-quest-xp="static"
+      data-quest-rings="on"
+      data-quest-xp-moves={moves ? 'on' : 'off'}
+      className="pointer-events-none absolute h-[4.9rem] w-[4.9rem] rounded-full border-[3px] border-[#0D9488] shadow-[0_0_0_3px_#FFF9E9,0_0_0_7px_rgba(13,148,136,0.28)]"
+      aria-hidden
+    />
   )
 }
 
@@ -627,11 +655,12 @@ function QuestCurrentMark({ moves, bob }: { moves: boolean; bob: boolean }) {
       data-quest-mark={bob ? 'bob' : 'static'}
       data-quest-xp="static"
       data-quest-xp-moves={moves ? 'on' : 'off'}
-      className="quest-current-mark pointer-events-none absolute -top-2 left-1/2 z-[1] -translate-x-1/2"
+      className="quest-current-mark pointer-events-none absolute -top-5 left-1/2 z-[2] -translate-x-1/2"
       aria-hidden
     >
-      <svg width="16" height="12" viewBox="0 0 16 12">
-        <path d="M8 12 L1 1.2 H15 Z" fill="#0D9488" />
+      <svg width="28" height="22" viewBox="0 0 28 22">
+        <path d="M14 20.2 1.4 2.2h25.2Z" fill="#FFF9E9" stroke="#0F766E" strokeWidth="1.4" strokeLinejoin="round" />
+        <path d="M14 16.4 5.2 4.2h17.6Z" fill="#0D9488" />
       </svg>
     </span>
   )

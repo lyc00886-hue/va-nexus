@@ -38,7 +38,7 @@ import { CommitmentBanner } from '../CommitmentBadges'
 import { softShellFromSearch, type SoftShell } from '../../lib/softAtlas'
 import { HomeworkMapEntry } from '../HomeworkStudent'
 import { InspectMapEntry } from '../InspectMapEntry'
-import { useQuestForm } from '../../lib/useQuestForm'
+import { useQuestForm, useQuestMotionPlay } from '../../lib/useQuestForm'
 import { ClassicGrades } from './ClassicGrades'
 import { F1QuestChip } from './F1QuestChip'
 import { F2F3QuestChips } from './F2F3QuestChips'
@@ -414,6 +414,7 @@ function HistoryTrack({
 }
 
 function MediaPicker({ units, onOpen }: { units: MediaUnit[]; onOpen: (id: string) => void }) {
+  const motion = useQuestMotionPlay()
   return (
     <div className="space-y-4">
       <div className="flex items-start gap-3 rounded-3xl border border-teal-100 bg-white p-4 shadow-sm">
@@ -434,7 +435,9 @@ function MediaPicker({ units, onOpen }: { units: MediaUnit[]; onOpen: (id: strin
                   ? t('map.media.pendingAria', { title: unit.title })
                   : t('map.media.cardAria', { title: unit.title, status: t('map.media.open') })
               }
-              className={`flex w-full min-w-0 flex-col rounded-3xl border p-4 text-left shadow-sm disabled:cursor-not-allowed sm:p-5 ${
+              className={`flex w-full min-w-0 flex-col rounded-3xl border border-b-4 border-b-[#0F766E] p-4 text-left shadow-sm disabled:cursor-not-allowed sm:p-5 ${
+                motion ? 'quest-press ' : ''
+              }${
                 unit.pending
                   ? 'border-dashed border-slate-300 bg-slate-50 text-slate-500'
                   : unit.paper2Applicable
@@ -469,7 +472,13 @@ function MediaPicker({ units, onOpen }: { units: MediaUnit[]; onOpen: (id: strin
                   </span>
                 )
               )}
-              <span className={`mt-3 text-sm font-semibold ${unit.pending ? 'text-slate-400' : 'text-blue-700'}`}>
+              <span
+                className={`mt-3 inline-flex text-sm font-semibold ${
+                  unit.pending
+                    ? 'text-slate-400'
+                    : 'w-fit rounded-full border-2 border-[#0D9488]/25 border-b-4 border-b-[#0F766E] bg-[#FFF9E9] px-3 py-1 text-blue-700'
+                }`}
+              >
                 {unit.pending ? t('map.media.pending') : t('map.media.open')}
               </span>
             </button>

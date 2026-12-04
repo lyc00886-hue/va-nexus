@@ -1,10 +1,11 @@
 import type { ButtonHTMLAttributes } from 'react'
 import type { Lesson } from '../../game/types'
+import { useQuestMotionPlay } from '../../lib/useQuestForm'
 import { BiSpan } from './BilingualText'
 import { QuestionTypeChips } from './QuestionTypeChips'
 
 const UNIT_FRAME =
-  'flex w-full min-w-0 items-center gap-3 rounded-3xl border-2 border-[#0D9488] p-3 text-left sm:gap-4 sm:p-4'
+  'flex w-full min-w-0 items-center gap-3 rounded-3xl border-2 border-[#0D9488] border-b-4 border-b-[#0F766E] p-3 text-left sm:gap-4 sm:p-4'
 
 /** Full-width unit row. The cover stays in the frame; the official title stays inside it. */
 export function UnitImageCard({
@@ -13,8 +14,13 @@ export function UnitImageCard({
   title,
   ...rest
 }: { selected: boolean; cover?: string; title: string } & ButtonHTMLAttributes<HTMLButtonElement>) {
+  const motion = useQuestMotionPlay()
   return (
-    <button type="button" {...rest} className={selected ? `${UNIT_FRAME} bg-[#E7F6F3]` : `${UNIT_FRAME} bg-white`}>
+    <button
+      type="button"
+      {...rest}
+      className={`${selected ? `${UNIT_FRAME} bg-[#E7F6F3]` : `${UNIT_FRAME} bg-white`}${motion ? ' quest-press' : ''}`}
+    >
       <span className="h-16 w-16 shrink-0 overflow-hidden rounded-2xl border border-[#0D9488]/40 bg-[#FFF9E9] sm:h-20 sm:w-20">
         {cover ? <img src={cover} alt="" className="h-full w-full object-cover" /> : null}
       </span>

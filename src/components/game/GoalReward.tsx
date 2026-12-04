@@ -102,7 +102,7 @@ export function PathChestMarker({
           />
         ) : null}
       </span>
-      <span className="mt-1 block w-full rounded-xl bg-white/95 px-2 py-1 text-center text-xs font-bold leading-snug shadow-sm ring-1 ring-[#d7efe9]">
+      <span className="mt-1 block w-full rounded-xl border-2 border-[#0F766E]/20 border-b-4 border-b-[#0F766E] bg-white px-2 py-1 text-center text-xs font-bold leading-snug">
         <ChestLines name={name} status={status} />
       </span>
     </div>
