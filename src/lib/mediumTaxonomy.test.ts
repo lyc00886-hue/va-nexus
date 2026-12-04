@@ -265,6 +265,8 @@ describe('issued library copy', () => {
       'ac.filter.sub.ink.script': '書法／跨媒介',
       'ac.filter.summary': '已篩選：{n} / {total} 位藝術家',
       'ac.filter.reset': '重設篩選',
+      'ac.filter.foldExpand': '展開篩選（地區／媒介）▼',
+      'ac.filter.foldCollapse': '摺疊篩選 ▲',
       'ac.list.more': '顯示更多藝術家（尚有 {n} 位）',
       'ac.sbaPoints.heading': 'SBA 大綱參考要點（借構圖、概念、物料思維，唔抄畫風）',
       'ac.sbaPoint.form': '可借鑑形式／構圖',
@@ -276,6 +278,8 @@ describe('issued library copy', () => {
       'ac.outline.open': '打開系列大綱查看',
       'ac.outline.goLibrary': '去藝術圖書館搵參考藝術家',
       'ac.outline.savedArtists': '已存參考藝術家',
+      'ac.outline.savedArtistsExpandRest': '展開其餘 {n} 位參考藝術家 ▼',
+      'ac.outline.savedArtistsCollapse': '摺疊參考藝術家 ▲',
       'ac.outline.findSimilar': '喺藝術圖書館搵相近媒介／主題藝術家',
       'ac.media.sourceLink': '出處連結',
     }
@@ -296,24 +300,52 @@ describe('issued library copy', () => {
 
   it('wires families, phone pills, outline append, and the institution link', () => {
     const compare = read('src/components/ArtistCompare.tsx')
+    const chrome = read('src/components/LibraryFilterChrome.tsx')
     const detail = read('src/components/ArtistDetail.tsx')
     const outline = read('src/components/SbaSeriesOutline.tsx')
     const look = read('src/components/CropAskEntry.tsx')
+    const pills = read('src/components/SavedArtistPills.tsx')
     const motion = read('src/game/softMotion.ts')
     assert.equal(compare.includes('mediaOptions'), false)
     assert.equal(compare.includes('mingqing'), false)
     assert.match(compare, /max-width: 639px/)
     assert.match(compare, /library-show-more/)
+    assert.match(compare, /filtered\.slice\(0, shown\)/)
+    assert.equal(/phone && filtered/.test(compare), false)
+    assert.equal(compare.includes('showPills={listOpen || phone}'), false)
+    assert.equal(chrome.includes('overflow-x-auto'), false)
+    assert.equal(chrome.includes('flex-nowrap'), false)
+    assert.match(chrome, /ac\.filter\.foldExpand/)
+    assert.match(chrome, /ac\.filter\.foldCollapse/)
+    assert.match(chrome, /library-filter-region/)
+    assert.match(chrome, /library-filter-medium/)
+    assert.match(chrome, /library-ink-subs/)
     assert.match(compare, /studentRegionKey/)
     assert.match(detail, /ac\.media\.sourceLink/)
     assert.match(detail, /ArtistSbaPoints/)
     assert.match(detail, /studentRegionKey/)
     assert.match(read('src/lib/compareInsights.ts'), /buildArtistSbaPoints/)
     assert.match(outline, /ac\.outline\.goLibrary/)
-    assert.match(outline, /requestOpenArtist/)
+    assert.match(outline, /SavedArtistPills/)
     assert.match(look, /ac\.outline\.savedArtists/)
     assert.match(look, /ac\.outline\.findSimilar/)
     assert.match(look, /ac\.outline\.goLibrary/)
+    assert.match(look, /SavedArtistPills/)
+    assert.equal(pills.includes('overflow-x-auto'), false)
+    assert.equal(outline.includes('overflow-x-auto'), false)
+    assert.equal(look.includes('overflow-x-auto'), false)
+    for (const key of [
+      'ac.filter.foldExpand',
+      'ac.filter.foldCollapse',
+      'ac.outline.savedArtistsExpandRest',
+      'ac.outline.savedArtistsCollapse',
+    ]) {
+      assert.equal(hant[key].includes('\u647b'), false, key)
+      assert.equal(hant[key].includes('\u6415'), false, key)
+      assert.equal(hant[key].includes('\u63f0'), false, key)
+    }
+    assert.equal(hant['ac.filter.foldCollapse'].includes('\u647a'), true)
+    assert.equal(hant['ac.outline.savedArtistsCollapse'].includes('\u647a'), true)
     assert.match(motion, /SOUND_MOTION_DEFAULT = false/)
     assert.equal(compare.includes('\u4f86\u6e90\u9023\u7d50'), false)
     assert.equal(detail.includes('\u4f86\u6e90\u9023\u7d50'), false)

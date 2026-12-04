@@ -277,7 +277,7 @@ export function ArtistCompare({
 }: {
   onSourceChange?: (source: Exclude<DataSource, 'loading'>) => void
 } = {}) {
-  const { cardPadding, mode, setMode, settings } = useSen()
+  const { cardPadding, mode, setMode } = useSen()
   const easyRead = mode === 'spld'
   const tts = useSpeech()
   const lensesFile = useMemo(() => getCompareLenses(), [])
@@ -555,7 +555,6 @@ export function ArtistCompare({
       : t('ac.status.mock', { err: error ? ` (${error})` : '', a: artists.length, p: pairs.length })
 
   const textCls = easyRead ? 'text-base leading-loose' : 'text-sm leading-relaxed'
-  const reduceMotion = settings.reduceMotion
   const compareReady =
     view === 'free' && selectedArtists.length >= lensesFile.minArtists && Boolean(activeLens)
   const sideLayout = compareReady && listOpen
@@ -703,13 +702,12 @@ export function ArtistCompare({
                 onToggleList={toggleList}
                 filteredCount={filtered.length}
                 totalCount={artists.length}
-                showPills={listOpen || phone}
-                showPhoneSummary={phone}
+                phone={phone}
                 listToggleRef={listToggleRef}
               />
             </div>
 
-            {(listOpen || picked.length > 0) && (
+            {listOpen && (
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs font-semibold text-teal-800">{t('ac.picked', { n: picked.length })}</span>
                 <button
@@ -735,21 +733,16 @@ export function ArtistCompare({
             )}
             </div>
 
-            <div
-              id="artist-list-panel"
-              ref={listPanelRef}
-              inert={!listOpen}
-              aria-hidden={listOpen ? undefined : true}
-              className={`grid ${reduceMotion ? '' : 'transition-[grid-template-rows] duration-200 ease-out'}`}
-              style={{ gridTemplateRows: listOpen ? '1fr' : '0fr', overflowAnchor: 'none' }}
-            >
-              <div className="min-h-0 overflow-hidden">
-                <p className="text-xs text-teal-700/70">{t('ac.results', { n: filtered.length })}</p>
+            {listOpen ? (
+            <div id="artist-list-panel" ref={listPanelRef}>
+                <p className="text-xs text-teal-700/70" data-testid="library-result-count">
+                  {t('ac.results', { n: filtered.length })}
+                </p>
                 {filtered.length === 0 ? (
                   <p className="mt-2 text-sm text-teal-800">{t('ac.noResults')}</p>
                 ) : (
                   <ul className={listClass}>
-                    {(phone ? filtered.slice(0, shown) : filtered).map((a) => {
+                    {filtered.slice(0, shown).map((a) => {
                       const on = picked.includes(a.id)
                       const full = !on && picked.length >= lensesFile.maxArtists
                       const name = artistDisplayName(a)
@@ -816,7 +809,7 @@ export function ArtistCompare({
                     })}
                   </ul>
                 )}
-                {phone && filtered.length > shown ? (
+                {filtered.length > shown ? (
                   <button
                     type="button"
                     data-testid="library-show-more"
@@ -826,8 +819,8 @@ export function ArtistCompare({
                     {t('ac.list.more', { n: filtered.length - shown })}
                   </button>
                 ) : null}
-              </div>
             </div>
+            ) : null}
           </section>
 
           {compareReady && activeLens && (
