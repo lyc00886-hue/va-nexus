@@ -8,6 +8,9 @@ const root = fileURLToPath(new URL('.', import.meta.url))
 let publicPagesBuilt = false
 
 export default defineConfig({
+  define: {
+    __VERCEL_ENV__: JSON.stringify(process.env.VERCEL_ENV ?? ''),
+  },
   plugins: [
     react(),
     tailwindcss(),

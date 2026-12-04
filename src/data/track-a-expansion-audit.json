@@ -1,0 +1,956 @@
+{
+  "wave1_count": 126,
+  "wave2_count": 374,
+  "track_a_count": 500,
+  "honest_gap": 0,
+  "quotas": {
+    "craft": 84,
+    "print": 76,
+    "china": 117,
+    "hk": 91
+  },
+  "wave2": {
+    "filled": {
+      "hk": 1,
+      "china": 81,
+      "craft": 84,
+      "print": 76,
+      "surplus": 132
+    },
+    "pool": {
+      "hk": 1,
+      "china": 83,
+      "craft": 159,
+      "print": 96,
+      "other": 52
+    }
+  },
+  "wave1_notes": [
+    {
+      "name_zh": "凱綏·柯勒惠支",
+      "action": "kept-work",
+      "qid": "Q142472",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1962.291"
+    },
+    {
+      "name_zh": "崔子忠",
+      "action": "kept-work",
+      "qid": "Q3006787",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1961.90"
+    },
+    {
+      "name_zh": "揚·凡·艾克",
+      "action": "kept-work",
+      "qid": "Q102272",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAnnunciation_-_Jan_van_Eyck_-_1434_-_NG_Wash_DC.jpg"
+    },
+    {
+      "name_zh": "郎世寧",
+      "action": "met-fallback",
+      "qid": "Q458671",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/51770"
+    },
+    {
+      "name_zh": "倪瓚",
+      "action": "replaced-work",
+      "qid": "Q731030",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/45636"
+    },
+    {
+      "name_zh": "傅山",
+      "name_en": "Fu Shan",
+      "action": "dropped-qid"
+    },
+    {
+      "name_zh": "吳偉",
+      "action": "kept-work",
+      "qid": "Q3100174",
+      "license": "CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AMET_13_100_23_d2.jpg"
+    },
+    {
+      "name_zh": "吳鎮",
+      "action": "kept-work",
+      "qid": "Q704735",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1963.259"
+    },
+    {
+      "name_zh": "呂紀",
+      "action": "kept-work",
+      "qid": "Q890231",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AL%C3%BC_Ji_-_Autumn_Landscape_with_Herons_and_Ducks_-_1980.414_-_Metropolitan_Museum_of_Art.jpg"
+    },
+    {
+      "name_zh": "夏圭",
+      "action": "met-fallback",
+      "qid": "Q1360244",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/36005"
+    },
+    {
+      "name_zh": "展子虔",
+      "action": "kept-work",
+      "qid": "Q551380",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASpring_Excursion.png"
+    },
+    {
+      "name_zh": "崔白",
+      "action": "kept-work",
+      "qid": "Q709216",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ACui_Bai_-_Magpies_and_Hare.jpg"
+    },
+    {
+      "name_zh": "巨然",
+      "action": "kept-work",
+      "qid": "Q2671678",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1959.348"
+    },
+    {
+      "name_zh": "張擇端",
+      "action": "kept-work",
+      "qid": "Q197342",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAlong_the_River_During_the_Qingming_Festival_%28detail_of_original%29.jpg"
+    },
+    {
+      "name_zh": "惲壽平",
+      "action": "kept-work",
+      "qid": "Q1329823",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1967.192"
+    },
+    {
+      "name_zh": "懷素",
+      "action": "kept-work",
+      "qid": "Q3235751",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHuaisu_-_Autobiography.jpg"
+    },
+    {
+      "name_zh": "戴進",
+      "action": "kept-work",
+      "qid": "Q741512",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1974.45"
+    },
+    {
+      "name_zh": "文同",
+      "action": "kept-work",
+      "qid": "Q1288620",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWen_Tong.jpg"
+    },
+    {
+      "name_zh": "李公麟",
+      "action": "kept-work",
+      "qid": "Q716389",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1981.57"
+    },
+    {
+      "name_zh": "李唐",
+      "name_en": "Li Tang",
+      "action": "dropped-qid"
+    },
+    {
+      "name_zh": "李嵩",
+      "name_en": "Li Song",
+      "action": "dropped-qid"
+    },
+    {
+      "name_zh": "李成",
+      "name_en": "Li Cheng",
+      "action": "dropped-qid"
+    },
+    {
+      "name_zh": "林良",
+      "action": "kept-work",
+      "qid": "Q45579301",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1964.242"
+    },
+    {
+      "name_zh": "梁楷",
+      "action": "met-fallback",
+      "qid": "Q740332",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/40090"
+    },
+    {
+      "name_zh": "梅清",
+      "action": "kept-work",
+      "qid": "Q2029414",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1962.157"
+    },
+    {
+      "name_zh": "牧谿",
+      "action": "dropped-no-work"
+    },
+    {
+      "name_zh": "王冕",
+      "action": "kept-work",
+      "qid": "Q700068",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1974.26"
+    },
+    {
+      "name_zh": "王維",
+      "action": "kept-work",
+      "qid": "Q313605",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFu_Sheng.jpg"
+    },
+    {
+      "name_zh": "王蒙",
+      "action": "kept-work",
+      "qid": "Q700903",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1997.94"
+    },
+    {
+      "name_zh": "王鐸",
+      "action": "kept-work",
+      "qid": "Q702609",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWang_Duo_-_Landscape_-_1989.363.117_-_Metropolitan_Museum_of_Art.jpg"
+    },
+    {
+      "name_zh": "管道昇",
+      "action": "kept-work",
+      "qid": "Q270130",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABamboo_Groves_in_Mist_and_Rain.jpg"
+    },
+    {
+      "name_zh": "米芾",
+      "action": "kept-work",
+      "qid": "Q320129",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AMi_Fu-On_Calligraphy.jpg"
+    },
+    {
+      "name_zh": "范寬",
+      "action": "met-fallback",
+      "qid": "Q1278559",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/45746"
+    },
+    {
+      "name_zh": "荊浩",
+      "action": "kept-work",
+      "qid": "Q2665475",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AJing_Hao.Mount_Kuanglu._National_Palace_Museum%2C_Taipei%2C_Taiwan.jpg"
+    },
+    {
+      "name_zh": "董源",
+      "action": "kept-work",
+      "qid": "Q890613",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAlong_the_Riverbank_by_Dong_Yuan_before_962_AD.png"
+    },
+    {
+      "name_zh": "藍瑛",
+      "action": "met-fallback",
+      "qid": "Q3138790",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/49019"
+    },
+    {
+      "name_zh": "蘇漢臣",
+      "action": "replaced-work",
+      "qid": "Q12158485",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%AE%8B%E8%98%87%E6%BC%A2%E8%87%A3%E7%A7%8B%E5%BA%AD%E6%88%B2%E5%AC%B0%E5%9C%96_%E8%BB%B8.jpg"
+    },
+    {
+      "name_zh": "蘇軾",
+      "action": "kept-work",
+      "qid": "Q36020",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASu_Shi-Former_Ode_on_the_Red_Cliff.jpg"
+    },
+    {
+      "name_zh": "趙佶",
+      "action": "kept-work",
+      "qid": "Q7486",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ARound_fan_with_grass_style_writting_by_Zhao_Ji.jpg"
+    },
+    {
+      "name_zh": "趙孟頫",
+      "action": "kept-work",
+      "qid": "Q197461",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1963.515"
+    },
+    {
+      "name_zh": "郭熙",
+      "action": "kept-work",
+      "qid": "Q536645",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AGuo_Xi_-_Early_Spring%2C_upscaled%2C_color-corrected.jpg"
+    },
+    {
+      "name_zh": "錢選",
+      "action": "met-fallback",
+      "qid": "Q951585",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/40081"
+    },
+    {
+      "name_zh": "閻立本",
+      "action": "kept-work",
+      "qid": "Q721435",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AEmperor_Taizong_Receiving_the_Tibetan_Envoy%28Bunian_Tu%29.jpg"
+    },
+    {
+      "name_zh": "關仝",
+      "action": "kept-work",
+      "qid": "Q2559287",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AGuanTong-Autumn_Mountain_Shadow.jpg"
+    },
+    {
+      "name_zh": "陳容",
+      "action": "kept-work",
+      "qid": "Q2739948",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AChen_Rong_-_Nine_Dragons.jpg"
+    },
+    {
+      "name_zh": "韓幹",
+      "action": "kept-work",
+      "qid": "Q561952",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHan_Gan_Herding_Horses.jpg"
+    },
+    {
+      "name_zh": "顏真卿",
+      "action": "kept-work",
+      "qid": "Q758566",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AJizhiwengao1.jpg"
+    },
+    {
+      "name_zh": "顧愷之",
+      "action": "kept-work",
+      "qid": "Q378555",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAdmonitions_Scroll_Scene_10.jpg"
+    },
+    {
+      "name_zh": "馬遠",
+      "action": "met-fallback",
+      "qid": "Q433603",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/40086"
+    },
+    {
+      "name_zh": "黃公望",
+      "action": "dropped-no-work"
+    },
+    {
+      "name_zh": "龔開",
+      "action": "kept-work",
+      "qid": "Q3110486",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AGong_Kai%2C_Emaciated_Horse.jpg"
+    },
+    {
+      "name_zh": "任伯年",
+      "action": "kept-work",
+      "qid": "Q3028266",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%27Landscape%27_by_Ren_Bonian_%28R%C3%A8n_Y%C3%AD%29_dated_1886.jpg"
+    },
+    {
+      "name_zh": "任熊",
+      "action": "replaced-work",
+      "qid": "Q3080169",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/49447"
+    },
+    {
+      "name_zh": "任薰",
+      "action": "kept-work",
+      "qid": "Q3424695",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ARen_Xun_-_Bird_on_a_Rock_by_a_Flowering_Branch_-_1986.267.46_-_Metropolitan_Museum_of_Art.jpg"
+    },
+    {
+      "name_zh": "吳昌碩",
+      "action": "kept-work",
+      "qid": "Q715400",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%27Peaches%27%2C_ink_and_color_painting_on_paper_by_Wu_Changshuo_%281844-1927%29.jpg"
+    },
+    {
+      "name_zh": "蒲華",
+      "action": "kept-work",
+      "qid": "Q7257206",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3APu_Hua_-_%28Peony%29_155.jpg"
+    },
+    {
+      "name_zh": "虛谷",
+      "action": "kept-work",
+      "qid": "Q3082969",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AXugu_-_Black_Birds_-_1943.125_-_Art_Institute_of_Chicago.jpg"
+    },
+    {
+      "name_zh": "趙之謙",
+      "action": "kept-work",
+      "qid": "Q708659",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFlowering_Plants_%28Zhao_Zhiqian%29_-_1.jpg"
+    },
+    {
+      "name_zh": "亨特",
+      "action": "kept-work",
+      "qid": "Q211763",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1984.41"
+    },
+    {
+      "name_zh": "伊肯斯",
+      "action": "kept-work",
+      "qid": "Q214905",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1927.1984"
+    },
+    {
+      "name_zh": "傑利柯",
+      "action": "kept-work",
+      "qid": "Q184212",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1929.13"
+    },
+    {
+      "name_zh": "克林姆",
+      "action": "kept-work",
+      "qid": "Q34661",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1972.312"
+    },
+    {
+      "name_zh": "勃魯蓋爾",
+      "action": "merged-into-布魯格爾"
+    },
+    {
+      "name_zh": "博斯",
+      "action": "replaced-work",
+      "qid": "Q130531",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/435724"
+    },
+    {
+      "name_zh": "卡薩特",
+      "action": "kept-work",
+      "qid": "Q173223",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1920.379"
+    },
+    {
+      "name_zh": "哈爾斯",
+      "action": "kept-work",
+      "qid": "Q167654",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1999.173"
+    },
+    {
+      "name_zh": "哥雅",
+      "action": "kept-work",
+      "qid": "Q5432",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1943.90"
+    },
+    {
+      "name_zh": "喜多川歌麿",
+      "action": "kept-work",
+      "qid": "Q272045",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1930.218"
+    },
+    {
+      "name_zh": "喬托",
+      "action": "replaced-work",
+      "qid": "Q7814",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436504"
+    },
+    {
+      "name_zh": "土魯斯－勞特累克",
+      "action": "kept-work",
+      "qid": "Q82445",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1952.113"
+    },
+    {
+      "name_zh": "塞尚",
+      "action": "kept-work",
+      "qid": "Q35548",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAutoportrait_au_b%C3%A9ret%2C_par_Paul_C%C3%A9zanne.jpg"
+    },
+    {
+      "name_zh": "夏爾丹",
+      "action": "kept-work",
+      "qid": "Q207447",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AJean-Baptiste-Sim%C3%A9on_Chardin_-_Stillleben_mit_totem_Kaninchen_%281728%29.jpg"
+    },
+    {
+      "name_zh": "大衛",
+      "action": "kept-work",
+      "qid": "Q83155",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1962.37"
+    },
+    {
+      "name_zh": "委拉斯開茲",
+      "action": "kept-work",
+      "qid": "Q297",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1965.15"
+    },
+    {
+      "name_zh": "威廉·布萊克",
+      "action": "kept-work",
+      "qid": "Q41513",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/2017.4"
+    },
+    {
+      "name_zh": "孟克",
+      "action": "kept-work",
+      "qid": "Q41406",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1959.82"
+    },
+    {
+      "name_zh": "安格爾",
+      "action": "kept-work",
+      "qid": "Q23380",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1966.13"
+    },
+    {
+      "name_zh": "小荷爾拜因",
+      "action": "kept-work",
+      "qid": "Q48319",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1971.166"
+    },
+    {
+      "name_zh": "布格羅",
+      "action": "kept-work",
+      "qid": "Q483992",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1915.722"
+    },
+    {
+      "name_zh": "布魯格爾",
+      "action": "kept-work",
+      "qid": "Q43270",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3APieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg"
+    },
+    {
+      "name_zh": "席勒",
+      "action": "kept-work",
+      "qid": "Q44032",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1964.285"
+    },
+    {
+      "name_zh": "庚斯博羅",
+      "action": "kept-work",
+      "qid": "Q192720",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1971.2"
+    },
+    {
+      "name_zh": "庫爾貝",
+      "action": "kept-work",
+      "qid": "Q34618",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1962.2"
+    },
+    {
+      "name_zh": "康斯塔勃",
+      "action": "kept-work",
+      "qid": "Q159297",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1972.48"
+    },
+    {
+      "name_zh": "弗拉戈納爾",
+      "action": "kept-work",
+      "qid": "Q127171",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1943.657"
+    },
+    {
+      "name_zh": "弗蘭切斯卡",
+      "action": "replaced-work",
+      "qid": "Q5822",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3APiero_della_Francesca_-_Baptism_of_Christ_-_WGA17595.jpg"
+    },
+    {
+      "name_zh": "弗里德里希",
+      "action": "kept-work",
+      "qid": "Q104884",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1995.68"
+    },
+    {
+      "name_zh": "德拉克洛瓦",
+      "action": "kept-work",
+      "qid": "Q33477",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1916.1032"
+    },
+    {
+      "name_zh": "惠斯勒",
+      "action": "kept-work",
+      "qid": "Q203643",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1923.31"
+    },
+    {
+      "name_zh": "慕夏",
+      "action": "kept-work",
+      "qid": "Q146691",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1969.237"
+    },
+    {
+      "name_zh": "拉斐爾",
+      "action": "kept-work",
+      "qid": "Q561205",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1978.37"
+    },
+    {
+      "name_zh": "提香",
+      "action": "replaced-work",
+      "qid": "Q47551",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437827"
+    },
+    {
+      "name_zh": "普桑",
+      "action": "kept-work",
+      "qid": "Q41554",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1981.18"
+    },
+    {
+      "name_zh": "曼特尼亞",
+      "action": "kept-work",
+      "qid": "Q5681",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1924.223"
+    },
+    {
+      "name_zh": "杜勒",
+      "action": "kept-work",
+      "qid": "Q5580",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1926.211"
+    },
+    {
+      "name_zh": "杜米埃",
+      "action": "kept-work",
+      "qid": "Q187506",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1958.23"
+    },
+    {
+      "name_zh": "東洲齋寫樂",
+      "action": "kept-work",
+      "qid": "Q361174",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1930.205"
+    },
+    {
+      "name_zh": "林布蘭",
+      "action": "replaced-work",
+      "qid": "Q5598",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437397"
+    },
+    {
+      "name_zh": "柯羅",
+      "action": "kept-work",
+      "qid": "Q148475",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1963.91"
+    },
+    {
+      "name_zh": "格列柯",
+      "action": "kept-work",
+      "qid": "Q301",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1926.247"
+    },
+    {
+      "name_zh": "歌川廣重",
+      "action": "kept-work",
+      "qid": "Q200798",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1985.320"
+    },
+    {
+      "name_zh": "沃特豪斯",
+      "action": "kept-work",
+      "qid": "Q212754",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AJohn_William_Waterhouse_-_Boreas_%281903%29.jpg"
+    },
+    {
+      "name_zh": "波提切利",
+      "action": "replaced-work",
+      "qid": "Q5669",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/435728"
+    },
+    {
+      "name_zh": "洛蘭",
+      "action": "kept-work",
+      "qid": "Q214074",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1962.151"
+    },
+    {
+      "name_zh": "牟利羅",
+      "action": "kept-work",
+      "qid": "Q192062",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1968.66"
+    },
+    {
+      "name_zh": "畢沙羅",
+      "action": "kept-work",
+      "qid": "Q134741",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1951.356"
+    },
+    {
+      "name_zh": "盧梭",
+      "action": "kept-work",
+      "qid": "Q156386",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1949.186"
+    },
+    {
+      "name_zh": "秀拉",
+      "action": "kept-work",
+      "qid": "Q34013",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1958.344"
+    },
+    {
+      "name_zh": "竇加",
+      "action": "kept-work",
+      "qid": "Q46373",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1946.83"
+    },
+    {
+      "name_zh": "米勒",
+      "action": "kept-work",
+      "qid": "Q148458",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1962.407"
+    },
+    {
+      "name_zh": "米萊",
+      "action": "kept-work",
+      "qid": "Q159606",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/2013.253"
+    },
+    {
+      "name_zh": "米開朗基羅",
+      "action": "kept-work",
+      "qid": "Q5592",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1940.465"
+    },
+    {
+      "name_zh": "維梅爾",
+      "action": "replaced-work",
+      "qid": "Q41264",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437881"
+    },
+    {
+      "name_zh": "羅丹",
+      "action": "kept-work",
+      "qid": "Q30755",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1918.328"
+    },
+    {
+      "name_zh": "羅塞蒂",
+      "action": "kept-work",
+      "qid": "Q186748",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1946.345"
+    },
+    {
+      "name_zh": "莫迪里阿尼",
+      "action": "kept-work",
+      "qid": "Q120993",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1951.358"
+    },
+    {
+      "name_zh": "莫里索",
+      "action": "kept-work",
+      "qid": "Q105320",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1950.89"
+    },
+    {
+      "name_zh": "華托",
+      "action": "kept-work",
+      "qid": "Q183221",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1928.661"
+    },
+    {
+      "name_zh": "葛飾北齋",
+      "action": "kept-work",
+      "qid": "Q5586",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1930.189"
+    },
+    {
+      "name_zh": "薩金特",
+      "action": "kept-work",
+      "qid": "Q155626",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1998.168"
+    },
+    {
+      "name_zh": "西斯萊",
+      "action": "kept-work",
+      "qid": "Q175130",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1961.262"
+    },
+    {
+      "name_zh": "貝尼尼",
+      "action": "met-fallback",
+      "qid": "Q160538",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/238974"
+    },
+    {
+      "name_zh": "透納",
+      "action": "kept-work",
+      "qid": "Q159758",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1942.647"
+    },
+    {
+      "name_zh": "阿爾瑪－塔德瑪",
+      "action": "kept-work",
+      "qid": "Q240526",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1977.128"
+    },
+    {
+      "name_zh": "雷諾茲",
+      "action": "kept-work",
+      "qid": "Q194402",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1942.645"
+    },
+    {
+      "name_zh": "雷諾阿",
+      "action": "kept-work",
+      "qid": "Q39931",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1942.1065"
+    },
+    {
+      "name_zh": "霍貝瑪",
+      "action": "kept-work",
+      "qid": "Q336908",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1942.641"
+    },
+    {
+      "name_zh": "霍默",
+      "action": "kept-work",
+      "qid": "Q344838",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1924.195"
+    },
+    {
+      "name_zh": "馬奈",
+      "action": "kept-work",
+      "qid": "Q40599",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1958.34"
+    },
+    {
+      "name_zh": "馬薩喬",
+      "action": "kept-work",
+      "qid": "Q5811",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AMasaccio%2C_polittico_di_pisa%2C_san_girolamo%2C_berlino%2C_38x12_cm.jpg"
+    },
+    {
+      "name_zh": "高更",
+      "action": "kept-work",
+      "qid": "Q37693",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1978.63"
+    },
+    {
+      "name_zh": "魯伊斯達爾",
+      "action": "kept-work",
+      "qid": "Q213612",
+      "license": "CC0",
+      "source_url": "https://clevelandart.org/art/1967.63"
+    },
+    {
+      "name_zh": "魯本斯",
+      "action": "replaced-work",
+      "qid": "Q5599",
+      "license": "CC0",
+      "source_url": "https://www.metmuseum.org/art/collection/search/437532"
+    }
+  ],
+  "cc_by_credit_sentence": "not shipped; issued locale table has no new CC BY / CC BY-SA sentence",
+  "production_write": false,
+  "omitted_wave1": [
+    "傅山",
+    "李唐",
+    "李嵩",
+    "李成",
+    "牧谿",
+    "黃公望"
+  ],
+  "removed_copy": "椿椿山 Copy of Zhai Dakun; replaced by Maurice Prendergast, The Spanish Steps, CMA CC0",
+  "hk_track": "1 historical row: 黎芳 / Lai Afong. Contemporary HK commons hits were not counted."
+}

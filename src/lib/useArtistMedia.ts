@@ -5,12 +5,14 @@ import {
   type ArtistMedia,
   type ArtistMediaBundle,
 } from './artistMedia'
+import { loadExpansionSeed, mergeExpansionMedia } from './libraryExpansion'
 import { supabase } from './supabase'
 
 /**
  * Load every artist_media row once.
- * If the table is missing, the request fails, or Supabase is not configured,
- * the map stays empty and the UI shows initials / the empty-gallery placeholder.
+ * Live rows come from Supabase. Preview builds also merge the checked
+ * Track A seed. A missing table or a failed read leaves initials / the
+ * empty-gallery placeholder for any artist that has no checked image.
  */
 export function useArtistMedia(): Map<string, ArtistMediaBundle> {
   const [bundles, setBundles] = useState<Map<string, ArtistMediaBundle>>(() => {
@@ -19,32 +21,35 @@ export function useArtistMedia(): Map<string, ArtistMediaBundle> {
   })
 
   useEffect(() => {
-    if (readDevPreview() || !supabase) return
+    if (readDevPreview()) return
 
     let cancelled = false
     const client = supabase
     void (async () => {
-      try {
-        const { data, error } = await client.from('artist_media').select('*')
-        if (cancelled) return
-        if (error) {
-          console.warn(
-            '[artist_media] unavailable; showing initials and placeholders',
-            error.code,
-            error.message,
-          )
-          setBundles(new Map())
-          return
+      let rows: ArtistMedia[] = []
+      if (client) {
+        try {
+          const { data, error } = await client.from('artist_media').select('*')
+          if (cancelled) return
+          if (error) {
+            console.warn(
+              '[artist_media] unavailable; showing initials and placeholders',
+              error.code,
+              error.message,
+            )
+          } else {
+            rows = (Array.isArray(data) ? data : [])
+              .map((item) => parseArtistMedia(item))
+              .filter((item): item is ArtistMedia => item !== null)
+          }
+        } catch (err) {
+          if (cancelled) return
+          console.warn('[artist_media] unavailable; showing initials and placeholders', err)
         }
-        const rows = (Array.isArray(data) ? data : [])
-          .map((item) => parseArtistMedia(item))
-          .filter((item): item is ArtistMedia => item !== null)
-        setBundles(indexArtistMedia(rows))
-      } catch (err) {
-        if (cancelled) return
-        console.warn('[artist_media] unavailable; showing initials and placeholders', err)
-        setBundles(new Map())
       }
+      const seed = await loadExpansionSeed()
+      if (cancelled) return
+      setBundles(indexArtistMedia(seed ? mergeExpansionMedia(rows, seed) : rows))
     })()
 
     return () => {

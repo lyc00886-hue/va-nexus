@@ -50,6 +50,7 @@ const ALIAS_GROUPS: readonly (readonly string[])[] = [
   ['梵高', '梵谷'],
   ['莫奈', '莫內'],
   ['卡蘿', '卡洛'],
+  ['布魯格爾', '勃魯蓋爾'],
 ]
 
 const ANCIENT_TEXT =
@@ -76,6 +77,7 @@ export function matchesQuery(artist: Artist, query: string): boolean {
       artist.name_zh_hans ?? '',
       artist.medium ?? '',
       artist.culture_group ?? '',
+      ...(artist.search_aliases ?? []),
       ...artist.themes,
       ...artist.style_keywords,
     ]
