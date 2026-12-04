@@ -7,6 +7,7 @@ import { sbaAdviceFromOutline } from '../lib/sbaAdvice'
 import type { SlotId } from '../lib/sbaArtworkSlots'
 import { useSbaSeriesOutlineSnapshot } from '../lib/useSbaSeriesOutline'
 import { CropAskWork } from './CropAskWork'
+import { SavedArtistPills } from './SavedArtistPills'
 
 const CHIP = 'rounded-full border border-[#0D9488] px-2 py-0.5 text-xs font-semibold text-[#0D9488]'
 
@@ -116,16 +117,7 @@ export function CropAskEntry({
             {outline.artistRefs.length > 0 ? (
               <p className="text-sm text-[#1E293B]">
                 <span className="font-semibold">{t('ac.outline.savedArtists')}</span>
-                {outline.artistRefs.map((ref) => (
-                  <button
-                    key={ref.id}
-                    type="button"
-                    onClick={() => requestOpenArtist(ref.id)}
-                    className="ml-2 rounded-full border border-[#0D9488] bg-white px-2 py-0.5 text-xs font-semibold text-[#0D9488]"
-                  >
-                    {ref.name}
-                  </button>
-                ))}
+                <SavedArtistPills refs={outline.artistRefs} variant="look" onOpen={requestOpenArtist} />
               </p>
             ) : null}
             <button

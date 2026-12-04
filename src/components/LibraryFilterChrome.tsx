@@ -1,5 +1,5 @@
 import { ChevronDown, ChevronUp, Search } from 'lucide-react'
-import type { RefObject } from 'react'
+import { useState, type RefObject } from 'react'
 import { t, type MessageKey } from '../i18n'
 import type { CultureBucket, InkSub, MediumFamily } from '../lib/mediumTaxonomy'
 
@@ -31,6 +31,9 @@ const SUBS: { id: InkSub; key: MessageKey }[] = [
   { id: 'script', key: 'ac.filter.sub.ink.script' },
 ]
 
+const RESET_CLASS =
+  'rounded-full border border-[#E85D4C] bg-white px-3 py-1 text-xs font-semibold text-[#E85D4C]'
+
 function pillClass(on: boolean) {
   return on
     ? 'shrink-0 rounded-full bg-[#0D9488] px-3 py-1.5 text-xs font-semibold text-[#FFF9E9]'
@@ -51,8 +54,7 @@ export function LibraryFilterChrome({
   onToggleList,
   filteredCount,
   totalCount,
-  showPills,
-  showPhoneSummary,
+  phone,
   listToggleRef,
 }: {
   query: string
@@ -68,11 +70,36 @@ export function LibraryFilterChrome({
   onToggleList: () => void
   filteredCount: number
   totalCount: number
-  showPills: boolean
-  showPhoneSummary: boolean
+  phone: boolean
   listToggleRef: RefObject<HTMLButtonElement | null>
 }) {
+  const [filtersOpen, setFiltersOpen] = useState(false)
   const filtersOn = query.trim() !== '' || region !== 'all' || family !== 'all' || inkSub !== 'all'
+  const pillsVisible = listOpen && (!phone || filtersOpen)
+
+  function resetFilters() {
+    onQuery('')
+    onRegion('all')
+    onFamily('all')
+    onInkSub('all')
+  }
+
+  const badges: { id: string; label: string }[] = []
+  const typed = query.trim()
+  if (typed) badges.push({ id: 'query', label: typed })
+  if (region !== 'all') {
+    const item = REGIONS.find((entry) => entry.id === region)
+    if (item) badges.push({ id: `region-${item.id}`, label: t(item.key) })
+  }
+  if (family !== 'all') {
+    const item = FAMILIES.find((entry) => entry.id === family)
+    if (item) badges.push({ id: `family-${item.id}`, label: t(item.key) })
+  }
+  if (family === 'ink' && inkSub !== 'all') {
+    const item = SUBS.find((entry) => entry.id === inkSub)
+    if (item) badges.push({ id: `ink-${item.id}`, label: t(item.key) })
+  }
+
   return (
     <div className="space-y-2" data-testid="library-filter-chrome">
       <div className="flex items-end gap-2">
@@ -121,45 +148,80 @@ export function LibraryFilterChrome({
         </button>
       </div>
 
-      {showPills ? (
-        <div className="space-y-2">
-          <div
-            data-testid="library-filter-pills"
-            className="flex gap-1.5 overflow-x-auto pb-1 max-sm:flex-nowrap sm:flex-wrap"
+      {listOpen && phone ? (
+        <div className="flex flex-wrap items-center gap-1.5" data-testid="library-filter-fold-row">
+          <button
+            type="button"
+            data-testid="library-filter-fold"
+            aria-expanded={filtersOpen}
+            onClick={() => setFiltersOpen((open) => !open)}
+            className="rounded-full border border-[#0D9488] bg-white px-3 py-1.5 text-xs font-semibold text-[#1E293B]"
           >
-            <div role="group" aria-label={t('ac.filter.region')} className="contents">
-              {REGIONS.map((item) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  aria-pressed={region === item.id}
-                  onClick={() => onRegion(item.id)}
-                  className={pillClass(region === item.id)}
+            {filtersOpen ? t('ac.filter.foldCollapse') : t('ac.filter.foldExpand')}
+          </button>
+          {!filtersOpen && filtersOn
+            ? badges.map((badge) => (
+                <span
+                  key={badge.id}
+                  data-testid="library-filter-badge"
+                  className="max-w-full truncate rounded-full border border-[#0D9488] bg-[#FFF9E9] px-2 py-0.5 text-[11px] font-semibold text-[#1E293B]"
                 >
-                  {t(item.key)}
-                </button>
-              ))}
-            </div>
-            <div role="group" aria-label={t('ac.filter.medium')} className="contents">
-              {FAMILIES.map((item) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  aria-pressed={family === item.id}
-                  onClick={() => onFamily(item.id)}
-                  className={pillClass(family === item.id)}
-                >
-                  {t(item.key)}
-                </button>
-              ))}
-            </div>
+                  {badge.label}
+                </span>
+              ))
+            : null}
+          {!filtersOpen && filtersOn ? (
+            <button type="button" onClick={resetFilters} className={RESET_CLASS}>
+              {t('ac.filter.reset')}
+            </button>
+          ) : null}
+        </div>
+      ) : null}
+
+      {pillsVisible ? (
+        <div className="space-y-2" data-testid="library-filter-pills">
+          <div
+            role="group"
+            aria-label={t('ac.filter.region')}
+            data-testid="library-filter-region"
+            className="flex w-full flex-wrap gap-1.5"
+          >
+            {REGIONS.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                aria-pressed={region === item.id}
+                onClick={() => onRegion(item.id)}
+                className={pillClass(region === item.id)}
+              >
+                {t(item.key)}
+              </button>
+            ))}
+          </div>
+          <div
+            role="group"
+            aria-label={t('ac.filter.medium')}
+            data-testid="library-filter-medium"
+            className="flex w-full flex-wrap gap-1.5"
+          >
+            {FAMILIES.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                aria-pressed={family === item.id}
+                onClick={() => onFamily(item.id)}
+                className={pillClass(family === item.id)}
+              >
+                {t(item.key)}
+              </button>
+            ))}
           </div>
           {family === 'ink' ? (
             <div
               data-testid="library-ink-subs"
               role="group"
               aria-label={t('ac.filter.family.ink')}
-              className="flex gap-1.5 overflow-x-auto pb-1 max-sm:flex-nowrap sm:flex-wrap"
+              className="flex w-full flex-wrap gap-1.5"
             >
               {SUBS.map((item) => (
                 <button
@@ -174,25 +236,33 @@ export function LibraryFilterChrome({
               ))}
             </div>
           ) : null}
-          {showPhoneSummary && filtersOn ? (
-            <div className="flex flex-wrap items-center gap-2 sm:hidden" data-testid="library-filter-summary">
+          {phone && filtersOn ? (
+            <div className="flex flex-wrap items-center gap-2" data-testid="library-filter-summary">
               <p className="text-xs font-semibold text-[#1E293B]">
                 {t('ac.filter.summary', { n: filteredCount, total: totalCount })}
               </p>
-              <button
-                type="button"
-                onClick={() => {
-                  onQuery('')
-                  onRegion('all')
-                  onFamily('all')
-                  onInkSub('all')
-                }}
-                className="rounded-full border border-[#E85D4C] bg-white px-3 py-1 text-xs font-semibold text-[#E85D4C]"
-              >
+              <button type="button" onClick={resetFilters} className={RESET_CLASS}>
                 {t('ac.filter.reset')}
               </button>
             </div>
           ) : null}
+        </div>
+      ) : null}
+
+      {!listOpen ? (
+        <div className="flex flex-wrap items-center gap-2" data-testid="library-collapsed-summary">
+          {filtersOn ? (
+            <>
+              <p className="text-xs font-semibold text-[#1E293B]">
+                {t('ac.filter.summary', { n: filteredCount, total: totalCount })}
+              </p>
+              <button type="button" onClick={resetFilters} className={RESET_CLASS}>
+                {t('ac.filter.reset')}
+              </button>
+            </>
+          ) : (
+            <p className="text-xs text-teal-700/70">{t('ac.results', { n: filteredCount })}</p>
+          )}
         </div>
       ) : null}
     </div>
