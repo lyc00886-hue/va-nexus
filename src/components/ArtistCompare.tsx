@@ -43,8 +43,9 @@ import {
   takePendingLibraryQuery,
 } from '../lib/openTab'
 import { curatedCompare, getPairCompare } from '../lib/content'
-import { joinList, t } from '../i18n'
+import { getLocale, joinList, t } from '../i18n'
 import { EMPTY_ARTIST_MEDIA } from '../lib/artistMedia'
+import { applyLibraryExpansion, loadExpansionSeed } from '../lib/libraryExpansion'
 import { isSupabaseConfigured, supabase } from '../lib/supabase'
 import { useArtistMedia } from '../lib/useArtistMedia'
 import { useSpeech } from '../lib/useSpeech'
@@ -369,7 +370,8 @@ export function ArtistCompare({
 
       const mappedArtists = dbArtists.map(mapDbArtist)
       const mappedPairs = dbPairs.map(mapDbPair)
-      setArtists(mappedArtists)
+      const seed = await loadExpansionSeed()
+      setArtists(seed ? applyLibraryExpansion(mappedArtists, seed, getLocale()) : mappedArtists)
       setPairs(mappedPairs)
       setPairId(mappedPairs[0]?.id ?? '')
       setError(null)

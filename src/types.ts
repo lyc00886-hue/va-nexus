@@ -23,6 +23,8 @@ export type Artist = {
    */
   spld_summary?: string | null
   culture_group?: string | null
+  /** Search-only aliases. Not rendered as a chrome label. */
+  search_aliases?: string[]
 }
 
 export type ArtistPair = {
