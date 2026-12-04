@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { Check } from 'lucide-react'
 import { useGame } from '../../context/GameContext'
@@ -332,25 +332,27 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
         railsOff ? 'rounded-none border-transparent' : 'rounded-[1.75rem] border-[#0D9488]'
       }`}
     >
-      {!openYear ? (
-        <div className="pt-2.5">
-          <ClassroomSlidesFold form={form} unitIds={yearUnits.map((unit) => unit.id)} />
-        </div>
+      {openUnitId === null ? (
+        <>
+          <div className="pt-2.5">
+            <ClassroomSlidesFold form={form} unitIds={yearUnits.map((unit) => unit.id)} />
+          </div>
+          <div
+            data-quest-sticky="controls"
+            data-quest-plate={away ? 'away' : 'shown'}
+            data-quest-chrome="open"
+            data-soft-motion={motion ? 'on' : 'off'}
+            inert={away || undefined}
+            aria-hidden={away || undefined}
+            className="quest-map-sticky relative z-0 -mx-3 flex flex-col gap-2 px-3 pt-2.5 pb-2 sm:-mx-4 sm:px-4"
+          >
+            <MapVersionToggle mapOne bar />
+            <div className="flex flex-wrap justify-end">
+              <QuestMotionButton />
+            </div>
+          </div>
+        </>
       ) : null}
-      <div
-        data-quest-sticky="controls"
-        data-quest-plate={away ? 'away' : 'shown'}
-        data-quest-chrome="open"
-        data-soft-motion={motion ? 'on' : 'off'}
-        inert={away || undefined}
-        aria-hidden={away || undefined}
-        className="quest-map-sticky -mx-3 flex shrink-0 flex-col gap-2 px-3 pt-2.5 pb-2 sm:-mx-4 sm:px-4"
-      >
-        <MapVersionToggle mapOne bar />
-        <div className="flex flex-wrap justify-end">
-          <QuestMotionButton />
-        </div>
-      </div>
       <div data-quest-under className="quest-map-under">
         <div data-quest-bottom-clearance className="pb-32">
         {openYear ? (
@@ -409,14 +411,16 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
                         setLessonId(null)
                         setOpenUnitId(unit.id)
                       }}
+                      mascot={
+                        progress === 'current' ? (
+                          <div
+                            className={`pointer-events-none absolute top-1/2 z-[3] w-10 -translate-y-1/2 ${index % 2 === 0 ? '-left-12' : '-right-12'}`}
+                          >
+                            <MapPresence advancing={advancing} questMotionPref={questMotionPref} compact />
+                          </div>
+                        ) : null
+                      }
                     />
-                    {progress === 'current' ? (
-                      <div
-                        className={`pointer-events-none absolute top-1 z-[3] w-12 ${index % 2 === 0 ? '-left-1' : '-right-1'}`}
-                      >
-                        <MapPresence advancing={advancing} questMotionPref={questMotionPref} compact />
-                      </div>
-                    ) : null}
                   </li>
                 )
               })}
@@ -498,6 +502,7 @@ function PathNode({
   label,
   coverImage,
   onOpen,
+  mascot,
 }: {
   unitId: string
   progress: QuestNodeProgress
@@ -506,6 +511,7 @@ function PathNode({
   label: string
   coverImage?: string
   onOpen: () => void
+  mascot?: ReactNode
 }) {
   const moves = questXpMoves()
   const current = progress === 'current'
@@ -550,6 +556,7 @@ function PathNode({
       className={`flex w-full flex-col items-center bg-transparent${motion ? ' quest-puck-press' : ''}${rejecting ? ' quest-lock-nudge' : ''}`}
     >
       <span className="relative flex h-16 w-16 items-center justify-center">
+        {mascot}
         {current ? <QuestStillRing moves={moves} /> : null}
         {motion && current ? <QuestNodeRings moves={moves} /> : null}
         {current ? <QuestCurrentMark moves={moves} bob={motion} /> : null}
@@ -589,7 +596,7 @@ function PathNode({
                 src={src}
                 alt=""
                 decoding="async"
-                className="absolute top-1/2 left-1/2 h-9 w-9 -translate-x-1/2 -translate-y-1/2 rounded-full object-cover ring-[3px] ring-white"
+                className="absolute top-1/2 left-1/2 h-11 w-11 -translate-x-1/2 -translate-y-1/2 rounded-full object-cover ring-[3px] ring-white"
                 onError={(e) => {
                   if (e.currentTarget.naturalWidth === 0) {
                     setBrokenUnitSrc(unitSrcKey)
@@ -686,7 +693,7 @@ function F4UnitPanel({
   onLesson: (id: string | null) => void
 }) {
   return (
-    <div data-quest-unit={unit.id} className={`mt-4 w-full max-w-none${motion ? ' quest-panel-in' : ''}`}>
+    <div data-quest-unit={unit.id} className={`mt-1 w-full max-w-none${motion ? ' quest-panel-in' : ''}`}>
       <button type="button" onClick={onBack} className="text-sm font-semibold text-[#0D9488]">
         {backLabel}
       </button>

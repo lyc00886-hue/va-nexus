@@ -2,7 +2,8 @@ import { t, useT } from '../../i18n'
 import type { PresentationMode } from '../../lib/lessonPresentation'
 import { ReadAloudButton } from './ReadAloudButton'
 
-const PILL = 'inline-flex items-center rounded-full border-[3px] border-[#0D9488] px-3 py-1.5 text-base font-semibold'
+const PILL =
+  'inline-flex shrink-0 items-center whitespace-nowrap wrap-normal rounded-full border-[3px] border-[#0D9488] px-2 py-0.5 text-xs font-semibold'
 const PILL_ON = 'bg-[#0D9488] text-white'
 const PILL_OFF = 'bg-[#E8DCBE] text-[#1E2933]'
 
@@ -22,11 +23,11 @@ export function PresentationBar({
 }) {
   const { bilingual, locale, setLangMode } = useT()
   return (
-    <div className="shrink-0 px-4 pt-4">
-      <p className="text-sm font-bold text-[#0D9488]">
+    <div className="px-0 pt-2 pb-1">
+      <p className="text-xs font-bold whitespace-nowrap wrap-normal text-[#0D9488]">
         {t('settings.reading')} · {t('present.choose')}
       </p>
-      <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label={t('present.choose')}>
+      <div className="mt-1 flex flex-nowrap items-center gap-1.5 overflow-x-auto" role="group" aria-label={t('present.choose')}>
         <button
           type="button"
           aria-pressed={mode === 'standard'}

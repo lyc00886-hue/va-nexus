@@ -105,7 +105,7 @@ export function ReadAloudButton({
   const cls = tucked
     ? 'inline-flex shrink-0 items-center text-sm font-bold text-[#0D9488]'
     : pill
-      ? `inline-flex shrink-0 items-center rounded-full border-[3px] border-[#0D9488] px-3 py-1.5 text-base font-semibold ${
+      ? `inline-flex shrink-0 items-center whitespace-nowrap wrap-normal rounded-full border-[3px] border-[#0D9488] px-2 py-0.5 text-xs font-semibold ${
           face === 'stop' ? 'bg-[#0D9488] text-white' : 'bg-[#E8DCBE] text-[#1E2933]'
         }`
     : small

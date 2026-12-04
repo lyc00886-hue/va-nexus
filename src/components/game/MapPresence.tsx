@@ -99,7 +99,7 @@ export function MapPresence({
       data-map-walk-ms={MAP_WALK_MS}
       className={
         compact
-          ? 'soft-map-otter relative w-12 overflow-hidden rounded-2xl bg-[#FFF9E9] ring-2 ring-white shadow-[0_4px_0_0_#0F766E]'
+          ? 'soft-map-otter relative w-10 overflow-hidden rounded-2xl bg-[#FFF9E9] ring-2 ring-white shadow-[0_4px_0_0_#0F766E]'
           : 'soft-map-otter relative mx-auto w-36 overflow-hidden rounded-[1.6rem] bg-[#FFF9E9] ring-4 ring-[#b7ebe4] shadow-[0_0_22px_rgba(47,157,150,0.35)]'
       }
       aria-hidden
