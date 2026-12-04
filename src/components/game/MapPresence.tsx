@@ -60,12 +60,25 @@ function useMapPose(play: boolean, advancing: boolean): MapPose {
   return play ? pose : 'idle'
 }
 
-/** Otter on the current map node. Gear off or reduce-motion is the idle still. */
-export function MapPresence({ advancing }: { advancing: boolean }) {
+/**
+ * Otter on the current map node. Gear off or reduce-motion is the idle still.
+ * Pass the quest-path switch so a quest mount follows 動態 as well as the gear.
+ * Reduce-motion still forces idle. The classic mount omits that switch.
+ */
+export function MapPresence({
+  advancing,
+  questMotionPref = false,
+  compact = false,
+}: {
+  advancing: boolean
+  questMotionPref?: boolean
+  compact?: boolean
+}) {
   const { settings } = useSen()
   const prefersReducedMotion = usePrefersReducedMotion()
   const play = mapMotionPlay({
     soundMotion: settings.soundMotion,
+    questMotionPref,
     reduceMotion: settings.reduceMotion,
     prefersReducedMotion,
   })
@@ -84,7 +97,11 @@ export function MapPresence({ advancing }: { advancing: boolean }) {
       data-map-advance={play && advancing ? 'on' : 'off'}
       data-map-blink-ms={MAP_BLINK_MS}
       data-map-walk-ms={MAP_WALK_MS}
-      className="soft-map-otter relative mx-auto w-36 overflow-hidden rounded-[1.6rem] bg-[#FFF9E9] ring-4 ring-[#b7ebe4] shadow-[0_0_22px_rgba(47,157,150,0.35)]"
+      className={
+        compact
+          ? 'soft-map-otter relative w-12 overflow-hidden rounded-2xl bg-[#FFF9E9] ring-2 ring-white shadow-[0_4px_0_0_#0F766E]'
+          : 'soft-map-otter relative mx-auto w-36 overflow-hidden rounded-[1.6rem] bg-[#FFF9E9] ring-4 ring-[#b7ebe4] shadow-[0_0_22px_rgba(47,157,150,0.35)]'
+      }
       aria-hidden
     >
       <img

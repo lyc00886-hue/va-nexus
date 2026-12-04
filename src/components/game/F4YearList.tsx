@@ -31,7 +31,7 @@ export function F4YearList({
       data-f4-year-list
       data-classic-cards
       data-year-grade={gradeKey}
-      className="space-y-4 rounded-3xl border-2 border-[#0D9488] bg-[#FFF9E9] p-3 sm:p-5"
+      className="space-y-4 rounded-3xl border-2 border-[#0D9488] border-b-4 border-b-[#0F766E] bg-[#FFF9E9] p-3 sm:p-5"
     >
       {subtitleKey ? (
         <p data-year-subtitle className="px-1 text-sm leading-relaxed text-[#0F766E]">

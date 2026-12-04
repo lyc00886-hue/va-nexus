@@ -126,14 +126,19 @@ export function mapWalkMs(): number {
   return MAP_WALK_MS * MAP_WALK_POSES.length
 }
 
-/** Gear off or any reduce-motion signal stays on the idle still. */
+/**
+ * Gear off or any reduce-motion signal stays on the idle still.
+ * An optional quest-path switch joins the gear switch the same way lesson motion does.
+ * Callers that omit it keep the gear-only rule.
+ */
 export function mapMotionPlay(input: {
   soundMotion: boolean
+  questMotionPref?: boolean
   reduceMotion: boolean
   prefersReducedMotion?: boolean
 }): boolean {
   return softMotionPlay({
-    soundMotion: input.soundMotion,
+    soundMotion: input.soundMotion === true || input.questMotionPref === true,
     reduceMotion: input.reduceMotion === true || input.prefersReducedMotion === true,
   })
 }
