@@ -522,12 +522,12 @@ export function LessonPlayer({
       <div className="mx-auto flex min-h-0 w-full max-w-none flex-1 flex-col space-y-4 wrap-anywhere rounded-[1.75rem] border-2 border-[#0D9488] bg-white px-4 py-3 md:max-w-2xl">
         {frame}
         <div className="shrink-0">
-          <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2">
-            <p className="text-xs font-semibold text-slate-600">{t('lp.progress')}</p>
-            <p data-focus-step-label="" className="text-center text-sm font-bold text-[#0D9488]">
+          <div className="grid grid-cols-[auto_1fr_auto] items-center gap-2">
+            <p className="whitespace-nowrap wrap-normal text-xs font-semibold text-slate-600">{t('lp.progress')}</p>
+            <p data-focus-step-label="" className="whitespace-nowrap wrap-normal text-center text-sm font-bold text-[#0D9488]">
               {t('lp.step', { x: stepIdx + 1, y: Math.max(steps.length, 1) })}
             </p>
-            <div className="justify-self-end">
+            <div className="justify-self-end whitespace-nowrap wrap-normal">
               <QuestMotionButton />
             </div>
           </div>
@@ -641,7 +641,8 @@ export function LessonPlayer({
                 ) : licenceFace === 'blocked' ? (
                   <ImageBlockedFace />
                 ) : (
-                  <div className="flex min-h-0 flex-1 flex-col">
+                  <div data-lesson-scroll="body" className="min-h-0 flex-1 overflow-y-auto">
+                    <div className="px-4">
                     <ReadingBar
                       mode={readingMode}
                       onMode={chooseReading}
@@ -649,6 +650,7 @@ export function LessonPlayer({
                       auto={settings.readAloud}
                       autoKey={critiqueOpen ? `${lesson.id}-critique-${stepIdx}` : `${lesson.id}-q-${stepIdx}`}
                     />
+                    </div>
                     {critiqueOpen ? (
                       <CritiqueFace lessonId={lesson.id} objectText={critiqueLine} />
                     ) : (
@@ -818,7 +820,6 @@ function CardsStage({
       data-focus-card={focus ? 'on' : 'off'}
       className="flex min-h-0 flex-1 flex-col"
     >
-      <ReadingBar mode={presentation} onMode={onPresentation} readText={cardText} auto={autoRead} autoKey={autoKey} />
       {showCardArt ? (
         <div
           data-art-slot
@@ -834,6 +835,7 @@ function CardsStage({
         </div>
       ) : null}
       <div data-lesson-scroll="body" className={`min-h-0 overflow-y-auto px-4 pb-4 ${showCardArt ? 'flex-[2]' : 'flex-1'}`}>
+        <ReadingBar mode={presentation} onMode={onPresentation} readText={cardText} auto={autoRead} autoKey={autoKey} />
         {leading}
         <h3 className={`font-bold text-slate-900 ${easyRead ? 'text-2xl' : 'text-xl'}`}>
           <BiSpan text={card.title} />
@@ -923,10 +925,7 @@ function QuizStage({
           <ExerciseMark id={mark} />
         </span>
       ) : null}
-      <div
-        data-lesson-scroll={staged ? undefined : 'body'}
-        className={staged ? 'flex min-h-0 flex-1 flex-col' : 'min-h-0 flex-1 overflow-y-auto px-4 pb-2'}
-      >
+      <div className={staged ? 'flex flex-col' : 'px-4 pb-2'}>
         {leading}
         <QuestionView
           key={`${question.id}-${attemptSeed}`}
@@ -1149,12 +1148,12 @@ function MediaStage({
       })}
       className="flex min-h-0 flex-1 flex-col"
     >
-      <ReadingBar mode={presentation} onMode={onPresentation} readText={readText} auto={autoRead} autoKey={autoKey} />
-      <h3 data-lesson-body className="shrink-0 px-4 pt-4 text-xl font-bold text-slate-900">
-        <BiKey name="case.hill.title" />
-      </h3>
       <div data-lesson-scroll="body" className="min-h-0 flex-1 overflow-y-auto px-4 pb-4">
+        <ReadingBar mode={presentation} onMode={onPresentation} readText={readText} auto={autoRead} autoKey={autoKey} />
         {leading}
+        <h3 data-lesson-body className="pt-1 text-xl font-bold text-slate-900">
+          <BiKey name="case.hill.title" />
+        </h3>
         <iframe
           data-testid="classroom-video"
           data-video-id={HILL_VIDEO_ID}
@@ -1297,7 +1296,7 @@ function Mcq({ q, locked, easyRead, presentation = 'standard', playSoft = false,
       <p
         data-lesson-body
         data-quiz-beat="prompt"
-        className={`mt-3 font-semibold leading-relaxed text-slate-900 ${easyRead || presentation === 'easy' ? 'text-2xl leading-loose' : 'text-xl'}${playSoft ? ' quest-mcq-in' : ''}`}
+        className={`sticky top-0 z-[1] bg-[#FFF9E9] pt-3 pb-2 font-semibold leading-relaxed text-slate-900 ${easyRead || presentation === 'easy' ? 'text-2xl leading-loose' : 'text-xl'}${playSoft ? ' quest-mcq-in' : ''}`}
         style={playSoft ? { animationDelay: '0ms' } : undefined}
       >
         <BiSpan text={q.prompt} />

@@ -126,7 +126,7 @@ export function QuestMotionButton() {
       data-quest-motion-held={held ? 'on' : 'off'}
       aria-pressed={pref}
       onClick={() => setPref(!pref)}
-      className={`mb-0.5 shrink-0 rounded-full border border-[#0D9488] bg-white px-3 py-1 text-xs font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]${held ? ' opacity-60' : ''}`}
+      className={`mb-0.5 shrink-0 whitespace-nowrap wrap-normal rounded-full border border-[#0D9488] bg-white px-3 py-1 text-xs font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]${held ? ' opacity-60' : ''}`}
     >
       {t(play ? 'map.motion.on' : 'map.motion.off')}
     </button>

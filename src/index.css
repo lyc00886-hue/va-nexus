@@ -622,12 +622,11 @@ html[data-soft-screen='focus'] main [data-ai-screen] {
   display: none;
 }
 .quest-map-sticky {
-  position: sticky;
-  top: var(--platform-header-offset, 0px);
-  z-index: 4;
+  position: relative;
+  z-index: 0;
   isolation: isolate;
   background-color: #ffffff;
-  /* Cover the hairline under the pinned controls. The year plate and the homework card carry their own cream. */
+  /* Cover the hairline under the controls. The year plate and the homework card carry their own cream. */
   box-shadow: 0 0.4rem 0 #ffffff;
 }
 /* Tuck the year picker and the folded homework bar together. No transition: the plate just leaves. */
