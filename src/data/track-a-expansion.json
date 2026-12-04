@@ -1337,7 +1337,7 @@
     },
     {
       "artist_id": "WEST-GIOTTO-01",
-      "name_zh_en": "喬託 (Giotto)",
+      "name_zh_en": "喬托 (Giotto)",
       "name_zh_hans": "乔托",
       "culture_group": "Western",
       "origin": "蛋彩／繪畫",
@@ -1348,7 +1348,8 @@
       "dse_concept": null,
       "spld_summary": null,
       "search_aliases": [
-        "喬託·迪·邦多內"
+        "喬託·迪·邦多內",
+        "喬託"
       ],
       "wikidata_qid": "Q7814",
       "track": "wave1",
@@ -1722,7 +1723,6 @@
         "皮耶羅·德拉·弗朗西斯卡",
         "皮耶羅·德拉·弗朗切斯卡",
         "皮耶羅·德拉·弗朗西斯卡",
-        "弗蘭西斯卡的彼埃羅",
         "皮耶羅·德拉·弗蘭切斯卡"
       ],
       "wikidata_qid": "Q5822",
@@ -1908,8 +1908,7 @@
       "spld_summary": null,
       "search_aliases": [
         "阿爾布雷希特·丟勒",
-        "丟勒",
-        "杜來"
+        "丟勒"
       ],
       "wikidata_qid": "Q5580",
       "track": "wave1",
@@ -2207,10 +2206,8 @@
       "spld_summary": null,
       "search_aliases": [
         "埃德加·德加",
-        "艾德嘉·竇加",
         "愛德加·竇加",
-        "德加",
-        "艾德嘉·德加"
+        "德加"
       ],
       "wikidata_qid": "Q46373",
       "track": "wave1",
