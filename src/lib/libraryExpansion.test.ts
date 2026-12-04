@@ -138,6 +138,19 @@ describe('track A preview expansion', () => {
     assert.equal(blob.includes('清在居士'), true)
     assert.equal(blob.includes('自在居士'), true)
     assert.equal(blob.includes('水墨設色／風俗／界畫'), true)
+    const cheng = file.artists.find((row) => row.artist_id === 'CN-CHENGJIASUI-01')
+    const chengArt = file.media.find((row) => row.id === 'ex-CN-CHENGJIASUI-01-art')
+    assert.equal(cheng?.name_zh_en, '程嘉燧 (Cheng Jiasui)')
+    assert.equal(cheng?.wikidata_qid, 'Q1022213')
+    assert.deepEqual(cheng?.search_aliases, ['偈庵', '松圓', '孟陽', '松圓詩老'])
+    assert.equal(chengArt?.status, 'ok')
+    assert.equal(chengArt?.license, 'Public domain')
+    assert.equal(chengArt?.title_en, 'Scholar Playing a Qin 弹琴折扇')
+    assert.equal(
+      chengArt?.image_url,
+      'https://upload.wikimedia.org/wikipedia/commons/9/99/Cheng_Jiasui_-_Scholar_Playing_a_Qin_%28Zither%29_-_1941.1031_-_Art_Institute_of_Chicago.jpg',
+    )
+    assert.equal(chengArt?.image_url?.includes('artic.edu'), false)
   })
 
   it('does not attach expansion media onto an occupied live artist id', () => {
