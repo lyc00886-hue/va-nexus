@@ -5,6 +5,7 @@ import { useGame } from '../../context/GameContext'
 import { useSen } from '../../context/SenContext'
 import { OTTER_CHEST_XP } from '../../game/otterMascot'
 import { isCommunityCaseLesson } from '../../game/communityCases'
+import { emptyQuestCover, pathSideFrame } from '../../content/unitVisuals'
 import { coverForStudent } from '../../game/issuedPackImage'
 import { MAP_ICONS, mapNodeFace } from '../../game/mapIcons'
 import { SOFT_EVENTS } from '../../game/softMotion'
@@ -371,7 +372,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
             data-quest-bilingual={bilingual ? 'on' : 'off'}
             className="relative mt-2 w-full"
           >
-            <QuestPathArt layout={layout} />
+            <QuestPathArt layout={layout} frames={yearUnits.map((unit) => pathSideFrame(unit.id))} />
             <ol className="absolute inset-0 m-0 list-none p-0">
               {yearUnits.map((unit, index) => {
                 const point = layout.points[index]
@@ -396,7 +397,7 @@ export function MapQuest({ art = EMPTY_UNITS, media = EMPTY_UNITS }: { art?: Uni
                       framed={questNodeFramed(index)}
                       motion={motion}
                       label={unit.title}
-                      coverImage={coverForStudent(unit).coverImage}
+                      coverImage={coverForStudent(unit).coverImage ?? emptyQuestCover(unit.id)}
                       onOpen={() => {
                         setLessonId(null)
                         setOpenUnitId(unit.id)
