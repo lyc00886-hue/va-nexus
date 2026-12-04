@@ -39,12 +39,20 @@ export type PieceFields = {
   progressionFromPrev: string
 }
 
+export type OutlineArtistRef = {
+  id: string
+  name: string
+  query: string
+}
+
 export type OutlineState = {
   portfolio: PortfolioFields
   pieces: Record<SlotId, PieceFields>
   /** `${stepKey}:${index}` → student line. Shared across the four pieces. */
   rwb: Record<string, string>
   checklist: Record<SlotId, Record<string, boolean>>
+  /** Artists appended from the library. Names stay clickable; text fields stay append-only. */
+  artistRefs: OutlineArtistRef[]
 }
 
 export type SlotPieceType = 'artwork' | 'criticalStudy' | null
@@ -86,12 +94,31 @@ export function emptyPiece(): PieceFields {
   }
 }
 
+const ARTIST_REF_ID = /^[A-Za-z0-9_-]{1,80}$/
+
+function parseArtistRefs(raw: unknown): OutlineArtistRef[] {
+  if (!Array.isArray(raw)) return []
+  const out: OutlineArtistRef[] = []
+  for (const item of raw) {
+    if (!item || typeof item !== 'object') continue
+    const record = item as Record<string, unknown>
+    const id = typeof record.id === 'string' ? record.id.trim() : ''
+    const name = typeof record.name === 'string' ? record.name.trim() : ''
+    const query = typeof record.query === 'string' ? record.query.trim() : ''
+    if (!ARTIST_REF_ID.test(id) || !name || name.length > 80) continue
+    out.push({ id, name, query: query.slice(0, 80) })
+    if (out.length >= 40) break
+  }
+  return out
+}
+
 export function emptyOutline(): OutlineState {
   return {
     portfolio: emptyPortfolio(),
     pieces: { 1: emptyPiece(), 2: emptyPiece(), 3: emptyPiece(), 4: emptyPiece() },
     rwb: {},
     checklist: { 1: {}, 2: {}, 3: {}, 4: {} },
+    artistRefs: [],
   }
 }
 
@@ -155,7 +182,13 @@ export function loadSbaSeriesOutline(storage: OutlineStorage = localStorage): Ou
   try {
     const raw = storage.getItem(SBA_SERIES_OUTLINE_KEY)
     if (!raw) return emptyOutline()
-    const parsed = JSON.parse(raw) as { portfolio?: unknown; pieces?: unknown; rwb?: unknown; checklist?: unknown }
+    const parsed = JSON.parse(raw) as {
+      portfolio?: unknown
+      pieces?: unknown
+      rwb?: unknown
+      checklist?: unknown
+      artistRefs?: unknown
+    }
     const pieces = emptyOutline().pieces
     const pieceRaw = parsed.pieces
     if (pieceRaw && typeof pieceRaw === 'object') {
@@ -167,6 +200,7 @@ export function loadSbaSeriesOutline(storage: OutlineStorage = localStorage): Ou
       pieces,
       rwb: parseRwb(parsed.rwb),
       checklist: parseChecklist(parsed.checklist),
+      artistRefs: parseArtistRefs(parsed.artistRefs),
     }
   } catch {
     return emptyOutline()
@@ -202,9 +236,17 @@ export function saveSbaSeriesOutline(state: OutlineState, storage: OutlineStorag
       }
       if (Object.keys(ticks).length > 0) checklist[String(id)] = ticks
     }
+    const artistRefs = state.artistRefs.filter((item) => ARTIST_REF_ID.test(item.id) && item.name.trim())
     storage.setItem(
       SBA_SERIES_OUTLINE_KEY,
-      JSON.stringify({ version: 1, portfolio, pieces, rwb: state.rwb, checklist }),
+      JSON.stringify({
+        version: 1,
+        portfolio,
+        pieces,
+        rwb: state.rwb,
+        checklist,
+        ...(artistRefs.length > 0 ? { artistRefs } : {}),
+      }),
     )
     if (typeof window !== 'undefined') window.dispatchEvent(new Event(SBA_SERIES_OUTLINE_EVENT))
   } catch {

@@ -1,6 +1,8 @@
 import { contentJson } from '../i18n/content'
 import { useT } from '../i18n'
 import { cropAskGradeLabel, cropAskOutlineFollowable, cropAskOutlineFromState, type CropAskGrade } from '../lib/cropAsk'
+import { requestOpenArtist, requestOpenLibraryQuery } from '../lib/openTab'
+import { similarLibraryQuery } from '../lib/sbaOutlineLink'
 import { sbaAdviceFromOutline } from '../lib/sbaAdvice'
 import type { SlotId } from '../lib/sbaArtworkSlots'
 import { useSbaSeriesOutlineSnapshot } from '../lib/useSbaSeriesOutline'
@@ -101,6 +103,41 @@ export function CropAskEntry({
           {t('cropask.sbaAdvice.empty')}
         </p>
       )}
+      <div data-testid="cropask-library-link" className="mt-3 space-y-2 rounded-2xl border border-[#0D9488]/40 bg-[#FFF9E9] p-3">
+        <button
+          type="button"
+          onClick={() => requestOpenLibraryQuery('')}
+          className="text-sm font-semibold text-[#0D9488] underline underline-offset-2"
+        >
+          {t('ac.outline.goLibrary')}
+        </button>
+        {followable || outline.artistRefs.length > 0 ? (
+          <>
+            {outline.artistRefs.length > 0 ? (
+              <p className="text-sm text-[#1E293B]">
+                <span className="font-semibold">{t('ac.outline.savedArtists')}</span>
+                {outline.artistRefs.map((ref) => (
+                  <button
+                    key={ref.id}
+                    type="button"
+                    onClick={() => requestOpenArtist(ref.id)}
+                    className="ml-2 rounded-full border border-[#0D9488] bg-white px-2 py-0.5 text-xs font-semibold text-[#0D9488]"
+                  >
+                    {ref.name}
+                  </button>
+                ))}
+              </p>
+            ) : null}
+            <button
+              type="button"
+              onClick={() => requestOpenLibraryQuery(similarLibraryQuery(outline))}
+              className="block text-sm font-semibold text-[#0D9488] underline underline-offset-2"
+            >
+              {t('ac.outline.findSimilar')}
+            </button>
+          </>
+        ) : null}
+      </div>
       <div className="mt-2 flex flex-wrap items-center gap-2 text-sm text-slate-700">
         <span className={CHIP}>{t('cropask.gradeLabel')}</span>
         <span className="rounded-full bg-[#0D9488] px-2 py-0.5 text-xs font-semibold text-white">{t(cropAskGradeLabel(grade))}</span>

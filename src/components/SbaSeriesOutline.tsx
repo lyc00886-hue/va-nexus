@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { contentJson } from '../i18n/content'
 import { useT } from '../i18n'
+import { requestOpenArtist, requestOpenTab } from '../lib/openTab'
 import type { SlotId } from '../lib/sbaArtworkSlots'
 import {
   fillProgressionPrompt,
@@ -94,8 +95,33 @@ export function SbaSeriesOutline({
   const hasArtwork = ([1, 2, 3, 4] as const).some((id) => state.pieces[id].type === 'artwork')
   const arcFilled = ([1, 2, 3, 4] as const).some((n) => state.portfolio[`arc${n}`].trim().length > 0)
 
+  const { t } = useT()
   return (
     <div className="space-y-4" data-testid="sba-series-outline">
+      <div data-testid="sba-outline-library-link" className="rounded-2xl border border-[#0D9488]/40 bg-[#FFF9E9] p-3">
+        {state.artistRefs.length > 0 ? (
+          <ul className="mb-2 flex flex-wrap gap-1.5">
+            {state.artistRefs.map((ref) => (
+              <li key={ref.id}>
+                <button
+                  type="button"
+                  onClick={() => requestOpenArtist(ref.id)}
+                  className="rounded-full border border-[#0D9488] bg-white px-3 py-1 text-xs font-semibold text-[#0D9488]"
+                >
+                  {ref.name}
+                </button>
+              </li>
+            ))}
+          </ul>
+        ) : null}
+        <button
+          type="button"
+          onClick={() => requestOpenTab('library')}
+          className="text-sm font-semibold text-[#0D9488] underline underline-offset-2"
+        >
+          {t('ac.outline.goLibrary')}
+        </button>
+      </div>
       <section
         data-testid="sba-outline-portfolio"
         data-scope="portfolio"
