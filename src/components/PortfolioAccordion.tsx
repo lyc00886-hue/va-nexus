@@ -4,9 +4,11 @@ import { useSen } from '../context/SenContext'
 import { t, type MessageKey } from '../i18n'
 import {
   OPEN_ABILITY_CHART_EVENT,
+  OPEN_OUTLINE_EVENT,
   PORTFOLIO_SECTION_IDS,
   loadPortfolioSections,
   savePortfolioSections,
+  takePendingOutlineOpen,
   type PortfolioSectionId,
   type PortfolioSectionOpen,
 } from '../lib/portfolioSections'
@@ -76,9 +78,32 @@ export function PortfolioAccordion({ evidence, outline, ability }: Props) {
         return next
       })
     }
+    function openOutline() {
+      setOpen((prev) => {
+        if (prev.outline) return prev
+        const next = { ...prev, outline: true }
+        savePortfolioSections(next)
+        return next
+      })
+      window.requestAnimationFrame(() => {
+        document.querySelector('[data-testid="portfolio-section-outline"]')?.scrollIntoView({
+          behavior: reduceMotionRef.current ? 'auto' : 'smooth',
+          block: 'start',
+        })
+      })
+    }
+    function onOpenOutline() {
+      if (!takePendingOutlineOpen()) return
+      openOutline()
+    }
     window.addEventListener(OPEN_ABILITY_CHART_EVENT, onOpenChart)
+    window.addEventListener(OPEN_OUTLINE_EVENT, onOpenOutline)
     if (window.location.hash === '#ability-chart') onOpenChart()
-    return () => window.removeEventListener(OPEN_ABILITY_CHART_EVENT, onOpenChart)
+    if (takePendingOutlineOpen()) openOutline()
+    return () => {
+      window.removeEventListener(OPEN_ABILITY_CHART_EVENT, onOpenChart)
+      window.removeEventListener(OPEN_OUTLINE_EVENT, onOpenOutline)
+    }
   }, [])
 
   useEffect(() => {

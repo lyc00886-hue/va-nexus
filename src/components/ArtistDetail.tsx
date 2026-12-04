@@ -9,7 +9,9 @@ import {
   type ArtistMediaBundle,
 } from '../lib/artistMedia'
 import type { Artist } from '../types'
+import { studentRegionKey } from '../lib/mediumTaxonomy'
 import { ArtistAvatar } from './ArtistAvatar'
+import { ArtistSbaPoints } from './ArtistOutlineLink'
 
 const FOCUSABLE =
   'a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])'
@@ -92,6 +94,8 @@ export function ArtistDetail({
   }, [lightbox, onClose])
 
   const textCls = easyRead ? 'text-base leading-loose' : 'text-sm leading-relaxed'
+  const regionKey = studentRegionKey(artist)
+  const regionText = regionKey ? t(regionKey) : ''
 
   return (
     <div
@@ -127,7 +131,7 @@ export function ArtistDetail({
             <div className="min-w-0">
               {secondaryName ? <p className="text-sm text-teal-800/80">{secondaryName}</p> : null}
               <p className="mt-1 text-xs text-teal-700/80">
-                {[artist.culture_group, artist.era, artist.medium].filter(Boolean).join(' · ')}
+                {[regionText, artist.era, artist.medium].filter(Boolean).join(' · ')}
               </p>
               {artistSource ? (
                 <a
@@ -171,6 +175,8 @@ export function ArtistDetail({
             </ul>
           ) : null}
 
+          <ArtistSbaPoints artist={artist} />
+
           <section aria-labelledby="artist-artworks-title">
             <h3 id="artist-artworks-title" className="text-sm font-bold text-teal-950">
               {t('ac.media.artworks')}
@@ -193,7 +199,7 @@ export function ArtistDetail({
                     rel="noopener noreferrer"
                     className="mt-3 inline-block text-sm font-medium text-teal-700 underline-offset-2 hover:underline"
                   >
-                    {t('ac.source')}
+                    {t('ac.media.sourceLink')}
                   </a>
                 ) : null}
               </div>

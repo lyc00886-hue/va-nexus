@@ -2,11 +2,8 @@ import {
   ArrowLeftRight,
   BookOpenText,
   Check,
-  ChevronDown,
-  ChevronUp,
   Lightbulb,
   Scale,
-  Search,
   Square,
   Volume2,
   X,
@@ -14,6 +11,8 @@ import {
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type RefObject } from 'react'
 import { ArtistAvatar } from './ArtistAvatar'
 import { ArtistDetail } from './ArtistDetail'
+import { ArtistOutlineLink } from './ArtistOutlineLink'
+import { LibraryFilterChrome } from './LibraryFilterChrome'
 import { ARTIST_PAIRS, ARTISTS, artistById as mockArtistById } from '../data/artists'
 import { useSen } from '../context/SenContext'
 import {
@@ -26,13 +25,23 @@ import {
   type DbArtistPair,
 } from '../lib/artistMappers'
 import { buildCompareRows, buildSbaTips, chunkText, type CompareRow, type SbaTip } from '../lib/compareInsights'
+import { getCompareLenses, lensValues, type CompareLens } from '../lib/compareLenses'
 import {
-  cultureBucket,
-  getCompareLenses,
-  lensValues,
+  LIBRARY_FIRST_PAINT,
+  familyMatches,
+  matchesQuery,
+  regionBucket,
+  studentRegionKey,
   type CultureBucket,
-  type CompareLens,
-} from '../lib/compareLenses'
+  type InkSub,
+  type MediumFamily,
+} from '../lib/mediumTaxonomy'
+import {
+  OPEN_ARTIST_EVENT,
+  OPEN_LIBRARY_QUERY_EVENT,
+  takePendingArtist,
+  takePendingLibraryQuery,
+} from '../lib/openTab'
 import { curatedCompare, getPairCompare } from '../lib/content'
 import { joinList, t } from '../i18n'
 import { EMPTY_ARTIST_MEDIA } from '../lib/artistMedia'
@@ -140,29 +149,9 @@ function detailParagraphs(artist: Artist, easyRead: boolean): string[] {
   return easyRead ? chunkText(text) : [text]
 }
 
-function matchesQuery(a: Artist, q: string): boolean {
-  if (!q) return true
-  const hay = [
-    a.name_en,
-    a.name_zh ?? '',
-    a.name_zh_hans ?? '',
-    a.medium ?? '',
-    a.culture_group ?? '',
-    ...a.themes,
-    ...a.style_keywords,
-  ]
-    .join(' ')
-    .toLowerCase()
-  return q
-    .toLowerCase()
-    .split(/\s+/)
-    .filter(Boolean)
-    .every((tok) => hay.includes(tok))
-}
-
-function regionFilterOk(a: Artist, bucket: CultureBucket): boolean {
+function regionFilterOk(artist: Artist, bucket: CultureBucket): boolean {
   if (bucket === 'all') return true
-  return cultureBucket(a.culture_group) === bucket
+  return regionBucket(artist) === bucket
 }
 
 /**
@@ -302,7 +291,15 @@ export function ArtistCompare({
   const [view, setView] = useState<ViewMode>('browse')
   const [query, setQuery] = useState('')
   const [region, setRegion] = useState<CultureBucket>('all')
-  const [mediumFilter, setMediumFilter] = useState('all')
+  const [family, setFamily] = useState<MediumFamily | 'all'>('all')
+  const [inkSub, setInkSub] = useState<InkSub>('all')
+  const [phone, setPhone] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia('(max-width: 639px)').matches,
+  )
+  const filterStamp = `${query}\0${region}\0${family}\0${inkSub}`
+  const [page, setPage] = useState({ stamp: filterStamp, count: LIBRARY_FIRST_PAINT })
+  if (page.stamp !== filterStamp) setPage({ stamp: filterStamp, count: LIBRARY_FIRST_PAINT })
+  const shown = page.count
   const [picked, setPicked] = useState<string[]>([])
   const [lensId, setLensId] = useState(lensesFile.lenses[0]?.id ?? 'theme')
   const [detailId, setDetailId] = useState<string | null>(null)
@@ -392,20 +389,14 @@ export function ArtistCompare({
     return m
   }, [artists])
 
-  const mediaOptions = useMemo(() => {
-    const set = new Set<string>()
-    for (const a of artists) if (a.medium?.trim()) set.add(a.medium.trim())
-    return Array.from(set).sort((a, b) => a.localeCompare(b, 'zh-Hant'))
-  }, [artists])
-
   const filtered = useMemo(() => {
     return artists.filter(
-      (a) =>
-        matchesQuery(a, query.trim()) &&
-        regionFilterOk(a, region) &&
-        (mediumFilter === 'all' || a.medium === mediumFilter),
+      (artist) =>
+        matchesQuery(artist, query.trim()) &&
+        regionFilterOk(artist, region) &&
+        familyMatches(artist, family, inkSub),
     )
-  }, [artists, query, region, mediumFilter])
+  }, [artists, query, region, family, inkSub])
 
   const pair = useMemo(
     () => pairs.find((p) => p.id === pairId) ?? pairs[0],
@@ -501,6 +492,50 @@ export function ArtistCompare({
     observer.observe(header)
     return () => observer.disconnect()
   }, [])
+
+  useEffect(() => {
+    const media = window.matchMedia('(max-width: 639px)')
+    const apply = () => setPhone(media.matches)
+    media.addEventListener('change', apply)
+    return () => media.removeEventListener('change', apply)
+  }, [])
+
+  useEffect(() => {
+    const openArtist = (id: string) => {
+      setView('browse')
+      setListOpenSafe(true)
+      setDetailId(id)
+    }
+    const applyQuery = (value: string) => {
+      setQuery(value)
+      setRegion('all')
+      setFamily('all')
+      setInkSub('all')
+      setView('browse')
+      setListOpenSafe(true)
+      setDetailId(null)
+    }
+    const pendingArtist = takePendingArtist()
+    if (pendingArtist) openArtist(pendingArtist)
+    const pendingQuery = takePendingLibraryQuery()
+    if (pendingQuery != null) applyQuery(pendingQuery)
+    const onArtist = (event: Event) => {
+      takePendingArtist()
+      const id = (event as CustomEvent<unknown>).detail
+      if (typeof id === 'string' && id) openArtist(id)
+    }
+    const onQueryEvent = (event: Event) => {
+      takePendingLibraryQuery()
+      const value = (event as CustomEvent<unknown>).detail
+      if (typeof value === 'string') applyQuery(value)
+    }
+    window.addEventListener(OPEN_ARTIST_EVENT, onArtist)
+    window.addEventListener(OPEN_LIBRARY_QUERY_EVENT, onQueryEvent)
+    return () => {
+      window.removeEventListener(OPEN_ARTIST_EVENT, onArtist)
+      window.removeEventListener(OPEN_LIBRARY_QUERY_EVENT, onQueryEvent)
+    }
+  }, [setListOpenSafe])
 
   function togglePick(id: string) {
     setPicked((prev) => {
@@ -643,93 +678,35 @@ export function ArtistCompare({
                   : 'contents'
               }
             >
-            <div className="flex flex-wrap items-end gap-2">
+            <div className="space-y-2">
               {listOpen && <p className="w-full text-sm text-teal-800/80">{lensesFile.intro}</p>}
-              <label
-                className={`min-w-0 flex-1 text-sm ${listOpen ? 'sm:min-w-[12rem]' : 'sm:max-w-sm'}`}
-              >
-                {listOpen && (
-                  <span className="mb-1 block text-xs font-medium text-teal-700">{t('ac.search')}</span>
-                )}
-                <span className="relative block">
-                  <span className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-teal-500">
-                    <Search className="h-4 w-4" aria-hidden />
-                  </span>
-                  <input
-                    type="search"
-                    value={query}
-                    aria-label={t('ac.search')}
-                    onChange={(e) => {
-                      const value = e.target.value
-                      setQuery(value)
-                      if (!listOpen && value.trim()) {
-                        lockLibraryScroll(700)
-                        setListOpenSafe(true)
-                      }
-                    }}
-                    onFocus={() => lockLibraryScroll(800)}
-                    placeholder={t('ac.search.ph')}
-                    className="w-full rounded-xl border border-teal-200 bg-white py-2 pl-8 pr-3 text-sm shadow-sm focus:border-teal-500 focus:outline-none focus:ring-2 focus:ring-teal-200"
-                  />
-                </span>
-              </label>
-              {listOpen && (
-                <>
-                  <label className="text-sm">
-                    <span className="mb-1 block text-xs font-medium text-teal-700">{t('ac.filter.region')}</span>
-                    <select
-                      className="rounded-xl border border-teal-200 bg-white px-3 py-2 text-sm shadow-sm"
-                      value={region}
-                      onChange={(e) => setRegion(e.target.value as CultureBucket)}
-                    >
-                      <option value="all">{t('ac.filter.region.all')}</option>
-                      <option value="hk">{t('ac.filter.region.hk')}</option>
-                      <option value="china">{t('ac.filter.region.china')}</option>
-                      <option value="west">{t('ac.filter.region.west')}</option>
-                      <option value="mingqing">{t('ac.filter.region.mingqing')}</option>
-                    </select>
-                  </label>
-                  <label className="text-sm">
-                    <span className="mb-1 block text-xs font-medium text-teal-700">{t('ac.filter.medium')}</span>
-                    <select
-                      className="max-w-[14rem] rounded-xl border border-teal-200 bg-white px-3 py-2 text-sm shadow-sm"
-                      value={mediumFilter}
-                      onChange={(e) => setMediumFilter(e.target.value)}
-                    >
-                      <option value="all">{t('ac.filter.medium.all')}</option>
-                      {mediaOptions.map((m) => (
-                        <option key={m} value={m}>
-                          {m}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                </>
-              )}
-              <button
-                ref={listToggleRef}
-                type="button"
-                aria-expanded={listOpen}
-                aria-controls="artist-list-panel"
-                onClick={toggleList}
-                className={
-                  listOpen
-                    ? 'inline-flex w-full shrink-0 items-center justify-center gap-1 rounded-full border border-teal-200 bg-white px-3 py-2 text-xs font-semibold text-teal-900 hover:bg-teal-50 sm:w-auto'
-                    : 'inline-flex shrink-0 items-center gap-1 rounded-full bg-teal-700 px-3 py-2 text-xs font-semibold text-white shadow hover:bg-teal-800'
-                }
-              >
-                {listOpen ? (
-                  <>
-                    <ChevronUp className="h-3.5 w-3.5" aria-hidden />
-                    {t('ac.list.hide')}
-                  </>
-                ) : (
-                  <>
-                    <ChevronDown className="h-3.5 w-3.5" aria-hidden />
-                    {t('ac.list.show', { n: filtered.length })}
-                  </>
-                )}
-              </button>
+              <LibraryFilterChrome
+                query={query}
+                onQuery={(value) => {
+                  setQuery(value)
+                  if (!listOpen && value.trim()) {
+                    lockLibraryScroll(700)
+                    setListOpenSafe(true)
+                  }
+                }}
+                onSearchFocus={() => lockLibraryScroll(800)}
+                region={region}
+                onRegion={setRegion}
+                family={family}
+                onFamily={(next) => {
+                  setFamily(next)
+                  if (next !== 'ink') setInkSub('all')
+                }}
+                inkSub={inkSub}
+                onInkSub={setInkSub}
+                listOpen={listOpen}
+                onToggleList={toggleList}
+                filteredCount={filtered.length}
+                totalCount={artists.length}
+                showPills={listOpen || phone}
+                showPhoneSummary={phone}
+                listToggleRef={listToggleRef}
+              />
             </div>
 
             {(listOpen || picked.length > 0) && (
@@ -772,11 +749,12 @@ export function ArtistCompare({
                   <p className="mt-2 text-sm text-teal-800">{t('ac.noResults')}</p>
                 ) : (
                   <ul className={listClass}>
-                    {filtered.map((a) => {
+                    {(phone ? filtered.slice(0, shown) : filtered).map((a) => {
                       const on = picked.includes(a.id)
                       const full = !on && picked.length >= lensesFile.maxArtists
                       const name = artistDisplayName(a)
                       const secondary = artistSecondaryName(a)
+                      const regionKey = studentRegionKey(a)
                       return (
                         <li key={a.id}>
                           <div
@@ -804,7 +782,7 @@ export function ArtistCompare({
                                     <span className="block text-xs text-teal-800/70">{secondary}</span>
                                   ) : null}
                                   <span className="mt-1 block text-[11px] text-teal-700/70">
-                                    {[a.culture_group, a.medium].filter(Boolean).join(' · ')}
+                                    {[regionKey ? t(regionKey) : '', a.medium].filter(Boolean).join(' · ')}
                                   </span>
                                   <span className="mt-2 flex flex-wrap gap-1">
                                     {a.themes.slice(0, 3).map((th) => (
@@ -831,12 +809,23 @@ export function ArtistCompare({
                                 {on ? <Check className="h-4 w-4" aria-hidden /> : t('ac.pick')}
                               </button>
                             </div>
+                            <ArtistOutlineLink artists={[a]} />
                           </div>
                         </li>
                       )
                     })}
                   </ul>
                 )}
+                {phone && filtered.length > shown ? (
+                  <button
+                    type="button"
+                    data-testid="library-show-more"
+                    onClick={() => setPage((current) => ({ ...current, count: current.count + LIBRARY_FIRST_PAINT }))}
+                    className="mt-3 w-full rounded-full border border-[#0D9488] bg-[#FFF9E9] px-3 py-2 text-sm font-semibold text-[#1E293B]"
+                  >
+                    {t('ac.list.more', { n: filtered.length - shown })}
+                  </button>
+                ) : null}
               </div>
             </div>
           </section>
@@ -1212,10 +1201,13 @@ function PairCompareView({
       )}
 
       <section className={`rounded-2xl border border-amber-100 bg-amber-50/40 shadow-sm ${cardPadding}`}>
-        <h3 className="inline-flex items-center gap-1.5 text-base font-bold text-teal-950">
-          <Lightbulb className="h-4 w-4 text-amber-600" aria-hidden />
-          {t('ac.sba')}
-        </h3>
+        <div className="flex flex-wrap items-start justify-between gap-2">
+          <h3 className="inline-flex items-center gap-1.5 text-base font-bold text-teal-950">
+            <Lightbulb className="h-4 w-4 text-amber-600" aria-hidden />
+            {t('ac.sba')}
+          </h3>
+          <ArtistOutlineLink artists={[west, east]} />
+        </div>
         <p className="mt-1 rounded-lg bg-white/70 px-3 py-1.5 text-xs font-semibold text-amber-900 ring-1 ring-amber-100">
           {sbaNote}
         </p>

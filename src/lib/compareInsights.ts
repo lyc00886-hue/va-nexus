@@ -1,6 +1,7 @@
 import type { Artist, ArtistPair } from '../types'
 import { isTranslationPending } from './artistBody'
 import { artistDisplayName } from './artistMappers'
+import { studentRegionKey } from './mediumTaxonomy'
 import { t } from '../i18n'
 
 export type CompareRow = {
@@ -83,7 +84,8 @@ function cultureLabel(a: Artist) {
     Chinese_Contemporary: t('ci.culture.chinese'),
   }
   if (map[g]) return map[g]
-  if (g) return g
+  const key = studentRegionKey(a)
+  if (key) return t(key)
   return a.region === 'west' ? t('ci.culture.western') : t('ci.culture.east')
 }
 
@@ -160,6 +162,62 @@ export function buildCompareRows(pair: ArtistPair, east: Artist, west: Artist): 
 
 function displayName(a: Artist) {
   return artistDisplayName(a)
+}
+
+function joinBits(items: string[], limit: number): string {
+  return items.filter(Boolean).slice(0, limit).join('、')
+}
+
+/** Four learning points for one artist. Not a formal score. */
+export function buildArtistSbaPoints(artist: Artist, outlineThemes: string[] = []): SbaTip[] {
+  const name = displayName(artist)
+  const medium = artist.medium?.trim() ?? ''
+  const style = joinBits(artist.style_keywords, 3)
+  const themes = joinBits(artist.themes, 3)
+  const saved = joinBits(outlineThemes, 2)
+  return [
+    {
+      id: 'composition',
+      title: t('ac.sbaPoint.form'),
+      body: style
+        ? t('ac.sbaPoint.form.body', { name, style })
+        : t('ac.sbaPoint.form.empty', { name }),
+    },
+    {
+      id: 'concept',
+      title: t('ac.sbaPoint.concept'),
+      body: themes
+        ? saved
+          ? t('ac.sbaPoint.concept.body', { name, themes, saved })
+          : t('ac.sbaPoint.concept.themes', { name, themes })
+        : saved
+          ? t('ac.sbaPoint.concept.empty', { name, saved })
+          : t('ac.sbaPoint.concept.none', { name }),
+    },
+    {
+      id: 'medium',
+      title: t('ac.sbaPoint.medium'),
+      body: medium
+        ? t('ac.sbaPoint.medium.body', { name, medium })
+        : t('ac.sbaPoint.medium.empty', { name }),
+    },
+    {
+      id: 'reflection',
+      title: t('ac.sbaPoint.workbook'),
+      body: t('ac.sbaPoint.workbook.body', { name }),
+    },
+  ]
+}
+
+/** One appended outline sentence. Does not replace a draft the student already wrote. */
+export function artistOutlineLine(artist: Artist): string {
+  const name = displayName(artist)
+  const medium = artist.medium?.trim() ?? ''
+  const style = joinBits(artist.style_keywords, 2)
+  if (medium && style) return t('ac.outline.line', { name, medium, style })
+  if (medium) return t('ac.outline.line.medium', { name, medium })
+  if (style) return t('ac.outline.line.style', { name, style })
+  return t('ac.outline.line.plain', { name })
 }
 
 export function buildSbaTips(pair: ArtistPair, east: Artist, west: Artist): SbaTip[] {
