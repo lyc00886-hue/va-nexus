@@ -104,27 +104,30 @@ describe('track A preview expansion', () => {
     assert.equal(file.honest_gap, Math.max(0, 500 - file.track_a_count))
     assert.equal(file.verified_105_wave, 'verified-105-additional-dec5-2612')
     assert.equal(file.verified_105_count, 105)
-    assert.equal(file.verified_269_wave, 'verified-269-additional-dec5-2612')
-    assert.equal(file.verified_269_count, 269)
+    assert.equal(file.verified_268_wave, 'verified-268-additional-dec5-2612')
+    assert.equal(file.verified_268_count, 268)
+    assert.equal(file.artists.length, 873)
+    assert.equal(file.media.length, 873)
     assert.equal(file.artists.filter((row) => row.track === 'wave1').length, 126)
     assert.equal(file.artists.filter((row) => row.track === 'wave2').length, 374)
     assert.equal(file.artists.filter((row) => row.track === 'wave1' || row.track === 'wave2').length, 500)
     assert.equal(file.artists.filter((row) => row.track === file.verified_105_wave).length, 105)
-    assert.equal(file.artists.filter((row) => row.track === file.verified_269_wave).length, 269)
+    assert.equal(file.artists.filter((row) => row.track === file.verified_268_wave).length, 268)
     assert.deepEqual(
       [...new Set(file.artists.map((row) => row.track))].sort(),
-      ['verified-105-additional-dec5-2612', 'verified-269-additional-dec5-2612', 'wave1', 'wave2'],
+      ['verified-105-additional-dec5-2612', 'verified-268-additional-dec5-2612', 'wave1', 'wave2'],
     )
-    assert.equal(merged.length, 1000)
+    assert.equal(merged.length, 999)
+    assert.equal(1000 - merged.length, 1)
     const firstPaint = LIBRARY_FIRST_PAINT
     assert.equal(firstPaint, 24)
-    assert.equal(merged.length - firstPaint, 976)
+    assert.equal(merged.length - firstPaint, 975)
     const afterOneMoreClick = firstPaint + LIBRARY_FIRST_PAINT
-    assert.equal(merged.length - afterOneMoreClick, 952)
+    assert.equal(merged.length - afterOneMoreClick, 951)
     const more = '顯示更多藝術家（尚有 {n} 位）'
     const hantCopy = JSON.parse(read('src/i18n/zh-Hant.json')) as Record<string, string>
     assert.equal(hantCopy['ac.list.more'], more)
-    assert.equal(more.replaceAll('{n}', String(merged.length - firstPaint)), '顯示更多藝術家（尚有 976 位）')
+    assert.equal(more.replaceAll('{n}', String(merged.length - firstPaint)), '顯示更多藝術家（尚有 975 位）')
     assert.match(read('src/components/ArtistCompare.tsx'), /current\.count \+ LIBRARY_FIRST_PAINT/)
     const urls = new Set<string>()
     for (const row of [...file.artists, ...file.media]) {
@@ -145,7 +148,11 @@ describe('track A preview expansion', () => {
     const chen = file.artists.filter((row) => (row.source_url ?? '').includes('clevelandart.org/art/1997.95'))
     assert.equal(chen.length, 1)
     assert.equal(chen[0]?.wikidata_qid, 'Q2962599')
-    assert.equal(chen[0]?.track, 'verified-269-additional-dec5-2612')
+    assert.equal(chen[0]?.track, 'verified-268-additional-dec5-2612')
+    const dropped = JSON.stringify(file)
+    for (const marker of ['Q920115', 'WEST-GENGA-01', '1975.71', '吉羅拉莫·真加', 'Girolamo Genga', 'Bamboo in Rain', '元賀', 'verified_269', 'verified-269']) {
+      assert.equal(dropped.includes(marker), false, marker)
+    }
     assert.equal(file.media.every((row) => row.credit == null && row.status === 'ok' && row.image_url?.startsWith('https://')), true)
   })
 
@@ -331,7 +338,7 @@ describe('track A preview expansion', () => {
     for (const [display, harvest] of pairs) {
       const row = file.artists.find((item) => item.name_zh_en.startsWith(`${display} `))
       assert.ok(row, display)
-      assert.equal(row.track, 'verified-269-additional-dec5-2612')
+      assert.equal(row.track, 'verified-268-additional-dec5-2612')
       assert.equal(row.name_zh_en.includes(harvest), false)
       const artist = expansionArtist(row, 'zh-Hant')
       assert.equal(artist.name_zh, display)
@@ -346,7 +353,7 @@ describe('track A preview expansion', () => {
     }
   })
 
-  it('shows the seventeen ascribed captions on the 269 wave and keeps File, date QS, and tiff off that wave', () => {
+  it('shows the seventeen ascribed captions on the 268 wave and keeps File, date QS, and tiff off that wave', () => {
     const ascribed = [
       ['Q322192', '布呂戈斯'],
       ['Q965272', '杜里斯'],
@@ -373,17 +380,17 @@ describe('track A preview expansion', () => {
     assert.match(read('src/components/ArtistDetail.tsx'), /artwork\.attribution\.ascribed/)
     assert.equal(read('src/components/ArtistDetail.tsx').includes('歸於'), false)
     const waveIds = new Set(
-      file.artists.filter((row) => row.track === 'verified-269-additional-dec5-2612').map((row) => row.artist_id),
+      file.artists.filter((row) => row.track === 'verified-268-additional-dec5-2612').map((row) => row.artist_id),
     )
-    assert.equal(waveIds.size, 269)
+    assert.equal(waveIds.size, 268)
     const waveMedia = file.media.filter((row) => waveIds.has(row.artist_id))
-    assert.equal(waveMedia.length, 269)
+    assert.equal(waveMedia.length, 268)
     const flagged = waveMedia.filter((row) => row.attribution === 'ascribed')
     assert.equal(flagged.length, 17)
     for (const [qid, name] of ascribed) {
       const artist = file.artists.find((row) => row.wikidata_qid === qid)
       assert.ok(artist, qid)
-      assert.equal(artist.track, 'verified-269-additional-dec5-2612')
+      assert.equal(artist.track, 'verified-268-additional-dec5-2612')
       assert.equal(artist.name_zh_en.startsWith(`${name} `), true)
       const artwork = file.media.find((row) => row.artist_id === artist.artist_id)
       assert.ok(artwork)
@@ -403,8 +410,8 @@ describe('track A preview expansion', () => {
       assert.equal(row.status, 'ok')
       assert.equal(row.image_url?.startsWith('https://'), true)
     }
-    const older = file.artists.filter((row) => row.track !== 'verified-269-additional-dec5-2612')
+    const older = file.artists.filter((row) => row.track !== 'verified-268-additional-dec5-2612')
     assert.equal(older.length, 605)
-    assert.equal(older.some((row) => row.track === 'verified-269-additional-dec5-2612'), false)
+    assert.equal(older.some((row) => row.track === 'verified-268-additional-dec5-2612'), false)
   })
 })
