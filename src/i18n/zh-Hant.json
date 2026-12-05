@@ -2074,5 +2074,8 @@
   "teacher.keepBlocks": "學校評分參考、進度參考帶（只讀）、學校參考評分（雙雷達）仍然喺同一教師殼，呢度唔改名。",
   "lesson.slides.label": "課堂投影片",
   "lesson.slides.open": "打開投影片",
-  "lesson.slides.hint": "用呢份投影片，等你更容易明白課題。"
+  "lesson.slides.hint": "用呢份投影片，等你更容易明白課題。",
+  "slides.prev": "上一張",
+  "slides.fullscreen": "全螢幕放映",
+  "slides.exitFullscreen": "結束全螢幕"
 }

@@ -4,6 +4,7 @@ import {
   LEARNING_WORKSHEET_URL,
   learningWorksheetLesson,
 } from '../../game/learningWorksheet'
+import { SOFT_EASE, SOFT_EVENTS } from '../../game/softMotion'
 import type { MessageKey } from '../../i18n'
 import { BiKey } from './BilingualText'
 
@@ -83,12 +84,20 @@ function officialPageShots(): Promise<string[] | null> {
  * Original 8-page worksheet. Buttons reuse the live preview, print, and download labels.
  * Page images are the file itself. They are not a hand-in control.
  */
-export function LearningWorksheetFile() {
+export function LearningWorksheetFile({ playSoft = false }: { playSoft?: boolean } = {}) {
   const [mode, setMode] = useState<(typeof ACTIONS)[number]['id']>('preview')
   const [page, setPage] = useState(0)
   const [pages, setPages] = useState<string[] | null | undefined>(undefined)
   const frameRef = useRef<HTMLIFrameElement>(null)
   const printRef = useRef(false)
+  const previewRef = useRef<HTMLDivElement>(null)
+  const touchRef = useRef<{ x: number; y: number } | null>(null)
+
+  function turn(next: number) {
+    const last = Math.max((pages?.length ?? LEARNING_WORKSHEET_PAGES) - 1, 0)
+    setPage(Math.min(last, Math.max(0, next)))
+    setMode('preview')
+  }
 
   useEffect(() => {
     let live = true
@@ -134,8 +143,8 @@ export function LearningWorksheetFile() {
     <section
       data-learning-worksheet="official"
       data-learning-worksheet-pages={LEARNING_WORKSHEET_PAGES}
-      data-soft-motion="off"
-      className="space-y-3 rounded-3xl border-2 border-[#0D9488] bg-[#FFF9E9] p-4"
+      data-soft-motion={playSoft ? 'on' : 'off'}
+      className="space-y-2 rounded-3xl border-2 border-[#0D9488] bg-[#FFF9E9] p-3 sm:space-y-3 sm:p-4"
     >
       <div data-learning-worksheet-toolbar className="space-y-2">
         <div role="group" className="flex flex-wrap gap-2">
@@ -164,21 +173,50 @@ export function LearningWorksheetFile() {
           <BiKey name="worksheet.printHint" />
         </p>
       </div>
-      <div className="overflow-hidden rounded-2xl border border-[#0D9488]/30 bg-white">
+      <div
+        ref={previewRef}
+        tabIndex={0}
+        className="overflow-hidden rounded-2xl border border-[#0D9488]/30 bg-white outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+        onKeyDown={(event) => {
+          if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
+          event.preventDefault()
+          turn(page + (event.key === 'ArrowLeft' ? -1 : 1))
+        }}
+        onTouchStart={(event) => {
+          const touch = event.changedTouches[0]
+          touchRef.current = touch ? { x: touch.clientX, y: touch.clientY } : null
+        }}
+        onTouchEnd={(event) => {
+          const start = touchRef.current
+          const touch = event.changedTouches[0]
+          touchRef.current = null
+          if (!start || !touch) return
+          const dx = touch.clientX - start.x
+          const dy = touch.clientY - start.y
+          if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return
+          turn(page + (dx < 0 ? 1 : -1))
+        }}
+      >
         {current ? (
-          <img src={current} alt="" data-learning-worksheet-page={page + 1} className="mx-auto max-h-[70vh] w-full object-contain" />
+          <img
+            key={playSoft ? `ws-page-${page}` : 'ws-page'}
+            src={current}
+            alt=""
+            data-learning-worksheet-page={page + 1}
+            className={`mx-auto max-h-24 w-full object-contain sm:max-h-36${playSoft ? ' quest-slide-in' : ''}`}
+          />
         ) : pages === null ? (
-          <object data={LEARNING_WORKSHEET_URL} type="application/pdf" className="h-[70vh] w-full" />
+          <object data={LEARNING_WORKSHEET_URL} type="application/pdf" className="h-24 w-full sm:h-36" />
         ) : (
-          <div className="mx-auto aspect-[612/792] w-full max-w-xl bg-white" />
+          <div className="mx-auto aspect-[612/792] max-h-24 w-full max-w-xl bg-white sm:max-h-36" />
         )}
       </div>
       {pages && pages.length > 0 ? (
-        <ol className="m-0 grid list-none grid-cols-4 gap-2 p-0 sm:grid-cols-8">
+        <ol className="m-0 flex list-none gap-2 overflow-x-auto p-0">
           {pages.map((url, index) => {
             const selected = index === page
             return (
-              <li key={url}>
+              <li key={url} className="w-16 shrink-0">
                 <button
                   type="button"
                   data-learning-worksheet-thumb={index + 1}
@@ -192,8 +230,13 @@ export function LearningWorksheetFile() {
                       ? 'w-full rounded-xl border-2 border-[#0D9488] bg-white p-1'
                       : 'w-full rounded-xl border border-[#0D9488]/30 bg-white p-1'
                   }
+                  style={
+                    playSoft
+                      ? { transition: `border-color ${SOFT_EVENTS.stepAdvance.ms}ms ${SOFT_EASE}` }
+                      : undefined
+                  }
                 >
-                  <img src={url} alt="" className="h-16 w-full object-contain sm:h-20" />
+                  <img src={url} alt="" className="h-10 w-full object-contain sm:h-14" />
                   <span className="mt-1 block text-center text-xs font-semibold text-[#0D9488]">{index + 1}</span>
                 </button>
               </li>
@@ -217,7 +260,13 @@ export function LearningWorksheetFile() {
   )
 }
 
-export function LearningWorksheetForLesson({ lessonId }: { lessonId: string }) {
+export function LearningWorksheetForLesson({
+  lessonId,
+  playSoft = false,
+}: {
+  lessonId: string
+  playSoft?: boolean
+}) {
   if (!learningWorksheetLesson(lessonId)) return null
-  return <LearningWorksheetFile />
+  return <LearningWorksheetFile playSoft={playSoft} />
 }
