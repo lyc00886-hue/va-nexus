@@ -529,7 +529,7 @@ export function LessonPlayer({
       ref={shellRef}
       data-lesson-wizard=""
       data-focus-tunnel={focusTunnel ? 'on' : 'off'}
-      className="fixed inset-0 z-50 flex w-full max-w-none wrap-anywhere flex-col overflow-hidden bg-[#FFF9E9] p-3 sm:p-6"
+      className="fixed inset-x-0 top-0 z-50 flex h-[100dvh] max-h-[100dvh] w-full max-w-none wrap-anywhere flex-col overflow-hidden bg-[#FFF9E9] p-3 sm:p-6"
     >
       <div className="mx-auto flex min-h-0 w-full max-w-none flex-1 flex-col space-y-4 wrap-anywhere overflow-hidden rounded-[1.75rem] border-2 border-[#0D9488] bg-white px-4 py-3 md:max-w-2xl">
         {frame}
@@ -584,7 +584,7 @@ export function LessonPlayer({
         <div
           className={
             learningWorksheetLesson(lesson.id)
-              ? 'grid min-h-0 flex-1 grid-rows-[minmax(8.5rem,1fr)_minmax(0,19rem)_auto] overflow-hidden'
+              ? 'grid min-h-0 flex-1 grid-rows-[minmax(0,1fr)_minmax(0,19rem)_auto] overflow-hidden'
               : 'flex min-h-0 flex-1 flex-col overflow-hidden'
           }
         >
@@ -592,7 +592,7 @@ export function LessonPlayer({
             className={
               learningWorksheetLesson(lesson.id)
                 ? 'min-h-0 min-w-0 overflow-y-auto overscroll-contain [&_[data-art-slot]]:h-36 [&_[data-art-slot]]:min-h-0 [&_[data-art-slot]]:flex-none sm:[&_[data-art-slot]]:h-48 [&_[data-lesson-scroll=body]]:h-auto [&_[data-lesson-scroll=body]]:flex-none [&_[data-lesson-scroll=body]]:overflow-visible'
-                : 'flex min-h-[6.5rem] min-w-0 flex-1 flex-col overflow-hidden'
+                : 'flex min-h-0 min-w-0 flex-1 flex-col overflow-hidden'
             }
           >
             <div
@@ -672,7 +672,7 @@ export function LessonPlayer({
                 ) : licenceFace === 'blocked' ? (
                   <ImageBlockedFace />
                 ) : (
-                  <div data-lesson-scroll="body" className="min-h-0 flex-1 overflow-y-auto">
+                  <div data-lesson-scroll="body" className="min-h-0 flex-1 overflow-y-auto overscroll-y-contain pb-4">
                     <div className="px-4">
                     <ReadingBar
                       mode={readingMode}
@@ -1333,12 +1333,12 @@ function Mcq({ q, locked, easyRead, presentation = 'standard', playSoft = false,
       <p
         data-lesson-body
         data-quiz-beat="prompt"
-        className={`sticky top-0 z-[1] bg-[#FFF9E9] pt-3 pb-2 font-semibold leading-relaxed text-slate-900 ${easyRead || presentation === 'easy' ? 'text-2xl leading-loose' : 'text-xl'}${playSoft ? ' quest-mcq-in' : ''}`}
+        className={`bg-[#FFF9E9] pt-3 pb-2 font-semibold leading-relaxed text-slate-900 ${easyRead || presentation === 'easy' ? 'text-2xl leading-loose' : 'text-xl'}${playSoft ? ' quest-mcq-in' : ''}`}
         style={playSoft ? { animationDelay: '0ms' } : undefined}
       >
         <BiSpan text={q.prompt} />
       </p>
-      <div className={`mt-4 grid gap-3 ${presentation === 'easy' && q.options.length === 2 ? 'grid-cols-2' : ''}`}>
+      <div data-quiz-options="" className={`mt-4 grid gap-3 pb-2 ${presentation === 'easy' && q.options.length === 2 ? 'grid-cols-2' : ''}`}>
         {q.options.map((o, i) => {
           const st = locked ? (i === q.answer ? 'right' : sel === i ? 'wrong' : 'idle') : sel === i ? 'selected' : 'idle'
           const nudge = locked && st === 'wrong' && playSoft && !gentle
