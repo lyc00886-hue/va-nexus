@@ -2058,5 +2058,8 @@
   "teacher.keepBlocks": "School scoring reference, the read-only progress band, and the dual-radar school reference stay in the same teacher shell. The names stay as they are.",
   "lesson.slides.label": "Classroom slides",
   "lesson.slides.open": "Open slides",
-  "lesson.slides.hint": "Use this slide deck so you can understand the topic more easily."
+  "lesson.slides.hint": "Use this slide deck so you can understand the topic more easily.",
+  "slides.prev": "Previous",
+  "slides.fullscreen": "Present fullscreen",
+  "slides.exitFullscreen": "Leave fullscreen"
 }

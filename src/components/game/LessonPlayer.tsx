@@ -286,6 +286,18 @@ export function LessonPlayer({
   useEffect(() => reportSignal({ kind: 'session-reset' }), [reportSignal])
 
   useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key !== 'Escape') return
+      if (event.defaultPrevented) return
+      if (typeof document !== 'undefined' && document.querySelector('[role="dialog"][aria-modal="true"]')) return
+      event.preventDefault()
+      onExit()
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [onExit])
+
+  useEffect(() => {
     const current = steps[stepIdx]
     if (!current || presentation !== 'folds') return
     const id: LessonFoldId = current.kind === 'question' ? 'practice' : 'steps'
@@ -482,7 +494,7 @@ export function LessonPlayer({
           <CommunityLessonIntro lessonId={lesson.id} subtitle={lesson.subtitle} showEmbed={false} />
           <CommunityGoalOutcomes lessonId={lesson.id} />
           <LessonWorksheet lessonId={lesson.id} />
-          <LearningWorksheetForLesson lessonId={lesson.id} />
+          <LearningWorksheetForLesson lessonId={lesson.id} playSoft={playSoft} />
         </div>
       </div>
     )
@@ -517,9 +529,9 @@ export function LessonPlayer({
       ref={shellRef}
       data-lesson-wizard=""
       data-focus-tunnel={focusTunnel ? 'on' : 'off'}
-      className="fixed inset-0 z-50 flex w-full max-w-none wrap-anywhere space-y-3 flex-col overflow-y-auto bg-[#FFF9E9] p-3 sm:p-6"
+      className="fixed inset-0 z-50 flex w-full max-w-none wrap-anywhere flex-col overflow-hidden bg-[#FFF9E9] p-3 sm:p-6"
     >
-      <div className="mx-auto flex min-h-0 w-full max-w-none flex-1 flex-col space-y-4 wrap-anywhere rounded-[1.75rem] border-2 border-[#0D9488] bg-white px-4 py-3 md:max-w-2xl">
+      <div className="mx-auto flex min-h-0 w-full max-w-none flex-1 flex-col space-y-4 wrap-anywhere overflow-hidden rounded-[1.75rem] border-2 border-[#0D9488] bg-white px-4 py-3 md:max-w-2xl">
         {frame}
         <div className="shrink-0">
           <div className="grid grid-cols-[auto_1fr_auto] items-center gap-2">
@@ -552,7 +564,7 @@ export function LessonPlayer({
           </div>
         </div>
 
-        <div className="flex shrink-0 items-start justify-between gap-3">
+        <div className="relative z-20 flex shrink-0 items-start justify-between gap-3">
           <h2 className="text-lg font-bold text-slate-900">
             <BiSpan text={lesson.title} />
           </h2>
@@ -570,10 +582,17 @@ export function LessonPlayer({
         </div>
 
         <div className="flex min-h-0 flex-1 flex-col overflow-hidden">
+          <div className="flex min-h-[6.5rem] min-w-0 flex-1 flex-col overflow-hidden">
+            <div
+              key={playSoft ? `step-stage-${stepIdx}` : 'step-stage'}
+              data-step-transition={playSoft ? 'on' : 'off'}
+              className={`flex min-h-0 flex-1 flex-col overflow-hidden${playSoft ? ' quest-step-in' : ''}`}
+            >
           {step?.kind === 'rest' ? (
             <div
               data-lesson-step={stepIdx + 1}
               data-focus-step={focusTunnel ? 'current' : undefined}
+              className="min-h-0 flex-1 overflow-y-auto"
             >
               <RestStage
                 onReview={() => {
@@ -673,6 +692,17 @@ export function LessonPlayer({
               ) : null}
             </article>
           )}
+            </div>
+          </div>
+          {learningWorksheetLesson(lesson.id) ? (
+            <div
+              data-lesson-extra=""
+              data-lesson-scroll="body"
+              className="relative z-10 mt-2 max-h-[min(20rem,42%)] min-h-0 shrink overflow-y-auto overscroll-contain"
+            >
+              <LearningWorksheetFile playSoft={playSoft} />
+            </div>
+          ) : null}
           {step?.kind === 'rest' ? null : (
             <div
               data-quiz-tray={
@@ -681,10 +711,10 @@ export function LessonPlayer({
               data-quiz-tray-motion={showQuizTray ? (playSoft ? 'on' : 'off') : undefined}
               className={
                 showQuizTray && feedback
-                  ? `z-10 shrink-0 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] ${
+                  ? `relative z-20 shrink-0 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] ${
                       feedback.correct ? 'bg-[#E7F6F3]' : gentleRetry ? 'bg-[#FFF9E9]' : 'bg-[#FDECEA]'
                     }${playSoft ? ' quest-tray-in' : ''}`
-                  : 'z-10 shrink-0 bg-[#FFF9E9] pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]'
+                  : 'relative z-20 shrink-0 bg-[#FFF9E9] pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]'
               }
             >
               {showQuizTray && feedback ? (
@@ -708,11 +738,6 @@ export function LessonPlayer({
           )}
         </div>
       </div>
-      {learningWorksheetLesson(lesson.id) ? (
-        <div data-lesson-extra="" className="mx-auto mt-4 w-full md:max-w-2xl">
-          <LearningWorksheetFile />
-        </div>
-      ) : null}
     </div>
   )
 }

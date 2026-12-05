@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { ChevronDown, ChevronUp } from 'lucide-react'
 import type { QuestFormId } from '../../lib/mapQuest'
+import { useQuestMotionPlay } from '../../lib/useQuestForm'
 import { BiKey } from './BilingualText'
 import { F1SlidesEntry } from './F1SlidesEntry'
 import { F4SlidesEntry } from './F4SlidesEntry'
@@ -19,11 +20,12 @@ export function ClassroomSlidesFold({
   unitIds: readonly string[]
 }) {
   const [open, setOpen] = useState(false)
+  const playSoft = useQuestMotionPlay()
   return (
     <section
       data-classroom-slides="fold"
       data-classroom-slides-state={open ? 'open' : 'folded'}
-      data-soft-motion="off"
+      data-soft-motion={playSoft ? 'on' : 'off'}
       className="rounded-3xl border-2 border-[#0D9488] bg-white px-4 py-3"
     >
       <button
@@ -39,7 +41,7 @@ export function ClassroomSlidesFold({
         {open ? <ChevronUp className="h-5 w-5 shrink-0" aria-hidden /> : <ChevronDown className="h-5 w-5 shrink-0" aria-hidden />}
       </button>
       {open ? (
-        <div className="mt-1">
+        <div className={playSoft ? 'mt-1 quest-panel-in' : 'mt-1'}>
           <p className="text-sm leading-relaxed text-slate-600">
             <BiKey name="lesson.slides.hint" />
           </p>
