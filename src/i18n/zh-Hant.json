@@ -639,6 +639,7 @@
   "ac.outline.line.style": "{name}：可借「{style}」嘅構圖同概念。學習參考，唔抄畫風。",
   "ac.outline.line.plain": "{name}。學習參考，唔抄畫風。",
   "ac.media.sourceLink": "出處連結",
+  "artwork.attribution.ascribed": "相傳係呢位畫家嘅作品",
   "ac.browse": "瀏覽藝術家",
   "ac.results": "{n} 位藝術家",
   "ac.pick": "揀選比較",

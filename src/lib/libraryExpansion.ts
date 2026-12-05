@@ -36,6 +36,10 @@ export type ExpansionMediaRow = {
   title_zh_hans: string | null
   year: number | null
   sort_order: number
+  /** Readable year or year range after date-QS cleanup. Shown instead of `year` when set. */
+  date_label?: string | null
+  /** Cleveland lone "attributed to" rows. Student caption is artwork.attribution.ascribed. */
+  attribution?: 'ascribed' | null
 }
 
 export type OriginBackfill = {
@@ -50,6 +54,9 @@ export type ExpansionFile = {
   wave1_count: number
   wave2_count: number
   honest_gap: number
+  /** Issued wave label for the honest 105. Track A counts stay the already-live 500 split. */
+  verified_105_wave: string
+  verified_105_count: number
   artists: ExpansionArtistRow[]
   media: ExpansionMediaRow[]
   origin_backfill: OriginBackfill[]

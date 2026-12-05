@@ -1384,5 +1384,6 @@
   "ac.outline.line": "{name}（{medium}）：可借「{style}」的构图和概念。学习参考，不抄画风。",
   "ac.outline.line.medium": "{name}（{medium}）。学习参考，不抄画风。",
   "ac.outline.line.style": "{name}：可借「{style}」的构图和概念。学习参考，不抄画风。",
-  "ac.outline.line.plain": "{name}。学习参考，不抄画风。"
+  "ac.outline.line.plain": "{name}。学习参考，不抄画风。",
+  "artwork.attribution.ascribed": "相传是这位画家的作品"
 }
