@@ -57,6 +57,9 @@ export type ExpansionFile = {
   /** Issued wave label for the honest 105. Track A counts stay the already-live 500 split. */
   verified_105_wave: string
   verified_105_count: number
+  /** Issued wave label for the honest 268. Track A header counts stay 500, 126, 374. */
+  verified_268_wave: string
+  verified_268_count: number
   artists: ExpansionArtistRow[]
   media: ExpansionMediaRow[]
   origin_backfill: OriginBackfill[]
