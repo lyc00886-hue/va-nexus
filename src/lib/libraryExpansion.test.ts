@@ -52,8 +52,19 @@ describe('track A preview expansion', () => {
     assert.match(read('src/game/softMotion.ts'), /SOUND_MOTION_DEFAULT = false/)
     assert.match(read('src/components/ArtistCompare.tsx'), /libraryExpansionEnabled|loadExpansionSeed/)
     assert.match(read('src/components/ArtistCompare.tsx'), /count: LIBRARY_FIRST_PAINT/)
+    assert.match(
+      read('src/components/ArtistCompare.tsx'),
+      /if \(page\.stamp !== filterStamp\) setPage\(\{ stamp: filterStamp, count: LIBRARY_FIRST_PAINT \}\)/,
+    )
     assert.equal(LIBRARY_FIRST_PAINT, 24)
     assert.equal(read('src/i18n/zh-Hant.json').includes('顯示更多藝術家（尚有 {n} 位）'), true)
+    const expansion = read('src/lib/libraryExpansion.ts')
+    assert.equal(/supabase\s*\./i.test(expansion), false)
+    assert.equal(expansion.includes('.insert('), false)
+    assert.equal(expansion.includes('.upsert('), false)
+    assert.equal(expansion.includes('.update('), false)
+    assert.equal(expansion.includes('.from('), false)
+    assert.match(expansion, /return vercelEnv !== 'disabled' && vercelEnv !== 'off'/)
   })
 
   it('merges Bruegel once and finds both Chinese names', () => {
@@ -93,29 +104,48 @@ describe('track A preview expansion', () => {
     assert.equal(file.honest_gap, Math.max(0, 500 - file.track_a_count))
     assert.equal(file.verified_105_wave, 'verified-105-additional-dec5-2612')
     assert.equal(file.verified_105_count, 105)
+    assert.equal(file.verified_269_wave, 'verified-269-additional-dec5-2612')
+    assert.equal(file.verified_269_count, 269)
+    assert.equal(file.artists.filter((row) => row.track === 'wave1').length, 126)
+    assert.equal(file.artists.filter((row) => row.track === 'wave2').length, 374)
     assert.equal(file.artists.filter((row) => row.track === 'wave1' || row.track === 'wave2').length, 500)
     assert.equal(file.artists.filter((row) => row.track === file.verified_105_wave).length, 105)
-    assert.equal(merged.length, 731)
+    assert.equal(file.artists.filter((row) => row.track === file.verified_269_wave).length, 269)
+    assert.deepEqual(
+      [...new Set(file.artists.map((row) => row.track))].sort(),
+      ['verified-105-additional-dec5-2612', 'verified-269-additional-dec5-2612', 'wave1', 'wave2'],
+    )
+    assert.equal(merged.length, 1000)
     const firstPaint = LIBRARY_FIRST_PAINT
     assert.equal(firstPaint, 24)
-    assert.equal(merged.length - firstPaint, 707)
+    assert.equal(merged.length - firstPaint, 976)
     const afterOneMoreClick = firstPaint + LIBRARY_FIRST_PAINT
-    assert.equal(merged.length - afterOneMoreClick, 683)
+    assert.equal(merged.length - afterOneMoreClick, 952)
+    const more = '顯示更多藝術家（尚有 {n} 位）'
+    const hantCopy = JSON.parse(read('src/i18n/zh-Hant.json')) as Record<string, string>
+    assert.equal(hantCopy['ac.list.more'], more)
+    assert.equal(more.replaceAll('{n}', String(merged.length - firstPaint)), '顯示更多藝術家（尚有 976 位）')
     assert.match(read('src/components/ArtistCompare.tsx'), /current\.count \+ LIBRARY_FIRST_PAINT/)
-    const blob = JSON.stringify(file)
-    for (const marker of [
-      'clevelandart.org/art/1997.95',
-      'clevelandart.org/art/1966.11',
-      'clevelandart.org/art/1961.38',
-      'clevelandart.org/art/2013.51',
-      'clevelandart.org/art/1924.989',
-      'clevelandart.org/art/1961.261',
-      'clevelandart.org/art/1944.90',
-      'clevelandart.org/art/1970.160',
-      'clevelandart.org/art/1959.190',
-    ]) {
-      assert.equal(blob.includes(marker), false, marker)
+    const urls = new Set<string>()
+    for (const row of [...file.artists, ...file.media]) {
+      if (row.source_url) urls.add(row.source_url)
     }
+    for (const marker of [
+      'https://clevelandart.org/art/1966.11',
+      'https://clevelandart.org/art/1961.38',
+      'https://clevelandart.org/art/2013.51',
+      'https://clevelandart.org/art/1924.989',
+      'https://clevelandart.org/art/1961.261',
+      'https://clevelandart.org/art/1944.90',
+      'https://clevelandart.org/art/1970.160',
+      'https://clevelandart.org/art/1959.190',
+    ]) {
+      assert.equal(urls.has(marker), false, marker)
+    }
+    const chen = file.artists.filter((row) => (row.source_url ?? '').includes('clevelandart.org/art/1997.95'))
+    assert.equal(chen.length, 1)
+    assert.equal(chen[0]?.wikidata_qid, 'Q2962599')
+    assert.equal(chen[0]?.track, 'verified-269-additional-dec5-2612')
     assert.equal(file.media.every((row) => row.credit == null && row.status === 'ok' && row.image_url?.startsWith('https://')), true)
   })
 
@@ -282,5 +312,99 @@ describe('track A preview expansion', () => {
     const kent = file.artists.find((row) => row.wikidata_qid === 'Q114405')
     assert.equal(kent?.name_zh_en, '羅克韋爾·肯特 (Rockwell Kent)')
     assert.equal(file.media.find((row) => row.artist_id === kent?.artist_id)?.credit, null)
+  })
+
+  it('keeps both spellings searchable for the ten issued display-name lints', () => {
+    const pairs: [string, string][] = [
+      ['桑蒂·狄·蒂托', '桑蒂·狄·蒂託'],
+      ['喬瓦尼·班奈迪托·卡斯蒂廖內', '喬瓦尼·班奈迪託·卡斯蒂廖內'],
+      ['安托萬·誇佩爾', '安託萬·誇佩爾'],
+      ['安托萬·佩內', '安託萬·佩內'],
+      ['皮埃爾-安托萬·博杜安', '皮埃爾-安託萬·博杜安'],
+      ['曼努埃爾·托薩', '曼努埃爾·託薩'],
+      ['彼得·范·拉爾', '彼得·範·拉爾'],
+      ['阿德里安·范德費爾德', '阿德里安·範德費爾德'],
+      ['老威廉·范·德費爾德', '老威廉·範·德費爾德'],
+      ['米希爾·范米瑟爾', '米希爾·範米瑟爾'],
+    ]
+    assert.equal(pairs.length, 10)
+    for (const [display, harvest] of pairs) {
+      const row = file.artists.find((item) => item.name_zh_en.startsWith(`${display} `))
+      assert.ok(row, display)
+      assert.equal(row.track, 'verified-269-additional-dec5-2612')
+      assert.equal(row.name_zh_en.includes(harvest), false)
+      const artist = expansionArtist(row, 'zh-Hant')
+      assert.equal(artist.name_zh, display)
+      assert.equal(matchesQuery(artist, display), true)
+      assert.equal(matchesQuery(artist, harvest), true)
+      assert.ok(row.search_aliases?.includes(harvest))
+    }
+    for (const kept of ['羅倫佐·洛托', '龐培奧·巴托尼', '托馬斯·莫蘭', '揚·范霍延', '俵屋宗達', '葛飾應為', '酒井抱一']) {
+      const row = file.artists.find((item) => item.name_zh_en.startsWith(`${kept} `))
+      assert.ok(row, kept)
+      assert.equal(row.track, 'verified-105-additional-dec5-2612')
+    }
+  })
+
+  it('shows the seventeen ascribed captions on the 269 wave and keeps File, date QS, and tiff off that wave', () => {
+    const ascribed = [
+      ['Q322192', '布呂戈斯'],
+      ['Q965272', '杜里斯'],
+      ['Q311031', '安德烈亞·皮薩諾'],
+      ['Q3570974', '謝環'],
+      ['Q2706164', '天章周文'],
+      ['Q48514', '雪舟'],
+      ['Q8537', '伯納迪諾·盧伊尼'],
+      ['Q1078015', '狩野元信'],
+      ['Q1937873', '米爾 薩伊德 阿里'],
+      ['Q677071', '斯蒂默'],
+      ['Q307497', '阿布得 薩馬德'],
+      ['Q7282419', '拉斐爾·霍弗特松·坎普赫伊森'],
+      ['Q430783', '揚·利芬斯'],
+      ['Q1161256', '揚·赫裏菲爾'],
+      ['Q65317', '戈弗雷·內勒'],
+      ['Q3276742', '皮埃爾-安托萬·博杜安'],
+      ['Q362704', '皮埃爾-納西斯·介朗'],
+    ] as const
+    const hant = JSON.parse(read('src/i18n/zh-Hant.json')) as Record<string, string>
+    assert.equal(hant['artwork.attribution.ascribed'], '相傳係呢位畫家嘅作品')
+    assert.equal(hant['artwork.attribution.ascribed'].includes('歸於'), false)
+    assert.notEqual(hant['artwork.attribution.ascribed'], '傳')
+    assert.match(read('src/components/ArtistDetail.tsx'), /artwork\.attribution\.ascribed/)
+    assert.equal(read('src/components/ArtistDetail.tsx').includes('歸於'), false)
+    const waveIds = new Set(
+      file.artists.filter((row) => row.track === 'verified-269-additional-dec5-2612').map((row) => row.artist_id),
+    )
+    assert.equal(waveIds.size, 269)
+    const waveMedia = file.media.filter((row) => waveIds.has(row.artist_id))
+    assert.equal(waveMedia.length, 269)
+    const flagged = waveMedia.filter((row) => row.attribution === 'ascribed')
+    assert.equal(flagged.length, 17)
+    for (const [qid, name] of ascribed) {
+      const artist = file.artists.find((row) => row.wikidata_qid === qid)
+      assert.ok(artist, qid)
+      assert.equal(artist.track, 'verified-269-additional-dec5-2612')
+      assert.equal(artist.name_zh_en.startsWith(`${name} `), true)
+      const artwork = file.media.find((row) => row.artist_id === artist.artist_id)
+      assert.ok(artwork)
+      assert.equal(artwork.attribution, 'ascribed')
+      assert.equal(artwork.credit, null)
+      const parsed = parseArtistMedia(artwork)
+      assert.equal(parsed?.attribution, 'ascribed')
+    }
+    for (const row of waveMedia) {
+      const blob = JSON.stringify(row)
+      assert.equal(blob.includes('File:'), false, row.id)
+      assert.equal(blob.includes('date QS'), false, row.id)
+      assert.equal(blob.includes('QS:'), false, row.id)
+      assert.equal(row.date_label ?? null, null, row.id)
+      assert.equal(/\.(tiff?)($|\?)/i.test(row.image_url ?? ''), false, row.id)
+      assert.equal(row.license, 'CC0')
+      assert.equal(row.status, 'ok')
+      assert.equal(row.image_url?.startsWith('https://'), true)
+    }
+    const older = file.artists.filter((row) => row.track !== 'verified-269-additional-dec5-2612')
+    assert.equal(older.length, 605)
+    assert.equal(older.some((row) => row.track === 'verified-269-additional-dec5-2612'), false)
   })
 })
