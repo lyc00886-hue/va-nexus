@@ -581,12 +581,24 @@ export function LessonPlayer({
           </button>
         </div>
 
-        <div className="flex min-h-0 flex-1 flex-col overflow-hidden">
-          <div className="flex min-h-[6.5rem] min-w-0 flex-1 flex-col overflow-hidden">
+        <div
+          className={
+            learningWorksheetLesson(lesson.id)
+              ? 'grid min-h-0 flex-1 grid-rows-[minmax(8.5rem,1fr)_minmax(0,19rem)_auto] overflow-hidden'
+              : 'flex min-h-0 flex-1 flex-col overflow-hidden'
+          }
+        >
+          <div
+            className={
+              learningWorksheetLesson(lesson.id)
+                ? 'min-h-0 min-w-0 overflow-y-auto overscroll-contain [&_[data-art-slot]]:h-36 [&_[data-art-slot]]:min-h-0 [&_[data-art-slot]]:flex-none sm:[&_[data-art-slot]]:h-48 [&_[data-lesson-scroll=body]]:h-auto [&_[data-lesson-scroll=body]]:flex-none [&_[data-lesson-scroll=body]]:overflow-visible'
+                : 'flex min-h-[6.5rem] min-w-0 flex-1 flex-col overflow-hidden'
+            }
+          >
             <div
               key={playSoft ? `step-stage-${stepIdx}` : 'step-stage'}
               data-step-transition={playSoft ? 'on' : 'off'}
-              className={`flex min-h-0 flex-1 flex-col overflow-hidden${playSoft ? ' quest-step-in' : ''}`}
+              className={`flex min-h-0 flex-col${learningWorksheetLesson(lesson.id) ? '' : ' flex-1 overflow-hidden'}${playSoft ? ' quest-step-in' : ''}`}
             >
           {step?.kind === 'rest' ? (
             <div
@@ -615,8 +627,8 @@ export function LessonPlayer({
               }
               className={
                 step?.kind === 'question'
-                  ? 'flex min-h-0 flex-1 flex-col overflow-hidden'
-                  : 'flex min-h-0 flex-1 flex-col overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-sm'
+                  ? `flex min-h-0 flex-col${learningWorksheetLesson(lesson.id) ? '' : ' flex-1 overflow-hidden'}`
+                  : `flex min-h-0 flex-col rounded-[1.75rem] border border-slate-200 bg-white shadow-sm${learningWorksheetLesson(lesson.id) ? '' : ' flex-1 overflow-hidden'}`
               }
             >
               {step?.kind === 'media' ? (
@@ -698,7 +710,7 @@ export function LessonPlayer({
             <div
               data-lesson-extra=""
               data-lesson-scroll="body"
-              className="relative z-10 mt-2 max-h-[min(20rem,42%)] min-h-0 shrink overflow-y-auto overscroll-contain"
+              className="relative z-10 min-h-0 overflow-y-auto overscroll-contain"
             >
               <LearningWorksheetFile playSoft={playSoft} />
             </div>

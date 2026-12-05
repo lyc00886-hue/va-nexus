@@ -203,20 +203,20 @@ export function LearningWorksheetFile({ playSoft = false }: { playSoft?: boolean
             src={current}
             alt=""
             data-learning-worksheet-page={page + 1}
-            className={`mx-auto max-h-[18vh] w-full object-contain sm:max-h-[28vh]${playSoft ? ' quest-slide-in' : ''}`}
+            className={`mx-auto max-h-24 w-full object-contain sm:max-h-36${playSoft ? ' quest-slide-in' : ''}`}
           />
         ) : pages === null ? (
-          <object data={LEARNING_WORKSHEET_URL} type="application/pdf" className="h-[18vh] w-full sm:h-[28vh]" />
+          <object data={LEARNING_WORKSHEET_URL} type="application/pdf" className="h-24 w-full sm:h-36" />
         ) : (
-          <div className="mx-auto aspect-[612/792] max-h-[18vh] w-full max-w-xl bg-white sm:max-h-[28vh]" />
+          <div className="mx-auto aspect-[612/792] max-h-24 w-full max-w-xl bg-white sm:max-h-36" />
         )}
       </div>
       {pages && pages.length > 0 ? (
-        <ol className="m-0 grid list-none grid-cols-4 gap-2 p-0 sm:grid-cols-8">
+        <ol className="m-0 flex list-none gap-2 overflow-x-auto p-0">
           {pages.map((url, index) => {
             const selected = index === page
             return (
-              <li key={url}>
+              <li key={url} className="w-16 shrink-0">
                 <button
                   type="button"
                   data-learning-worksheet-thumb={index + 1}
@@ -236,7 +236,7 @@ export function LearningWorksheetFile({ playSoft = false }: { playSoft?: boolean
                       : undefined
                   }
                 >
-                  <img src={url} alt="" className="h-12 w-full object-contain sm:h-16" />
+                  <img src={url} alt="" className="h-10 w-full object-contain sm:h-14" />
                   <span className="mt-1 block text-center text-xs font-semibold text-[#0D9488]">{index + 1}</span>
                 </button>
               </li>

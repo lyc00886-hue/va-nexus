@@ -99,7 +99,7 @@ export function SlideDeckStage({
       className={
         theatre
           ? 'fixed inset-0 z-[80] flex flex-col bg-[#FFF9E9] p-3 outline-none sm:p-6'
-          : 'mt-2 rounded-3xl border-2 border-[#0D9488] bg-[#FFF9E9] p-3 shadow-sm outline-none sm:p-4'
+          : 'mt-2 w-full min-w-0 max-w-full overflow-hidden rounded-3xl border-2 border-[#0D9488] bg-[#FFF9E9] p-3 shadow-sm outline-none sm:p-4'
       }
     >
       <div className="flex shrink-0 items-center gap-2">
@@ -179,17 +179,17 @@ export function SlideDeckStage({
         </div>
       </div>
 
-      <div className="flex shrink-0 items-center gap-2">
+      <div className="flex w-full min-w-0 shrink-0 items-center gap-2">
         <button
           type="button"
           data-slide-nav="prev"
           disabled={at <= 0}
           onClick={() => onIndex(Math.max(0, at - 1))}
-          className="min-h-11 shrink-0 rounded-full border border-[#0D9488] bg-white px-3 py-1 text-sm font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488] disabled:opacity-40"
+          className="relative z-10 min-h-11 shrink-0 rounded-full border border-[#0D9488] bg-white px-3 py-1 text-sm font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488] disabled:opacity-40"
         >
           <BiKey name="slides.prev" />
         </button>
-        <div className="flex min-w-0 flex-1 gap-1 overflow-x-auto py-1">
+        <div className="flex min-w-0 flex-1 gap-1 overflow-x-auto overscroll-x-contain py-1">
           {slides.map((item, itemIndex) => (
             <button
               key={item.key}
@@ -212,7 +212,7 @@ export function SlideDeckStage({
           data-slide-nav="next"
           disabled={at >= count - 1}
           onClick={() => onIndex(Math.min(count - 1, at + 1))}
-          className="min-h-11 shrink-0 rounded-full border border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm font-semibold text-[#FFF9E9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488] disabled:opacity-40"
+          className="relative z-10 min-h-11 shrink-0 rounded-full border border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm font-semibold text-[#FFF9E9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488] disabled:opacity-40"
         >
           <BiKey name="lp.next" />
         </button>
