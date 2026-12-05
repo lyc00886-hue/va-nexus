@@ -364,12 +364,16 @@ function ArtworkLightbox({
 
 function MediaCredit({ item, title }: { item: ArtistMedia; title: string }) {
   const source = safeHttpUrl(item.source_url)
+  const when = item.date_label?.trim() || (item.year != null ? String(item.year) : '')
   return (
     <figcaption className="mt-2 space-y-0.5 px-1 text-[11px] leading-snug text-teal-800/90">
       <span className="block font-semibold text-teal-950">
         {title}
-        {item.year != null ? <span className="font-medium text-teal-700"> · {item.year}</span> : null}
+        {when ? <span className="font-medium text-teal-700"> · {when}</span> : null}
       </span>
+      {item.attribution === 'ascribed' ? (
+        <span className="block">{t('artwork.attribution.ascribed')}</span>
+      ) : null}
       {item.credit ? (
         <span className="block">
           <span className="font-medium text-teal-700">{t('ac.media.credit')}: </span>

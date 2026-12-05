@@ -282,6 +282,7 @@ describe('issued library copy', () => {
       'ac.outline.savedArtistsCollapse': '摺疊參考藝術家 ▲',
       'ac.outline.findSimilar': '喺藝術圖書館搵相近媒介／主題藝術家',
       'ac.media.sourceLink': '出處連結',
+      'artwork.attribution.ascribed': '相傳係呢位畫家嘅作品',
     }
     for (const [key, value] of Object.entries(issued)) {
       assert.equal(hant[key], value, key)

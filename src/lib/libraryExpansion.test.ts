@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url'
 import seed from '../data/track-a-expansion.json' with { type: 'json' }
 import { SOUND_MOTION_DEFAULT } from '../game/softMotion.ts'
 import type { Artist } from '../types.ts'
+import { parseArtistMedia } from './artistMedia.ts'
 import { LIBRARY_FIRST_PAINT, matchesQuery, mediumFamilies } from './mediumTaxonomy.ts'
 import {
   applyLibraryExpansion,
@@ -85,12 +86,22 @@ describe('track A preview expansion', () => {
   it('counts Track A beyond a 126-row live list and resets the published remainder', () => {
     const live = Array.from({ length: 126 }, (_, index) => liveArtist(index))
     const merged = applyLibraryExpansion(live, file, 'zh-Hant')
-    assert.equal(merged.length, 126 + file.track_a_count)
     assert.equal(file.track_a_count, 500)
-    assert.equal(merged.length, 626)
+    assert.equal(file.wave1_count, 126)
+    assert.equal(file.wave2_count, 374)
     assert.equal(file.track_a_count, file.wave1_count + file.wave2_count)
     assert.equal(file.honest_gap, Math.max(0, 500 - file.track_a_count))
-    assert.equal(merged.length - LIBRARY_FIRST_PAINT, 602)
+    assert.equal(file.verified_105_wave, 'verified-105-additional-dec5-2612')
+    assert.equal(file.verified_105_count, 105)
+    assert.equal(file.artists.filter((row) => row.track === 'wave1' || row.track === 'wave2').length, 500)
+    assert.equal(file.artists.filter((row) => row.track === file.verified_105_wave).length, 105)
+    assert.equal(merged.length, 731)
+    const firstPaint = LIBRARY_FIRST_PAINT
+    assert.equal(firstPaint, 24)
+    assert.equal(merged.length - firstPaint, 707)
+    const afterOneMoreClick = firstPaint + LIBRARY_FIRST_PAINT
+    assert.equal(merged.length - afterOneMoreClick, 683)
+    assert.match(read('src/components/ArtistCompare.tsx'), /current\.count \+ LIBRARY_FIRST_PAINT/)
     const blob = JSON.stringify(file)
     for (const marker of [
       'clevelandart.org/art/1997.95',
@@ -180,5 +191,96 @@ describe('track A preview expansion', () => {
     )
     assert.equal(merged.filter((row) => row.artist_id === file.media[0].artist_id).length, 1)
     assert.ok(merged.length > 1)
+  })
+
+  it('keeps both display-name spellings searchable for the seven lints', () => {
+    const pairs: [string, string][] = [
+      ['羅倫佐·洛托', '羅倫佐·洛託'],
+      ['龐培奧·巴托尼', '龐培奧·巴託尼'],
+      ['托馬斯·莫蘭', '託馬斯·莫蘭'],
+      ['揚·范霍延', '揚·範霍延'],
+      ['俵屋宗達', '俵屋宗逹'],
+      ['葛飾應為', '葛飾應爲'],
+      ['酒井抱一', '抱一'],
+    ]
+    for (const [display, harvest] of pairs) {
+      const row = file.artists.find((item) => item.name_zh_en.startsWith(`${display} `))
+      assert.ok(row, display)
+      assert.equal(row.track, 'verified-105-additional-dec5-2612')
+      const artist = expansionArtist(row, 'zh-Hant')
+      assert.equal(artist.name_zh, display)
+      assert.equal(matchesQuery(artist, display), true)
+      assert.equal(matchesQuery(artist, harvest), true)
+      assert.ok(row.search_aliases?.includes(harvest))
+    }
+    for (const qid of ['Q9319', 'Q706519', 'Q312096', 'Q334001']) {
+      const row = file.artists.find((item) => item.wikidata_qid === qid)
+      assert.ok(row)
+      assert.equal(row.name_zh_en.includes('託'), false)
+    }
+  })
+
+  it('shows the six ascribed captions and keeps File and date QS codes off the student face', () => {
+    const ascribed = [
+      ['Q15897223', '陳居中'],
+      ['Q312616', '彼得魯斯·克里斯特斯'],
+      ['Q8457', '柯勒喬'],
+      ['Q717097', '弗朗切斯科·格拉納奇'],
+      ['Q866302', '比尚達斯'],
+      ['Q156889', '蘇珊·瓦拉東'],
+    ] as const
+    const hant = JSON.parse(read('src/i18n/zh-Hant.json')) as Record<string, string>
+    assert.equal(hant['artwork.attribution.ascribed'], '相傳係呢位畫家嘅作品')
+    assert.equal(FORBIDDEN.test(hant['artwork.attribution.ascribed']), false)
+    assert.match(read('src/components/ArtistDetail.tsx'), /artwork\.attribution\.ascribed/)
+    assert.equal(read('src/components/ArtistDetail.tsx').includes('歸於'), false)
+    const waveIds = new Set(
+      file.artists.filter((row) => row.track === 'verified-105-additional-dec5-2612').map((row) => row.artist_id),
+    )
+    assert.equal(waveIds.size, 105)
+    const waveMedia = file.media.filter((row) => waveIds.has(row.artist_id))
+    assert.equal(waveMedia.length, 105)
+    const flagged = waveMedia.filter((row) => row.attribution === 'ascribed')
+    assert.equal(flagged.length, 6)
+    for (const [qid, name] of ascribed) {
+      const artist = file.artists.find((row) => row.wikidata_qid === qid)
+      assert.ok(artist)
+      assert.equal(artist.name_zh_en.startsWith(`${name} `), true)
+      const artwork = file.media.find((row) => row.artist_id === artist.artist_id)
+      assert.ok(artwork)
+      assert.equal(artwork.attribution, 'ascribed')
+      assert.equal(artwork.credit, null)
+      const parsed = parseArtistMedia(artwork)
+      assert.equal(parsed?.attribution, 'ascribed')
+      assert.equal(artwork.title_en?.includes('File:'), false)
+      assert.equal(artwork.title_en?.includes('date QS'), false)
+    }
+    for (const row of waveMedia) {
+      assert.equal(row.title_en?.includes('File:'), false, row.id)
+      assert.equal(row.title_en?.includes('date QS'), false, row.id)
+      assert.equal(row.date_label?.includes('date QS') ?? false, false, row.id)
+      assert.equal(row.date_label?.includes('QS:') ?? false, false, row.id)
+      assert.equal(row.image_url?.includes('File:'), false, row.id)
+      assert.equal(/\.(tiff?)($|\?)/i.test(row.image_url ?? ''), false, row.id)
+    }
+    const duccio = file.artists.find((row) => row.wikidata_qid === 'Q15792')
+    assert.ok(duccio)
+    assert.equal(duccio.name_zh_en.startsWith('杜喬 '), true)
+    const duccioArt = file.media.find((row) => row.artist_id === duccio.artist_id)
+    assert.equal(
+      duccioArt?.image_url,
+      'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Duccio_-_torino.tiff/1280px-Duccio_-_torino.tiff.jpg',
+    )
+    assert.equal(duccioArt?.title_en, 'Gualino Madonna')
+    assert.equal(duccioArt?.date_label, '1280–1283')
+    assert.equal(parseArtistMedia(duccioArt)?.date_label, '1280–1283')
+    const qsLabels = waveMedia.map((row) => row.date_label).filter(Boolean)
+    assert.deepEqual(
+      qsLabels.sort(),
+      ['1280–1283', '1435–1438', '1508–1509', '1512–1516', '1520–1524', '1630s', 'circa 1476', 'circa 1555'].sort(),
+    )
+    const kent = file.artists.find((row) => row.wikidata_qid === 'Q114405')
+    assert.equal(kent?.name_zh_en, '羅克韋爾·肯特 (Rockwell Kent)')
+    assert.equal(file.media.find((row) => row.artist_id === kent?.artist_id)?.credit, null)
   })
 })

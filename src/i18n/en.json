@@ -623,6 +623,7 @@
   "ac.outline.line.style": "{name}: you can borrow the composition and concept in “{style}”. Learning reference; do not copy the style.",
   "ac.outline.line.plain": "{name}. Learning reference; do not copy the style.",
   "ac.media.sourceLink": "Institution link",
+  "artwork.attribution.ascribed": "Ascribed to this painter",
   "ac.browse": "Browse artists",
   "ac.results": "{n} artists",
   "ac.pick": "Select to compare",

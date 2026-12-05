@@ -24,6 +24,8 @@ export type ArtistMedia = {
   title_zh_hans: string | null
   year: number | null
   sort_order: number
+  date_label?: string | null
+  attribution?: 'ascribed' | null
 }
 
 export type ArtistMediaBundle = {
@@ -147,6 +149,8 @@ export function parseArtistMedia(raw: unknown): ArtistMedia | null {
     title_zh_hans: optionalText(row.title_zh_hans),
     year: parseYear(row.year),
     sort_order: sortOrder,
+    date_label: optionalText(row.date_label),
+    attribution: row.attribution === 'ascribed' ? 'ascribed' : null,
   }
 }
 
