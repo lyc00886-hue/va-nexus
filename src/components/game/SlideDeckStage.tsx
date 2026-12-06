@@ -11,8 +11,9 @@ export type DeckSlide = {
 }
 
 /**
- * In-app 16:9 deck. Page numbers, previous / next, arrows, and fullscreen.
- * Text labels reuse the live next string. New labels stay on the issued three.
+ * In-app deck. Wide screens keep the 16:9 frame.
+ * A phone preview top-aligns the card and scrolls inside it.
+ * Previous / next sit in their own bar. Labels stay on the live strings.
  */
 export function SlideDeckStage({
   deckId,
@@ -32,6 +33,7 @@ export function SlideDeckStage({
   onTheatre: (next: boolean) => void
 }) {
   const rootRef = useRef<HTMLDivElement>(null)
+  const scrollRef = useRef<HTMLDivElement>(null)
   const touchRef = useRef<{ x: number; y: number } | null>(null)
   const count = slides.length
   const at = count ? Math.min(Math.max(index, 0), count - 1) : 0
@@ -41,6 +43,12 @@ export function SlideDeckStage({
     if (!theatre) return
     rootRef.current?.focus()
   }, [theatre, deckId])
+
+  useEffect(() => {
+    const node = scrollRef.current
+    if (!node) return
+    node.scrollTop = 0
+  }, [at, deckId, theatre])
 
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
@@ -98,15 +106,15 @@ export function SlideDeckStage({
       data-soft-motion={playSoft ? 'on' : 'off'}
       className={
         theatre
-          ? 'fixed inset-0 z-[80] flex flex-col bg-[#FFF9E9] p-3 outline-none sm:p-6'
-          : 'mt-2 w-full min-w-0 max-w-full overflow-hidden rounded-3xl border-2 border-[#0D9488] bg-[#FFF9E9] p-3 shadow-sm outline-none sm:p-4'
+          ? 'fixed inset-0 z-[80] flex h-[100dvh] max-h-[100dvh] flex-col bg-[#FFF9E9] px-3 pt-[max(0.75rem,env(safe-area-inset-top))] pb-[max(0.75rem,env(safe-area-inset-bottom))] outline-none md:p-6'
+          : 'mt-2 flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-3xl border-2 border-[#0D9488] bg-[#FFF9E9] p-3 shadow-sm outline-none sm:p-4'
       }
     >
-      <div className="flex shrink-0 items-center gap-2">
-        <span className="rounded-full bg-[#E7D3A4] px-3 py-0.5 text-xs font-bold text-[#1E293B]">
+      <div className="grid min-w-0 shrink-0 grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2">
+        <span className="shrink-0 whitespace-nowrap rounded-full bg-[#E7D3A4] px-3 py-0.5 text-xs font-bold text-[#1E293B]">
           {at + 1} / {count}
         </span>
-        <div className="h-1.5 min-w-0 flex-1 overflow-hidden rounded-full bg-[#E6E8F2]">
+        <div className="h-1.5 min-w-0 w-full overflow-hidden rounded-full bg-[#E6E8F2]">
           <div
             className="h-full rounded-full bg-[#0D9488]"
             data-pace-motion={playSoft ? 'on' : 'off'}
@@ -120,16 +128,21 @@ export function SlideDeckStage({
           type="button"
           data-slide-fullscreen=""
           onClick={() => onTheatre(!theatre)}
-          className="min-h-9 shrink-0 rounded-full border border-[#0D9488] bg-white px-3 py-1 text-xs font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
+          className="min-h-9 max-w-full shrink-0 rounded-full border border-[#0D9488] bg-white px-3 py-1 text-center text-xs font-semibold leading-tight text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488]"
         >
           <BiKey name={theatre ? 'slides.exitFullscreen' : 'slides.fullscreen'} />
         </button>
       </div>
 
-      <div className={theatre ? 'flex min-h-0 flex-1 items-center justify-center py-3' : 'py-3'}>
+      <div className={theatre ? 'flex min-h-0 flex-1 flex-col py-2 md:items-center md:justify-center' : 'min-h-0 py-2'}>
         <div
+          ref={scrollRef}
           data-slide-canvas=""
-          className="mx-auto aspect-video w-full max-w-[calc((100dvh-9rem)*16/9)] overflow-hidden rounded-2xl border border-[#0D9488]/25 bg-white"
+          className={
+            theatre
+              ? 'min-h-0 w-full flex-1 overflow-y-auto overscroll-y-contain rounded-2xl border border-[#0D9488]/25 bg-white md:aspect-video md:h-auto md:max-h-full md:w-full md:max-w-[calc((100dvh-9rem)*16/9)] md:flex-none'
+              : 'mx-auto w-full overflow-y-auto overscroll-y-contain rounded-2xl border border-[#0D9488]/25 bg-white max-md:max-h-[min(22rem,62dvh)] max-md:min-h-[8rem] md:aspect-video md:max-w-[calc((100dvh-9rem)*16/9)]'
+          }
           onTouchStart={(event) => {
             const touch = event.changedTouches[0]
             touchRef.current = touch ? { x: touch.clientX, y: touch.clientY } : null
@@ -142,7 +155,7 @@ export function SlideDeckStage({
         >
           <div
             key={playSoft ? `${deckId}-${at}` : deckId}
-            className={`grid h-full items-center gap-3 overflow-y-auto p-3 sm:p-5 ${
+            className={`grid content-start items-start gap-3 p-3 sm:p-5 md:min-h-full md:content-center md:items-center ${
               split ? 'md:grid-cols-[1.15fr_0.85fr]' : 'grid-cols-1'
             }${playSoft ? ' quest-slide-in' : ''}`}
           >
@@ -167,11 +180,11 @@ export function SlideDeckStage({
               </div>
             ) : null}
             {slide.image ? (
-              <div className={`flex items-center justify-center rounded-xl bg-[#FFF9E9] ${slide.lines.length === 0 ? 'h-full' : 'p-2'}`}>
+              <div className={`flex items-center justify-center rounded-xl bg-[#FFF9E9] ${slide.lines.length === 0 ? 'min-h-[10rem] md:h-full' : 'p-2'}`}>
                 <img
                   src={slide.image}
                   alt=""
-                  className={slide.lines.length === 0 ? 'h-full w-full object-contain' : 'max-h-56 w-full rounded-lg object-contain'}
+                  className={slide.lines.length === 0 ? 'max-h-[70dvh] w-full object-contain md:h-full md:max-h-full' : 'max-h-56 w-full rounded-lg object-contain'}
                 />
               </div>
             ) : null}
@@ -179,17 +192,8 @@ export function SlideDeckStage({
         </div>
       </div>
 
-      <div className="flex w-full min-w-0 shrink-0 items-center gap-2">
-        <button
-          type="button"
-          data-slide-nav="prev"
-          disabled={at <= 0}
-          onClick={() => onIndex(Math.max(0, at - 1))}
-          className="relative z-10 min-h-11 shrink-0 rounded-full border border-[#0D9488] bg-white px-3 py-1 text-sm font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488] disabled:opacity-40"
-        >
-          <BiKey name="slides.prev" />
-        </button>
-        <div className="flex min-w-0 flex-1 gap-1 overflow-x-auto overscroll-x-contain py-1">
+      <div data-slide-controls="" className="mt-1 grid w-full min-w-0 shrink-0 grid-cols-2 gap-2 border-t border-[#0D9488]/20 pt-2 md:grid-cols-[auto_minmax(0,1fr)_auto] md:items-center">
+        <div className="col-span-2 flex min-w-0 gap-1 overflow-x-auto overscroll-x-contain py-1 md:col-span-1 md:col-start-2 md:row-start-1">
           {slides.map((item, itemIndex) => (
             <button
               key={item.key}
@@ -209,10 +213,19 @@ export function SlideDeckStage({
         </div>
         <button
           type="button"
+          data-slide-nav="prev"
+          disabled={at <= 0}
+          onClick={() => onIndex(Math.max(0, at - 1))}
+          className="min-h-11 min-w-0 rounded-full border border-[#0D9488] bg-white px-3 py-1 text-sm font-semibold text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488] disabled:opacity-40 md:col-start-1 md:row-start-1"
+        >
+          <BiKey name="slides.prev" />
+        </button>
+        <button
+          type="button"
           data-slide-nav="next"
           disabled={at >= count - 1}
           onClick={() => onIndex(Math.min(count - 1, at + 1))}
-          className="relative z-10 min-h-11 shrink-0 rounded-full border border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm font-semibold text-[#FFF9E9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488] disabled:opacity-40"
+          className="min-h-11 min-w-0 rounded-full border border-[#0D9488] bg-[#0D9488] px-3 py-1 text-sm font-semibold text-[#FFF9E9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488] disabled:opacity-40 md:col-start-3 md:row-start-1"
         >
           <BiKey name="lp.next" />
         </button>
